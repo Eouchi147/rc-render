@@ -5,7 +5,7 @@ const tl = JSON.parse(fs.readFileSync(path.join(dir, 'timeline.json'))); tl.sour
 const b = await chromium.launch(process.env.CHROME ? { channel: process.env.CHROME } : {}), here = path.dirname(new URL(import.meta.url).pathname);
 async function open() { const p = await b.newPage({ viewport: { width: 1080, height: 1920 } }); p.on('pageerror', e => { console.error('PAGE ERROR', e.message); process.exitCode = 1; });
   await p.goto(pathToFileURL(path.join(here, 'engine/page.html')).href); await p.addScriptTag({ path: path.join(dir, 'film.js') });
-  const info = await p.evaluate(([tl, u]) => boot(FILM, tl, u), [tl, pathToFileURL(path.resolve(pics)).href]); return [p, info]; }
+  const info = await p.evaluate(([tl, u, c]) => boot(FILM, tl, u, c), [tl, pathToFileURL(path.resolve(pics)).href, JSON.parse(fs.readFileSync(path.join(pics, 'credits.json')))]); return [p, info]; }
 const shot = async (p, t, q) => { await p.evaluate(t => seek(t), t); return p.screenshot({ type: 'jpeg', quality: q }); };
 const [p0, info] = await open(); if (info.miss.length) { console.error(dir, 'MISSING', info.miss); if (mode === 'video') process.exit(1); }
 if (mode === 'stills') { fs.mkdirSync(out, { recursive: true }); const ts = extra ? extra.split(',').map(Number) : info.scenes.flatMap(([a, z]) => [a + (z - a) * .45, z - .15]).concat(info.duration - .5);
