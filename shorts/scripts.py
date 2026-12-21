@@ -44,7 +44,7 @@ film("oldest-wreck", 3, "The Ship That Sank When Giza Was New", "The ship is gon
  "So, the oldest wreck we know? Plausible. The date is tentative, and the old record holder, off Greece, is only a few centuries younger.",
  "Somewhere behind those islands a crew ran for shelter. The pots remember the route."],
  "Local sailors gave the clue. On the sea floor off Kekova, Turkey: no ship at all, only its cargo of clay jars, stuck to the rock for perhaps 4,500 years. Is it the oldest shipwreck ever found?",
- "#Shipwreck #Turkey #BronzeAge #Archaeology", "Öniz, Akdeniz University · Sowada 2026, The Conversation · ScienceDaily, 26 Oct 2026")
+ "#Shipwreck #Turkey #BronzeAge #Archaeology", "Öniz & Öztosun 2026, Journal of Maritime Archaeology (doi:10.1007/s11457-026-09532-3) · Sowada 2026, The Conversation · ScienceDaily, 26 Oct 2026")
 
 film("first-feast", 4, "Four Scratches on an Elephant", "2.6 million years old. Four cuts.",
  "Did our ancestors butcher an elephant 2.6 million years ago?", "Strong evidence", "f", "warm", [
