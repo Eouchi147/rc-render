@@ -1,0 +1,31 @@
+# Residual Continuum narration with the owner's picked free narrators (narrators/). Push narrators/jobs/<name>.json;
+# the takes go to the release named in it, never to "films". The key is the repository secret OPENROUTER_API_KEY.
+name: narrators
+on:
+  push:
+    paths: ['narrators/jobs/*.json']
+permissions:
+  contents: write
+concurrency: {group: 'narrators-${{ github.ref }}', cancel-in-progress: false}
+jobs:
+  speak:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+      - name: speak
+        env: {OPENROUTER_API_KEY: '${{ secrets.OPENROUTER_API_KEY }}'}
+        run: |
+          for f in $(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- narrators/jobs/ | grep '\.json$'); do
+            python3 narrators/say.py "$f" out || echo "::warning::$f had no good take"
+            python3 -c "import json,sys;print(json.load(open(sys.argv[1])).get('release','rc-voices'))" "$f" > tag
+          done
+      - name: publish the takes
+        env: {GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
+        run: |
+          shopt -s nullglob; TAG=$(cat tag); set -- out/*
+          [ $# -gt 0 ] || exit 0
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "Narration takes for Residual Continuum."
+          gh release upload "$TAG" "$@" --clobber
