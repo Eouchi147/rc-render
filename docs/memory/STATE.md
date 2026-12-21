@@ -18,7 +18,7 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 
 - shorts/: twelve films of about 72 to 81 seconds at the stand-in pace. scripts.py holds the words, sources and captions; films/<id>/film.js the pictures; engine/ the page (scenes, word captions, verdict ladder, lockup); pics/ openly licensed photographs with credits.json; render.mjs steps the frames; align.py and sound.py come from KINOFORGE.
 - Push shorts/jobs/<name>.json to render. Output goes to the DRAFT release rc-shorts, never to films, so the studio cannot post it.
-- Previews without narration rendered 21 Dec 2026 (jobs preview-1 to preview-3). Eight files of preview-1 measured (cave-dna, karahan-face, oldest-wreck, otzi, roanoke, roman-concrete, sanxingdui, sahura-chamber): 72.0 to 80.7 s, 37 to 64 MB, -14.2 to -13.5 LUFS. Lengths will move with the real voices.
+- Previews without narration rendered 21 Dec 2026 (jobs preview-1 to preview-3). All 12 measured: 72.0 to 80.7 s, 37 to 89 MB, -14.3 to -13.5 LUFS. Subtitle spacing in nazca-ai and emperor-mercury was fixed after their previews; the finals pick it up. Lengths will move with the real voices.
 - narrators/: the three narrators the owner picked on 6 Dec 2026 (A, D, F, free OpenRouter models). They need the secret OPENROUTER_API_KEY here, or KINOFORGE's voice lane; on 21 Dec the secret was not set in this repo.
 - assets/ finds pictures on Commons (public domain, CC0, CC BY; no share-alike), research/ reads public view counts.
 
