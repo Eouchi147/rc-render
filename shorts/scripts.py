@@ -83,7 +83,7 @@ film("dodecahedron", 6, "Rome's Strangest Object", "130 of them. No instructions
  "So what was it? Open question. A real one. Good evidence, and no answer.",
  "It took great skill, and somebody cared for it. Then they stopped, and took the reason with them. So: what is your guess?"],
  "Twelve faces, a hole in each, a knob on every corner. About 130 Roman dodecahedra are known, none from Italy, and no Roman text we have mentions them. What is your guess?",
- "#RomanEmpire #Dodecahedron #AncientMysteries #Archaeology", "Norton Disney History and Archaeology Group 2024 · Current Archaeology 429 (2025) · Hitchens")
+ "#RomanEmpire #Dodecahedron #AncientMysteries #Archaeology", "Norton Disney History and Archaeology Group 2024 · Current Archaeology 429 (2025)")
 
 film("roanoke", 7, "Roanoke: The Clue Was the Address", "One word on a post.",
  "What happened to the lost colony of Roanoke?", "Plausible", "f", "tense", [

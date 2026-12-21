@@ -4,7 +4,7 @@ import json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 UA = {'User-Agent': 'film-picture-research/1.0'}
 Q, out = json.load(open(sys.argv[1])), sys.argv[2]
 def get(u, raw=False):
-    for k in range(5):
+    for k in range(7):
         try:
             with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r: b = r.read(); return b if raw else json.loads(b)
         except Exception as e:
@@ -32,7 +32,7 @@ for topic, qs in Q['topics'].items():
                                     'about': strip(m.get('ImageDescription', {}).get('value'))[:240], 'q': q}
             n += 1; got += 1; time.sleep(.4)
             if got >= Q.get('per', 4): break
-        time.sleep(1)
+        time.sleep(3)
     subprocess.run(f"montage -label '%t' '{d}/*.jpg' -tile 6x -geometry 330x300+6+6 -background '#222' -fill white -quality 82 '{out}/sheet_{topic}.jpg'", shell=True)
     print(topic, n, flush=True)
 json.dump(meta, open(os.path.join(out, 'meta.json'), 'w'), indent=1, ensure_ascii=False)
