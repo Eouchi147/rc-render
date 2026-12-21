@@ -5,13 +5,13 @@ permissions: {contents: write}
 jobs:
   fetch:
     runs-on: ubuntu-24.04
-    timeout-minutes: 40
+    timeout-minutes: 25
+    strategy: {fail-fast: false, matrix: {topic: [sahura, cavedna, wreck, feast, concrete, dodeca, roanoke, otzi, nazca, emperor, karahan, sanxing, texture]}}
     steps:
       - uses: actions/checkout@v4
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick > /dev/null
-      - run: python3 assets/find.py assets/queries.json out
+      - run: python3 assets/find.py assets/queries.json out ${{ matrix.topic }}
       - env: {GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
         run: |
-          tar czf pics.tgz -C out .
-          gh release view rc-assets >/dev/null 2>&1 || gh release create rc-assets --title rc-assets --notes "Openly licensed pictures for the films (public domain, CC0, CC BY), with licence records."
-          gh release upload rc-assets pics.tgz out/meta.json --clobber
+          mv out/meta.json out/meta_${{ matrix.topic }}.json; tar czf pics_${{ matrix.topic }}.tgz -C out .
+          gh release upload rc-assets pics_${{ matrix.topic }}.tgz --clobber

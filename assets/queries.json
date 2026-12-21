@@ -1,14 +1,129 @@
-{"release": "rc-assets", "per": 5, "topics": {
-"sahura": ["Pyramid of Sahure Abusir", "Abusir pyramids", "Sahure relief", "Abusir pyramid Perring 1837", "Sahure mortuary temple", "Old Kingdom sarcophagus basalt granite"],
-"cavedna": ["Altamira bison ceiling", "cave hand stencil", "Escoural cave", "El Castillo cave hands", "cave painting Spain Upper Paleolithic", "DNA laboratory ancient clean room"],
-"wreck": ["Kekova", "amphora shipwreck underwater", "Uluburun ship", "Early Bronze Age jar Levant", "diver archaeology amphorae", "Byblos port ancient"],
-"feast": ["Oldowan stone tool", "Afar Ethiopia landscape Awash", "elephant skeleton fossil excavation", "African elephant close up skin", "spotted hyena", "Ledi-Geraru"],
-"concrete": ["Pantheon dome interior oculus", "Pantheon Rome", "Roman concrete opus caementicium", "Roman harbour concrete", "Pompeii wall construction", "Vesuvius Pompeii forum", "Roman aqueduct"],
-"dodeca": ["Roman dodecahedron", "Gallo-Roman dodecahedron bronze", "Roman Britain Lincolnshire", "Hadrian's Wall landscape", "Roman bronze objects museum"],
-"roanoke": ["John White Roanoke map Virginia 1585", "John White watercolor Secotan", "Croatoan tree carving Roanoke", "Cape Hatteras beach dunes", "Theodor de Bry Virginia engraving", "Elizabethan ship engraving"],
-"otzi": ["Ötzi iceman", "Similaun glacier Ötztal Alps", "Tisenjoch", "Copper Age axe", "alpine ibex", "Alps glacier snow storm"],
-"nazca": ["Nazca lines aerial", "Nazca geoglyph hummingbird", "Nazca geoglyph monkey", "Nazca pampa desert", "Nazca pottery head", "Nazca culture ceramic orca"],
-"emperor": ["Terracotta army pit", "Mausoleum of the First Qin Emperor mound", "terracotta warrior face", "Qin Shi Huang portrait", "liquid mercury metal drops", "bronze chariot Qin"],
-"karahan": ["Karahan Tepe", "Göbekli Tepe pillar", "Göbekli Tepe enclosure", "Şanlıurfa museum neolithic statue", "Urfa man", "Şanlıurfa landscape hills"],
-"sanxing": ["Sanxingdui mask", "Sanxingdui bronze head", "Sanxingdui gold", "Sanxingdui museum", "Sanxingdui tree bronze", "elephant tusks ivory pit"],
-"texture": ["old paper texture", "limestone texture", "sand dunes texture aerial", "basalt texture", "starry sky Milky Way"]}}
+{
+ "release": "rc-assets",
+ "per": 5,
+ "topics": {
+  "sahura": [
+   "Abusir pyramid",
+   "Pyramid of Sahure",
+   "Abusir",
+   "Sahure",
+   "Egypt pyramid desert",
+   "Pyramid ceiling chamber interior",
+   "Unas pyramid burial chamber"
+  ],
+  "cavedna": [
+   "hand stencil cave",
+   "Altamira bison",
+   "Altamira cave painting",
+   "cave wall limestone dark",
+   "Cueva del Castillo hands",
+   "cave stalactites interior dark",
+   "Cueva de las Manos",
+   "DNA extraction laboratory"
+  ],
+  "wreck": [
+   "Kekova",
+   "underwater amphora",
+   "shipwreck amphorae seabed",
+   "Mediterranean underwater rocky reef",
+   "scuba diver blue sea",
+   "Early Bronze Age jar Jordan",
+   "Canaanite jar",
+   "Lycia coast Turkey sea"
+  ],
+  "feast": [
+   "Oldowan chopper",
+   "Afar Region Ethiopia",
+   "Awash River Ethiopia",
+   "elephant skin",
+   "elephant skeleton",
+   "spotted hyena",
+   "Nile crocodile",
+   "African elephant bull",
+   "flint flake stone tool"
+  ],
+  "concrete": [
+   "Pantheon Rome dome",
+   "Pantheon oculus",
+   "Piranesi Pantheon",
+   "Pompeii Vesuvius",
+   "Pompeii street",
+   "Roman concrete",
+   "opus reticulatum",
+   "Colosseum vault"
+  ],
+  "dodeca": [
+   "Roman dodecahedron",
+   "dodecahedron Roman bronze",
+   "Lincolnshire field",
+   "Roman Britain artefact bronze"
+  ],
+  "roanoke": [
+   "John White Virginia Indian",
+   "John White map Virginia",
+   "Theodor de Bry Virginia",
+   "Secotan village",
+   "Roanoke Island",
+   "Hatteras Island",
+   "Outer Banks dunes",
+   "Lost Colony Croatoan",
+   "galleon engraving 16th century"
+  ],
+  "otzi": [
+   "Similaun",
+   "Ötztal Alps",
+   "Ötzi",
+   "alpine ibex",
+   "glacier Alps crevasse",
+   "Schnalstal glacier",
+   "Neolithic arrowhead flint",
+   "snow mountain storm"
+  ],
+  "nazca": [
+   "Nazca Lines",
+   "Nazca hummingbird",
+   "Nazca monkey",
+   "Nazca desert",
+   "Nazca bowl",
+   "Nazca culture vessel",
+   "Palpa Peru desert",
+   "aerial desert Peru"
+  ],
+  "emperor": [
+   "Terracotta Army",
+   "terracotta warrior",
+   "Qin Shi Huang",
+   "Xi'an terracotta soldiers",
+   "mercury metal liquid",
+   "Mount Li Lintong",
+   "terracotta horse Xi'an"
+  ],
+  "karahan": [
+   "Göbekli Tepe",
+   "Gobekli Tepe",
+   "Karahan Tepe",
+   "Karahantepe",
+   "Şanlıurfa Museum",
+   "Urfa Man",
+   "Harran plain",
+   "Şanlıurfa landscape"
+  ],
+  "sanxing": [
+   "Sanxingdui mask",
+   "Sanxingdui bronze head",
+   "Sanxingdui gold mask",
+   "Sanxingdui standing figure",
+   "Sanxingdui statue",
+   "Sanxingdui pit",
+   "elephant ivory tusk"
+  ],
+  "texture": [
+   "parchment texture",
+   "sandstone texture",
+   "sand ripples desert",
+   "rock wall dark texture",
+   "Milky Way night sky",
+   "ocean surface texture"
+  ]
+ }
+}

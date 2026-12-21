@@ -8,15 +8,17 @@ def get(u, raw=False):
         try:
             with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r: b = r.read(); return b if raw else json.loads(b)
         except Exception as e:
-            err = e; time.sleep(4 * (k + 1))
+            err = e; time.sleep(8 * (k + 1))
     print('GIVE UP', u[:120], err); return None
 strip = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s or '')).strip()
 meta = {}
+ONLY = sys.argv[3:]
 for topic, qs in Q['topics'].items():
+    if ONLY and topic not in ONLY: continue
     d = os.path.join(out, topic); os.makedirs(d, exist_ok=True); seen, n = set(), 0
-    for q in qs:
+    for q, kind in [(q, k) for q in qs for k in ('unrestricted', 'attribution')]:   # Commons can filter by licence itself
         j = get('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'format': 'json', 'generator': 'search', 'gsrnamespace': 6, 'gsrlimit': 30,
-            'gsrsearch': q + ' filetype:bitmap', 'prop': 'imageinfo', 'iiprop': 'url|size|extmetadata|mime', 'iiurlwidth': 1800})) or {}
+            'gsrsearch': q + ' filetype:bitmap haslicense:' + kind, 'prop': 'imageinfo', 'iiprop': 'url|size|extmetadata|mime', 'iiurlwidth': 1800})) or {}
         got = 0
         for p in sorted(((j.get('query') or {}).get('pages') or {}).values(), key=lambda p: p['index']):
             i = p['imageinfo'][0]; m = i['extmetadata']; lic = strip(m.get('LicenseShortName', {}).get('value'))

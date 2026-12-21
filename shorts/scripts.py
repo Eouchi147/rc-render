@@ -28,7 +28,7 @@ film("cave-dna", 2, "They Left DNA on the Cave Wall", "The bare rock was the sur
  "The bare patches were the control samples. They were taken as the blank, to show what nothing looks like.",
  "Two samples held human DNA, and no trace of any animal. The team's suggestion: somebody put it there directly, perhaps with saliva.",
  "In one Spanish cave, it points to hunter-gatherers who lived in western Europe before farming arrived.",
- "So can DNA last thousands of years on a cave wall? Strong evidence. Is it the artist's? Awaiting evidence. The one painted panel that worked gave it up from the crust on top of the paint.",
+ "So can DNA last thousands of years on a cave wall? Strong evidence. Is it the artist's? Open question. The one painted panel that worked gave it up from the crust on top of the paint.",
  "But somebody stood here, in the dark. And the wall kept a little of them."],
  "54 samples from 11 caves in Spain and Portugal. Five held ancient human DNA, and four of those came from bare rock that was only sampled as a blank. What the walls of the painted caves may have kept.",
  "#CaveArt #AncientDNA #IceAge #Archaeology", "Bossoms Mesa et al. 2026, Nature Communications (doi:10.1038/s41467-026-74234-2)")
