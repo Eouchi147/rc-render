@@ -1,0 +1,40 @@
+{
+ "id": "nazca-ai",
+ "code": "17.09",
+ "series": "New Evidence",
+ "title": "The Nazca Drawings You Walk Past",
+ "hook": "303 new ones. In six months.",
+ "claim": "What did AI find in the Nazca desert, and what were the drawings for?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "In six months, a computer helped find {303|three hundred and three} new drawings in the Nazca desert. That nearly doubled a century of work."
+  },
+  {
+   "say": "You know the famous ones. A hummingbird, a monkey. Around ninety metres long, best seen from the air."
+  },
+  {
+   "say": "These are different. Small, about nine metres. Faded, on hillsides. The AI searched photographs of the whole desert, and people walked out to check."
+  },
+  {
+   "say": "And they don't show the same things. The giants are mostly wild animals. The small ones are mostly people, llamas, and severed heads."
+  },
+  {
+   "say": "Now look where they sit. About forty metres from an old footpath, on average. You could see them as you walked."
+  },
+  {
+   "say": "So the team has an idea. The giants were for ceremonies. The small ones were for travellers: pictures by the road, with something to say."
+  },
+  {
+   "say": "Roadside pictures? Plausible. Nobody from Nazca left us a caption."
+  },
+  {
+   "say": "For a century we looked for the answer from the sky. Part of it was at the side of the path."
+  }
+ ],
+ "caption": "AI helped find 303 new Nazca drawings in six months. They are small, they show people and llamas instead of giant birds, and they sit beside old footpaths. Were they pictures for travellers?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Nazca #Peru #AI #Archaeology #WeighItYourself",
+ "sources": "Sakai et al. 2024, PNAS (doi:10.1073/pnas.2407652121)"
+}

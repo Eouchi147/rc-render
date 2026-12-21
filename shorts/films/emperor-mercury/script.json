@@ -1,0 +1,40 @@
+{
+ "id": "emperor-mercury",
+ "code": "17.10",
+ "series": "New Evidence",
+ "title": "The Tomb That Is Leaking Mercury",
+ "hook": "Nobody has opened it.",
+ "claim": "Are there really rivers of mercury in the First Emperor's tomb?",
+ "verdict": "Plausible",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "There is a tomb in China that nobody has opened. And something is leaking out of it."
+  },
+  {
+   "say": "Under this hill lies China's first emperor. His terracotta army stands guard nearby. Building it all took {38|thirty-eight} years."
+  },
+  {
+   "say": "An ancient historian, Sima Qian, wrote what was inside: rivers and lakes, made of liquid mercury."
+  },
+  {
+   "say": "It sounds like a legend. So in {2016|twenty sixteen}, scientists parked a truck by the mound, and fired a laser through the air above it."
+  },
+  {
+   "say": "Normal air there holds five to ten nanograms of mercury in every cubic metre. Over the tomb, they measured up to {27|twenty-seven}."
+  },
+  {
+   "say": "Earlier teams had found it in the soil as well. The idea: mercury, seeping up through cracks, after more than two thousand years."
+  },
+  {
+   "say": "Rivers of mercury? Plausible. The metal seems to be there. The rivers, nobody has seen."
+  },
+  {
+   "say": "And they are in no hurry. Open it now, and the air could ruin what is inside. So the emperor waits, and the hill breathes out."
+  }
+ ],
+ "caption": "An ancient historian wrote that China's first emperor was buried with rivers of mercury. In 2016 scientists fired a laser over the unopened tomb, and found mercury in the air.\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#China #TerracottaArmy #QinShiHuang #Archaeology #WeighItYourself",
+ "sources": "Zhao et al. 2020, Scientific Reports (doi:10.1038/s41598-020-67305-x) · Sima Qian, Shiji 6"
+}

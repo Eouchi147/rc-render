@@ -1,0 +1,40 @@
+{
+ "id": "roman-concrete",
+ "code": "17.05",
+ "series": "New Evidence",
+ "title": "The Concrete That Heals Itself",
+ "hook": "Crack it. Add water. Wait.",
+ "claim": "Could Roman concrete repair its own cracks?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Crack this concrete, run water through it, and in two weeks the crack is gone."
+  },
+  {
+   "say": "The dome of the Pantheon in Rome is nearly nineteen hundred years old. No steel inside. Still up."
+  },
+  {
+   "say": "For years, people looked at Roman concrete and saw little white lumps. They blamed bad mixing."
+  },
+  {
+   "say": "In {2023|twenty twenty-three}, a team led from MIT said no. The lumps are the trick. The Romans used quicklime, which heats up when it meets water, and leaves brittle white lumps of lime."
+  },
+  {
+   "say": "When a crack opens, it runs through a lump. Water gets in, dissolves some of the lime, and it sets again as new stone, inside the crack."
+  },
+  {
+   "say": "They tested it. The Roman recipe sealed itself within two weeks. The same mix without quicklime never did."
+  },
+  {
+   "say": "Then Pompeii answered. On a building site buried in {79|seventy-nine} CE, the piles were still waiting: quicklime, already mixed in dry."
+  },
+  {
+   "say": "Self-healing concrete? Strong evidence. Remember, though: we only see the Roman buildings that survived."
+  }
+ ],
+ "caption": "Little white lumps in Roman concrete used to be blamed on bad mixing. They may be the reason it lasts. The lab test, and the building site at Pompeii that backed it up.\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Rome #Pantheon #Pompeii #AncientEngineering #WeighItYourself",
+ "sources": "Seymour et al. 2023, Science Advances (doi:10.1126/sciadv.add1602) · Vaserman et al. 2025, Nature Communications (doi:10.1038/s41467-025-66634-7)"
+}
