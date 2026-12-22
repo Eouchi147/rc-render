@@ -14,7 +14,7 @@ film("menu-shanidar-pancake", 74, "On the Menu", "The Neanderthal Pancake", "One
  "But wild peas are bitter. So what does a good cook do? Is it A, add honey? B, soak and pound them? Or C, peel every one?",
  "Three. Two. One.",
  "B. Soak, then pound. That is how the team reads the burnt food from this cave. They left some skins on, so a little bitterness stayed. Perhaps they liked it.",
- "Then the scientists tried a recipe, with seeds from near the cave. One called it a sort of pancake, with a sort of nutty taste.",
+ "Then the scientists tried a recipe, with local seeds. One called it a sort of pancake, with a sort of nutty taste.",
  "A Neanderthal pancake? Plausible. The mix is real. The flat, round shape is our guess, from a single crumb.",
  "So, would you eat one? And what goes on top?"],
  "One burnt crumb from Shanidar Cave, about 70,000 years old, holds seeds of the pea family and grass. Scientists cooked a modern version and got a nutty sort of pancake. What would you put on top?",

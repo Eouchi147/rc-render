@@ -13,7 +13,7 @@ film("menu-tollund-meal", 73, "On the Menu", "The Last Meal of Tollund Man", "A 
  "In {2021|twenty twenty-one}, scientists worked out his last meal. Barley, {335|three hundred and thirty-five} grams. Flax seeds, {16|sixteen}. And {29|twenty-nine} grams of a weed called pale persicaria.",
  "But one thing in that meal left no seeds. Is it A, honey? B, fish? Or C, beef?",
  "Three. Two. One.",
- "B. Fish, most likely, and an oily one. All that was left of it was proteins.",
+ "B. Fish, most likely, and an oily one. Only its proteins were left.",
  "The porridge was cooked in a clay pot, and it burnt a little. Tiny black crumbs gave that away.",
  "Twelve to twenty-four hours later, he was hanged, perhaps as a sacrifice.",
  "The recipe? Strong evidence. But was it a sacred meal, or an ordinary one? That is still unsolved.",
