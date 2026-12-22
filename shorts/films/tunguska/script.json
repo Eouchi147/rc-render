@@ -1,0 +1,41 @@
+{
+ "id": "tunguska",
+ "code": "21.67",
+ "series": "The Day",
+ "engine": "engine-sky",
+ "title": "The Blast That Left No Crater",
+ "hook": "The forest fell. No crater.",
+ "claim": "Did something from space explode in the air over Siberia in 1908?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "On the {30th|thirtieth} of June, {1908|nineteen oh eight}, something blew up over Siberia. It flattened a forest, and left no obvious crater."
+  },
+  {
+   "say": "About a quarter past seven, a fireball came down, trailing smoke. {65|Sixty-five} kilometres away, a farmer felt as if his shirt had caught fire."
+  },
+  {
+   "say": "It is often told as an empty forest. But at least thirty people were in or near the falling trees. At least three died."
+  },
+  {
+   "say": "Trees came down across {2,150|two thousand one hundred and fifty} square kilometres, most pointing away from the centre."
+  },
+  {
+   "say": "Barometers in England felt the shock wave. In parts of Europe, people could read a newspaper outdoors at midnight."
+  },
+  {
+   "say": "It took {19|nineteen} years for a scientist to reach the middle. The trees there still stood, stripped like telegraph poles. That fits a blast from overhead."
+  },
+  {
+   "say": "Did something from space explode in the air? Established. Asteroid or comet? Still argued. The favourite is a stony asteroid."
+  },
+  {
+   "say": "{NASA|Nassa} researchers put such blasts thousands of years apart, on average. An average is not an appointment."
+  }
+ ],
+ "caption": "In 1908 something exploded in the air over Siberia and knocked down trees across 2,150 square kilometres. It is often told as a blast in an empty forest. A 2019 review of the eyewitness accounts found at least 30 people in or near the falling trees, and at least three deaths. Asteroid or comet: which side are you on?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Tunguska #Asteroid #Siberia #Space #WeighItYourself",
+ "sources": "Jenniskens et al. 2019, Icarus (doi:10.1016/j.icarus.2019.01.001) · NASA 2019, Tunguska Revisited · NASA History, 115 Years Ago: The Tunguska Asteroid Impact Event · Science News 2008, Tunguska, a century later"
+}

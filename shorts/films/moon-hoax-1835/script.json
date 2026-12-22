@@ -1,0 +1,35 @@
+{
+ "id": "moon-hoax-1835",
+ "code": "21.75",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "The Great Moon Hoax",
+ "hook": "Bat people. In the newspaper.",
+ "claim": "Did a newspaper really convince people that there was life on the Moon?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "In {1835|eighteen thirty-five}, a New York paper reported people with bat wings on the Moon. And many readers believed it. Did that happen, or not? Cast your vote."
+  },
+  {
+   "say": "The New York Sun ran six articles. The astronomer John Herschel, it said, had a giant telescope in South Africa. He saw blue goats with one horn, and beavers that walked upright and lit fires."
+  },
+  {
+   "say": "Here is the clever part. Herschel was real, and really in South Africa. There was no quick way to ask him."
+  },
+  {
+   "say": "The likely author was a reporter, Richard Adams Locke. It seems to have been a joke about a science writer, who saw life on every world."
+  },
+  {
+   "say": "Did people fall for it? Established. How many, we can't count. Other papers were laughing within days."
+  },
+  {
+   "say": "Two years later, Herschel complained of being pestered about it from all quarters. He had not seen one beaver."
+  }
+ ],
+ "caption": "In August 1835 the New York Sun told its readers that an astronomer had seen people with bat wings on the Moon, and beavers that walked upright and lit fires. The astronomer was real, and too far away to ask. It seems to have started as a joke. What is the most convincing fake story you have ever fallen for?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#MoonHoax #FakeNews #NewYorkHistory #JohnHerschel #WeighItYourself",
+ "sources": "Library of Congress, The Great Moon Hoax, 2014 · Linda Hall Library, Richard Adams Locke · Clements Library, University of Michigan, Life on the Moon · American Heritage, April 1969"
+}

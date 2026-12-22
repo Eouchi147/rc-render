@@ -1,0 +1,41 @@
+{
+ "id": "lake-nyos",
+ "code": "21.76",
+ "series": "The Day",
+ "engine": "engine-sky",
+ "title": "The Lake That Exhaled",
+ "hook": "No eruption. The lake did it.",
+ "claim": "Did a lake in Cameroon release the gas that killed more than 1,700 people in 1986?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "On the {21st|twenty-first} of August, {1986|nineteen eighty-six}, a lake in Cameroon breathed out. More than {1,700|seventeen hundred} people died."
+  },
+  {
+   "say": "Lake {Nyos|Nee-oss} is a blue lake in an old volcanic crater. At about half past nine that evening, it rumbled."
+  },
+  {
+   "say": "What came out was carbon dioxide, up to a cubic kilometre of it. Heavier than air, it ran down into the valleys."
+  },
+  {
+   "say": "It killed as far as ten kilometres away. Cattle on low ground died. Cattle higher up went on grazing."
+  },
+  {
+   "say": "Some people woke again, after as long as {36|thirty-six} hours. The blue lake had turned rusty red, and dropped about a metre."
+  },
+  {
+   "say": "The volcano had not erupted. Gas from deep magma had been collecting in the bottom water. Then something stirred it."
+  },
+  {
+   "say": "So, did the gas come out of the lake? Established. What set it off? Still unknown."
+  },
+  {
+   "say": "Since {2001|two thousand and one}, a pipe has drawn up the deep water, and the gas drives a fountain. The lake lets out a little at a time, instead of all at once."
+  }
+ ],
+ "caption": "In August 1986 a crater lake in Cameroon released a cloud of carbon dioxide that ran down the valleys and killed more than 1,700 people. The volcano had not erupted. The gas had been collecting in the deep water, and since 2001 a pipe has been letting it out as a fountain. Were you old enough to remember 1986, and did this news ever reach you?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#LakeNyos #Cameroon #Volcano #EarthScience #WeighItYourself",
+ "sources": "USGS 1987, Open-File Report 87-97, Lake Nyos · Kling et al. 2005, PNAS (doi:10.1073/pnas.0502274102) · Nature 2021 (d41586-021-02523-5) · J. African Earth Sciences 2020, Final step of the Lake Nyos degassing"
+}

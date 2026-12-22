@@ -1,0 +1,44 @@
+{
+ "id": "lisbon-1755",
+ "code": "21.70",
+ "series": "The Day",
+ "engine": "engine-sky",
+ "title": "The Earthquake That Shook Philosophy",
+ "hook": "The ground. The sea. Then fire.",
+ "claim": "Did the Lisbon earthquake of 1755 reach the philosophers too?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "On the first of November, {1755|seventeen fifty-five}, Lisbon was struck three times. By the ground, by the sea, and by fire."
+  },
+  {
+   "say": "It was All Saints' Day, about twenty to ten in the morning. The shaking lasted several minutes."
+  },
+  {
+   "say": "Within the hour, the sea came up the river {Tagus|Tay-gus}, in waves five to ten metres high."
+  },
+  {
+   "say": "Candles and lamps had fallen. Fire took about half the city. Of {20,000|twenty thousand} buildings, about {3,000|three thousand} stayed habitable."
+  },
+  {
+   "say": "The waves were seen all around the North Atlantic. In Scotland, enclosed waters stirred."
+  },
+  {
+   "say": "Estimates of the dead run from {10,000|ten thousand} to {70,000|seventy thousand}."
+  },
+  {
+   "say": "Then the king's minister, later the Marquis of {Pombal|Pom-bahl}, sent parish priests thirteen questions. When did it begin? How long did it last?"
+  },
+  {
+   "say": "Did it reach the philosophers? Established. Within three months, Voltaire had finished a poem against the idea that all is well. What it changed is harder to measure."
+  },
+  {
+   "say": "The philosophers asked why. The minister asked what time it started. Many trace earthquake science to that question."
+  }
+ ],
+ "caption": "Lisbon, 1 November 1755: an earthquake, then a tsunami, then a fire that took about half the city. Voltaire answered with a poem. The king's minister answered with thirteen questions for the parish priests, starting with what time it began and how long it lasted. If you had felt it that morning, what is the first thing you would have written down?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Lisbon #Earthquake #Voltaire #Portugal #WeighItYourself",
+ "sources": "Baptista & Miranda 2009, NHESS 9 (doi:10.5194/nhess-9-25-2009) · Marques 2005, The Paths of Providence · Lisbon Earthquake Museum, Inquérito · Earth Magazine, Benchmarks: November 1, 1755"
+}

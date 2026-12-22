@@ -1,0 +1,38 @@
+{
+ "id": "wow-signal",
+ "code": "21.72",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "The Wow! Signal",
+ "hook": "The code is not a message.",
+ "claim": "Was the Wow! signal a message from another world?",
+ "verdict": "Open question",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Six characters, circled in red. Beside them, one word: Wow. Aliens calling, or not? Pick a side."
+  },
+  {
+   "say": "August {1977|nineteen seventy-seven}. Big Ear, a radio telescope in Ohio, was listening for other worlds. As the Earth turned, its beam crossed each spot in {72|seventy-two} seconds. This signal lasted all of it."
+  },
+  {
+   "say": "The code, {6EQUJ5|six, E, Q, U, J, five}, is not a message. It is loudness, one to nine, then letters. U means thirty times the background."
+  },
+  {
+   "say": "But Big Ear had two ears, aimed about three minutes apart. Only one heard it. Searches since have come back empty."
+  },
+  {
+   "say": "In {2024|twenty twenty-four}, a team suggested a cold cloud of hydrogen, lit up by a flaring star. An idea, not yet shown."
+  },
+  {
+   "say": "Aliens, then? Open question. The source is still unknown."
+  },
+  {
+   "say": "And Big Ear can't check. It was pulled down in {1998|nineteen ninety-eight}. For golf."
+  }
+ ],
+ "caption": "The famous 6EQUJ5 is not a coded message. It is how loud the signal was, written as numbers and then letters, and U meant thirty times the background. It lasted 72 seconds in August 1977, and it has not been heard again. The astronomer who circled it and wrote Wow! was Jerry Ehman. If a real message did arrive, who should be allowed to answer it?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WowSignal #SETI #RadioAstronomy #BigEar #WeighItYourself",
+ "sources": "Méndez et al. 2024 (arXiv:2408.08513) · Méndez et al. 2025 (arXiv:2508.10657) · National Geographic, Wow! signal · Big Ear Radio Observatory archive (bigear.org)"
+}

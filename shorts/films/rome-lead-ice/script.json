@@ -1,0 +1,44 @@
+{
+ "id": "rome-lead-ice",
+ "code": "21.62",
+ "series": "Earth's Receipts",
+ "engine": "engine-sky",
+ "title": "Rome's Economy Is Written in Greenland's Ice",
+ "hook": "Bad air, good business.",
+ "claim": "Does Greenland's ice record the rise and fall of the Roman economy?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "You can watch Rome boom and crash in a column of ice from Greenland."
+  },
+  {
+   "say": "Roman coins needed silver, and silver came from ore full of lead. Smelting put lead in the air. Some drifted {4,600|four thousand six hundred} kilometres to Greenland."
+  },
+  {
+   "say": "Each year's snow buried the last. In {2018|twenty eighteen}, a team read {423|four hundred and twenty-three} metres of that ice, year by year."
+  },
+  {
+   "say": "An earlier study covered nineteen centuries with eighteen measurements. For the same stretch, this one made over {21,000|twenty-one thousand}."
+  },
+  {
+   "say": "The line starts to climb around {900|nine hundred} BCE, as Phoenician traders push west. In the Republic's last eighty years, it is very low."
+  },
+  {
+   "say": "Then come the emperors. For two centuries, it runs nearly four times higher. Bad air, good business."
+  },
+  {
+   "say": "In {165|one sixty-five} CE, a plague strikes, probably smallpox. It lasts fifteen years. The lead takes over five hundred to recover."
+  },
+  {
+   "say": "So, is Rome's economy in the ice? Strong evidence. But it records smelting, not bread or wine."
+  },
+  {
+   "say": "Rome's smoke outlasted Rome. It is still there, filed by year."
+  }
+ ],
+ "caption": "Lead from Roman silver smelting drifted 4,600 kilometres and fell on Greenland. Read layer by layer, it runs high under the emperors, drops with the plague of 165 CE and takes more than 500 years to come back. If someone drills the ice in 2,000 years, which year of your life will stand out?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientRome #Greenland #IceCore #History #WeighItYourself",
+ "sources": "McConnell et al. 2018, PNAS 115 (doi:10.1073/pnas.1721818115) · University of Oxford 2018 · Desert Research Institute 2018"
+}

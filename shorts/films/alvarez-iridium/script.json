@@ -1,0 +1,44 @@
+{
+ "id": "alvarez-iridium",
+ "code": "21.61",
+ "series": "Laughed At",
+ "engine": "engine-sky",
+ "title": "The Thin Grey Line",
+ "hook": "One centimetre of clay.",
+ "claim": "Did an asteroid end the age of the dinosaurs?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "The only original thing in this paper is its unpronounceable name. By one account, that was an expert's verdict on the crater tied to the dinosaurs' end."
+  },
+  {
+   "say": "The clue lay near {Gubbio|Goo-bee-oh}, in Italy: one centimetre of clay between beds of limestone."
+  },
+  {
+   "say": "Walter Alvarez and his father Luis, a Nobel physicist, asked how long it took to settle. Their clock was iridium, a metal in space dust."
+  },
+  {
+   "say": "They found about thirty times too much. In {1980|nineteen eighty}, they blamed an asteroid, about ten kilometres wide."
+  },
+  {
+   "say": "In a {1985|nineteen eighty-five} poll of palaeontologists, about one in twenty called that the likely killer."
+  },
+  {
+   "say": "But the hole had already turned up. In {1978|nineteen seventy-eight}, Glen Penfield, surveying for Mexico's oil company, traced a buried ring {180|a hundred and eighty} kilometres wide. He says he got amused smiles."
+  },
+  {
+   "say": "The journal Nature turned that paper down. Another printed it in {1991|nineteen ninety-one}."
+  },
+  {
+   "say": "So, did an asteroid do it? Strong evidence. How much India's volcanoes added is still argued."
+  },
+  {
+   "say": "The name is {Chicxulub|Cheek-shoo-loob}. People learned to say it."
+  }
+ ],
+ "caption": "A centimetre of clay in Italy held about 30 times more iridium than the rock around it, and pointed to an asteroid. The crater had already been mapped by a man surveying Mexico for an oil company, who says he got amused smiles. Without looking it up: how would you pronounce Chicxulub?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Dinosaurs #Chicxulub #Asteroid #Geology #WeighItYourself",
+ "sources": "Alvarez et al. 1980, Science (doi:10.1126/science.208.4448.1095) · Penfield 2019, Unlikely Impact, AAPG · Hildebrand et al. 1991, Geology · University of Texas 2010, on Schulte et al., Science"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "miyake-774",
+ "code": "21.63",
+ "series": "The Day",
+ "engine": "engine-sky",
+ "title": "The Solar Storm Written in the Trees",
+ "hook": "The best witnesses were trees.",
+ "claim": "Did a giant solar storm hit the Earth in 774 CE?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "In the summer of {774|seven seventy-four}, something hit the Earth from space. Trees on five continents wrote it down."
+  },
+  {
+   "say": "In {2012|twenty twelve}, a team in Japan read two cedars, ring by ring. In one year, radiocarbon jumped {1.2|one point two} per cent."
+  },
+  {
+   "say": "Radiocarbon forms high in the air, when particles from space crash in. Trees lock it into that year's ring."
+  },
+  {
+   "say": "The team thought a solar flare unlikely. An exploding star, too."
+  },
+  {
+   "say": "Then others checked the polar ice. It held a spike too, and pointed at the Sun: a particle storm at least five times bigger than any we have measured."
+  },
+  {
+   "say": "By {2018|twenty eighteen}, {34|thirty-four} tree records covered it, from Sweden to New Zealand. Best fit: June to August."
+  },
+  {
+   "say": "An English chronicle notes a red cross in the sky around then. Tempting. It may have been an ice halo."
+  },
+  {
+   "say": "So, was it the Sun? Strong evidence. And a smaller one came in {993|nine ninety-three}."
+  },
+  {
+   "say": "Today, a storm like that would threaten satellites. Back then, the best witnesses were trees."
+  }
+ ],
+ "caption": "In the summer of 774, radiocarbon jumped in trees from Sweden to New Zealand. The best explanation is a particle storm from the Sun, at least five times bigger than any we have measured. If one took out the satellites tomorrow, what would you miss first?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#SolarStorm #TreeRings #Sun #SpaceWeather #WeighItYourself",
+ "sources": "Miyake et al. 2012, Nature (doi:10.1038/nature11123) · Mekhaldi et al. 2015, Nature Communications (PMC4639793) · Büntgen et al. 2018, Nature Communications (PMC6127282)"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "thames-frost",
+ "code": "21.66",
+ "series": "Earth's Receipts",
+ "engine": "engine-sky",
+ "title": "When London Held Fairs on the Thames",
+ "hook": "An eviction notice for the frost.",
+ "claim": "Did London really hold fairs on the frozen Thames, and was the cold the only reason?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "In February {1814|eighteen fourteen}, a printer served an eviction notice on the frost. It was printed on the frozen River Thames itself."
+  },
+  {
+   "say": "It accuses {J. Frost|Jay Frost} of taking the river by force, and orders him to quit. It is signed: A Thaw."
+  },
+  {
+   "say": "This was a frost fair. Eight or ten printing presses stood on the ice. A roast sheep was sold as Lapland mutton, a shilling a slice."
+  },
+  {
+   "say": "In about two centuries, the river froze over some {24|twenty-four} times. The usual suspect is the Little Ice Age. But the cold had an accomplice. London Bridge."
+  },
+  {
+   "say": "The old bridge had {19|nineteen} close arches. Ice and debris jammed them, and it worked like a dam. Slow water freezes sooner."
+  },
+  {
+   "say": "In {1831|eighteen thirty-one}, a wider bridge with five arches replaced it. Embankments followed. Cold winters still came. The tidal river is known to have frozen only once since."
+  },
+  {
+   "say": "So, fairs on the Thames? Established. The cold alone? The evidence says the bridge helped."
+  },
+  {
+   "say": "That notice is dated the fifth of February. The same evening, it began to rain."
+  }
+ ],
+ "caption": "On 5 February 1814 a printer working on the frozen Thames ran off a mock legal notice ordering J. Frost to quit the river, signed A Thaw. It began to rain that evening. The river froze with help from an old bridge that worked like a dam. If the Thames froze solid tomorrow, what would you set up a stall to sell?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#London #Thames #FrostFair #LittleIceAge #WeighItYourself",
+ "sources": "London Museum, Broadside, frost-fair paper (1814) and Frost Fairs · Lockwood et al. 2017, Astronomy & Geophysics · Hawkins 2017, Climate Lab Book · Andrews 1887, Famous Frosts and Frost Fairs"
+}
