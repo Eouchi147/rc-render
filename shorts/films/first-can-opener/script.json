@@ -1,0 +1,105 @@
+{
+ "id": "first-can-opener",
+ "code": "22.51",
+ "series": "Which Came First?",
+ "engine": "engine-quiz",
+ "title": "The Can That Nobody Could Open",
+ "hook": "Dinner is inside. There is no can opener.",
+ "claim": "How long did the tin can wait for a can opener?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Here is your dinner. It is inside this. And nobody has invented the can opener."
+  },
+  {
+   "say": "Peter Durand patented the tin can in {1810|eighteen ten}. By {1813|eighteen thirteen}, a London factory was making them."
+  },
+  {
+   "say": "They were built like safes: iron, up to nearly five millimetres thick. The can could weigh more than the food."
+  },
+  {
+   "say": "How long was the wait for an opener? Is it A, five months? B, five years? Or C, {45|forty-five} years?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. {45|Forty-five} years. Robert Yeates made a claw for it in {1855|eighteen fifty-five}. Before that, the instructions said: chisel and hammer. Soldiers, the story goes, used bayonets."
+  },
+  {
+   "say": "In {1858|eighteen fifty-eight}, Ezra Warner added a sickle, to saw round the lid. Shops kept one, and the clerk opened your can before you carried it home."
+  },
+  {
+   "say": "Is the long wait real? Established. The patents are dated. The first cans were too thick for a gadget."
+  },
+  {
+   "say": "The little wheel only came in {1870|eighteen seventy}. So what do you own today that is still waiting for its opener?"
+  }
+ ],
+ "caption": "The tin can was patented in 1810. The first can opener came in 1855. In between, the advice was a chisel and a hammer. What do you own that is still impossible to open?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#History #Inventions #FoodHistory #DidYouKnow #WeighItYourself",
+ "sources": "Smithsonian Magazine 2017 · ConnecticutHistory.org, The First US Can Opener · Wikipedia, Can opener",
+ "checks": [
+  {
+   "claim": "Peter Durand patented the tin can in 1810; Bryan Donkin's London factory followed in 1813",
+   "source": "https://en.wikipedia.org/wiki/Can_opener",
+   "quote": "Preservation of food in tin cans was patented by Peter Durand in 1810. / who soon set up the world's first canning factory in London in 1813"
+  },
+  {
+   "claim": "Early cans were wrought iron, up to 3/16 of an inch (4.8 mm) thick",
+   "source": "https://connecticuthistory.org/?p=50742",
+   "quote": "wrought-iron can with a tin lining, up to 3/16 of an inch thick (the reader's paraphrase of the page)"
+  },
+  {
+   "claim": "The first cans weighed more than their food",
+   "source": "https://en.wikipedia.org/wiki/Can_opener",
+   "quote": "The first cans were robust containers, which weighed more than the food they contained"
+  },
+  {
+   "claim": "The instructions: chisel and hammer",
+   "source": "https://en.wikipedia.org/wiki/Can_opener",
+   "quote": "Cut round the top near the outer edge with a chisel and hammer."
+  },
+  {
+   "claim": "It was the maker's own advice",
+   "source": "https://www.smithsonianmag.com/smart-news/why-can-opener-wasnt-invented-until-almost-50-years-after-can-180964590/",
+   "quote": "A hammer and chisel wasn't just the informal method of opening these cans, it was the manufacturer's suggested method."
+  },
+  {
+   "claim": "Robert Yeates, 1855, a claw",
+   "source": "https://en.wikipedia.org/wiki/Can_opener",
+   "quote": "devised the first claw-ended can opener with a hand-operated tool that haggled its way around the top of metal cans"
+  },
+  {
+   "claim": "Ezra Warner, 5 January 1858: a blade, a guard and a sickle",
+   "source": "https://en.wikipedia.org/wiki/Can_opener",
+   "quote": "It consisted of a sharp sickle, which was pushed into the can and sawed around its edge."
+  },
+  {
+   "claim": "Grocers' clerks opened the cans in the shop",
+   "source": "https://connecticuthistory.org/?p=50742",
+   "quote": "many grocery stores used it, with clerks opening cans for customers to take home (the reader's paraphrase of the page)"
+  },
+  {
+   "claim": "Too thick for an opener",
+   "source": "https://www.smithsonianmag.com/smart-news/why-can-opener-wasnt-invented-until-almost-50-years-after-can-180964590/",
+   "quote": "But the first cans were just too thick to be opened in that fashion."
+  },
+  {
+   "claim": "The rotating wheel, William Lyman, July 1870",
+   "source": "https://en.wikipedia.org/wiki/Can_opener",
+   "quote": "The first patent for a rotating wheel design was secured in July 1870 by William Lyman"
+  },
+  {
+   "claim": "Soldiers and bayonets: a popular story, told as one",
+   "source": "https://historyfacts.com/science-industry/fact/canned-food-was-invented-for-military-use-but-soldiers-had-to-cut-cans-open-with-bayonets/",
+   "quote": "Search extract (page title): Canned food was invented for military use, but soldiers had to cut cans open with bayonets."
+  }
+ ],
+ "say_as": {
+  "Yeates": "Yates"
+ },
+ "ask": "What do you own that is still waiting for its opener?"
+}
