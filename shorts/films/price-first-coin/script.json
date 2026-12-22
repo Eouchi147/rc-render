@@ -1,0 +1,81 @@
+{
+ "id": "price-first-coin",
+ "code": "22.82",
+ "series": "Price Check",
+ "engine": "engine-quiz",
+ "title": "The First Coins Were Short on Gold",
+ "hook": "One small lion, or eight sheep?",
+ "claim": "Did the makers of the first coins skimp on the gold?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "This tiny lump of metal is one of the first coins ever made. Look closely. There is a lion on it."
+  },
+  {
+   "say": "It comes from Lydia, in what is now Turkey, about {2,600|twenty-six hundred} years ago. Under the temple of Artemis at Ephesus, archaeologists found {93|ninety-three} early coins, left as gifts for the goddess."
+  },
+  {
+   "say": "So what could our lion buy? By one estimate, eight sheep."
+  },
+  {
+   "say": "Now check the gold. The state valued this coin as {73|seventy-three} per cent gold. What does the lab say? A, {85|eighty-five} per cent? B, {73|seventy-three}? Or C, {54|fifty-four}?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Fifty-four. The mint had stirred in extra silver, and a pinch of copper."
+  },
+  {
+   "say": "That meant a profit of roughly fifteen to twenty per cent. One expert says the state could not resist the temptation."
+  },
+  {
+   "say": "Short on gold? Strong evidence. The metal was measured. The motive is a modern reading."
+  },
+  {
+   "say": "So: eight of your sheep, for one small lion. Deal, or no deal?"
+  }
+ ],
+ "caption": "One of the first coins ever made, stamped in Lydia about 2,600 years ago. It was valued as 73 per cent gold. The lab found about 54. By one estimate it would buy eight sheep. Deal, or no deal?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Coins #Money #History #Archaeology #WeighItYourself",
+ "sources": "John H. Kroll, The Coins of Sardis, in The Lydians and Their World, 2010 (sardisexpedition.org) · size: N. S. Berman, The Lydian Lion",
+ "checks": [
+  {
+   "claim": "Royal Lydian coins carry a lion's head in profile; the largest weighs 4.7 g, a third of a stater",
+   "source": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+   "quote": "page as read: the largest lion-head coin weighs 4.7 g, or one-third of a Lydian weight stater"
+  },
+  {
+   "claim": "The size of such a coin: 13 by 10 by 4 mm (search extract)",
+   "source": "https://www.neilsberman.com/pdf/news_The_Lydian_Lion.pdf",
+   "quote": "The Lydian Lion Lydian electrum trite (4.71g, 13x10x4 mm)."
+  },
+  {
+   "claim": "93 electrum coins under the Temple of Artemis at Ephesus, British Museum excavations of 1904 to 1905, offerings of the late seventh century BCE",
+   "source": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+   "quote": "page as read: 93 electrum coins, deposited as offerings in the late seventh century BCE"
+  },
+  {
+   "claim": "Eight sheep: Kroll's indication is a sheep, or a bushel of grain, for a 1/24 stater, from a law given to Solon and a rate of about 9 to 1; a third of a stater is eight times that (our sum)",
+   "source": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+   "quote": "page as read: a 1/24-stater electrum coin was indicated to buy a sheep or a bushel of grain; an indication, not a certainty"
+  },
+  {
+   "claim": "Valued as natural electrum, about 73 per cent gold; the lab found about 54 gold, 44 silver, 1 or 2 copper",
+   "source": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+   "quote": "page as read: officially valued as natural electrum, about 73% gold and 27% silver; analysis found about 54% gold, 44% silver, and 1 or 2% copper"
+  },
+  {
+   "claim": "A profit of roughly 15 to 20 per cent, and the temptation",
+   "source": "https://sardisexpedition.org/en/essays/latw-kroll-coins-of-sardis",
+   "quote": "the Lydian state apparently could not resist the temptation"
+  }
+ ],
+ "say_as": {
+  "Lydia": "Liddy-uh",
+  "Ephesus": "Eff-uh-sus"
+ },
+ "ask": "Eight sheep for one small lion. Deal, or no deal?"
+}
