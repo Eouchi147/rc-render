@@ -25,3 +25,7 @@ L9 · 22 Dec 2026 · Runs failed in several batches at the install step: a slow 
 L10 · 22 Dec 2026 · Other batches merged this branch, its job files started again there, and the second runs replaced four finished drafts and four voice takes after they had been checked. Rule: a lane starts nothing on a merge commit, and the file in the release is checked again right before it is published.
 
 L11 · 22 Dec 2026 · Three Lost Worlds texts said "this month", "this year" or "last year", which goes wrong in a film posted months later. Rule: a script or caption names the month and year, never a time relative to now.
+
+L12 · 22 Dec 2026 · The free voice models stopped with error 429: the account allows 1,000 free requests a day, shared by every batch, and it resets at 00:00 UTC. Rule: count two takes a film before queueing, spread large batches over days, and cancel waiting runs once the limit is hit.
+
+L13 · 22 Dec 2026 · With stand-in timing every label was readable; with the real voice some appeared under half a second before the cut. Rule: after the voice is in, run late.mjs and look at every film again.

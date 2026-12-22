@@ -25,7 +25,8 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 ## Lost Worlds shorts, codes 18.01 to 18.100 (added 22 Dec 2026)
 
 - 100 vertical shorts on lost cities, buried sites, wrecks and new finds, branch claude/project-thread-oou3hf. List: shorts/lw/topics.json. Films: shorts/films/<id>/ (script.json, facts.json with a source per claim, film.js). Kit: shorts/engine-lw/, guides in shorts/lw/. Twelve formats: Wreck Dive, Lost and Found, Three Clues, Your Call, Pick One, Last Day, Found by Accident, What Sank It?, What's Under, Just In, Two Truths One Lie, By the Numbers.
-- On 22 Dec 2026, 20:45 UTC: 100 scripts, 100 drawn films, second fact check done; 26 voiced and word-checked, 74 in the voice queue (kinoforge rc-voices.yml, jobs lw-batch-03 to 10); render jobs lw-01 and lw-02 (26 films) queued. Output goes to the draft release rc-shorts. None approved by the owner.
+- On 22 Dec 2026, 22:00 UTC: 100 scripts, 100 drawn films, second fact check done. 70 voiced, word-checked and looked at again on the real timing; 30 still to record (OPEN 5). 26 rendered, measured (58 to 73 s, 32 to 44 MB, -15.0 to -14.2 LUFS) and on the review page; 44 more in render jobs lw-03 to lw-06. Output goes to the draft release rc-shorts. None approved by the owner.
+- shorts/lw/late.mjs lists labels that appear too close to a scene's end to be read; run it after the real voice is in.
 - shorts/lw/review.py builds the owner's review page (films, opening frames, captions, sources).
 
 ## Not verified on 17 Nov
