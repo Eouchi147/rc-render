@@ -22,6 +22,12 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 - narrators/: the three narrators the owner picked on 6 Dec 2026 (A, D, F, free OpenRouter models). The secret OPENROUTER_API_KEY is not in this repo, so takes come from KINOFORGE's voice lane (D8).
 - assets/ finds pictures on Commons (public domain, CC0, CC BY; no share-alike), research/ reads public view counts.
 
+## People and mysteries shorts, codes 20.01 to 20.60 (added 22 Dec 2026)
+
+- Sixty films in shorts/films/ on branch claude/project-thread-nt1uxf, engine copy shorts/engine-people/ (the shared engine is untouched). Each has script.json, film.js and notes.md with a source for every claim.
+- Voices from KINOFORGE jobs people-1 to people-5; renders by shorts/jobs/people-*.json into the DRAFT release rc-shorts. Not approved: never copy to films or to the studio's plan.
+- shorts/tools/review.py builds the owner's review page from finished films.
+
 ## Not verified on 17 Nov
 
 - The runner queue and the latest runs.
