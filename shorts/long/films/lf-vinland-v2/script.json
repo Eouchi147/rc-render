@@ -1,0 +1,569 @@
+{
+ "id": "lf-vinland-v2",
+ "code": "23.58",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Which lot fooled you?",
+ "title": "The Viking Auction",
+ "yt_title": "6 Viking Finds From America. 2 Are Fake. Can You Tell?",
+ "hook": "Welcome to the auction.",
+ "claim": "Did Vikings reach America before Columbus?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Ladies and gentlemen, welcome to the auction. Everything here tonight comes from the Vikings in America. Or so they say.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "One of these things was sold for three hundred thousand dollars. One was sold for ten. And one of them is a piece of garbage that nobody would pay for.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Two of them are fake. And the garbage changed history. So take your paddle, and look very closely. Because I am not going to help you. Not yet. Let us begin.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Lot one: the map",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Lot number one. An old map of the world. On the left, there is an island. And its name is written right next to it. Vinland. That is the Viking name for a land in America.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "If this is real, then somebody in Europe drew America about fifty years before Columbus. What would you pay for that? A rich collector paid about three hundred thousand dollars. And he gave it to Yale University.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Yale showed it to the world in {1965|nineteen sixty-five}. On the day before Columbus Day. You can imagine how that went.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But some people did not like the ink. So, in the {1970s|nineteen seventies}, a chemist took a few tiny grains, and looked. He found titanium. A white powder that is in your wall paint, and in your toothpaste. People have made it like this since the {1920s|nineteen twenties}.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They argued about it for almost fifty years. Then, in {2021|twenty twenty-one}, Yale tested its own map, from corner to corner. Titanium, in all the lines. Its own expert said it, very simply. The Vinland Map is a fake.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So, the most expensive thing in the room is worth, well, a good story. Did you bid on it? Do not worry. So did they.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Lot two: a family story",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Lot number two. You cannot hold this one. It is a story. Around the year {1000|one thousand}, a man in Greenland called Leif Eriksson gets on a ship, and sails west.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He finds a land of flat stones. Then a land of forests. And then a green land, where one of his men goes for a walk, and comes back very happy. He has found grapes. So they call it Vinland. Wine land.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "More people follow. A woman called Gudrid has a baby there, a boy. His name is Snorri. If the story is right, he is the first European baby in America that we know by name.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But there is a problem with this lot. It was written down about two hundred years later. And there are two versions. In one, Leif finds the land. In the other, somebody else saw it first. It is like a story at a family wedding. Everybody was there. Nobody agrees.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But wait. There are two more voices. Around {1075|ten seventy-five}, a churchman in Germany writes that the king of Denmark told him about Vinland. And around {1340|thirteen forty}, a friar in Milan, in Italy, writes about a land west of Greenland, full of trees.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In Milan! One hundred and fifty years before Columbus. So people talked. But talk is only talk. What we need is something that you can hold in your hand.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Lot three: bumps in the grass",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Lot number three. Some bumps, in a field. I know. Please do not leave.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1960|nineteen sixty}, a Norwegian called Helge Ingstad was looking for Vinland, along the coast of Canada. He asked everybody the same question. Do you have any old ruins? And in a small fishing village, a man called George Decker said yes. Follow me.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There were low lines in the grass. The people in the village had always known about them. So Helge's wife, Anne Stine, started to dig. She was the archaeologist. She dug for eight years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And she found houses. Eight buildings, with thick walls of earth and grass. The biggest one was longer than a tennis court. It looked just like a house in Iceland, or in Greenland.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then the small things came out. A pin, to close a coat. A little round stone, to spin wool, so there were probably women here. And about a hundred iron nails, most of them broken. That is what you find when somebody repairs a ship.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They even made their own iron, from the mud of the bog. And there was no sword. No helmet, and no gold. There were nails. That is what makes it so good. Nobody fakes a broken nail.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Lot four: the garbage",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Lot number four. This is the one that nobody wanted. Three bits of wood, from the wet ground. Somebody cut them, and threw them away. It is garbage. And it is the best thing in this room.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Look at the cut. It is clean, and flat. That is a metal blade. And at that time, the people who lived here did not make blades like that.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now, every tree has a diary. It grows one ring each year. And in the year {993|nine ninety-three}, something hit the Earth. It was probably a storm from the Sun. It left a mark in trees, all over the world. In that one ring.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So scientists found that ring in the wood. And then they counted, out to the bark. One, two, three. Twenty-eight rings. {993|Nine ninety-three}, plus twenty-eight.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "{1021|Ten twenty-one}. Three bits of wood, from three different trees, and all of them say the same year. Not about a thousand years ago. In {1021|ten twenty-one}, somebody stood in this field, with an axe.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "To be fair, a new study says that trees can mix up their diaries a little. So the year could still move. But not by five hundred. Columbus is not in this race.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Lot five: three nuts",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Lot number five. Three nuts. They are called butternuts. And somebody ate lunch, and forgot them, in the same wet ground. So why are they in my auction?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Because butternut trees do not grow here. It is too cold. The nearest ones are far to the south, almost nine hundred kilometres away. So this field was not the end of the trip. It was the garage. They fixed the ship here. And then they went on.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And guess what else grows down there, in the same places. Wild grapes. So maybe the story about the grapes is not so crazy.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But the land was not empty. People had lived all along these coasts for thousands of years. The stories say that they traded with the Vikings. And then they fought. They were probably the ancestors of the Beothuk, the Innu, and the Mi'kmaq. We only have one side of that story.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So did the Vikings just go home? Not completely. In {2023|twenty twenty-three}, a study looked at old wood from Greenland. Some of it was hemlock, and jack pine. Those trees grow in America. So ships were still crossing, to get good wood, long after Leif.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Think about that. They found a new world. And what they really wanted from it was planks.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Lot six: the stone",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "The last lot. It is heavy, so mind your feet. Ninety kilos of stone, covered with Viking letters. It comes from a farm in Minnesota. That is the middle of America.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1898|eighteen ninety-eight}, a farmer from Sweden was pulling out a tree. And there it was, he said, held tight by the roots. The letters say that thirty men came here, west from Vinland, in the year {1362|thirteen sixty-two}.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is a wonderful story. And many people there still love it. The stone has its own museum. But listen to how it talks. The words are like the Swedish of the farmer's own time. Not like the Swedish of the year {1362|thirteen sixty-two}.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is as if you find a letter from Shakespeare, and at the end, it says, okay, see you later. Nearly every expert who has read it says the same. It is from the {1800s|eighteen hundreds}. And what was the price? In {1911|nineteen eleven}, the farmer sold it. For ten dollars.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Even good scientists can fall in love. In {2016|twenty sixteen}, a team saw something from space, in the south of Newfoundland. It looked like a second Viking camp. They went, and they dug. And then they wrote a report. It was not Viking. It was only nature. That is not a failure. That is how you stay honest.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, ladies and gentlemen, the real prices. The map? Ruled out. The stone? Ruled out. You can keep them, for the story.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The bumps, the nails, and the bits of wood? Vikings in America, almost five hundred years before Columbus? Established.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The nuts, and the trips further south? Strong evidence. And the old family story? Mixed record. The names and the dates are not safe. But the big parts were right. There was a land in the west. There were women on the ships. And there were trees, and grapes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But where was Vinland, exactly? And how long did they stay? A few years, or as long as a century? Open question. Nobody has found the place with the grapes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? One more camp. Further south, with one more bit of wood, that we can count. It is probably garbage. It is probably under somebody's field.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So look at what won tonight. Not the gold. Not the map, and not the big stone with the message. It was three bits of wood that somebody threw away. What will they find in your garbage, in a thousand years? Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Vikings in America, about 1021",
+   "grade": "Established"
+  },
+  {
+   "claim": "Trips further south",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "The sagas as history",
+   "grade": "Mixed record"
+  },
+  {
+   "claim": "The map and the runestone",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "Where Vinland was",
+   "grade": "Open question"
+  }
+ ],
+ "comment_prompt": "Be honest: which lot would you have bid on?",
+ "description": "Welcome to the auction. Six lots, all from the Vikings in America. Or so they say. One was sold for about 300,000 dollars, one for ten, and one is garbage that nobody would pay for. Two of them are fake. Can you tell which?\n\n{chapters}\n\nThe verdicts\nVikings in America around 1021: Established\nTrips further south from Newfoundland: Strong evidence\nThe sagas as history: Mixed record\nWhere Vinland was: Open question\nThe Vinland Map: Ruled out\nThe Kensington Runestone: Ruled out\n\nWhat would change our minds: a second Norse camp further south, with wood that can be counted.\n\nSources\nKuitems et al. 2022, doi:10.1038/s41586-021-03972-8\nMiyake et al. 2013, doi:10.1038/ncomms2783\nLedger et al. 2019, doi:10.1073/pnas.1907986116\nIngstad, H. & Stine Ingstad, A. 2000, The Viking Discovery of America: The Excavation of a Norse Settlement in\nWallace, B. L. 2003, The Norse in Newfoundland: L'Anse aux Meadows and Vinland, Newfoundland Studies 19(1)\nWallace, B. L. 2006, L'Anse aux Meadows, The Canadian Encyclopedia (Historica Canada), 28 November 2006, revis\nWallace, B. L. 2006, Westward Vikings: The Saga of L'Anse aux Meadows (Historic Sites Association of Newfoundl\nParks Canada, L'Anse aux Meadows National Historic Site: 'Culture and history', 'A saga of discovery' and 'Ind\nThe Saga of the Greenlanders (Graenlendinga saga), preserved in Flateyjarbok (late 14th century); Erik the Red\nAdam of Bremen, c. 1075, Gesta Hammaburgensis ecclesiae pontificum, book 4 (Descriptio insularum Aquilonis), c\nCummings, M. 2021, Analysis unlocks secret of the Vinland Map: it's a fake, YaleNews, 1 September 2021 (R. Cle\nWilliams, H. 2012, The Kensington Runestone: Fact and Fiction, The Swedish-American Historical Quarterly 63(1)\nParcak, S. & Mumford, G. 2017, Point Rosee, Codroy Valley, NL (ClBu-07) 2016 Test Excavations under Archaeolog\nChiesa, P. 2021, Marckalada: the first mention of America in the Mediterranean area (c. 1340), Terrae Incognit\nGudmundsdottir, L. 2023, Timber imports to Norse Greenland: lifeline or luxury?, Antiquity (five sites; hemloc\nHessl, A. E. et al. 2026, doi:10.1111/nph.70868",
+ "caption": "Six Viking finds from America go under the hammer. One sold for about $300,000, one for $10, and one is garbage. Two are fake. The garbage changed history. Vikings in America, almost 500 years before Columbus: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Vikings #Vinland #LeifErikson #Archaeology #RealOrFake #WeighItYourself",
+ "sources": [
+  "Kuitems, M., Wallace, B. L., Lindsay, C., Scifo, A., Doeve, P., Jenkins, K., Lindauer, S., Erdil, P., Ledger, P. M., Forbes, V., Vermeeren, C., Friedrich, R. & Dee, M. W. 2022, Evidence for European presence in the Americas in AD 1021, Nature 601: 388-391 (published online 20 October 2021), doi:10.1038/s41586-021-03972-8",
+  "Miyake, F., Masuda, K. & Nakamura, T. 2013, Another rapid event in the carbon-14 content of tree rings, Nature Communications 4: 1748, doi:10.1038/ncomms2783",
+  "Ledger, P. M., Girdland-Flink, L. & Forbes, V. 2019, New horizons at L'Anse aux Meadows, Proceedings of the National Academy of Sciences 116(31): 15341-15343, doi:10.1073/pnas.1907986116",
+  "Ingstad, H. & Stine Ingstad, A. 2000, The Viking Discovery of America: The Excavation of a Norse Settlement in L'Anse aux Meadows, Newfoundland (Breakwater Books; first published 1991)",
+  "Wallace, B. L. 2003, The Norse in Newfoundland: L'Anse aux Meadows and Vinland, Newfoundland Studies 19(1)",
+  "Wallace, B. L. 2006, L'Anse aux Meadows, The Canadian Encyclopedia (Historica Canada), 28 November 2006, revised 2025",
+  "Wallace, B. L. 2006, Westward Vikings: The Saga of L'Anse aux Meadows (Historic Sites Association of Newfoundland and Labrador)",
+  "Parks Canada, L'Anse aux Meadows National Historic Site: 'Culture and history', 'A saga of discovery' and 'Indigenous sites'",
+  "The Saga of the Greenlanders (Graenlendinga saga), preserved in Flateyjarbok (late 14th century); Erik the Red's Saga (Eiriks saga rauda), preserved in Hauksbok (14th century) and Skalholtsbok (15th century)",
+  "Adam of Bremen, c. 1075, Gesta Hammaburgensis ecclesiae pontificum, book 4 (Descriptio insularum Aquilonis), chapter 39, ed. B. Schmeidler 1917",
+  "Cummings, M. 2021, Analysis unlocks secret of the Vinland Map: it's a fake, YaleNews, 1 September 2021 (R. Clemens, R. Hark and colleagues, Yale University Library and Beinecke Library)",
+  "Williams, H. 2012, The Kensington Runestone: Fact and Fiction, The Swedish-American Historical Quarterly 63(1): 3-22",
+  "Parcak, S. & Mumford, G. 2017, Point Rosee, Codroy Valley, NL (ClBu-07) 2016 Test Excavations under Archaeological Investigation Permit #16.26, report to the Provincial Archaeology Office of Newfoundland and Labrador, 8 November 2017",
+  "Chiesa, P. 2021, Marckalada: the first mention of America in the Mediterranean area (c. 1340), Terrae Incognitae 53(2)",
+  "Gudmundsdottir, L. 2023, Timber imports to Norse Greenland: lifeline or luxury?, Antiquity (five sites; hemlock and jack pine from North America)",
+  "Hessl, A. E. et al. 2026, Carbon uptake, storage and allocation patterns contribute to blurring of annual 14C signals in tree rings, New Phytologist, doi:10.1111/nph.70868"
+ ],
+ "facts": [
+  {
+   "fact": "Three wooden items from L'Anse aux Meadows, from three different trees (fir, possibly balsam fir, and juniper or thuja), had been modified by metal tools ('characteristically clean, low angle-in cuts'), implements not made by the Indigenous inhabitants of the area at the time; the waney edge (the last ring under the bark) survives in all three; the cosmic-ray radiocarbon spike of AD 993 lies 28 rings inside it, so each tree was felled in AD 1021.",
+   "source": "Kuitems et al. 2022 (online 2021), Nature 601: 388-391, doi:10.1038/s41586-021-03972-8"
+  },
+  {
+   "fact": "Felling seasons: one item was cut in spring, another in summer or autumn.",
+   "source": "Kuitems et al. 2021/2022, Nature"
+  },
+  {
+   "fact": "More than 150 radiocarbon dates have come from the site, 55 of them relating to the Norse occupation; their calibrated ranges extend across and beyond the whole Viking Age (AD 793-1066).",
+   "source": "Kuitems et al. 2021/2022, Nature"
+  },
+  {
+   "fact": "The authors present AD 1021 as 'the first known point at which humans encircled the globe'.",
+   "source": "Kuitems et al. 2021/2022, Nature (abstract)"
+  },
+  {
+   "fact": "The rapid rise in atmospheric radiocarbon of AD 993/994 was found in tree rings by a Japanese team (Miyake, Masuda and Nakamura) in 2013.",
+   "source": "Miyake, Masuda & Nakamura 2013, Nature Communications 4: 1748, doi:10.1038/ncomms2783"
+  },
+  {
+   "fact": "Radionuclide evidence points to a solar origin (high-energy solar protons) for the cosmic-ray event of AD 993/4.",
+   "source": "Mekhaldi et al. 2015, Nature Communications 6: 8611, doi:10.1038/ncomms9611"
+  },
+  {
+   "fact": "In 1960 Helge Ingstad and his daughter Benedicte came to the area; George Decker, grandson of the village founder, led them to the grassy mounds; Anne Stine Ingstad led the excavations from 1961 to 1968 with an international team (Norway, Iceland, Sweden, the United States) over eight years; Parks Canada excavated in 1973-1976 (Bengt Schonback, Birgitta Wallace).",
+   "source": "Wallace 2006, The Canadian Encyclopedia; Parks Canada, L'Anse aux Meadows 'Culture and history'"
+  },
+  {
+   "fact": "Ingstad described the moment: 'I felt as if I had hooked a large salmon.'",
+   "source": "Helge Ingstad's account, as quoted in Wikipedia 'Helge Ingstad' (said in the film as indirect speech)"
+  },
+  {
+   "fact": "Eight buildings in four complexes: three dwelling compounds, each with a large hall and a small hut, and an iron-working complex; sod placed over a wooden frame; hall F measures 28.8 by 15.6 m (longer than a 23.8 m tennis court).",
+   "source": "Wallace 2003, Newfoundland Studies 19(1); Wikipedia 'L'Anse aux Meadows' (building F)"
+  },
+  {
+   "fact": "The iron was smelted from local bog ore: only a few kilograms, in a single smelting event. Ninety-nine nail fragments and one whole nail were found, practically all the iron on the site; nails in double-digit numbers on a West Norse site signal boat repair, and X-rays show the nails were cut as in repairs.",
+   "source": "Wallace 2003, Newfoundland Studies 19(1)"
+  },
+  {
+   "fact": "Two objects definitely associated with women's work, a spindle whorl and a small whetstone for needles and small scissors, lay in the lean-to shed of hall F; a bronze ring-headed pin was found in the smithy's forge pit.",
+   "source": "Wallace 2003, Newfoundland Studies 19(1); Wallace 2006, The Canadian Encyclopedia (ringed pins, spindle whorls)"
+  },
+  {
+   "fact": "No sign of enclosures or shelters for livestock; the site was a base for exploration and a transshipment station; something like 70 to 90 people; occupation short, 'probably a matter of years rather than decades'.",
+   "source": "Wallace 2003, Newfoundland Studies 19(1)"
+  },
+  {
+   "fact": "A burl of butternut wood cut with a sharp metal knife and three butternuts were found in the carpentry waste in the bog; butternut (Juglans cinerea) is not native to Newfoundland, its northern limit lies at about 47 degrees north in the inner Miramichi region of northeastern New Brunswick, and the nearest butternut areas are also the northernmost places where wild grapes grow.",
+   "source": "Wallace 2003, Newfoundland Studies 19(1)"
+  },
+  {
+   "fact": "L'Anse aux Meadows to the inner Miramichi (about 47 N, 65.6 W): about 890 km in a straight line.",
+   "source": "great-circle arithmetic from the coordinates"
+  },
+  {
+   "fact": "Wallace reads L'Anse aux Meadows as the sagas' Straumfjord and a gateway base, with Hop most likely in northeastern New Brunswick and Vinland a region around the Gulf of St Lawrence; others placed Vinland in New England (Rafn 1837: Cape Cod and Buzzards Bay).",
+   "source": "Wallace 2003; Wikipedia 'Vinland' (Rafn 1837)"
+  },
+  {
+   "fact": "Indigenous peoples used the site as far back as 6,000 years ago, as many as five or six distinct groups, but none during the century of the Norse voyages; the Dorset camped by the bay more than 200 years before the Norse; the later Little Passage occupants were proto-Beothuk.",
+   "source": "Parks Canada, 'Indigenous sites'; Wallace 2003; Wallace 2006, The Canadian Encyclopedia"
+  },
+  {
+   "fact": "The saga encounters were with Indigenous peoples who would have been ancestors of the Mi'kmaq, the Beothuk and the Innu; further north (Helluland, Baffin Island), the Norse probably met Dorset people.",
+   "source": "Wallace 2006, The Canadian Encyclopedia; Parks Canada 'Indigenous sites' (encounters elsewhere in Vinland and to the north); Wikipedia 'Helluland'"
+  },
+  {
+   "fact": "A newly found cultural layer in the peat bog, with its radiocarbon dates, suggests 'Norse activity at LAM may have endured for a century'.",
+   "source": "Ledger, Girdland-Flink & Forbes 2019, PNAS 116(31): 15341-15343, doi:10.1073/pnas.1907986116; Wikipedia 'L'Anse aux Meadows'"
+  },
+  {
+   "fact": "Erik the Red settled south-west Greenland from Iceland in 985; Leif Eriksson was his son.",
+   "source": "Wikipedia 'Erik the Red'; the Short 'vinland'"
+  },
+  {
+   "fact": "In the Saga of the Greenlanders, Bjarni Herjolfsson sights the western lands first and Leif follows; Karlsefni takes sixty men and five women; Snorri is born in Vinland. In Erik the Red's Saga, Leif is blown to the new land on his way back from Norway; Karlsefni's party is 160 people in two ships (Parks Canada gives 135 men and 15 women); they trade red cloth for pelts, fight, and leave when Snorri is three. Erik's saga was written in the 13th century (Hauksbok, 14th century); the Greenlanders' saga is dated from about 1200 to the late 13th century (Flateyjarbok, late 14th century).",
+   "source": "Wikipedia 'Saga of the Greenlanders', 'Saga of Erik the Red', 'Snorri Thorfinnsson'; Parks Canada 'A saga of discovery'"
+  },
+  {
+   "fact": "Snorri was most likely born between 1004 and 1013; his daughter Hallfrid was the mother of Thorlak Runolfsson, bishop of Skalholt in Iceland.",
+   "source": "Wikipedia 'Snorri Thorfinnsson'"
+  },
+  {
+   "fact": "Paul Mellon bought the Vinland Map for about $300,000 and gave it to Yale (1965).",
+   "source": "Wikipedia 'Vinland Map'"
+  },
+  {
+   "fact": "In one saga, Tyrkir the German, of Leif's crew, finds the grapes; Karlsefni was an Icelandic trader.",
+   "source": "Parks Canada 'A saga of discovery'; Saga of the Greenlanders"
+  },
+  {
+   "fact": "Around 1075, Adam of Bremen, told by King Svend Estridsen of Denmark, wrote of an island called Winland 'because vines grow there by themselves, producing the best wine'.",
+   "source": "Adam of Bremen, Gesta IV, 39 (ed. Schmeidler 1917), quoted in Wikipedia 'Vinland'"
+  },
+  {
+   "fact": "The Vinland Map came to light in 1957; Paul Mellon gave it to Yale, which revealed it the day before Columbus Day 1965. In 1974 Walter McCrone's team found anatase, a titanium dioxide pigment made since the 1920s, in its ink lines. In 2021 Yale's analysis (XRF, Raman, FE-SEM) found titanium throughout the ink lines and an inscription on the back overwritten in titanium-bearing ink; curator Raymond Clemens: 'The Vinland Map is a fake. There is no reasonable doubt here.'",
+   "source": "Cummings 2021, YaleNews; Wikipedia 'Vinland Map'; Brown & Clark 2002, Analytical Chemistry, doi:10.1021/ac025610r"
+  },
+  {
+   "fact": "The Kensington Runestone was found in late 1898 by Olof Ohman, a Swedish immigrant farmer, in Douglas County, Minnesota, tangled in the roots of a poplar; its text names 8 Geats (Swedes) and 22 Norwegians on an exploration journey west from Vinland in 1362; its language is closer to 19th-century than 14th-century Swedish, and the scholarly consensus classes it as a 19th-century creation.",
+   "source": "Williams 2012, Swedish-American Historical Quarterly 63(1): 3-22; Wahlgren 1958; Wikipedia 'Kensington Runestone'"
+  },
+  {
+   "fact": "Point Rosee: proposed from satellite images (2014-2016) as a possible second Norse site with a turf wall and roasted bog iron ore; the 2017 report 'found no evidence whatsoever for either a Norse presence or human activity at Point Rosee prior to the historic period', the features being natural.",
+   "source": "Parcak & Mumford 2017, report to the Provincial Archaeology Office (as quoted in Wikipedia 'Point Rosee' and 'Sarah Parcak')"
+  },
+  {
+   "fact": "The Kensington stone weighs about 92 kg (202 pounds); a bill of sale records that Ohman sold it to the Minnesota Historical Society for 10 dollars in 1911; it is on display at the Runestone Museum in Alexandria, Minnesota.",
+   "source": "Wikipedia, Kensington Runestone (stored copy of 7 Dec 2026)"
+  },
+  {
+   "fact": "The Milanese friar Galvaneus Flamma wrote around 1340 (1345 in the press release) of Marckalada, a land west of Greenland, rich in trees and animals, from sailors' reports.",
+   "source": "Chiesa 2021, Terrae Incognitae; EurekAlert 931035"
+  },
+  {
+   "fact": "Hemlock and jack pine, which do not grow in northern Europe, were identified among wood from five Norse sites in Greenland settled 985 to about 1450.",
+   "source": "Gudmundsdottir 2023, Antiquity; Science Norway"
+  },
+  {
+   "fact": "A 2026 study warns that trees may store carbon for months or years before using it, which can blur the ring in which a radiocarbon spike appears.",
+   "source": "Hessl et al. 2026, New Phytologist; EurekAlert 1114502"
+  }
+ ],
+ "names": [
+  {
+   "name": "Newfoundland",
+   "say": "NOO-fun-lund (in LEX)"
+  },
+  {
+   "name": "Leif Eriksson",
+   "say": "LEEF (in LEX) ERIK-sun"
+  },
+  {
+   "name": "Erik the Red",
+   "say": "ERIK"
+  },
+  {
+   "name": "Helluland",
+   "say": "HEL-oo-land"
+  },
+  {
+   "name": "Markland",
+   "say": "MARK-land"
+  },
+  {
+   "name": "Vinland",
+   "say": "VIN-land"
+  },
+  {
+   "name": "Tyrkir",
+   "say": "TEER-keer"
+  },
+  {
+   "name": "Thorfinn Karlsefni",
+   "say": "THOR-fin KARL-sev-nee"
+  },
+  {
+   "name": "Gudrid",
+   "say": "GOOD-rid"
+  },
+  {
+   "name": "Snorri",
+   "say": "SNOR-ee"
+  },
+  {
+   "name": "Skraelings",
+   "say": "SKRAY-lingz"
+  },
+  {
+   "name": "Bjarni",
+   "say": "BYAR-nee"
+  },
+  {
+   "name": "Adam of Bremen",
+   "say": "BRAY-mun"
+  },
+  {
+   "name": "Helge Ingstad",
+   "say": "HEL-guh ING-stahd (in LEX)"
+  },
+  {
+   "name": "Benedicte",
+   "say": "ben-eh-DIK-tuh"
+  },
+  {
+   "name": "L'Anse aux Meadows",
+   "say": "LANSS-oh-MED-ohz"
+  },
+  {
+   "name": "George Decker",
+   "say": "DEK-er"
+  },
+  {
+   "name": "Anne Stine Ingstad",
+   "say": "AH-nuh STEE-nuh ING-stahd (Stine in LEX)"
+  },
+  {
+   "name": "Fusa Miyake",
+   "say": "FOO-sah mee-YAH-keh"
+  },
+  {
+   "name": "Birgitta Wallace",
+   "say": "bir-GIT-uh WOL-iss"
+  },
+  {
+   "name": "Beothuk",
+   "say": "bee-OTH-uk"
+  },
+  {
+   "name": "Innu",
+   "say": "IN-oo"
+  },
+  {
+   "name": "Mi'kmaq",
+   "say": "MEEG-mah"
+  },
+  {
+   "name": "Dorset",
+   "say": "DOR-set"
+  },
+  {
+   "name": "Olof Ohman",
+   "say": "OO-lof UR-mun"
+  },
+  {
+   "name": "Kensington",
+   "say": "KEN-zing-tun"
+  }
+ ],
+ "say_as": {
+  "Leif Eriksson": "Layf Erikson",
+  "Leif": "Layf",
+  "Gudrid": "Good-rid",
+  "Snorri": "Snorry",
+  "Helge Ingstad": "Hel-geh Ing-stad",
+  "Helge": "Hel-geh",
+  "Anne Stine": "Anna Stee-neh",
+  "Beothuk": "Bee-othuk",
+  "Innu": "In-noo",
+  "Mi'kmaq": "Meeg-mah",
+  "Vinland": "Vin-land"
+ },
+ "pictures": [
+  "vinland/map",
+  "vinland/mapz",
+  "vinland/hall",
+  "vinland/isle",
+  "vinland/ship",
+  "vinland/anne"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "What was wrong with the Viking map?"
+  },
+  {
+   "chapter": 2,
+   "question": "Who was the first European baby in America?"
+  },
+  {
+   "chapter": 3,
+   "question": "What was under the bumps in the grass?"
+  },
+  {
+   "chapter": 4,
+   "question": "How do we know the exact year?"
+  },
+  {
+   "chapter": 5,
+   "question": "Why do three nuts matter so much?"
+  },
+  {
+   "chapter": 6,
+   "question": "Is the Viking stone of Minnesota real?"
+  }
+ ],
+ "words": 1558
+}
