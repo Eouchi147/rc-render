@@ -11,10 +11,10 @@
  "mood": "warm",
  "beats": [
   {
-   "say": "A rider on a horse, spearing an enemy. This drawing is nearly eight hundred years old. Who made it?"
+   "say": "A rider on a horse, spearing an enemy. This drawing is more than {750|seven hundred and fifty} years old. Who made it?"
   },
   {
-   "say": "It is on birch bark, dug out of the wet ground of Novgorod, in Russia. A name is written beside the rider."
+   "say": "It is on birch bark, dug from the wet ground of Novgorod, in Russia. A name is written beside the rider."
   },
   {
    "say": "Is it A, a monk? B, a soldier? Or C, a seven year old?"
@@ -23,22 +23,22 @@
    "say": "Three. Two. One."
   },
   {
-   "say": "C. The name says Onfim. He was six or seven, and this is his homework. He was meant to be practising his letters."
+   "say": "C. The name says Onfim. He was about six or seven, and this is his schoolwork. He was meant to be practising letters."
   },
   {
-   "say": "Seventeen of his pieces survive, from around {1260|twelve sixty}. The alphabet. Lines from the psalms. Then the lesson drifts: people with hands like rakes, three fingers, or eight."
+   "say": "Seventeen of his pieces are known, from around {1260|twelve sixty}. The alphabet. Lines from the psalms. Then the lesson drifts: people with hands like rakes, three fingers, or eight."
   },
   {
-   "say": "On one sheet he drew a beast with a curly tail, and wrote: I am a wild beast. And beside it: greetings from Onfim to Danilo."
+   "say": "On one sheet, a beast with a curly tail says: I am a wild beast. And beside it: greetings from Onfim to Danilo."
   },
   {
-   "say": "Bored children drawing on their homework, in the Middle Ages? Established. Novgorod's wet soil has kept more than a thousand birch bark letters."
+   "say": "Children doodling on their schoolwork, in the Middle Ages? Established. Novgorod's wet soil has kept more than a thousand birch bark letters."
   },
   {
    "say": "Thousands more may still be in the ground. One could be Danilo's reply. What did you draw in your schoolbooks?"
   }
  ],
- "caption": "Around 1260, in Novgorod, a boy called Onfim was meant to be practising his letters on birch bark. He drew himself as a mounted warrior instead, and a beast that says: I am a wild beast. Seventeen of his pieces survive. What did you draw in your schoolbooks?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "caption": "Around 1260, in Novgorod, a boy called Onfim was meant to be practising his letters on birch bark. He drew himself as a mounted warrior instead, and a beast that says: I am a wild beast. Seventeen of his pieces are known. What did you draw in your schoolbooks?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#MiddleAges #Archaeology #Novgorod #History #WeighItYourself",
  "sources": "Novgorod birch bark documents nos. 199, 200, 205, 206 and others · Schaeken 2019, Voices on Birch Bark (Brill)",
  "checks": [
@@ -46,6 +46,11 @@
    "claim": "Onfim was about six or seven; seventeen items, twelve with drawings; mid 13th century",
    "source": "https://en.wikipedia.org/wiki/Onfim",
    "quote": "most likely six or seven at the time / Onfim left seventeen known birch bark items / to the mid-13th century"
+  },
+  {
+   "claim": "How he draws: dots for eyes, one line for brow and nose, hands like pitchforks with three to eight fingers; the alphabet begins in the upper right corner of no. 200 with his name below it; the beast of no. 199 has a flayed tongue, a box with the greeting beside it and a person on the ground in front",
+   "source": "https://lithub.com/onfim-wuz-here-on-the-unlikely-art-of-a-medieval-russian-boy",
+   "quote": "Produced around 1260 in Novgorod / pitchfork-like hands, three to eight straight fingers / a box beside it reads Greetings from Onfim to Daniel"
   },
   {
    "claim": "The beast sheet (no. 199) and its two texts; the rider with his name beside him; fingers from three to eight",
