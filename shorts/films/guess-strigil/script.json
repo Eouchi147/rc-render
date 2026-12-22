@@ -1,0 +1,75 @@
+{
+ "id": "guess-strigil",
+ "code": "22.27",
+ "series": "What Is It?",
+ "engine": "engine-quiz",
+ "title": "The Blade That Sold Sweat",
+ "hook": "A bronze blade. A, B or C?",
+ "claim": "Were the scrapings of Greek athletes sold as medicine?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A curved bronze blade, hollow down the middle like a gutter. What it scraped off was sold for a fortune. What is it?"
+  },
+  {
+   "say": "This Greek one is about {24|twenty-four} centimetres long. Artists painted it with the rest of the kit: a sponge and a flask of oil."
+  },
+  {
+   "say": "Is it A, a honey scoop? B, a horse comb? Or C, a skin scraper?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A skin scraper: the strigil. Athletes rubbed on olive oil, wrestled in the mud, then scraped the whole lot off."
+  },
+  {
+   "say": "That left a paste of oil, sweat and mud. The Greeks called it gloios. And doctors wanted it, for swollen joints among other things."
+  },
+  {
+   "say": "Pliny was disgusted. But he wrote down a price: the heads of Greek gymnasiums had sold their scrapings for {80,000|eighty thousand} sesterces."
+  },
+  {
+   "say": "And gladiator sweat, sold as a love potion? It is all over the internet. No ancient source backs it up."
+  },
+  {
+   "say": "Athletes' scrapings, sold as medicine? Strong evidence. Pliny, Galen and Dioscorides all describe it."
+  },
+  {
+   "say": "Today we would frame the shirt. So, whose sweat would you pay for?"
+  }
+ ],
+ "caption": "Greek and Roman athletes scraped off oil, sweat and mud with a strigil, and the gyms sold the scrapings as medicine. Pliny gives a price: 80,000 sesterces. Whose sweat would you pay for?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientGreece #AncientRome #Archaeology #GuessTheObject #WeighItYourself",
+ "sources": "Pliny, Natural History 15.19 and 28.50 to 52 · Paule 2024, Gladiator Sweat (Earlham College) · Met Museum, bronze strigil 248485",
+ "checks": [
+  {
+   "claim": "Heads of Greek gymnasiums sold the scrapings for 80,000 sesterces",
+   "source": "https://peterburk.github.io/pliny/ChaptersHtml/15. Book XV. The Natural History Of The Fruit-Trees./5. Chap. 5. (4.)-The Nature Of Olive Oil..html",
+   "quote": "[the governors] of those establishments have sold the scrapings / for a sum of eighty thousand sesterces"
+  },
+  {
+   "claim": "The paste was called gloios, was used for joint inflammation, and Galen and Dioscorides describe its medical use; no ancient evidence for gladiator sweat as an aphrodisiac",
+   "source": "https://earlham.edu/wp-content/uploads/2024/08/Gladiator-Sweat-Paule-2024.pdf",
+   "quote": "gloios can be put to quite a number of purposes including the treatment of joint inflammation / no ancient evidence exists to corroborate the claim that Romans collected and sold gladiator sweat as an aphrodisiac"
+  },
+  {
+   "claim": "Used after oil to wipe the skin clean; shown with a sponge and an oil flask; this one 23.5 cm",
+   "source": "https://www.metmuseum.org/art/collection/search/248485",
+   "quote": "After the body was cleansed with oil, the strigil served to wipe the skin clean / Many athletic scenes include the basic 'kit' of a sponge, a strigil, and an aryballos (oil flask) / 14 x 2.9 x 23.5 cm"
+  },
+  {
+   "claim": "The scrapings, made of sweat and oil, were a remedy for joints among other things; some were mixed with wrestlers' oil and mud",
+   "source": "https://peterburk.github.io/pliny/ChaptersHtml/28. Book XXVIII. Remedies Derived From Living Creatures./13. Chap. 13.-Remedies Derived From The Human Excretions..html",
+   "quote": "The scrapings obtained from the baths are still more efficacious for these purposes (reader summary: sprains, joint nodosities, wrestlers' oil and mud)"
+  }
+ ],
+ "say_as": {
+  "gloios": "gloy-oss",
+  "Dioscorides": "Dye-oss-core-id-eez",
+  "strigil": "strijjil"
+ },
+ "ask": "Whose sweat would you pay for?"
+}
