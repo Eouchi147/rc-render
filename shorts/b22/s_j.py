@@ -3,12 +3,12 @@ from lib import film
 film("price-yap-stones", 7, "Price Check", "The Money Too Heavy to Steal", "Four tonnes. How do you pay?",
  "Did the people of Yap really use giant stones as money, without ever moving them?", "Established", "a", "bright", [
  "The biggest money on Earth is a stone disc, {3.6|three point six} metres across. It weighs about four tonnes.",
- "It is a rai, the stone money of Yap, in the Pacific. The stone was cut on Palau, about {400|four hundred} kilometres away, and rafted home.",
+ "It is a rai, the stone money of Yap, in the Pacific. Islanders cut the discs on Palau, {400|four hundred} kilometres away, and brought them home by sea.",
  "So how do you pay with it? A, roll it to the seller. B, break a piece off. Or C, leave it where it is?",
  "Three. Two. One.",
  "C. Leave it. Everyone simply agrees the stone has a new owner.",
- "One stone sank in a storm on the way home. Nobody saw it again. It still counted, because everyone agreed it was down there.",
- "And when German officials wanted the roads mended, they painted black crosses on the best stones. A fine. The roads got mended fast.",
+ "One stone sank in a storm on the way home. Nobody saw it again. It still counted: everyone agreed it was down there.",
+ "And when German officials wanted the roads mended, they painted black crosses on the best stones. A fine. The roads got mended.",
  "Money you never move? Established. William Furness wrote it down in {1910|nineteen ten}, and stones still change hands today.",
  "Before you laugh: when did you last see your own money? Is a number in a bank more real than a stone under the sea?"],
  "On Yap in the Pacific, the money is stone: discs up to 3.6 metres across, cut on Palau and rafted about 400 km home. You pay by agreeing the stone has a new owner. One lies under the sea and still counted. Is a number in your bank any more real?",
@@ -22,7 +22,7 @@ film("price-yap-stones", 7, "Price Check", "The Money Too Heavy to Steal", "Four
 
 film("animals-cat-mummies-fertiliser", 8, "Animals", "180,000 Cats, Sold by the Ton", "Sacred cats. Sold by the ton.",
  "Were 180,000 Egyptian cat mummies really sold in Liverpool as fertiliser?", "Established", "d", "warm", [
- "In {1890|eighteen ninety}, a steamer reached Liverpool with a strange cargo: about {180,000|a hundred and eighty thousand} mummified cats.",
+ "In {1890|eighteen ninety}, a strange cargo reached Liverpool: about {180,000|a hundred and eighty thousand} mummified cats.",
  "They came from Beni Hasan in Egypt, where a farm worker fell into a pit and found a cave completely filled with cats. Each was an offering to a lioness goddess, left some two thousand years ago.",
  "So what did Victorian Liverpool do with them? A, build a museum. B, spread them on fields. Or C, grind them into medicine?",
  "Three. Two. One.",
