@@ -1,0 +1,42 @@
+from lib import film
+
+film("first-mammoths-pyramids", 3, "Which Came First?", "Mammoths in the Age of the Pyramids", "Mammoth or pyramid: which came first?",
+ "Were woolly mammoths still alive when the Great Pyramid was built?", "Established", "f", "bright", [
+ "Which came first: the end of the woolly mammoth, or the Great Pyramid of Egypt?",
+ "One is a shaggy giant of the Ice Age. The other is {2.3|two point three} million blocks of stone, stacked for a king.",
+ "So. Is it A, the last mammoth dies first? Or B, the pyramid is finished first?",
+ "Three. Two. One.",
+ "B. The pyramid. It was finished about {4,500|four and a half thousand} years ago, for King Khufu.",
+ "And the mammoths? About {10,000|ten thousand} years ago, rising seas cut one herd off on Wrangel Island, off Arctic Siberia.",
+ "It began with at most {8|eight} animals. It grew to two or three hundred. And it held on for {6,000|six thousand} years.",
+ "The last of them died around {4,000|four thousand} years ago. So when the Great Pyramid was already some five centuries old, mammoths still walked the Earth.",
+ "Mammoths in the age of the pyramids? Established. Both dates are well measured.",
+ "Pharaohs and mammoths, alive at the same time. What other pair from history would never fit in the same picture?"],
+ "Which came first: the end of the woolly mammoth or the Great Pyramid? The pyramid, by about 500 years. A last herd held on for 6,000 years on Wrangel Island, off Arctic Siberia, started by at most eight animals. What other pair from history would never fit in the same picture?",
+ "#WoollyMammoth #GreatPyramid #IceAge #WhichCameFirst", "Dehasque et al. 2024, Cell (doi:10.1016/j.cell.2024.05.033) · World History Encyclopedia, Great Pyramid of Giza",
+ [("Mammoths were isolated on Wrangel Island about 10,000 years ago and died out about 4,000 years ago", "https://lup.lub.lu.se/record/fe3920da-9d0e-4d61-822f-6ee083b577f8", "Woolly mammoths (Mammuthus primigenius) became isolated on Wrangel Island around 10,000 years ago / persisted for over 200 generations before becoming extinct around 4,000 years ago"),
+  ("The island herd began with at most 8 animals, grew to 200 to 300 within 20 generations and lasted 6,000 years; rising seas cut the island off", "https://www.eurekalert.org/news-releases/1048810", "originated from at most 8 individuals / grew to 200 to 300 individuals within 20 generations / sea levels rose and cut the mountainous island off from the mainland / the subsequent 6,000 years"),
+  ("Wrangel is a small Siberian island with Arctic conditions; the last mammoths died some 4,000 years ago", "https://su.se/english/news/new-genetic-study-reveals-the-woolly-mammoths-journey-towards-extinction-1.746552", "a small Siberian island / the cold arctic conditions / went extinct some 4,000 years ago"),
+  ("The Great Pyramid was built in about twenty years in the reign of Khufu (2589 to 2566 BCE), dated about 2560 BCE, of about 2.3 million blocks", "https://www.worldhistory.org/Great_Pyramid_of_Giza/", "built over a twenty-year period during the reign of the king Khufu (2589-2566 BCE, also known as Cheops) / c. 2560 BCE / Van de Mieroop estimates 2,300,000 blocks"),
+  ("The Giza pyramids are some 4,500 years old; about 2.3 million blocks", "https://nationalgeographic.com/history/article/giza-pyramids", "constructed some 4,500 years ago / An estimated 2.3 million stone blocks")],
+ ask="What other pair from history would never fit in the same picture?")
+
+film("first-cleopatra-pyramid", 13, "Which Came First?", "Cleopatra Is Closer to the Moon Landing", "Pyramid or Moon: which is nearer to her?",
+ "Did Cleopatra live closer in time to the Moon landing than to the building of the Great Pyramid?", "Established", "a", "bright", [
+ "Cleopatra, queen of Egypt. Was she closer in time to the building of the Great Pyramid, or to the first Moon landing?",
+ "Think about it. Pharaohs, pyramids, Cleopatra: one long ancient world. And then a rocket, in {1969|nineteen sixty-nine}.",
+ "Is it A, the pyramid? Or B, the Moon?",
+ "Three. Two. One.",
+ "B. The Moon. And it is not even close.",
+ "The Great Pyramid was finished around {2560|twenty-five sixty} BCE. Cleopatra was born in {69|sixty-nine} BCE. That is a gap of about {2,500|two and a half thousand} years.",
+ "She died in {30|thirty} BCE. From there to Apollo {11|eleven}, in {1969|nineteen sixty-nine}: about {2,000|two thousand} years.",
+ "So the pyramid was older to Cleopatra than Cleopatra is to us. To her, it was already ancient history.",
+ "Closer to the Moon than to the pyramid? Established. It is simple arithmetic, and it still feels wrong.",
+ "Egypt lasted so long that its last queen looked back on her own antiquity. Which fact about time bends your brain like this one? Tell us."],
+ "Cleopatra was born in 69 BCE. The Great Pyramid was already about 2,500 years old, and the Moon landing was only about 2,000 years away. The pyramid was older to her than she is to us. Which fact about time bends your brain like this one?",
+ "#Cleopatra #GreatPyramid #MoonLanding #WhichCameFirst", "World History Encyclopedia, Cleopatra VII and Great Pyramid of Giza · NASA, Apollo 11",
+ [("Cleopatra VII was born in 69 BCE, died in 30 BCE, and was the last ruler of Egypt before Rome annexed it", "https://www.worldhistory.org/Cleopatra_VII/", "Born 69 BCE, died 30 BCE. She ruled 51-30 BCE / the last ruler of Egypt before it was annexed as a province of Rome"),
+  ("The Great Pyramid was built in the reign of Khufu (2589 to 2566 BCE), dated about 2560 BCE", "https://www.worldhistory.org/Great_Pyramid_of_Giza/", "built over a twenty-year period during the reign of the king Khufu (2589-2566 BCE, also known as Cheops) / c. 2560 BCE"),
+  ("Apollo 11 landed on the Moon on 20 July 1969; Neil Armstrong was the first person to step onto it", "https://www.nasa.gov/mission/apollo-11/", "July 20, 1969: One Giant Leap For Mankind / the first human to set foot on the Moon"),
+  ("Arithmetic from those dates: 2560 BCE to 69 BCE is 2,491 years; 30 BCE to 1969 CE is 1,998 years; 69 BCE to 2026 CE is 2,094 years", "https://www.worldhistory.org/Cleopatra_VII/", "Born 69 BCE, died 30 BCE (no year zero between 1 BCE and 1 CE, so one year is taken off each span that crosses it)")],
+ ask="Which fact about time bends your brain like this one?")

@@ -1,0 +1,62 @@
+{
+ "id": "words-onfim",
+ "code": "22.16",
+ "series": "In Their Own Words",
+ "engine": "engine-quiz",
+ "title": "The Boy Who Doodled on His Homework in 1260",
+ "hook": "Who drew this? A, B or C.",
+ "claim": "Did a medieval schoolboy really leave us his homework doodles?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "A rider on a horse, spearing an enemy. This drawing is nearly eight hundred years old. Who made it?"
+  },
+  {
+   "say": "It is drawn on a strip of birch bark, dug out of the wet ground of Novgorod, in Russia. A name is written beside the rider."
+  },
+  {
+   "say": "Is it A, a monk? B, a soldier? Or C, a seven year old?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. The name says Onfim. He was six or seven, and this is his homework. He was meant to be practising his letters."
+  },
+  {
+   "say": "Seventeen of his pieces survive, from around {1260|twelve sixty}. The alphabet. Lines from the psalms. Then the lesson drifts: people with hands like rakes, three fingers, or eight."
+  },
+  {
+   "say": "On one sheet he drew a beast with a curly tail, and wrote: I am a wild beast. And beside it: greetings from Onfim to Danilo."
+  },
+  {
+   "say": "Bored children drawing on their homework, in the Middle Ages? Established. Novgorod's wet soil has kept more than a thousand birch bark letters."
+  },
+  {
+   "say": "Thousands more may still be in the ground. One could be Danilo's reply. What did you draw in your schoolbooks?"
+  }
+ ],
+ "caption": "Around 1260, in Novgorod, a boy called Onfim was meant to be practising his letters on birch bark. He drew himself as a mounted warrior instead, and a beast that says: I am a wild beast. Seventeen of his pieces survive. What did you draw in your schoolbooks?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#MiddleAges #Archaeology #Novgorod #History #WeighItYourself",
+ "sources": "Novgorod birch bark documents nos. 199, 200, 205, 206 and others · Schaeken 2019, Voices on Birch Bark (Brill)",
+ "checks": [
+  {
+   "claim": "Onfim was about six or seven; seventeen items, twelve with drawings; mid 13th century",
+   "source": "https://en.wikipedia.org/wiki/Onfim",
+   "quote": "most likely six or seven at the time / Onfim left seventeen known birch bark items / to the mid-13th century"
+  },
+  {
+   "claim": "The beast sheet (no. 199) and its two texts; the rider with his name beside him; fingers from three to eight",
+   "source": "https://en.wikipedia.org/wiki/Onfim",
+   "quote": "I am a wild beast / Greetings from Onfim to Danilo / Onfim's name written next to him, stabbing someone on the ground with a lance / The number of fingers on the pictured people's hands varies from three to eight"
+  },
+  {
+   "claim": "Around 1260, a seven year old; alphabet exercises and psalms; preserved by wet, low-oxygen soil; more than 1,200 texts found, the first in 1951; perhaps 20,000 more unexcavated",
+   "source": "https://www.livescience.com/archaeology/onfims-doodle-a-13th-century-kids-self-portrait-on-horseback-slaying-an-enemy",
+   "quote": "7-year-old boy named Onfim / Around 1260 / Cyrillic alphabet exercises / the wet, low-oxygen soil of his native Novgorod / more than 1,200 / more than 20,000 additional texts yet to be excavated"
+  }
+ ],
+ "ask": "What did you draw in your schoolbooks?"
+}

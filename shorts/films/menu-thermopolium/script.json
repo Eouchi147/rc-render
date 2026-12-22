@@ -1,0 +1,69 @@
+{
+ "id": "menu-thermopolium",
+ "code": "22.05",
+ "series": "On the Menu",
+ "engine": "engine-quiz",
+ "title": "The Snack Bar That Kept Its Leftovers",
+ "hook": "The pots were still full.",
+ "claim": "Did the paintings on a Roman food counter show what it really sold?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A Roman snack bar, shut in a hurry in {79|seventy-nine} CE. And nobody emptied the pots."
+  },
+  {
+   "say": "Romans called it a thermopolium: a street counter with big jars sunk into the top, for hot food. Pompeii alone had {80|eighty}. This is the first one dug out complete."
+  },
+  {
+   "say": "The counter is painted. Two ducks, hanging upside down. A rooster. A dog on a lead. So is that A, decoration? B, the owner's pets? Or C, the menu?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. The menu. Well, not the dog. In one jar, the lab found a piece of duck bone. In others: pig, goat, fish and land snails, sometimes in the same pot."
+  },
+  {
+   "say": "And the wine jar had crushed beans at the bottom. A Roman cookbook explains why: beans change the taste of wine, and bleach its colour."
+  },
+  {
+   "say": "So, do we know what Roman fast food was? Strong evidence. These are first lab results, and they come from the leftovers themselves."
+  },
+  {
+   "say": "Duck, goat, snails, and wine with beans in it. Two thousand years later, the counter is open again. What are you ordering?"
+  }
+ ],
+ "caption": "A Roman street food counter, buried in 79 CE with food still in its jars: duck, pig, goat, fish and land snails, and a wine jar with crushed beans at the bottom. The ducks painted on the front turned out to be the menu. What would you order?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientRome #StreetFood #FoodHistory #Archaeology #WeighItYourself",
+ "sources": "Archaeological Park of Pompeii, release of 26 Dec 2020 · Apicius, De re coquinaria 1.5",
+ "checks": [
+  {
+   "claim": "Pompeii had eighty thermopolia; this one, in Regio V, is the first excavated in its entirety",
+   "source": "https://pompeiisites.org/en/?p=26830",
+   "quote": "In Pompeii alone there are eighty of them / for the first time an area of this type has been excavated in its entirety"
+  },
+  {
+   "claim": "The counter is painted with two mallard ducks upside down, a rooster and a dog on a lead",
+   "source": "https://pompeiisites.org/en/?p=26830",
+   "quote": "two mallard ducks shown upside down, a rooster, and a dog on a lead"
+  },
+  {
+   "claim": "Remains in the jars: a fragment of duck bone, plus pig, goat, fish and land snails, sometimes in the same dish",
+   "source": "https://www.npr.org/2020/12/27/950645473/whats-on-the-menu-in-ancient-pompeii-duck-goat-snail-researchers-say",
+   "quote": "Remnants of duck, goat, pig, fish, and snails were found in earthen pots, sometimes combined in the same dish"
+  },
+  {
+   "claim": "Crushed beans at the bottom of the wine jar; Apicius says beans change the taste and colour of wine",
+   "source": "https://pompeiisites.org/en/?p=26830",
+   "quote": "Beans had been intentionally broken or ground / Apicius (De re Coquinaria I,5) / to change the wine's taste and colour, bleaching it"
+  },
+  {
+   "claim": "The counter seems to have been closed in a hurry",
+   "source": "https://www.smithsonianmag.com/smart-news/fast-food-joint-pompeii-served-snails-fish-and-wine-new-finds-suggest-180976651/",
+   "quote": "The counter seems to have been closed in a hurry and abandoned by its owners"
+  }
+ ],
+ "ask": "What are you ordering?"
+}

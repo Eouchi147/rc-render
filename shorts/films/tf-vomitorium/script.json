@@ -1,0 +1,80 @@
+{
+ "id": "tf-vomitorium",
+ "code": "22.02",
+ "series": "True or False?",
+ "engine": "engine-quiz",
+ "title": "Did Romans Have a Vomiting Room?",
+ "hook": "A room for being sick. True or false?",
+ "claim": "Did rich Romans have a room, the vomitorium, for being sick between courses?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "You know this one. Rich Romans ate their fill, slipped off to a special room to be sick, and came back for more."
+  },
+  {
+   "say": "It even has a name: the vomitorium. True, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "False. The vomitorium is real. But it is a corridor, not a sick room."
+  },
+  {
+   "say": "It is the passage that lets a crowd pour out of a theatre or an arena. The building does the spewing."
+  },
+  {
+   "say": "The Colosseum had {80|eighty} arches at ground level, for about {50,000|fifty thousand} people. The word itself turns up in Macrobius, in the fifth century."
+  },
+  {
+   "say": "In {1871|eighteen seventy-one}, a travel writer called a room in a Roman palace a vomitorium. A reviewer called that a delightful blunder. The blunder won."
+  },
+  {
+   "say": "Did some Romans overdo it? Yes. Seneca sneered that they vomit to eat, and eat to vomit. A scolding, not a floor plan."
+  },
+  {
+   "say": "A room for being sick? False. Established. No ancient writer uses the word that way."
+  },
+  {
+   "say": "So next time a stadium squeezes you out into the street, relax. You are being vomited, the Roman way. What should we check next?"
+  }
+ ],
+ "caption": "Did rich Romans really keep a room for being sick between courses? The vomitorium is real, but it is the passage that lets a crowd pour out of an arena. A travel writer mixed it up in 1871, and the blunder stuck. Which Roman fact should we check next?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientRome #Colosseum #TrueOrFalse #HistoryMyths #WeighItYourself",
+ "sources": "Macrobius, Saturnalia · Davenport & Malik 2017, The Conversation · Live Science 2016",
+ "checks": [
+  {
+   "claim": "A vomitorium is a passage for spectators; first found in Macrobius, Saturnalia, 5th century",
+   "source": "https://hpi.uq.edu.au/node/1686",
+   "quote": "It first appears in the Saturnalia of Macrobius, written in the 5th century AD / spectators could spew forth into their seats"
+  },
+  {
+   "claim": "No ancient source uses the word for a vomiting room",
+   "source": "https://hpi.uq.edu.au/node/1686",
+   "quote": "no ancient source actually employs the word to describe a place for post-prandial puking"
+  },
+  {
+   "claim": "Augustus Hare, Walks in Rome (1871), called a palace chamber a vomitorium; the Saturday Review (1888) called it a delightful blunder",
+   "source": "https://hpi.uq.edu.au/node/1686",
+   "quote": "English writer Augustus Hare published his Walks in Rome / was none other than a vomitorium / in an 1888 edition of Saturday Review when he described Hare's account of the vomitorium as a delightful blunder"
+  },
+  {
+   "claim": "Seneca: they vomit so they may eat, and eat so that they may vomit",
+   "source": "https://www.livescience.com/55899-what-is-a-vomitorium.html",
+   "quote": "They vomit so they may eat, and eat so that they may vomit"
+  },
+  {
+   "claim": "The Colosseum: eighty arches on each arcaded storey, 76 numbered, about fifty thousand spectators",
+   "source": "https://penelope.uchicago.edu/encyclopaedia_romana/romanurbs/colosseum.html",
+   "quote": "each have eighty arches / Seventy-six of these arches are numbered to assist spectators in finding their assigned seats / fifty-thousand potentially unruly spectators"
+  },
+  {
+   "claim": "The mistaken meaning dates from the late 19th or early 20th century",
+   "source": "https://scientificamerican.com/article/purging-the-myth-of-the-vomitorium",
+   "quote": "at some point in the late 19th or early 20th century"
+  }
+ ],
+ "ask": "What should we check next?"
+}

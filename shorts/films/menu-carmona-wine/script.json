@@ -1,0 +1,69 @@
+{
+ "id": "menu-carmona-wine",
+ "code": "22.15",
+ "series": "On the Menu",
+ "engine": "engine-quiz",
+ "title": "The Oldest Wine You Could Still Pour",
+ "hook": "2,000 years old. Still liquid.",
+ "claim": "Is the liquid in the Roman urn from Carmona the oldest wine still in liquid form?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "In {2019|twenty nineteen}, a family in southern Spain had builders in. Under the house was a Roman tomb, sealed for two thousand years."
+  },
+  {
+   "say": "Inside stood a glass urn, full to the brim. Nearly five litres of reddish-brown liquid. And at the bottom, the burned bones of a man, and a gold ring."
+  },
+  {
+   "say": "So what is the liquid? A, water that seeped in. B, olive oil. Or C, wine?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Wine. Chemists in Córdoba found seven of the compounds that mark a wine, and salts that match the sherries still made nearby."
+  },
+  {
+   "say": "One thing was missing: the acid that red wine leaves behind as it breaks down. So this was a white. Time turned it brown."
+  },
+  {
+   "say": "The oldest wine still liquid? Strong evidence. The old record, a bottle from Speyer in Germany, is three centuries younger, and nobody has ever tested it."
+  },
+  {
+   "say": "The chemist says it is not toxic. He still said no to a glass: it has spent two thousand years with a dead Roman. Would you taste it?"
+  }
+ ],
+ "caption": "A Roman tomb in Carmona, Spain, sealed for 2,000 years. In a glass urn: nearly five litres of liquid, a man's cremated bones and a gold ring. Chemistry says it is white wine, the oldest still liquid. Not toxic, says the chemist. Would you taste it?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Wine #AncientRome #Spain #Archaeology #WeighItYourself",
+ "sources": "Cosano et al. 2024, Journal of Archaeological Science: Reports 57, 104636 (doi:10.1016/j.jasrep.2024.104636)",
+ "checks": [
+  {
+   "claim": "Found in 2019 at Carmona when a family had work done on their home; sealed since about the first century",
+   "source": "https://www.nbcnews.com/news/world/worlds-oldest-wine-discovered-southern-spain-rcna157894",
+   "quote": "a family found a sunken tomb while having work done to their home / since around the first century"
+  },
+  {
+   "claim": "A glass urn with nearly five litres of reddish-brown liquid, a man's cremated bones and a gold ring",
+   "source": "https://www.smithsonianmag.com/smart-news/this-brown-fluid-is-the-worlds-oldest-liquid-wine-too-bad-its-flavored-with-dead-roman-180984566/",
+   "quote": "nearly five liters / the cremated bones of a man and a gold ring decorated with the two-headed Roman god Janus"
+  },
+  {
+   "claim": "Seven wine polyphenols; no syringic acid, so a white wine; mineral salts like sherry and fino wines of the region",
+   "source": "https://www.eurekalert.org/news-releases/1048600",
+   "quote": "seven specific polyphenols also present in those modern wines / The absence of syringic acid suggested a white wine / compared with current Montilla-Moriles, Jerez, and Sanlucar wines"
+  },
+  {
+   "claim": "The Speyer bottle, about 325 to 350 CE, was never confirmed by chemical analysis; Carmona is about 300 years older",
+   "source": "https://www.nbcnews.com/news/world/worlds-oldest-wine-discovered-southern-spain-rcna157894",
+   "quote": "dated between A.D. 325 and 350 / This assumption has never been confirmed by chemical analysis"
+  },
+  {
+   "claim": "The lead chemist says it is not toxic but declined a glass",
+   "source": "https://www.smithsonianmag.com/smart-news/this-brown-fluid-is-the-worlds-oldest-liquid-wine-too-bad-its-flavored-with-dead-roman-180984566/",
+   "quote": "It's not in the least bit toxic / has spent 2,000 years in contact with the cremated body of a dead Roman"
+  }
+ ],
+ "ask": "Would you taste it?"
+}

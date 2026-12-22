@@ -1,0 +1,72 @@
+{
+ "id": "music-hohle-fels-flute",
+ "code": "22.20",
+ "series": "Press Play",
+ "engine": "engine-quiz",
+ "title": "The Oldest Flute We Can Hold",
+ "hook": "Five holes. What is it made of?",
+ "claim": "Is the flute from Hohle Fels cave the oldest musical instrument we know?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Five finger holes, cut with stone tools, at least {35,000|thirty-five thousand} years ago. This is a flute."
+  },
+  {
+   "say": "It came out of Hohle Fels, a cave in southern Germany, in {2008|two thousand and eight}. Nearly {22|twenty-two} centimetres survive, thin as a pencil."
+  },
+  {
+   "say": "But what is it made of? A, a reed? B, the wing bone of a vulture? Or C, mammoth tusk?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. The wing bone of a griffon vulture. Thin, light, and already hollow."
+  },
+  {
+   "say": "If you said C, you were close. Beside it lay pieces of flutes carved from mammoth ivory. Far harder: a tusk is solid, and they had only stone tools."
+  },
+  {
+   "say": "And {70|seventy} centimetres away lay a tiny carved figure of a woman. Art and music, in one corner of one cave."
+  },
+  {
+   "say": "So, the oldest instrument we can hold? Strong evidence. An older claim, from Slovenia, may be only a bone chewed by an animal."
+  },
+  {
+   "say": "Nobody knows the tune. But somebody sat in that cave, with a vulture's wing, and played. What was the first instrument you ever played?"
+  }
+ ],
+ "caption": "A flute with five finger holes, cut with stone tools at least 35,000 years ago and found in a German cave in 2008. A reed, a vulture's wing bone or mammoth tusk: what is it made of? And what was the first instrument you ever played?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Archaeology #IceAge #MusicHistory #Flute #WeighItYourself",
+ "sources": "Conard, Malina & Münzel 2009, Nature (doi:10.1038/nature08169)",
+ "checks": [
+  {
+   "claim": "A griffon vulture bone flute from Hohle Fels, 21.8 cm long, five holes; at least 35,000 years old, perhaps 40,000",
+   "source": "https://www.scientificamerican.com/blog/news-blog/stone-age-jams-humans-playing-the-f-2009-06-24/",
+   "quote": "The most complete flute is made of griffon vulture bone / about 8.6 inches (21.8 cm) long and has five holes / at least 35,000 years ago / it might be about 40,000 years old"
+  },
+  {
+   "claim": "A naturally hollow wing bone, 8 mm wide; found in 2008 with fragments of mammoth ivory flutes, hard to make with stone tools",
+   "source": "https://www.nationalgeographic.com/culture/article/bone-flute-is-oldest-instrument--study-says",
+   "quote": "naturally hollow wing bone of a griffon vulture / 0.3 inch (8 millimeters) wide / Found with fragments of mammoth-ivory flutes / using only stone tools would have been especially challenging"
+  },
+  {
+   "claim": "It lay 70 cm from a mammoth ivory figurine of a woman",
+   "source": "https://www.scientificamerican.com/blog/news-blog/stone-age-jams-humans-playing-the-f-2009-06-24/",
+   "quote": "The bone flute was found 28 inches (70 cm) from a mammoth ivory Venus figurine"
+  },
+  {
+   "claim": "An older flute claim from Slovenia is in doubt: the holes may be an animal's work",
+   "source": "https://www.scientificamerican.com/blog/news-blog/stone-age-jams-humans-playing-the-f-2009-06-24/",
+   "quote": "Neandertal flute claims from 1990s Slovenia were later questioned, since the holes may have been made by a gnawing animal"
+  },
+  {
+   "claim": "The paper itself",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/19553935/",
+   "quote": "New flutes document the earliest musical tradition in southwestern Germany"
+  }
+ ],
+ "ask": "What was the first instrument you ever played?"
+}

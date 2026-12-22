@@ -1,0 +1,72 @@
+{
+ "id": "play-roman-dice",
+ "code": "22.19",
+ "series": "Play It",
+ "engine": "engine-quiz",
+ "title": "Rome's Crooked Dice",
+ "hook": "Lopsided. A, B or C?",
+ "claim": "Why are Roman dice lopsided: because nobody cared about the shape?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Roman dice are a mess. Squashed, stretched, lopsided. And Romans gambled with them."
+  },
+  {
+   "say": "A team measured {28|twenty-eight} of them, dug up in the Netherlands. {24|Twenty-four} were visibly off. On the worst, one side was half as long again as another."
+  },
+  {
+   "say": "So why? Is it A, to cheat? B, nobody cared? Or C, clumsy tools?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Nobody cared. If it were cheating, the crooked dice would be a type of their own. They are not. They run from nearly square to hopeless."
+  },
+  {
+   "say": "One pattern did show up. On the flat ones, the one and the six tend to sit on the big faces. So the team gave blank lopsided dice to {23|twenty-three} students. Most did the same."
+  },
+  {
+   "say": "Six dots need room. That is habit, not a trick. And to a Roman, a throw was not chance. It was fate."
+  },
+  {
+   "say": "So, nobody cared? Plausible. We can measure the dice. We cannot ask the makers."
+  },
+  {
+   "say": "The mathematics of chance only arrived in {1654|sixteen fifty-four}. Until then, the gods rolled. Would you bet on a wonky die?"
+  }
+ ],
+ "caption": "Roman dice are squashed, stretched and lopsided: 24 of the 28 measured in one study were visibly off. Cheating, clumsy tools, or did nobody care? To a Roman a throw was fate, not chance. Would you bet on a wonky die?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientRome #Dice #Archaeology #BoardGames #WeighItYourself",
+ "sources": "Eerkens & de Voogt 2022, Archaeological and Anthropological Sciences 14:134 (doi:10.1007/s12520-022-01599-y)",
+ "checks": [
+  {
+   "claim": "28 Roman-period dice from 13 sites in the Netherlands; 24 visibly non-cubic; on the worst the longest side is over 50% larger",
+   "source": "https://link.springer.com/article/10.1007/s12520-022-01599-y",
+   "quote": "28 securely dated Roman-period dice from 13 sites in the modern-day Netherlands / 24 of 28 dice were visibly non-cubic / In extreme cases the longest side was over 50% larger"
+  },
+  {
+   "claim": "Not cheating and not a type of their own: a continuous spread; 1 and 6 on the most favoured sides of 10 of 17 flattened dice",
+   "source": "https://link.springer.com/article/10.1007/s12520-022-01599-y",
+   "quote": "a more-or-less continuous distribution with no clear bi- or tri-modal grouping / Of 17 flattened dice, 10 had 1 and 6 opposite each other on the most-favored sides / not intentional cheating and not a distinct die type"
+  },
+  {
+   "claim": "23 students given blank dice put the 6 on one of the two largest faces on 63 of 72 dice",
+   "source": "https://link.springer.com/article/10.1007/s12520-022-01599-y",
+   "quote": "23 psychology majors / Of the 72 dice made in the Sevens configuration, 63 (87.5%) had the 6 on one of the two largest faces"
+  },
+  {
+   "claim": "Romans put a throw down to fate, and the makers were saving themselves trouble, not cheating",
+   "source": "https://phys.org/news/2022-08-early-romans-lopsided-dice.html",
+   "quote": "probably not cheating but trying to make life easier for themselves / they believed random events such as dice throws were governed by the fates"
+  },
+  {
+   "claim": "The mathematics of chance dates from the Pascal and Fermat letters of 1654",
+   "source": "https://www.aps.org/apsnews/2009/07/pascal-letters-fermat-points",
+   "quote": "The letters between Pascal and Fermat date from 1654 / laid the foundation for modern probability theory"
+  }
+ ],
+ "ask": "Would you bet on a wonky die?"
+}

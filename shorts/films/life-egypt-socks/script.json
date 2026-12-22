@@ -1,0 +1,70 @@
+{
+ "id": "life-egypt-socks",
+ "code": "22.26",
+ "series": "Daily Life",
+ "engine": "engine-quiz",
+ "title": "Socks With Sandals, 1,700 Years Ago",
+ "hook": "The toe is split. Why?",
+ "claim": "Was this child's sock from Roman Egypt made to be worn with sandals?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "This sock is about seventeen hundred years old. And it was made for a fashion crime."
+  },
+  {
+   "say": "It was made for a child's left foot, in striped wool, and found in a rubbish dump at Antinoupolis, in Roman Egypt."
+  },
+  {
+   "say": "Now look at the toe. It is split in two: the big toe gets its own pocket. Why? A, to grip a rope. B, to wear with sandals. C, the maker ran out of wool."
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Sandals, most likely. The strap sits in the gap. So yes: socks with sandals, in Roman Egypt."
+  },
+  {
+   "say": "In {2018|twenty eighteen}, scientists at the British Museum studied it under different kinds of light. Six or seven colours, from just three dyes: madder, woad and weld."
+  },
+  {
+   "say": "And it is not knitted. It was looped with a single needle, from the toe up: a craft older than knitting."
+  },
+  {
+   "say": "Made for sandals? Strong evidence. The Victoria and Albert Museum has a bright red pair from Egypt, split the same way."
+  },
+  {
+   "say": "One small sock, thrown out with the rubbish, kept for seventeen centuries. Where do yours go?"
+  }
+ ],
+ "caption": "A child's striped sock from Roman Egypt, about 1,700 years old, with a pocket of its own for the big toe. Scientists at the British Museum found that just three dyes made all its colours. Why the split toe? And where do your lost socks go?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientEgypt #RomanEmpire #Fashion #Archaeology #WeighItYourself",
+ "sources": "Dyer et al. 2018, PLOS ONE (doi:10.1371/journal.pone.0204699) · British Museum EA53913 · V&A 2085&A-1900",
+ "checks": [
+  {
+   "claim": "A child's left sock with a separate big toe, 6 to 7 colours of wool, single needle looping, radiocarbon dated to the 3rd to 4th century, from the rubbish dumps of Antinoupolis",
+   "source": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6171845/",
+   "quote": "for the left foot of a child with separation between the big toe and four other toes / worked in 6-7 colours of wool yarn / a single needle looping technique sometimes called nalbinding / radiocarbon-dated to 3rd-4th century AD / the rubbish dumps of the city of Antinoupolis"
+  },
+  {
+   "claim": "Found in 1913 in a rubbish heap at Antinopolis; about 1,700 years old; three natural dyes made the stripes",
+   "source": "https://archaeology.org/issues/january-february-2019/digs-discoveries/trenches-egypt-socks/",
+   "quote": "Unearthed in 1913 in a trash heap at Antinopolis, a city founded by the emperor Hadrian / about 1,700 years old / three natural colorants, indigo, madder, and weld"
+  },
+  {
+   "claim": "Madder gave red, woad blue and weld yellow; the looping technique predates knitting; in the British Museum since 1914",
+   "source": "https://www.sciencealert.com/ancient-egyptian-striped-sock-antinopolis-multispectral-imaging-dye-analysis",
+   "quote": "Madder for red, woad for blue, and weld for yellow / single-needle looping called nalbinding, which predates knitting and crochet / using a combination of just three natural dyes"
+  },
+  {
+   "claim": "The V&A's bright red wool socks from Egypt, 250 to 420 CE, have a divided big toe and were probably made for sandals",
+   "source": "https://collections.vam.ac.uk/item/O107787/pair-of-socks-unknown",
+   "quote": "250-420 AD (made) / Each sock has a divided big toe / were probably meant to be worn with sandals / closer to sewing than knitting"
+  }
+ ],
+ "say_as": {
+  "Antinoupolis": "Antinoopolis"
+ },
+ "ask": "Where do your lost socks go?"
+}

@@ -1,0 +1,72 @@
+{
+ "id": "guess-baby-bottle",
+ "code": "22.11",
+ "series": "What Is It?",
+ "engine": "engine-quiz",
+ "title": "The Tiny Pot With Feet",
+ "hook": "It fits in a baby's hand. A, B or C?",
+ "claim": "Were the small spouted pots of prehistoric Europe baby bottles?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "A clay pot that fits in a baby's hand. It has a narrow spout. Some even have little feet. What is it?"
+  },
+  {
+   "say": "Pots like this turn up across Europe, and the oldest are about seven thousand years old."
+  },
+  {
+   "say": "Is it A, an oil lamp? B, a toy? Or C, a baby bottle?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A baby bottle. For a long time that was only a guess. Others said they were cups for feeding the sick."
+  },
+  {
+   "say": "Then, in {2019|twenty nineteen}, a team tested three of them, from the graves of young children in Bavaria, buried up to three thousand years ago. Soaked into the clay, they found fat."
+  },
+  {
+   "say": "It was milk fat. And not from a mother. It came from an animal: a cow, a sheep, or a goat."
+  },
+  {
+   "say": "So, baby bottles? Strong evidence. Three pots, three children, and animal milk in all three. Nobody had shown what was inside before."
+  },
+  {
+   "say": "And the little feet? Some bottles are shaped like animals nobody has ever seen. Perhaps to make a small child smile. Did you get it?"
+  }
+ ],
+ "caption": "A clay pot small enough for a baby's hand, with a narrow spout and sometimes little feet. An oil lamp, a toy, or a baby bottle? Three of them, from children's graves in Bavaria, were tested for what they once held. A, B or C: what was your guess?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Archaeology #BronzeAge #Parenting #GuessTheObject #WeighItYourself",
+ "sources": "Dunne et al. 2019, Nature 574 (doi:10.1038/s41586-019-1572-x) · University of Bristol, 25 Sep 2019",
+ "checks": [
+  {
+   "claim": "Three small spouted vessels from child graves in Bavaria held ruminant milk: cattle, sheep or goat",
+   "source": "https://bristol.ac.uk/news/2019/september/prehistoric-baby-bottles.html",
+   "quote": "very rare child graves in Bavaria / domesticated cattle, sheep or goat"
+  },
+  {
+   "claim": "They are 5 to 10 cm across, fit a baby's hands, have a narrow spout and sometimes feet and animal shapes; first seen about 5000 BC; also read as feeding vessels for the sick",
+   "source": "https://bristol.ac.uk/news/2019/september/prehistoric-baby-bottles.html",
+   "quote": "about 5 - 10 cm across / an extremely narrow spout / to fit within a baby's hands / Sometimes they have feet and are shaped like imaginary animals / first appear in Europe in the Neolithic (at around 5,000 BC) / feeding vessels for the sick or infirm"
+  },
+  {
+   "claim": "Sites and dates: Augsburg-Haunstetten (Late Bronze Age) and Dietfurt (Iron Age, about 800 to 450 BC); the three children died aged one to six; milk shown in such bottles for the first time",
+   "source": "https://oeaw.ac.at/en/news-1/use-of-animal-milk-from-ruminants-in-prehistoric-baby-bottles-shown-for-the-first-time",
+   "quote": "Use of animal milk from ruminants in prehistoric baby bottles shown for the first time (page summary: three vessels, Augsburg-Haunstetten and Dietfurt, around 800 to 450 BC, three children who died between the ages of one and six)"
+  },
+  {
+   "claim": "Ceramic baby bottles appear in Europe about 7,000 years ago; animal milk was fed to infants at least 3,000 years ago; the species cannot be told apart",
+   "source": "https://www.nationalgeographic.com/culture/article/what-in-prehistoric-baby-bottles-now-know-animal-milk",
+   "quote": "at least 3,000 years ago (page summary: bottles appeared in Europe about 7,000 years ago; one from a late Bronze Age cemetery near Augsburg, two from an Iron Age cemetery in Dietfurt, 800 to 450 B.C.)"
+  },
+  {
+   "claim": "The paper's own conclusion",
+   "source": "https://www.nature.com/articles/s41586-019-1572-x",
+   "quote": "The results suggest that the vessels were used to feed infants with milk products derived from ruminants."
+  }
+ ],
+ "ask": "Did you get it?"
+}

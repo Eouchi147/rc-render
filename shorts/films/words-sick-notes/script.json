@@ -1,0 +1,72 @@
+{
+ "id": "words-sick-notes",
+ "code": "22.06",
+ "series": "In Their Own Words",
+ "engine": "engine-quiz",
+ "title": "The 3,200 Year Old List of Excuses",
+ "hook": "Which excuse is made up?",
+ "claim": "Did Egyptian tomb builders really skip work to brew beer?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Someone in ancient Egypt kept a list of who skipped work, and why. It is more than {3,200|three thousand two hundred} years old."
+  },
+  {
+   "say": "A flake of limestone, now in the British Museum. Forty tomb builders. Dates in black, excuses in red."
+  },
+  {
+   "say": "Two of these are really on it. Which one did I make up? A, brewing beer. B, the scorpion stung him. Or C, at a wedding."
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. No wedding. Brewing beer is there, more than once. And a man called Seba really was stung by a scorpion."
+  },
+  {
+   "say": "The top excuse is one word: ill, over a hundred times. Next comes being away with the boss, doing his private jobs."
+  },
+  {
+   "say": "Ten men stayed home because a wife or daughter had her period. One was building his house. And one entry just says: drinking with Khonsu."
+  },
+  {
+   "say": "Skipping work to brew beer, in ancient Egypt? Established. Of {280|two hundred and eighty} days on the list, only about {70|seventy} look like full working days."
+  },
+  {
+   "say": "So the sick note is at least three thousand years old. What is the best excuse you have ever used?"
+  }
+ ],
+ "caption": "A flake of limestone in the British Museum lists 40 Egyptian tomb builders, the days they missed work about 3,250 years ago, and why: ill, brewing beer, stung by a scorpion, drinking with Khonsu. What is the best excuse you have ever used?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientEgypt #Archaeology #WorkLife #History #WeighItYourself",
+ "sources": "British Museum, ostracon EA 5634 · Gräßler 2016, Manuscript of the Month 2016.06 (CSMC Hamburg) · Demarée 2002, Ramesside Ostraca",
+ "checks": [
+  {
+   "claim": "Year 40 of Ramesses II (about 1250 BCE); forty names; 280 days, about 70 of them full working days; dates in black, reasons in red",
+   "source": "https://www.britishmuseum.org/collection/object/Y_EA5634",
+   "quote": "it provides a workmen's register for 280 days of the year / only about 70 out of the 280 days covered by the register seem to have been full working days / a list of forty names / reasons for absence in red"
+  },
+  {
+   "claim": "Illness is the most frequent reason, over a hundred times, including eye trouble and a scorpion sting; next is being away with a superior doing private work",
+   "source": "https://www.britishmuseum.org/collection/object/Y_EA5634",
+   "quote": "illness, recorded over a hundred times, including 'eye trouble' and 'the scorpion stung him' / being away with one's superior doing private work for him"
+  },
+  {
+   "claim": "Seba was stung by a scorpion; ten workers cite a wife's or daughter's menstruation; limestone, 38.5 x 33 cm, bought by the museum in 1823",
+   "source": "https://www.csmc.uni-hamburg.de/publications/aom/mom/54-en.html",
+   "quote": "Seba was stung by a scorpion / Simut: His wife menstruated / Neferabu: His daughter was in menstruation / a total of ten workers / 40 workers are named"
+  },
+  {
+   "claim": "Other reasons in the museum's own text: building his house, his festival, drinking with Khonsu",
+   "source": "https://artsandculture.google.com/asset/limestone-ostrakon-with-a-register-of-workmen-s-absences/NQH9qIBqeBg6Pg?hl=en",
+   "quote": "being with his boss / building his house / his festival / drinking with Khonsu"
+  },
+  {
+   "claim": "Brewing beer is a recorded reason, several times",
+   "source": "https://www.thecollector.com/ancient-egyptian-builders-excuses-skip-work/",
+   "quote": "'brewing beer' (16 times) / Seba: 'the scorpion stung him' / Penduauu: 'drinking with Khonsu'"
+  }
+ ],
+ "ask": "What is the best excuse you have ever used?"
+}

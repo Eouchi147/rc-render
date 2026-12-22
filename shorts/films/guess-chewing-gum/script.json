@@ -1,0 +1,72 @@
+{
+ "id": "guess-chewing-gum",
+ "code": "22.21",
+ "series": "What Is It?",
+ "engine": "engine-quiz",
+ "title": "The 5,700-Year-Old Lump",
+ "hook": "Pebble, burnt food, or gum?",
+ "claim": "Is a 5,700-year-old lump of birch pitch chewing gum, and can it tell us who chewed it?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "A dark lump from the mud of a Danish island, {5,700|five thousand seven hundred} years old. What is it?"
+  },
+  {
+   "say": "Is it A, a pebble? B, burnt food? Or C, chewing gum?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Chewing gum. It is birch pitch: a black tar cooked from birch bark. Stone Age people used it as glue. And they chewed it."
+  },
+  {
+   "say": "In {2019|twenty nineteen}, a team in Copenhagen searched this piece for DNA. They found a whole human genome. The first ever read from anything but bone."
+  },
+  {
+   "say": "The chewer was female. She probably had dark skin, dark hair and blue eyes. They named her Lola."
+  },
+  {
+   "say": "The gum kept more. Bacteria from her mouth. And DNA from hazelnuts and duck: perhaps what she had just eaten."
+  },
+  {
+   "say": "So, gum with its chewer still in it? Strong evidence. Why she chewed is open: to soften glue, to soothe a tooth, or just because."
+  },
+  {
+   "say": "No bones. No grave. One piece of gum, and we know the colour of her eyes. What would your gum say about you?"
+  }
+ ],
+ "caption": "A dark lump from the mud of a Danish island, 5,700 years old. A pebble, burnt food, or chewing gum? A team in Copenhagen read a whole human genome from it: her likely skin, hair and eye colour, and perhaps her last snack. What would your gum say about you?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Archaeology #StoneAge #AncientDNA #GuessTheObject #WeighItYourself",
+ "sources": "Jensen et al. 2019, Nature Communications 10:5520 (doi:10.1038/s41467-019-13549-9) · University of Copenhagen, 17 Dec 2019",
+ "checks": [
+  {
+   "claim": "Chewed birch pitch from Syltholm on Lolland, Denmark, radiocarbon dated to about 5,700 years ago",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6917805",
+   "quote": "the site of Syltholm on the island of Lolland, Denmark (page summary: 5,858 to 5,661 cal. BP, GrM-13305)"
+  },
+  {
+   "claim": "A complete human genome; the individual was female, with likely dark skin, dark brown hair and blue eyes, of western hunter-gatherer ancestry",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6917805",
+   "quote": "does not carry any Neolithic farmer ancestry (page summary: a complete ancient human genome at 2.3x depth; female; likely dark skin, dark brown hair and blue eyes)"
+  },
+  {
+   "claim": "Hazelnut and mallard DNA, read as a possible recent meal; mouth bacteria and Epstein-Barr virus",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6917805",
+   "quote": "propose that the hazelnut and mallard DNA may derive from a recent meal"
+  },
+  {
+   "claim": "The first complete ancient human genome from anything other than bone; nicknamed Lola; why pitch was chewed is debated (glue, toothache, toothbrush, hunger, or gum)",
+   "source": "https://www.cpr.ku.dk/cpr-news/2019/ancient-chewing-gum-yields-insights-into-people-and-bacteria-of-the-past_kopi",
+   "quote": "amazing to have gotten a complete ancient human genome from anything other than bone"
+  },
+  {
+   "claim": "Birch pitch as glue, and chewing to make it pliable",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6917805",
+   "quote": "pliable again (page summary: adhesive and hafting agent since the Middle Pleistocene; the purpose of chewing is still debated)"
+  }
+ ],
+ "ask": "What would your gum say about you?"
+}

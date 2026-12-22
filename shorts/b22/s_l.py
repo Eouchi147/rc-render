@@ -1,0 +1,62 @@
+from lib import film
+"""Batch 22, group l: games and music. Roman dice, the Marsoulas shell horn, the Hohle Fels flute."""
+
+film("play-roman-dice", 19, "Play It", "Rome's Crooked Dice", "Lopsided. A, B or C?",
+ "Why are Roman dice lopsided: because nobody cared about the shape?", "Plausible", "a", "bright", [
+ "Roman dice are a mess. Squashed, stretched, lopsided. And Romans gambled with them.",
+ "A team measured {28|twenty-eight} of them, dug up in the Netherlands. {24|Twenty-four} were visibly off. On the worst, one side was half as long again as another.",
+ "So why? Is it A, to cheat? B, nobody cared? Or C, clumsy tools?",
+ "Three. Two. One.",
+ "B. Nobody cared. If it were cheating, the crooked dice would be a type of their own. They are not. They run from nearly square to hopeless.",
+ "One pattern did show up. On the flat ones, the one and the six tend to sit on the big faces. So the team gave blank lopsided dice to {23|twenty-three} students. Most did the same.",
+ "Six dots need room. That is habit, not a trick. And to a Roman, a throw was not chance. It was fate.",
+ "So, nobody cared? Plausible. We can measure the dice. We cannot ask the makers.",
+ "The mathematics of chance only arrived in {1654|sixteen fifty-four}. Until then, the gods rolled. Would you bet on a wonky die?"],
+ "Roman dice are squashed, stretched and lopsided: 24 of the 28 measured in one study were visibly off. Cheating, clumsy tools, or did nobody care? To a Roman a throw was fate, not chance. Would you bet on a wonky die?",
+ "#AncientRome #Dice #Archaeology #BoardGames", "Eerkens & de Voogt 2022, Archaeological and Anthropological Sciences 14:134 (doi:10.1007/s12520-022-01599-y)",
+ [("28 Roman-period dice from 13 sites in the Netherlands; 24 visibly non-cubic; on the worst the longest side is over 50% larger", "https://link.springer.com/article/10.1007/s12520-022-01599-y", "28 securely dated Roman-period dice from 13 sites in the modern-day Netherlands / 24 of 28 dice were visibly non-cubic / In extreme cases the longest side was over 50% larger"),
+  ("Not cheating and not a type of their own: a continuous spread; 1 and 6 on the most favoured sides of 10 of 17 flattened dice", "https://link.springer.com/article/10.1007/s12520-022-01599-y", "a more-or-less continuous distribution with no clear bi- or tri-modal grouping / Of 17 flattened dice, 10 had 1 and 6 opposite each other on the most-favored sides / not intentional cheating and not a distinct die type"),
+  ("23 students given blank dice put the 6 on one of the two largest faces on 63 of 72 dice", "https://link.springer.com/article/10.1007/s12520-022-01599-y", "23 psychology majors / Of the 72 dice made in the Sevens configuration, 63 (87.5%) had the 6 on one of the two largest faces"),
+  ("Romans put a throw down to fate, and the makers were saving themselves trouble, not cheating", "https://phys.org/news/2022-08-early-romans-lopsided-dice.html", "probably not cheating but trying to make life easier for themselves / they believed random events such as dice throws were governed by the fates"),
+  ("The mathematics of chance dates from the Pascal and Fermat letters of 1654", "https://www.aps.org/apsnews/2009/07/pascal-letters-fermat-points", "The letters between Pascal and Fermat date from 1654 / laid the foundation for modern probability theory")],
+ ask="Would you bet on a wonky die?")
+
+film("music-marsoulas-conch", 10, "Press Play", "The Horn That Waited 18,000 Years", "Filed as a cup. For 90 years.",
+ "Was the seashell from Marsoulas cave a horn, played about 18,000 years ago?", "Strong evidence", "a", "tense", [
+ "This seashell sat in a museum for ninety years. Nobody tried to play it.",
+ "It was dug up in {1931|nineteen thirty-one} at Marsoulas, a painted cave in the French Pyrenees. A sea snail's shell, {31|thirty-one} centimetres long, about {18,000|eighteen thousand} years old.",
+ "So what was it for? A, a cup for sharing a drink? B, an oil lamp? Or C, a horn?",
+ "Three. Two. One.",
+ "C. A horn. But its finders chose A, a drinking cup, and blamed the hole in its tip on damage.",
+ "Then a team looked again. The tip, the hardest part of the shell, was knocked off on purpose. Inside were two small holes, and traces of what may be glue for a mouthpiece.",
+ "And red dots, like fingertips, like the dots on the cave's own walls.",
+ "So they asked a horn player. Three notes came out, close to C, C sharp and D.",
+ "A horn from the Ice Age? Strong evidence. Only the mouthpiece is missing.",
+ "{18,000|Eighteen thousand} years of silence, ended by one breath. If you could play one tune on it, what would it be?"],
+ "Found in a painted cave in the Pyrenees in 1931 and filed as a drinking cup. Ninety years later a horn player blew into it, and three notes came out: the first in about 18,000 years. If you could play one tune on it, what would it be?",
+ "#Archaeology #IceAge #MusicHistory #CaveArt", "Fritz et al. 2021, Science Advances 7:eabe9510 (doi:10.1126/sciadv.abe9510) · CNRS, 10 Feb 2021",
+ [("Found in 1931 at Marsoulas cave in the Pyrenees; about 18,000 years old; 31 cm high; three sounds close to C, C sharp and D", "https://www.cnrs.fr/en/ancient-seashell-resonates-after-18000-years", "In Marsoulas Cave in the Pyrenees, in 1931 / About 18,000 years / 31 cm high, 18 cm wide / A horn player produced three sounds close to C, C-sharp, and D"),
+  ("Its finders took it for a shared drinking cup and the hole in the tip for damage", "https://www.npr.org/2021/02/10/966322717/why-a-musician-breathed-new-life-into-a-17-000-year-old-conch-shell-horn", "archaeologists speculated it was a ceremonial cup for shared drinks, with the tip hole being accidental damage / sitting in a museum for decades"),
+  ("The narrow end was cut off; two holes and brownish traces may have held a mouthpiece; red marks shaped like fingerprints", "https://www.sciencenews.org/?p=3096344", "someone cut off the shell's narrow end to create a small opening / Two holes were chipped into spiral layers just beneath the opening / Brownish resin or wax traces may be from glue / Red pigment marks shaped like human fingerprints"),
+  ("The break is not accidental because the tip is the hardest part of the shell; the paper and its DOI", "https://www.sciencedaily.com/releases/2021/02/210210170148.htm", "the break is clearly not accidental because it's the hardest part of the shell / Science Advances, 2021; 7 (7): eabe9510. DOI: 10.1126/sciadv.abe9510")],
+ ask="If you could play one tune on it, what would it be?")
+
+film("music-hohle-fels-flute", 20, "Press Play", "The Oldest Flute We Can Hold", "Five holes. What is it made of?",
+ "Is the flute from Hohle Fels cave the oldest musical instrument we know?", "Strong evidence", "d", "warm", [
+ "Five finger holes, cut with stone tools, at least {35,000|thirty-five thousand} years ago. This is a flute.",
+ "It came out of Hohle Fels, a cave in southern Germany, in {2008|two thousand and eight}. Nearly {22|twenty-two} centimetres survive, thin as a pencil.",
+ "But what is it made of? A, a reed? B, the wing bone of a vulture? Or C, mammoth tusk?",
+ "Three. Two. One.",
+ "B. The wing bone of a griffon vulture. Thin, light, and already hollow.",
+ "If you said C, you were close. Beside it lay pieces of flutes carved from mammoth ivory. Far harder: a tusk is solid, and they had only stone tools.",
+ "And {70|seventy} centimetres away lay a tiny carved figure of a woman. Art and music, in one corner of one cave.",
+ "So, the oldest instrument we can hold? Strong evidence. An older claim, from Slovenia, may be only a bone chewed by an animal.",
+ "Nobody knows the tune. But somebody sat in that cave, with a vulture's wing, and played. What was the first instrument you ever played?"],
+ "A flute with five finger holes, cut with stone tools at least 35,000 years ago and found in a German cave in 2008. A reed, a vulture's wing bone or mammoth tusk: what is it made of? And what was the first instrument you ever played?",
+ "#Archaeology #IceAge #MusicHistory #Flute", "Conard, Malina & Münzel 2009, Nature (doi:10.1038/nature08169)",
+ [("A griffon vulture bone flute from Hohle Fels, 21.8 cm long, five holes; at least 35,000 years old, perhaps 40,000", "https://www.scientificamerican.com/blog/news-blog/stone-age-jams-humans-playing-the-f-2009-06-24/", "The most complete flute is made of griffon vulture bone / about 8.6 inches (21.8 cm) long and has five holes / at least 35,000 years ago / it might be about 40,000 years old"),
+  ("A naturally hollow wing bone, 8 mm wide; found in 2008 with fragments of mammoth ivory flutes, hard to make with stone tools", "https://www.nationalgeographic.com/culture/article/bone-flute-is-oldest-instrument--study-says", "naturally hollow wing bone of a griffon vulture / 0.3 inch (8 millimeters) wide / Found with fragments of mammoth-ivory flutes / using only stone tools would have been especially challenging"),
+  ("It lay 70 cm from a mammoth ivory figurine of a woman", "https://www.scientificamerican.com/blog/news-blog/stone-age-jams-humans-playing-the-f-2009-06-24/", "The bone flute was found 28 inches (70 cm) from a mammoth ivory Venus figurine"),
+  ("An older flute claim from Slovenia is in doubt: the holes may be an animal's work", "https://www.scientificamerican.com/blog/news-blog/stone-age-jams-humans-playing-the-f-2009-06-24/", "Neandertal flute claims from 1990s Slovenia were later questioned, since the holes may have been made by a gnawing animal"),
+  ("The paper itself", "https://pubmed.ncbi.nlm.nih.gov/19553935/", "New flutes document the earliest musical tradition in southwestern Germany")],
+ ask="What was the first instrument you ever played?")

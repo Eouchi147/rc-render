@@ -1,0 +1,64 @@
+{
+ "id": "animals-cat-mummies-fertiliser",
+ "code": "22.08",
+ "series": "Animals",
+ "engine": "engine-quiz",
+ "title": "180,000 Cats, Sold by the Ton",
+ "hook": "Sacred cats. Sold by the ton.",
+ "claim": "Were 180,000 Egyptian cat mummies really sold in Liverpool as fertiliser?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "In {1890|eighteen ninety}, a steamer reached Liverpool with a strange cargo: about {180,000|a hundred and eighty thousand} mummified cats."
+  },
+  {
+   "say": "They came from Beni Hasan in Egypt, where a farm worker fell into a pit and found a cave completely filled with cats. Each was an offering to a lioness goddess, left some two thousand years ago."
+  },
+  {
+   "say": "So what did Victorian Liverpool do with them? A, build a museum. B, spread them on fields. Or C, grind them into medicine?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Fertiliser. {19.5|Nineteen and a half} tons of cats went to auction, and sold for under four pounds a ton."
+  },
+  {
+   "say": "And the papers reported one more detail. The auctioneer had used a cat's head as his hammer."
+  },
+  {
+   "say": "Did it happen? Established. The sale is in the newspapers of {1890|eighteen ninety}, the count is their estimate, and Liverpool's museum still holds a few cats that were kept back."
+  },
+  {
+   "say": "To Egypt, each cat was a prayer. To Liverpool, it was plant food. Same cat. So who gets to decide what the past is worth?"
+  }
+ ],
+ "caption": "In 1890 about 180,000 mummified cats from Beni Hasan in Egypt, 19.5 tons of them, were auctioned in Liverpool for under four pounds a ton. Most became fertiliser. A few are still in the city's museum. A prayer or plant food: who decides what the past is worth?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientEgypt #Cats #Mummies #History #WeighItYourself",
+ "sources": "National Museums Liverpool, World Museum (mummified cats given in 1890) · Te Aroha News, 9 April 1890 (Papers Past)",
+ "checks": [
+  {
+   "claim": "An estimated 180,000 mummified cats, 19.5 tons, auctioned in Liverpool on 10 February 1890, mainly as fertiliser; a few given to the museum; from Istabl Antar near Beni Hasan, with a temple to the lioness goddess Pakhet",
+   "source": "https://www.liverpoolmuseums.org.uk/artifact/mummified-cat-17",
+   "quote": "the 1890 auction in Liverpool on 10 February sold an estimated 180,000 mummified cats weighing 19.5 tons, mainly as fertilizer / Istabl Antar, near Beni Hasan / lioness goddess Pakhet / donated in 1890 by Messrs Leventon & Co. (the reader's summary of the museum page)"
+  },
+  {
+   "claim": "A farm worker fell into a pit that was a cave filled with cats; the lot sold at 3 pounds 13 shillings 9 pence a ton to a fertiliser merchant",
+   "source": "https://dynamic-rsnz.natlib.govt.nz/newspapers/TAN18900409.2.49",
+   "quote": "an Egyptian fellah employed in husbandry / a large subterranean cave completely filled with cats / about 180,000 cats / £3 13s 9d per ton / a local fertiliser merchant / The remainder are about to be employed as manure"
+  },
+  {
+   "claim": "The broker used a cat's head as his hammer",
+   "source": "https://dynamic-rsnz.natlib.govt.nz/newspapers/TAN18900409.2.49",
+   "quote": "knocked the lot down with one of the cats' heads for a hammer (Te Aroha News, 9 April 1890, page 6)"
+  },
+  {
+   "claim": "Found by accident in 1889 near Beni Hasan; auctioned at Liverpool in February 1890; some of the cats are in the World Museum",
+   "source": "https://en.wikipedia.org/wiki/Ure_mummified_cat%27s_head",
+   "quote": "found by accident in 1889 at Speos Artemidos, near Beni Hasan / In February 1890, the cats arrived at Liverpool Docks and were auctioned / Some are on display at the World Museum"
+  }
+ ],
+ "ask": "Who gets to decide what the past is worth?"
+}
