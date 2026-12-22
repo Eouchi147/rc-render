@@ -72,7 +72,7 @@ function FILM() {
   const label2 = (s, x, y, c, at, size = 54) => `<div class="t" style="left:${x}px;top:${y - size}px;font-size:${size}px;color:${c};font-weight:800;z-index:5"${A(`fade ${at} .3`)}>${s}</div>`;
   const hills = (y, c1, c2) => F(`M-20,${y}C300,${y - 90} 620,${y - 60} 960,${y}S1500,${y - 80} 1940,${y - 20}V1100H-20Z`, c1, '') + F(`M-20,${y + 100}C300,${y + 40} 700,${y + 120} 1100,${y + 80}S1700,${y + 40} 1940,${y + 90}V1100H-20Z`, c2, '');
   const say = (s, x, y, w, size, at) => `<div style="position:absolute;left:${x}px;top:${y}px;width:${w}px;z-index:6"><div class="t n i" style="position:relative;white-space:normal;font-size:${size}px;line-height:1.12;background:${paper};color:${ink};border-radius:34px;padding:.5em .7em .6em"${A(`pop ${at} .35`)}>${s}</div></div>`;
-  const HAVE = { abbey: false };
+  const HAVE = { abbey: true };
   const sc = {
   // ---------------------------------------------------------------- cold open
   open: [
