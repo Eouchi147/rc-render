@@ -197,7 +197,7 @@ function FILM() {
     { b: [6, 6], at: '@marmot#2~-0.3', tr: 'zoom', zx: 1580, zy: 480, bg: '#C9BC98', ink: deep, hot: violet, html: svg(R(0, 0, 1920, 1080, '#C9BC98') + [0, 1, 2, 3].map(i => R(0, 130 + i * 230, 1920, 6, '#8E8263')).join('') + marmot(1310, 1130, 3.3, { look: -5 })) + head(['No', 'comment'], { size: 210, w: 900, y: 250, at: '@declined-0.2' }) },
     { b: [6, 7], tr: 'slab', bg: '#3A464E', ink: bone, hot: lilac, html: svg(sky([[0, '#20293A'], [.55, '#6A6078'], [.8, '#C49A88'], [1, '#6E6458']]) + range(700, 230, 8, '#454C5E', '#A9A4B6') + F('M-10,740Q600,690 1200,740T1930,720V1090H-10Z', '#6A6246') + tufts(760, 1070, 150, 6, ['#4A4430', '#9A8C5C']) + `<g data-a="scale +-0.5 12 1 1.05">` + boulder(1340, 520, 1.02, { name: 'fade @Sanmaq-0.4 .6; fadeo @rest .8', lit: 'fade @rest-0.2 1' }) + '</g>') + tx('1338', 96, 130, 200, { k: 'c', at: '@Somebody'.replace('Somebody', 'cut') }) + `<div style="left:104px;top:350px;width:10px;height:200px;background:${lilac};z-index:4" data-a="grow @hundred-0.4 1.2"></div>` + tx('684 years', 144, 410, 72, { k: 'n i', at: '@hundred' }) + tx('2022', 96, 590, 200, { k: 'c', at: '@check-0.4', c: lilac }), ev: [['@check', 'low']] },
   ];
-  return { pal: { bg: bone, ink: deep, hot: violet, cap: '#1A2228', capink: bone, caphot: '#D3A9EA' }, title: { ph: N + 'peaks', pos: '50% 50%', kb: [1.03, 1.12, -20, 0], tint: '#3A4A55', tb: 'multiply' }, scenes: [
+  return { pal: { bg: bone, ink: deep, hot: violet, cap: '#1A2228', capink: bone, caphot: '#D3A9EA' }, title: { ph: N + 'peaks', pos: '50% 50%', kb: [1.03, 1.12, -20, 0], tint: '#6E8A9E', tb: 'multiply' }, scenes: [
     ...(typeof S0 === 'undefined' ? [] : S0),
     ...(typeof S1 === 'undefined' ? [] : S1),
     ...(typeof S2 === 'undefined' ? [] : S2),

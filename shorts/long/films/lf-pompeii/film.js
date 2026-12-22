@@ -228,7 +228,7 @@ function FILM() {
     { b: [6, 6], tr: 'slab', bg: red, ink: plaster, hot: ochre, html: svg(wall({ w: 960, x0: -500, d: 800 }) + [[1120, 900, 180], [1690, 900, 172], [1330, 912, 116], [1490, 914, 102]].map(([x, y, s]) => sandals(x, y + 20, s)).join('')) + label(470, 130, 980, 540, '', { size: 130, a: 'rise +-0.3 .6 -500', in: `<div style="position:absolute;left:64px;top:120px;width:12px;height:130px;background:${black}" data-l="pulse 1.1"></div>` }), ev: [['@label', 'low']] },
     { b: [6, 7], tr: 'push', bg: '#201817', ink: plaster, hot: ochre, html: room({ pic: 'garden1', kb: [1, 1.08, 0, 0], f: 'brightness(.5) saturate(.95)' }) + svg((() => { const [d, u] = lg([[0, '#1A1210', .55], [.6, '#1A1210', .1], [1, '#1A1210', .5]]); return d + R(0, 0, 1920, 1080, u); })() + FOUR.map(([x, y, s], i) => [x + [40, -40, 0, 0][i], y, s, i]).map(([x, y, s, i]) => glow(x, y - 10, s * 2.1, '#FFD98A', `fade @alone-1.2~${(i * .15).toFixed(2)} .8`, .75) + sandals(x, y, s, { rot: [4, -4, 2, -3][i] })).join(''), { z: 3 }) + head('They were not alone', { size: 170, w: 1500, y: 130, at: '@alone-0.8' }), ev: [['@alone', 'air']] },
   ];
-  return { pal: { bg: plaster, ink: black, hot: red, cap: '#2A1311', capink: plaster, caphot: '#F0B04A' }, title: { ph: N + 'street', pos: '50% 50%', kb: [1.03, 1.12, -20, 0], tint: '#5E1712', tb: 'multiply' }, scenes: [
+  return { pal: { bg: plaster, ink: black, hot: red, cap: '#2A1311', capink: plaster, caphot: '#F0B04A' }, title: { ph: N + 'valen', pos: '60% 40%', kb: [1.03, 1.12, -20, 0], f: 'saturate(1.15) contrast(1.05)' }, scenes: [
     ...(typeof S0 === 'undefined' ? [] : S0),
     ...(typeof S1 === 'undefined' ? [] : S1),
     ...(typeof S2 === 'undefined' ? [] : S2),
