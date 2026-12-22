@@ -18,7 +18,7 @@ const tx = (s, x, y, size, o = {}) => { // s: string or list of lines; each line
   return `<div class="t ${o.k || ''}" style="${st({ left: o.r != null ? null : x + 'px', right: o.r != null ? o.r + 'px' : null, top: y + 'px', 'font-size': size + 'px', color: o.c, 'text-align': o.al, 'line-height': o.lh, 'letter-spacing': o.ls, 'z-index': o.z ?? 4, transform: o.rot ? `rotate(${o.rot}deg)` : null, 'transform-origin': '0 0', 'font-weight': o.w, opacity: o.op })}"${A(o.a)}>` +
     L.map((l, i) => o.a ? `<span style="display:block">${l}</span>` : `<span class="ln"><span data-a="up ${at}${i ? '~' + (i * each).toFixed(2) : ''} .7${o.out ? '; fadeo ' + o.out + ' .3' : ''}">${l}</span></span>`).join('') + '</div>';
 };
-const num = (from, to, x, y, size, o = {}) => `<div class="t ${o.k || 'c'}" style="${st({ left: o.r != null ? null : x + 'px', right: o.r != null ? o.r + 'px' : null, top: y + 'px', 'font-size': size + 'px', color: o.c, 'z-index': o.z ?? 4, 'line-height': .8 })}" data-a="fade ${o.at || '+0'} .15; count ${o.at || '+0'} ${o.d || 1.1} ${from} ${to} ${o.dec || 0} ${o.year ? 1 : 0}"><span data-n></span>${o.suf || ''}</div>`;
+const num = (from, to, x, y, size, o = {}) => `<div class="t ${o.k || 'c'}" style="${st({ left: o.r != null ? null : x + 'px', right: o.r != null ? o.r + 'px' : null, top: y + 'px', 'font-size': size + 'px', color: o.c, 'z-index': o.z ?? 4, 'line-height': .8 })}" data-a="fade ${o.at || '+0'} .15; count ${o.at || '+0'} ${o.d || 1.1} ${from} ${to} ${o.dec || 0} ${o.year ? 1 : 0}${o.out ? `; fadeo ${o.out} .3` : ''}"><span data-n></span>${o.suf || ''}</div>`;
 const svg = (s, o = {}) => `<svg viewBox="0 0 1080 1920" style="${st({ 'z-index': o.z ?? 3, 'mix-blend-mode': o.blend })}"${A(o.a)}>${s}</svg>`;
 const box = (x, y, w, h, c, a, o = {}) => `<div style="${st({ left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px', background: c, 'clip-path': o.clip, 'z-index': o.z, 'mix-blend-mode': o.blend, 'border-radius': o.rad, transform: o.rot ? `rotate(${o.rot}deg)` : null })}"${A(a)}></div>`;
 const P = (d, s, w, a, o = '') => `<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${A(a)} ${o}/>`;
@@ -44,6 +44,7 @@ function ref(r, sc) {
   let [m, a, off, plus] = r.match(/^(.+?)([+-]\d*\.?\d+)?(?:~(\d*\.?\d+))?$/); let extra = (+off || 0) + (+plus || 0);
   if (r[0] === '+') return sc.t0 + parseFloat(r.slice(1)) + (+plus || 0);
   if (r[0] === '^') return sc.t1 + parseFloat(r.slice(1)) + (+plus || 0);
+  if (r[0] === '%') { const i = WORDS.findIndex((x, j) => x.beat >= sc.b && x.beat <= (sc.b1 ?? sc.b) && nz(x.w) === 'three' && nz(WORDS[j + 1]?.w || '') === 'two' && nz(WORDS[j + 2]?.w || '') === 'one'); if (i < 0) { (window.MISS ||= []).push(sc.b + ':' + r); return sc.t0 + .5 + extra; } return WORDS[i + 3 - +a[1]].start + extra; } // %3 %2 %1: the countdown
   const [w, n] = a.slice(1).split('#'), hit = WORDS.filter(x => x.beat >= sc.b && x.beat <= (sc.b1 ?? sc.b) && nz(x.w) === nz(w))[(+n || 1) - 1];
   if (!hit) { (window.MISS ||= []).push(sc.b + ':' + r); return sc.t0 + .5 + extra; }
   return hit.start + extra;
@@ -57,7 +58,7 @@ async function boot(film, tl, picdir, cred) {
   SC.forEach((s, i) => { s.t1 = i + 1 < SC.length ? SC[i + 1].t0 : DUR; });
   document.getElementById('stage').innerHTML = SC.map((s, i) => `<div class="sc" style="z-index:${i};${st({ '--bg': s.bg, '--ink': s.ink, '--hot': s.hot })}">${s.html}</div>`).join('') + lockup();
   document.querySelectorAll('.sc').forEach((el, i) => { const s = SC[i]; s.el = el; s.items = [];
-    el.querySelectorAll('[data-a],[data-l]').forEach(n => { const acts = (n.dataset.a || '').split(';').map(x => x.trim()).filter(Boolean).map(x => { const [k, r, d, ...p] = x.split(/\s+/), t0 = ref(r, s); return { k, t: t0, d: /^[@^]/.test(d || '') ? Math.max(.05, ref(d, s) - t0) : (+d || .5), p }; });
+    el.querySelectorAll('[data-a],[data-l]').forEach(n => { const acts = (n.dataset.a || '').split(';').map(x => x.trim()).filter(Boolean).map(x => { const [k, r, d, ...p] = x.split(/\s+/), t0 = ref(r, s); return { k, t: t0, d: /^[@^%]/.test(d || '') ? Math.max(.05, ref(d, s) - t0) : (+d || .5), p }; });
       const len = acts.some(a => a.k === 'draw' || a.k === 'undraw') ? n.getTotalLength() : 0; if (len) n.style.strokeDasharray = `${len} ${len + 60}`;
       s.items.push({ n, acts, len, l: n.dataset.l?.split(' '), base: n.style.transform || '', op: n.getAttribute('opacity') }); if (n instanceof SVGElement) { n.style.transformBox = 'fill-box'; n.style.transformOrigin = n.dataset.o || '50% 50%'; } else if (n.dataset.o) n.style.transformOrigin = n.dataset.o; });
     if (i) events.push([s.t0, 'air']); (s.ev || []).forEach(e => events.push([ref(e[0], s), e[1]])); });
@@ -141,10 +142,10 @@ const opts = (L, o = {}) => { const x = o.x ?? 60, y = o.y ?? 640, w = o.w ?? 88
   return L.map((it, i) => { const good = i === o.ok, at = it.at || `+${(.2 + i * .25).toFixed(2)}`;
     return `<div class="opt" style="left:${x}px;top:${y + i * (h + gap)}px;width:${it.w || w}px;height:${h}px;z-index:6" data-a="left ${at} .55 -900${rev ? (good ? `; bump ${rev} .5 .06` : `; dim ${rev} .4 .22`) : ''}">` +
       `<div class="ob"></div>` + (good && rev ? `<div class="og" data-a="wr ${rev} .4"></div>` : '') +
-      `<div class="ol"${good && rev ? ` data-a="tint ${rev} var(--ink); ink ${rev} var(--bg)"` : ''}>${it.k || 'ABCD'[i]}</div><div class="ot" style="font-size:${it.size || o.size || 62}px"${good && rev && o.okink ? ` data-a="ink ${rev} ${o.okink}"` : ''}>${it.t}</div>` +
+      `<div class="ol"${good && rev ? ` data-a="tint ${rev} .1 var(--ink); ink ${rev} .1 var(--bg)"` : ''}>${it.k || 'ABCD'[i]}</div><div class="ot" style="font-size:${it.size || o.size || 62}px"${good && rev && o.okink ? ` data-a="ink ${rev} .1 ${o.okink}"` : ''}>${it.t}</div>` +
       (good && rev ? `<svg class="otick" viewBox="0 0 100 100"><path d="M16,54L40,78L86,24" fill="none" stroke="${o.okink || 'currentColor'}" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" data-a="draw ${rev}+0.15 .35"/></svg>` : '') + `</div>`; }).join(''); };
 // the countdown: a ring that empties while the narrator says "Three. Two. One." (w: the three words; from, to: when it runs)
-const timer = (x, y, r, o = {}) => { const w = o.w || ['@three', '@two', '@one'], from = o.from || w[0], to = o.to || '^-0.05', sw = o.sw || 24, d = `M${x},${y - r}A${r},${r} 0 1 1 ${x - .01},${y - r}`;
+const timer = (x, y, r, o = {}) => { const w = o.w || ['%3', '%2', '%1'], from = o.from || w[0], to = o.to || '^-0.05', sw = o.sw || 24, d = `M${x},${y - r}A${r},${r} 0 1 1 ${x - .01},${y - r}`;
   return svg(`<path d="${d}" fill="${o.fill || 'none'}" stroke="${o.track || 'var(--ink)'}" stroke-width="${sw}" opacity="${o.fill ? 1 : .18}"/>` + `<path d="${d}" fill="none" stroke="${o.c || 'var(--hot)'}" stroke-width="${sw}" data-a="undraw ${from} ${to}"/>` +
     w.map((ww, i) => T(3 - i, x, y + r * .4, r * 1.2, o.ink || 'var(--ink)', `pop ${ww}-0.06 .22; hide ${w[i + 1] ? w[i + 1] + '-0.06' : to} .1`, 'text-anchor="middle" style="font-weight:800;font-stretch:75%"')).join(''), { z: o.z ?? 6 }); };
 // a rubber stamp that slams in: stamp('FALSE', 500, 900, {at: '@false'})

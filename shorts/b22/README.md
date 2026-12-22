@@ -41,6 +41,14 @@ A viewer who sees three of these in a row must see three different films. Choose
 Depth: a background, a subject and something in front; ground shadows; two or three tones on every shape (lit side, body, dark side); small true details of the real object, looked up before drawing. The subject moves for a reason: it is poured, opened, turned, lit, put together, cut away.
 Empty lower thirds look unfinished: let the ground, the table, the water or the subject run down to y 1920 behind and below the captions.
 
+## Lessons from the first 26
+- The countdown words have their own times: `%3`, `%2`, `%1` (in `ev`, in moves, and `timer` uses them by itself), so a "one" or "two" earlier in the scene does no harm.
+- Two small times add with `~`: `@word-0.1~0.14`, never `@word-0.1+0.14`. A moving part that also has its own `transform` needs a `<g>` round it. `tx` and `num` inside a `.full` div lose their place. Ids of `dots`, `hatch`, `lg`, `rg` are unique per scene. The tick of `opts` sits at the right end of the card.
+- Lend and borrow: a crowd, an arched corridor, a Colosseum (tf-vomitorium); cats, a hand with a sleeve, a ploughed field (animals-cat-mummies-fertiliser); a cow, an eye, garlic, a petri dish (cure-bald-eyesalve); ducks, rooster, dog, a counter, bones, snail (menu-thermopolium); palms, sea, raft, fish, phone (price-yap-stones);
+  scorpion, brewing vat, absence sheet (words-sick-notes); solid dice (play-roman-dice); hand-drawn shaking lines (words-onfim); skulls, mountains, llama country (cure-trepanation); helmets, ships (tf-viking-horns). Copy the function into your film.js and give it your palette.
+- Claims that failed on checking, so check hard: "the first", "the oldest", "still today", "not from X", exact counts, and anything a news story adds to its paper. Say "one of the oldest", or give the margin.
+- WebFetch runs through a small reader: quote only words it shows as quotes. If doi.org is blocked use the journal page, PubMed or the university release.
+
 ## Your steps, film by film
 1. Read this file, ../HOWTO.md, engine-quiz/kit.js, films/guess-maikop-straws/film.js and films/first-mammoths-pyramids/film.js. Existing script: check it with fresh eyes (is the hook strong, is the claim true as said, does any word go further than its source?) and fix it in its s_ file. No script yet: research and write it in `b22/s_<film id>.py`, one film a file.
 2. `python3 b22/build.py <id>`: no error with your id. 3. Look at how the real object looks (museum page, article), then draw film.js. 4. `node b22/look.mjs <id>`, read /tmp/look/<id>.jpg, fix, again: at least two rounds, then a third with T= at the countdown, the reveal and the fastest moves.
