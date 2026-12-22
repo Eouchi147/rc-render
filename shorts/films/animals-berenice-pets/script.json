@@ -1,0 +1,100 @@
+{
+ "id": "animals-berenice-pets",
+ "code": "22.89",
+ "series": "Animals",
+ "engine": "engine-quiz",
+ "title": "They Buried Their Pets With Collars On",
+ "hook": "This old dog had almost no teeth. Somebody kept feeding it.",
+ "claim": "Were the animals buried at Berenice pets?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "This dog was old, with almost no teeth left. And somebody kept feeding it."
+  },
+  {
+   "say": "It lived in {Berenice|Berra nigh see}, a port on Egypt's Red Sea coast, almost two thousand years ago."
+  },
+  {
+   "say": "Outside the town, archaeologists found {585|five hundred and eighty-five} buried animals. {536|Five hundred and thirty-six} cats, {32|thirty-two} dogs, {15|fifteen} monkeys, one fox, and one falcon."
+  },
+  {
+   "say": "So what was this place? A, a rubbish dump? B, gifts to a god? Or C, somebody's pets?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Pets, the excavators say. Many of the cats wore iron collars, or necklaces of beads."
+  },
+  {
+   "say": "One big dog was wrapped in a mat of palm leaves. And a monkey was buried with three kittens."
+  },
+  {
+   "say": "Not everyone agreed. Some experts saw a rubbish dump. Some say the ancient world had no idea of pets."
+  },
+  {
+   "say": "Pets? Strong evidence. Nobody buys a necklace for rubbish."
+  },
+  {
+   "say": "If they had names, the names are lost. So tell us: what is yours called?"
+  }
+ ],
+ "caption": "Nearly 2,000 years ago, in a port on Egypt's Red Sea coast, people buried 585 animals. Many cats wore collars or beads, and old dogs with almost no teeth had been fed. If they had names, those are lost. What is yours called?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Pets #Cats #Dogs #AncientEgypt #WeighItYourself",
+ "sources": "Osypińska et al. 2021, World Archaeology (as reported by Live Science and Smithsonian Magazine, 2021)",
+ "checks": [
+  {
+   "claim": "585 animals: 536 cats, 32 dogs, 15 monkeys, one fox, one falcon",
+   "source": "https://www.livescience.com/oldest-pet-cemetery-ancient-egypt.html",
+   "quote": "of the 585 animals they excavated, 536 were cats, 32 dogs, 15 monkeys, one fox and one falcon."
+  },
+  {
+   "claim": "First and second centuries CE, just outside the city walls",
+   "source": "https://www.smithsonianmag.com/smart-news/ancient-egyptians-took-good-care-their-pets-180977172/",
+   "quote": "The cemetery, which dates to the first and second centuries A.D., was located just outside the city walls."
+  },
+  {
+   "claim": "Old dogs, nearly toothless",
+   "source": "https://www.livescience.com/oldest-pet-cemetery-ancient-egypt.html",
+   "quote": "Her team also found dogs, some nearly toothless, that made it to old age"
+  },
+  {
+   "claim": "They had to be fed, sometimes with special food",
+   "source": "https://www.smithsonianmag.com/smart-news/ancient-egyptians-took-good-care-their-pets-180977172/",
+   "quote": "Such animals had to be fed to survive, sometimes with special foods in the case of the almost-toothless animals."
+  },
+  {
+   "claim": "Collars and necklaces",
+   "source": "https://www.livescience.com/oldest-pet-cemetery-ancient-egypt.html",
+   "quote": "many of the cats wore iron-made collars or beaded necklaces"
+  },
+  {
+   "claim": "The dog in the palm mat, with two halves of a jar over it",
+   "source": "https://www.livescience.com/oldest-pet-cemetery-ancient-egypt.html",
+   "quote": "was wrapped in a mat of palm leaves and someone had carefully placed two halves of a large vessel (amphora) on his body"
+  },
+  {
+   "claim": "The monkey and three kittens; the grave also held a grass basket",
+   "source": "https://www.livescience.com/oldest-pet-cemetery-ancient-egypt.html",
+   "quote": "In one case, a macaque monkey was buried with three kittens, a grass basket, cloth, vessel fragments"
+  },
+  {
+   "claim": "Pets, not offerings, say the excavators",
+   "source": "https://www.livescience.com/oldest-pet-cemetery-ancient-egypt.html",
+   "quote": "we think that in Berenice the animals were not sacrifices to the gods, but just pets."
+  },
+  {
+   "claim": "Doubts: a rubbish dump; found below a Roman one",
+   "source": "https://www.smithsonianmag.com/smart-news/ancient-egyptians-took-good-care-their-pets-180977172/",
+   "quote": "at the time, some experts questioned whether the site was actually a cemetery or a rubbish dump containing animal bones."
+  },
+  {
+   "claim": "Doubts: no idea of pets in the ancient world",
+   "source": "https://www.livescience.com/oldest-pet-cemetery-ancient-egypt.html",
+   "quote": "Many scholars argue that the ancient world had no concept of 'pets,'"
+  }
+ ],
+ "ask": "What is yours called?"
+}
