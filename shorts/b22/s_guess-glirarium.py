@@ -7,7 +7,7 @@ film("guess-glirarium", 29, "What Is It?", "The Jar With a Lodger Inside", "Who 
  "Look inside. Little walkways run round the wall, and there is a hollow for food. Then the lid goes on, and the light goes out.",
  "Is it A, a beehive? B, a birdcage? Or C, a fattening jar?",
  "Three. Two. One.",
- "C. A fattening jar, for dormice. Not mice. Edible dormice, much bigger, and on the menu in parts of Croatia and Slovenia even now.",
+ "C. A fattening jar, for {dormice|door mice}. Not mice. Edible {dormice|door mice}, much bigger, and on the menu in parts of Croatia and Slovenia.",
  "The Roman farm writer Varro gives the method. Acorns, walnuts, chestnuts. And no light. In the dark, they grow fat.",
  "At one famous dinner, in a Roman novel, they arrive dipped in honey and rolled in poppy seeds.",
  "Rome tried to ban them in {115 BCE|one hundred and fifteen BCE}. It did not work. Later hosts had them weighed at the table, while up to {30|thirty} clerks wrote it all down.",
