@@ -1,0 +1,46 @@
+{
+ "id": "water-organ",
+ "code": "19.43",
+ "series": "How It Worked",
+ "title": "The First Keyboard Ran on Water",
+ "hook": "2,200 years before your synth.",
+ "claim": "Did the ancient Greeks build a keyboard organ that used water to keep its air steady?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "The first keyboard instrument we know of was not a piano. It ran on water. And it was built about {2,200|two thousand two hundred} years ago."
+  },
+  {
+   "say": "Ctesibius was an engineer in Alexandria, Egypt. He had a problem. Pump air into a pipe, and the note wobbles with every push."
+  },
+  {
+   "say": "One. A pump pushes air down into a metal bell, standing in a tank of water."
+  },
+  {
+   "say": "Two. The air pushes the water out, and up the sides. Now the water wants to come back. So it presses on the air, evenly, all the time."
+  },
+  {
+   "say": "Three. Press a key. A slider moves, a hole opens, and one pipe sings. Let go, and a spring shuts it."
+  },
+  {
+   "say": "No wobble. The water does the breathing. It was loud enough for the arena. And the emperor Nero was mad about it."
+  },
+  {
+   "say": "Real, or just a drawing? Established. In {1992|nineteen ninety-two}, archaeologists at Dion, in Greece, dug up one from the first century BCE. Pipes and all."
+  },
+  {
+   "say": "A copy was finished in {1999|nineteen ninety-nine}. It plays. What song would you play on it first?"
+  }
+ ],
+ "caption": "The first keyboard instrument we know of ran on water. Ctesibius of Alexandria built it in the 3rd century BCE, and in 1992 archaeologists dug one up at Dion in Greece. A working copy was finished in 1999. What would you play on it first?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Music #AncientGreece #Inventions #Organ #WeighItYourself",
+ "sources": "Hero of Alexandria, Pneumatics · Vitruvius, On Architecture 10.8 · Archaeological Museum of Dion · European Cultural Centre of Delphi",
+ "engine": "engine-19",
+ "say_as": {
+  "Ctesibius": "Teh-sibby-us",
+  "Dion": "Dee-on",
+  "Nero": "Neer-oh"
+ }
+}

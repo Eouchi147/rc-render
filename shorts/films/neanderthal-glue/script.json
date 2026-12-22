@@ -1,0 +1,46 @@
+{
+ "id": "neanderthal-glue",
+ "code": "19.31",
+ "series": "Lost Recipe",
+ "title": "The Glue Neanderthals Cooked Underground",
+ "hook": "Bark. Fire. No air. Glue.",
+ "claim": "Did Neanderthals make birch tar in a planned, underground process?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "This little black lump is glue. It was not found. It was cooked. By a Neanderthal."
+  },
+  {
+   "say": "Two pieces came from a coal mine at Königsaue, in Germany. They are at least {45,000|forty-five thousand} years old. Together they weigh as much as a small coin."
+  },
+  {
+   "say": "It is birch tar. You get it by heating birch bark. It is sticky, waterproof, and perfect for fixing a stone blade to a handle."
+  },
+  {
+   "say": "Now, you can get a little by accident. Burn bark beside a stone, and tar collects on it. So was it luck?"
+  },
+  {
+   "say": "In {2023|twenty twenty-three}, a team in Germany made tar in five different ways. Sixty-one samples. Then they compared the chemistry."
+  },
+  {
+   "say": "The old lumps matched the hard way. Bark heated below ground, where hardly any air could reach it."
+  },
+  {
+   "say": "You cannot watch that happen. You have to plan it, bury it, wait, and trust it."
+  },
+  {
+   "say": "So, a recipe, not an accident? Strong evidence, from two very small lumps. Someone taught someone. Still think they were simple?"
+  }
+ ],
+ "caption": "Two black lumps from Germany, at least 45,000 years old, are glue made from birch bark. A 2023 study compared five ways of making it, and the lumps match the difficult one: heated underground, with almost no air. A recipe, not an accident. Still think Neanderthals were simple?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Neanderthals #StoneAge #Archaeology #Glue #WeighItYourself",
+ "sources": "Schmidt et al. 2023, Archaeological and Anthropological Sciences (doi:10.1007/s12520-023-01789-2)",
+ "engine": "engine-19",
+ "say_as": {
+  "Königsaue": "Kernigs-ow-uh",
+  "Neanderthals": "Nee-ander-tahls",
+  "Neanderthal": "Nee-ander-tahl"
+ }
+}

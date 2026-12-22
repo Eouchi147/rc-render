@@ -1,0 +1,46 @@
+{
+ "id": "polybolos",
+ "code": "19.37",
+ "series": "How It Worked",
+ "title": "The Machine Gun of Ancient Greece",
+ "hook": "Turn the handle. Keep turning.",
+ "claim": "Did ancient engineers build a catapult that reloaded itself?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Look at these holes in the wall of Pompeii. Small, square, and close together, like a fan. What fires that fast, in {89|eighty-nine} BCE?"
+  },
+  {
+   "say": "An old book describes a machine that could. Its name means many shots. Its inventor was Dionysius, working at Rhodes in the third century BCE."
+  },
+  {
+   "say": "One. Turn a handle. A chain runs round, link by link, and pulls the bowstring back."
+  },
+  {
+   "say": "Two. At the end of the pull, a drum turns, and one bolt drops from a box on top."
+  },
+  {
+   "say": "Three. The string lets go by itself. Keep turning, and it loads and fires again. No one touches the arrow."
+  },
+  {
+   "say": "A television team built one in {2010|twenty ten}. It worked. It also broke, again and again."
+  },
+  {
+   "say": "Now, in {2026|twenty twenty-six}, Italian researchers say the marks at Pompeii fit this machine. The Roman general Sulla attacked that wall."
+  },
+  {
+   "say": "So, an ancient machine gun? Plausible. We have the book and the holes, but never the machine. Would you have stood on that wall?"
+  }
+ ],
+ "caption": "Small square holes, close together, in the wall of Pompeii. In 2026 Italian researchers said they fit the polybolos, a catapult that reloaded itself, described by a Greek writer in the 3rd century BCE. We have the book and the holes, but no machine. Would you have stood on that wall?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Pompeii #AncientGreece #Rome #Inventions #WeighItYourself",
+ "sources": "Philo of Byzantium, Belopoeica · Rossi et al. 2026, Heritage (MDPI) · Popular Science, 6 Apr 2026",
+ "engine": "engine-19",
+ "say_as": {
+  "Dionysius": "Dye-oh-nizz-ee-us",
+  "Sulla": "Sull-uh",
+  "Pompeii": "Pom-pay"
+ }
+}

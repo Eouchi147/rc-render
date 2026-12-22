@@ -1,0 +1,44 @@
+{
+ "id": "epidaurus-whisper",
+ "code": "19.27",
+ "series": "Myth Check",
+ "title": "Can You Hear a Whisper at Epidaurus?",
+ "hook": "Drop a coin. Who hears it?",
+ "claim": "Can a whisper on the stage of Epidaurus really be heard in the back row?",
+ "verdict": "Mixed record",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Every guide at Epidaurus does the same trick. They drop a coin on the stage, and say the back row can hear it. So scientists checked."
+  },
+  {
+   "say": "Epidaurus, Greece. A stone theatre about {2,400|two thousand four hundred} years old, and still in use."
+  },
+  {
+   "say": "In {2017|twenty seventeen}, a Dutch team brought loudspeakers, microphones, and patience. They took more than {10,000|ten thousand} measurements in three ancient theatres."
+  },
+  {
+   "say": "The coin? It can be heard about halfway up. Tearing paper, the same."
+  },
+  {
+   "say": "Striking a match? Sit closer. A whisper? You can only make it out from the front."
+  },
+  {
+   "say": "But here is the good news. An actor who throws their voice can be understood in every single seat. No microphone. No speakers."
+  },
+  {
+   "say": "So, whispers in the back row? Mixed record. The sound is superb. The legend is louder."
+  },
+  {
+   "say": "And in ancient times, the stage had a tall building behind it, which may have changed the sound. Have you ever sat in one of these? What did you hear?"
+  }
+ ],
+ "caption": "Drop a coin on the stage at Epidaurus and they say the back row can hear it. In 2017 a Dutch team took more than 10,000 measurements in three ancient theatres. A coin carries about halfway. A whisper, barely past the front. A trained voice, every seat. Have you tried it yourself?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Epidaurus #Greece #Theatre #Acoustics #WeighItYourself",
+ "sources": "Hak, Wenmaekers et al. 2017, Eindhoven University of Technology, Acoustics '17 Boston · Cursor, TU/e, Oct 2017 · Science News",
+ "engine": "engine-19",
+ "say_as": {
+  "Epidaurus": "Eppi-daw-russ"
+ }
+}

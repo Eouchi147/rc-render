@@ -1,0 +1,47 @@
+{
+ "id": "trajan-bridge",
+ "code": "19.41",
+ "series": "Built to Last",
+ "title": "The Roman Bridge Nobody Beat for 1,000 Years",
+ "hook": "Over the Danube. In two years.",
+ "claim": "Did Trajan's bridge cross the Danube with 20 piers and more than a kilometre of road?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Rome built a bridge over the Danube that was more than a kilometre long. In about two years."
+  },
+  {
+   "say": "It was the year {103|one hundred and three}. The emperor Trajan wanted his army in Dacia, now Romania. His architect was Apollodorus of Damascus."
+  },
+  {
+   "say": "First, the river. When the water was low, they turned part of it aside, and worked on the bed."
+  },
+  {
+   "say": "Then {20|twenty} piers. Wooden boxes, sunk in the river, packed with stone and Roman concrete that sets under water."
+  },
+  {
+   "say": "On top, arches of oak. Each one leapt about {38|thirty-eight} metres. The road was {15|fifteen} metres wide."
+  },
+  {
+   "say": "It was {1,135|one thousand one hundred and thirty-five} metres from end to end. For more than a thousand years, no arch bridge is known to have beaten it."
+  },
+  {
+   "say": "How do we know? Established. It is carved on Trajan's Column. And in the drought of {1858|eighteen fifty-eight}, all twenty piers came out of the river."
+  },
+  {
+   "say": "The next emperor, Hadrian, took the top off. He was afraid of who might walk back across. Build bridges, or break them: which emperor are you?"
+  }
+ ],
+ "caption": "1,135 metres over the Danube, 20 piers, in about two years, from the year 103. No arch bridge is known to have beaten its length for more than 1,000 years. Then the next emperor took the top off, afraid of who might walk back. Which emperor would you be?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Rome #Danube #Trajan #Bridges #WeighItYourself",
+ "sources": "Cassius Dio 68.13 · Trajan's Column, Rome · O'Connor 1993, Roman Bridges (Cambridge)",
+ "engine": "engine-19",
+ "say_as": {
+  "Dacia": "Day-shuh",
+  "Apollodorus": "Uh-pollo-dor-us",
+  "Trajan": "Tray-jun",
+  "Trajan's": "Tray-juns"
+ }
+}

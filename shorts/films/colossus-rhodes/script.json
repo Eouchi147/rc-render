@@ -1,0 +1,45 @@
+{
+ "id": "colossus-rhodes",
+ "code": "19.39",
+ "series": "Myth Check",
+ "title": "The Colossus Never Stood Like That",
+ "hook": "Legs over the harbour? No.",
+ "claim": "Did a giant bronze statue really stand at Rhodes, and fall in an earthquake?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "You know this picture. A bronze giant, one foot on each side of the harbour, and ships sailing between his legs. It never happened."
+  },
+  {
+   "say": "Rhodes, Greece. Around {280|two eighty} BCE, the sculptor Chares finished a statue of the sun god. About {33|thirty-three} metres tall."
+  },
+  {
+   "say": "Bronze plates on the outside. Iron bars inside, and stones to weigh it down. It took twelve years."
+  },
+  {
+   "say": "Then, after only about {56|fifty-six} years, an earthquake. It snapped at the knees, one ancient writer says."
+  },
+  {
+   "say": "They left it lying there. For centuries, people came to see the ruins. Few could wrap their arms around its thumb."
+  },
+  {
+   "say": "So who opened its legs? Artists and travellers, more than a thousand years later. A figure that wide would have pulled itself apart. And it would have closed the harbour for years."
+  },
+  {
+   "say": "A bronze giant that stood, and fell? Strong evidence. The legs? No ancient source. And nobody has found the spot."
+  },
+  {
+   "say": "Later it was sold for scrap, and the story says it took {900|nine hundred} camels. Would you rebuild it?"
+  }
+ ],
+ "caption": "The Colossus of Rhodes never stood with its legs across the harbour. It was about 33 metres of bronze, iron and stone, and it stood for about 56 years before an earthquake broke it at the knees. Then people paid to look at the pieces for centuries. Would you rebuild it?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Rhodes #SevenWonders #Greece #MythCheck #WeighItYourself",
+ "sources": "Pliny, Natural History 34.41 · Strabo, Geography 14.2.5 · Theophanes, Chronicle · World History Encyclopedia",
+ "engine": "engine-19",
+ "say_as": {
+  "Chares": "Kah-reez",
+  "Rhodes": "Roads"
+ }
+}

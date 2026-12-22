@@ -1,0 +1,46 @@
+{
+ "id": "macuahuitl",
+ "code": "19.35",
+ "series": "Myth Check",
+ "title": "The Glass Sword That Stopped a Horse",
+ "hook": "Wood. Glass. One terrible swing.",
+ "claim": "Could an Aztec obsidian sword take the head off a horse?",
+ "verdict": "Plausible",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Spanish soldiers came to Mexico with steel. Then they wrote home about a sword made of wood and glass."
+  },
+  {
+   "say": "The Aztecs called it the macuahuitl. A flat wooden club, about a metre long, with blades of volcanic glass set in the edges."
+  },
+  {
+   "say": "The glass is obsidian. Break it well, and the edge is thinner than any steel razor. It is also brittle. Hit armour, and it shatters."
+  },
+  {
+   "say": "Several Spanish writers tell the same kind of story. One says a mare's neck was cut so deep that she fell dead under her rider, Pedro de Morón."
+  },
+  {
+   "say": "Could it be true? For a television test, a fighter swung a copy at a model of a horse's head. It came off. But it took three swings."
+  },
+  {
+   "say": "The trick was to strike, then drag, like a saw."
+  },
+  {
+   "say": "We cannot test a real one. The last one known burned in a fire in Madrid, in {1884|eighteen eighty-four}."
+  },
+  {
+   "say": "So, one blow, one horse? Plausible. The men who saw it never forgot it. Steel or glass: which would you carry?"
+  }
+ ],
+ "caption": "Spanish soldiers with steel swords wrote in shock about an Aztec one made of wood and volcanic glass. Could it really cut down a horse? A replica did it to a model, in three swings. The last known original burned in 1884. Steel or glass: which would you carry?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Aztec #Mexico #Obsidian #History #WeighItYourself",
+ "sources": "Díaz del Castillo, True History of the Conquest of New Spain · Cervera Obregón 2006, Arms and Armour 3 · Hassig 1988, Aztec Warfare",
+ "engine": "engine-19",
+ "say_as": {
+  "macuahuitl": "mah-kwah-weetl",
+  "Morón": "Moh-rohn",
+  "Pedro de Morón": "Pedro day Moh-rohn"
+ }
+}

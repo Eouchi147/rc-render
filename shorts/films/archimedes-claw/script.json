@@ -1,0 +1,46 @@
+{
+ "id": "archimedes-claw",
+ "code": "19.38",
+ "series": "Myth Check",
+ "title": "The Claw That Lifted Warships",
+ "hook": "It picked up ships. Then let go.",
+ "claim": "Could Archimedes have built a machine that lifted and capsized Roman warships?",
+ "verdict": "Plausible",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "A Roman warship sails up to the wall. An iron hand comes down, grabs it by the nose, and stands it on its tail."
+  },
+  {
+   "say": "Syracuse, Sicily, about {213|two thirteen} BCE. Sixty Roman ships attack. Inside the walls is an old man called Archimedes."
+  },
+  {
+   "say": "The historian Polybius describes it. A long beam, swinging out over the wall. A chain. An iron hook."
+  },
+  {
+   "say": "The hook bites the bow. On the inside, the other end of the beam goes down. The ship goes up."
+  },
+  {
+   "say": "Then the hook lets go. The ship falls, rolls, and fills with water."
+  },
+  {
+   "say": "A loaded warship weighed perhaps {100|one hundred} tonnes. Could wood lift that? You do not need to. Lift one end a little, and a narrow ship does the rest."
+  },
+  {
+   "say": "In {2005|two thousand and five}, engineers built one for television, in seven days. It tipped over a model of a Roman ship."
+  },
+  {
+   "say": "So, did the claw exist? Plausible. Three ancient writers, and no remains. The Romans, they say, panicked at any rope on the wall. Wouldn't you?"
+  }
+ ],
+ "caption": "An iron hand comes over the wall, grabs a Roman warship by the bow, and tips it over. Three ancient writers describe the claw of Archimedes at Syracuse, about 213 BCE. In 2005 engineers built one in seven days, and it worked. Would you have sailed near that wall?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Archimedes #Syracuse #Rome #Engineering #WeighItYourself",
+ "sources": "Polybius, Histories 8.6 · Livy 24.34 · Plutarch, Marcellus 15 · Rorres & Harris 2001, A Formidable War Machine",
+ "engine": "engine-19",
+ "say_as": {
+  "Polybius": "Puh-libby-us",
+  "Archimedes": "Arki-mee-deez",
+  "Syracuse": "Sirra-kyooz"
+ }
+}

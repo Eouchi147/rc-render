@@ -1,0 +1,46 @@
+{
+ "id": "marquis-bells",
+ "code": "19.47",
+ "series": "Lost Recipe",
+ "title": "One Bell, Two Notes",
+ "hook": "Hit it here. Now hit it there.",
+ "claim": "Did Chinese bell makers cast bells that each play two notes on purpose, 2,400 years ago?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Strike this bell in the middle. Now strike it near the edge. That is a different note. From the same bell."
+  },
+  {
+   "say": "It hung in the tomb of a small ruler, Marquis Yi of Zeng, in China. He was buried in {433|four thirty-three} BCE, with a whole orchestra of instruments."
+  },
+  {
+   "say": "Sixty-five bronze bells, on three rows. The smallest weighs as much as a couple of bags of sugar. The biggest, over {200|two hundred} kilos."
+  },
+  {
+   "say": "A church bell is round. It rings with one main note, wherever you hit it. These are not round. They are shaped like an almond, with two sharp edges."
+  },
+  {
+   "say": "So the metal can shake in two ways. Hit the middle, one way wakes. Hit the side, the other one does."
+  },
+  {
+   "say": "Luck? No. The names of both notes are written on the bells, in gold."
+  },
+  {
+   "say": "When it was found, in {1978|nineteen seventy-eight}, it could still be played. More than five octaves."
+  },
+  {
+   "say": "So, two notes on purpose? Established. Then the secret was lost for about two thousand years. What would you play on it?"
+  }
+ ],
+ "caption": "One bronze bell, two different notes, depending on where you strike it. A set of 65 lay in the tomb of Marquis Yi of Zeng, buried in 433 BCE, with the names of both notes written on the metal. What would you play on it?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#China #Music #BronzeAge #Bells #WeighItYourself",
+ "sources": "Hubei Provincial Museum · Rossing 1999, 138th Meeting of the Acoustical Society of America · Smithsonian National Museum of Asian Art, Resound",
+ "engine": "engine-19",
+ "say_as": {
+  "Zeng": "Dzung",
+  "Yi": "Ee",
+  "Marquis": "Mar-kwiss"
+ }
+}

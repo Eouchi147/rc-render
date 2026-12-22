@@ -1,0 +1,44 @@
+{
+ "id": "viking-sunstone",
+ "code": "19.50",
+ "series": "Myth Check",
+ "title": "The Viking Crystal That Finds the Sun",
+ "hook": "Clouds. Open sea. One crystal.",
+ "claim": "Did Vikings find the hidden sun with a crystal?",
+ "verdict": "Awaiting discovery",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "No compass. No sun. Only cloud, and open sea. An old Norse story says the king held up a stone, and it showed him where the sun was."
+  },
+  {
+   "say": "Fantasy? Hold a clear crystal called Iceland spar over a line. You see two lines. It splits light in two."
+  },
+  {
+   "say": "Light from the sky has a direction, even through thin cloud. Turn the crystal until both images look equally bright. Now you know where the sun hides."
+  },
+  {
+   "say": "In {2011|twenty eleven}, scientists tried it. The answer was within a few degrees."
+  },
+  {
+   "say": "In {2018|twenty eighteen}, others sailed it on a computer. A thousand trips from Norway to Greenland, under cloud. Check every three hours, and at least nine ships in ten arrived."
+  },
+  {
+   "say": "Check every four hours, and many missed Greenland completely."
+  },
+  {
+   "say": "So did they really do it? Awaiting discovery. No sunstone has ever been found on a Viking ship. The closest is a crystal from an English wreck, in {1592|fifteen ninety-two}."
+  },
+  {
+   "say": "One small stone in one old boat would settle it. Would you sail to Greenland with a crystal?"
+  }
+ ],
+ "caption": "A Norse saga says a king found the hidden sun with a stone. Tests show a clear crystal can do it, to within a few degrees. In a 2018 simulation, ships that checked every three hours nearly always reached Greenland. But no Viking sunstone has ever been found. Would you sail with one?\n\nVerdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Vikings #Sunstone #Navigation #Greenland #WeighItYourself",
+ "sources": "Száz & Horváth 2018, Royal Society Open Science 5 · Ropars et al. 2011, Proceedings of the Royal Society A · Smithsonian Magazine, Apr 2018",
+ "engine": "engine-19",
+ "say_as": {
+  "Norse": "Norss"
+ }
+}

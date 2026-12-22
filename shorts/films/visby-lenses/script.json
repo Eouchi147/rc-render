@@ -1,0 +1,45 @@
+{
+ "id": "visby-lenses",
+ "code": "19.29",
+ "series": "Lost Recipe",
+ "title": "The Viking Lenses Shaped Too Well",
+ "hook": "Ground by hand. Centuries early.",
+ "claim": "Did Viking Age craftworkers make lenses far better than a simple round one?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "These crystals come from a Viking island. Some are lenses. And the best is shaped so well that it surprised physicists."
+  },
+  {
+   "say": "Gotland, a Swedish island in the Baltic. The lenses date from about the {11th|eleventh} or {12th|twelfth} century. Some sit in silver, worn like jewels."
+  },
+  {
+   "say": "A simple round lens has a flaw. Light from its edge and light from its middle meet in different places. The picture blurs."
+  },
+  {
+   "say": "The cure is a special curve, slightly flattened. The mathematics for it came centuries later."
+  },
+  {
+   "say": "In the {1990s|nineteen nineties}, a German team measured the best Visby lens. Fifty millimetres wide. Its curve was very close to that ideal shape."
+  },
+  {
+   "say": "How? No sums. The team think it was trial and error, probably on a turning lathe. Perhaps only a few people ever knew how."
+  },
+  {
+   "say": "What were they for? Reading, lighting fires, fine work, or just showing off. Nobody knows."
+  },
+  {
+   "say": "So, lenses far ahead of their time? Strong evidence. One small secret, held in a few hands, then gone. What would you have looked at first?"
+  }
+ ],
+ "caption": "Rock crystal lenses from Viking Age Gotland, about 900 years old. The best one is 50 millimetres wide and has a curve very close to the ideal shape, centuries before anyone had the mathematics for it. What would you have looked at first?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Vikings #Gotland #Optics #Sweden #WeighItYourself",
+ "sources": "Schmidt, Wilms & Lingelbach 1999, Optometry and Vision Science 76 · Fornsalen, Gotland Museum",
+ "engine": "engine-19",
+ "say_as": {
+  "Visby": "Vizz-bee",
+  "Gotland": "Gott-land"
+ }
+}

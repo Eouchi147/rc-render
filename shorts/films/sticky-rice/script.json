@@ -1,0 +1,44 @@
+{
+ "id": "sticky-rice",
+ "code": "19.33",
+ "series": "Lost Recipe",
+ "title": "The City Walls Stuck With Rice",
+ "hook": "Lime. Sand. And dinner.",
+ "claim": "Did Chinese builders make mortar stronger with sticky rice?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This wall is held together with dinner. There is sticky rice between the bricks."
+  },
+  {
+   "say": "Nanjing, China. The city wall is about {600|six hundred} years old. Builders in China were already using rice in mortar about {1,500|fifteen hundred} years ago."
+  },
+  {
+   "say": "Normal mortar is lime. It takes carbon dioxide from the air, and slowly turns back into stone. But it shrinks, and cracks."
+  },
+  {
+   "say": "So they cooked sticky rice into a soup, and stirred it in."
+  },
+  {
+   "say": "In {2010|twenty ten}, chemists found out why it works. The starch in the rice keeps the crystals tiny. Tiny crystals pack tightly. Less water gets in."
+  },
+  {
+   "say": "One Ming tomb was so firm that, when workers came to clear it, a bulldozer could do nothing about it."
+  },
+  {
+   "say": "And it is back in use. Restorers mixed it again to repair a bridge about {800|eight hundred} years old."
+  },
+  {
+   "say": "So, stronger with rice? Established. The world's tastiest building material. What else in your kitchen should be holding up a wall?"
+  }
+ ],
+ "caption": "Builders in China stirred sticky rice soup into lime mortar about 1,500 years ago. Chemists found out why it works in 2010: the starch keeps the crystals tiny and tight. One Ming tomb even beat a bulldozer. What else in your kitchen could hold up a wall?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#China #Chemistry #Architecture #MingDynasty #WeighItYourself",
+ "sources": "Yang, Zhang & Ma 2010, Accounts of Chemical Research 43 · American Chemical Society, 29 May 2010 · National Geographic, 9 Jun 2010",
+ "engine": "engine-19",
+ "say_as": {
+  "Nanjing": "Nan-jing"
+ }
+}

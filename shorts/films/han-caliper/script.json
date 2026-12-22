@@ -1,0 +1,46 @@
+{
+ "id": "han-caliper",
+ "code": "19.46",
+ "series": "What Is It?",
+ "title": "The 2,000-Year-Old Tool in Your Toolbox",
+ "hook": "It slides. It grips. What is it?",
+ "claim": "Did craftworkers in China use a sliding caliper about 2,000 years ago?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "It is bronze. It has a handle shaped like a fish. It slides. And there is probably one just like it in a workshop near you."
+  },
+  {
+   "say": "It came out of a tomb in Jiangsu, in China. About two thousand years old, and {13|thirteen} centimetres long."
+  },
+  {
+   "say": "So what is it? A, a key? B, a tool for measuring? Or C, a clip for a silk robe? Take your pick."
+  },
+  {
+   "say": "Watch the jaws. One is fixed. The other slides. Close them on a coin, and they grip it."
+  },
+  {
+   "say": "Now read the marks along the side. It is B. A sliding caliper."
+  },
+  {
+   "say": "Others like it go back to the year {9|nine}, and an emperor called Wang Mang. He made new coins, new weights, new measures. People joke that he came from the future."
+  },
+  {
+   "say": "In Europe, the fine scale was added by Pierre Vernier in {1631|sixteen thirty-one}. That trick, the old one does not have."
+  },
+  {
+   "say": "So, a caliper before the year one hundred? Strong evidence. What old tool do you still use?"
+  }
+ ],
+ "caption": "Bronze, about 2,000 years old, with a fish-shaped handle and a jaw that slides. A key, a robe clip or a measuring tool? It is a caliper from the time of Wang Mang, very like the one in a workshop today. What old tool do you still use?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#China #HanDynasty #Tools #WhatIsIt #WeighItYourself",
+ "sources": "National Museum of China, Beijing · Science and Technology Daily, 23 Nov 2023 · Science Museum Group, object 1959-262",
+ "engine": "engine-19",
+ "say_as": {
+  "Wang Mang": "Wahng Mahng",
+  "Jiangsu": "Jyang-soo",
+  "Vernier": "Ver-nee-ay"
+ }
+}

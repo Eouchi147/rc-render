@@ -1,0 +1,44 @@
+{
+ "id": "tower-winds",
+ "code": "19.42",
+ "series": "How It Worked",
+ "title": "The Clock Tower That Watched the Wind",
+ "hook": "Time and weather. No screen.",
+ "claim": "Was the Tower of the Winds in Athens a public clock and weather station?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Two thousand years ago, you could check the time and the weather on one building. It is still standing. In Athens."
+  },
+  {
+   "say": "The Tower of the Winds. White marble, eight sides, about {13|thirteen} metres tall. An astronomer called Andronikos built it."
+  },
+  {
+   "say": "One. The weather. Eight walls, eight winds, each carved as a flying figure. The north wind wears a thick cloak. The west wind scatters flowers."
+  },
+  {
+   "say": "On the roof stood a bronze sea god, holding a rod. The wind turned him, and he pointed at the wind that was blowing."
+  },
+  {
+   "say": "Two. The time. Sundials are scratched into every wall. Wherever the sun stood, one of them was working."
+  },
+  {
+   "say": "Three. The night. Inside was a clock driven by water. The clock is gone. But the channels for the water are still cut in the floor."
+  },
+  {
+   "say": "So, a clock and a weather station? Strong evidence. Two Roman writers describe it. How the water clock looked, we can only guess."
+  },
+  {
+   "say": "It has been a clock, a church, and a house for dervishes. What would you put in it today?"
+  }
+ ],
+ "caption": "Eight walls, eight winds, sundials on every side and a water clock inside. The Tower of the Winds in Athens told people the time and the weather about 2,000 years ago, and it still stands. It has been a clock, a church and a dervish lodge. What would you put in it today?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Athens #Greece #Clocks #Weather #WeighItYourself",
+ "sources": "Vitruvius, On Architecture 1.6 · Varro, On Agriculture 3.5 · Noble & Price 1968, American Journal of Archaeology 72",
+ "engine": "engine-19",
+ "say_as": {
+  "Andronikos": "An-dron-ick-oss"
+ }
+}

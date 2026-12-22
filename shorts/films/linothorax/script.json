@@ -1,0 +1,44 @@
+{
+ "id": "linothorax",
+ "code": "19.36",
+ "series": "Myth Check",
+ "title": "The Armour Made of Cloth",
+ "hook": "Linen that stops an arrow?",
+ "claim": "Did ancient Greeks wear armour made of layers of glued linen?",
+ "verdict": "Mixed record",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Alexander the Great rode into his biggest battle wearing cloth. A breastplate made of linen, says Plutarch."
+  },
+  {
+   "say": "It is all over Greek vases. White armour, stiff shoulders, light enough to run in. Not one piece of linen armour has survived. Cloth rots."
+  },
+  {
+   "say": "So a professor in Wisconsin, Gregory Aldrete, built one with his students. Layers of linen, stuck together with rabbit glue."
+  },
+  {
+   "say": "Then they shot arrows at it. It held. It weighed about half as much as metal. One student even put it on, and was shot at."
+  },
+  {
+   "say": "Case closed? Not quite. In {2021|twenty twenty-one}, a historian asked a simple question. Who said it was glued?"
+  },
+  {
+   "say": "He traced the glue back. Not to a Greek. To a muddled translation, printed in {1869|eighteen sixty-nine}."
+  },
+  {
+   "say": "Other experts think of thick, twisted cloth, or quilted layers. No glue at all."
+  },
+  {
+   "say": "So, armour made of glued linen? Mixed record. The linen, yes. The glue, nobody ancient says so. Would you have stood in front of that arrow?"
+  }
+ ],
+ "caption": "Plutarch says Alexander the Great wore a breastplate of linen. A professor and his students glued one together, and it stopped arrows. Then a historian traced the glue to a muddled translation from 1869. Would you have stood in front of that arrow?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Alexander #AncientGreece #Armour #History #WeighItYourself",
+ "sources": "Aldrete, Bartell & Aldrete 2013, Reconstructing Ancient Linen Body Armor (Johns Hopkins) · Manning 2021 on linen armour · Plutarch, Alexander 32",
+ "engine": "engine-19",
+ "say_as": {
+  "Aldrete": "Al-dreet"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "barbegal-mill",
+ "code": "19.34",
+ "series": "How It Worked",
+ "title": "The Roman Factory With 16 Wheels",
+ "hook": "16 wheels. 25 tonnes a day.",
+ "claim": "Did Rome run a water-powered flour factory at Barbegal?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This is a factory. It has {16|sixteen} water wheels, and it turned out flour by the tonne. And it is Roman."
+  },
+  {
+   "say": "Barbegal, in the south of France, in the second century. All that stands today is a steep slope of broken walls."
+  },
+  {
+   "say": "An aqueduct brought water to the top of the hill. There it split into two streams."
+  },
+  {
+   "say": "Each stream fell down a staircase of eight wheels. The water that left one wheel turned the next."
+  },
+  {
+   "say": "Every wheel drove a millstone. One estimate says {25|twenty-five} tonnes of flour a day. Enough bread for {27,000|twenty-seven thousand} people."
+  },
+  {
+   "say": "But who ate it? Here the limescale talks. The water left a crust on the wood, layer by layer. It shows the wheels stood still for months, most years, in late summer and autumn."
+  },
+  {
+   "say": "A city eats all year. Ships do not sail all year. So the team suggests it baked for sailors: hard biscuit that keeps."
+  },
+  {
+   "say": "So, a Roman factory? Strong evidence. Sixteen hundred years before the steam age. What else did we think was modern?"
+  }
+ ],
+ "caption": "Sixteen water wheels on one hillside in the south of France, in the 2nd century. One estimate: 25 tonnes of flour a day, enough for 27,000 people. And the limescale on the wood shows when the wheels stood still. What else did we think was modern?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Rome #Engineering #France #WaterPower #WeighItYourself",
+ "sources": "Sürmelihindi et al. 2018, Science Advances 4 · Sürmelihindi et al. 2020, Scientific Reports (doi:10.1038/s41598-020-74900-5)",
+ "engine": "engine-19",
+ "say_as": {
+  "Barbegal": "Bar-buh-gahl"
+ }
+}

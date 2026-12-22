@@ -1,0 +1,44 @@
+{
+ "id": "fake-ulfberht",
+ "code": "19.49",
+ "series": "Myth Check",
+ "title": "The Viking Sword With a Spelling Mistake",
+ "hook": "A luxury brand. A typo. A fake.",
+ "claim": "Were some of the famous Ulfberht swords fakes?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "A thousand years ago, somebody paid good money for a famous sword. There was one problem. The name on it was spelled wrong."
+  },
+  {
+   "say": "The name was Ulfberht. It was the best brand of the Viking age. About {170|one hundred and seventy} blades carry it, from all over Europe."
+  },
+  {
+   "say": "They were made for some two hundred years, probably in the Rhineland, in Germany. So Ulfberht was not one man. It was a label."
+  },
+  {
+   "say": "Good labels get copied. Some blades have letters missing, or swapped, or pure nonsense. And some of those have poor, soft metal inside."
+  },
+  {
+   "say": "This month, in December {2026|twenty twenty-six}, a team in Helsinki published a test of {14|fourteen} swords from Finland. They read the metal itself."
+  },
+  {
+   "say": "One had the name wrong. And its metal did not match any of the others."
+  },
+  {
+   "say": "So, a medieval fake? Strong evidence. It may even have been made in Finland."
+  },
+  {
+   "say": "Picture the moment. A battle, a hard blow, and your bargain bends. Have you ever bought a fake that let you down?"
+  }
+ ],
+ "caption": "Ulfberht was the best sword brand of the Viking age, and about 170 blades carry the name. In December 2026 a team in Helsinki tested 14 swords from Finland. One has the name spelled wrong, and its metal does not match the others. Have you ever bought a fake that let you down?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Vikings #Sword #Finland #Archaeology #WeighItYourself",
+ "sources": "Holmqvist & Moilanen 2026, Fennoscandia Archaeologica 43 (doi:10.61258/fa.185903) · Stalsberg 2008 · Williams 2009, Gladius 29",
+ "engine": "engine-19",
+ "say_as": {
+  "Ulfberht": "Oolf-bairt"
+ }
+}
