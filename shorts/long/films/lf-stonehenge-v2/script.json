@@ -1,0 +1,595 @@
+{
+ "id": "lf-stonehenge-v2",
+ "code": "23.54",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "What would your town send?",
+ "title": "Special Delivery: Stonehenge",
+ "yt_title": "Who Delivered Stonehenge? One Stone Has No Sender",
+ "hook": "Ding dong. Delivery for Stonehenge!",
+ "claim": "Who moved the stones of Stonehenge, and from where?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "warm",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Ding dong. Delivery for Stonehenge! About eighty giant stones, from up the road. Dozens of smaller ones, all the way from Wales. And one stone, from somewhere in Scotland.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There was no lorry, and no road. And still, they all got here, more than four thousand years ago.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So we did what you do with any strange parcel. We looked for the label. And rocks do have labels. Tiny crystals, inside the stone, can say where it was born.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "We can now read nearly all of them. But one parcel still has no sender. And it is the one right in the middle.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The address",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "First, where are we delivering? Salisbury Plain, in the south of England. Open grass, and a lot of sky.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "People were putting things up here long before the stones. Under the old car park, there were holes for huge pine posts. They are about nine or ten thousand years old. Nobody knows what they were for.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then, around {3000 BCE|three thousand BCE}, people dug a ring. A ditch and a bank, a hundred and ten metres across. That is as wide as a football pitch is long.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What did they dig with? Antlers. And when the job was done, they left them at the bottom of the ditch. More than a hundred of them. Everybody has met this builder. The work is finished, and the tools are still in your garden.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But we should say thank you. You can carbon date an antler. You cannot carbon date a stone. Those tools are how we know when all this began.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the builders? They were farmers. Their families had come from the far side of Europe, over many generations, with their wheat and their cows.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The small parcels",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Now, the first parcels. The bluestones. We call them small. They weigh about two tonnes each, like a very big car. In {1923|nineteen twenty-three}, a geologist called Herbert Thomas looked at the pale spots in the rock, and said: I know where that is from. The Preseli Hills, in Wales. Two hundred and thirty kilometres away.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then archaeologists found the actual shelves they came off. Two quarries, in those same hills. The rock there cracks into tall pillars, all by itself. You push in a wedge, you pull, and you have a standing stone. Nature had already cut them to size.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So how do you post a two-tonne stone? In {2016|twenty sixteen}, students in London tried it. A wooden sledge, some logs, and a rope. Ten people were enough to move a one-tonne block.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The sea is harder. In the year {2000|two thousand}, volunteers took a real bluestone, and tied it between two boats. It slipped its ropes, and sank to the bottom. Lost in the post.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There may have been a helper, with four legs. The jaw of a cow was placed by the south entrance, right at the start. In {2025|twenty twenty-five}, scientists cut one of her teeth into nine slices, and read six months of her life.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They found traces of old lead, like the lead in the rocks of west Wales. We cannot say that she pulled a stone. But she may have come from the same hills.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And was it a second-hand Stonehenge? In {2021|twenty twenty-one}, a team found an old stone circle in Wales, just as wide, with most of its stones gone. What a story! Then they tested the stones that were left. They did not match. Open question.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The heavy goods",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "About five hundred years later, the big order arrives. The sarsens. These are the giants that you see on every postcard. A big one weighs about twenty tonnes. That is like three elephants.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Where did they come from? For a long time, nobody could say for sure. And the answer was in Florida.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1958|nineteen fifty-eight}, workers were fixing a cracked stone. They drilled a core out of it, about a metre long, like a very big pencil. One of the workers kept it. He kept it in his office, and then he took it to America. Sixty years later, when he was turning ninety, he asked for it to go home.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Return to sender! A lab read the label inside. It matched a wood called West Woods, just twenty-five kilometres away. Fifty of the fifty-two giants that are left share the same recipe.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then, some assembly required. The upright stones have a bump on top. The stones that lie across have a hole underneath. And their ends lock together, like floorboards.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Those are a carpenter's joints. These people built with stone as if it was wood. So yes. Stonehenge is flat-pack. But each leg weighs more than a bus.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "No sender",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Which leaves one parcel. Six tonnes, and about five metres long. It lies flat, in the middle, under two fallen giants. Most visitors never notice it. It is called the Altar Stone. Nobody knows if it ever was an altar.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "For a hundred years, the label said Wales. Then, in {2024|twenty twenty-four}, scientists dated the crystals inside a tiny piece of it. Each crystal keeps the age of the rock where it was born. Put them all together, and you get a kind of postcode.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the postcode was the north-east of Scotland. That is at least seven hundred and fifty kilometres away. If you start in London, that takes you to Switzerland.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the hunt was on. Orkney, the islands with the famous stone circles? Tested. No. Caithness, at the very top of the mainland? Early in {2026|twenty twenty-six}, it looked like the best match. Then, in November, another team checked the whole recipe. No again.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So somewhere up there, there may be a cliff with a gap in it. Five metres long. If you live in the north of Scotland, please have a look behind your house.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The other couriers",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "So, who delivered it all? Other names have been suggested. Merlin, for one. Around {1136|eleven thirty-six}, a writer called Geoffrey said that the wizard brought the stones over from Ireland, where giants had put them. Ruled out. But he did get one thing right. They came from far away, in the west.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The ice. This one is serious. Long ago, huge sheets of ice carried rocks across Britain. Maybe they dropped the stones nearby, and people just picked them up?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But ice always leaves a mess. It drops sand from every place it has crossed. In {2026|twenty twenty-six}, a team searched the streams around Stonehenge. They tested more than five hundred grains. They found no sign of the ice.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And a lost civilisation? Well, builders leave rubbish. Here we have their picks, their stone hammers, their houses, and their dinner. It all belongs to the farmers. Nobody else left so much as a spoon.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So it was people. Rope, wood, and a very long list of friends.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The guest list",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Now the question we like best. Why? There were good stones right up the road. Why go to Wales? Why go to Scotland?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Look at who is buried here. For about five hundred years, this was a place for the dead. Scientists tested the ashes of twenty-five people. At least ten of them had not lived nearby. The best match is west Wales. The same place as the stones.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then look at the menu. Three kilometres away, there was a village, with a mountain of pig bones. Some of those pigs grew up as far away as Scotland. And most of them were eaten in the middle of winter.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Imagine walking across a whole country, in the cold, with a pig. That is how much you want to go to this party.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What was the party for? Stand in the middle, on the shortest day of the year. When it was new, the sun went down between the two tallest stones, right over the Altar Stone. And from the next day, the light starts to come back.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There is still more to find. In {2025|twenty twenty-five}, tests showed that a ring of giant pits nearby was dug by people. The ring is two kilometres wide. Nobody knows why it is there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So let us weigh the parcels. Built in stages, by the farmers of Britain? Established. Bluestones from Wales, moved by people? Strong evidence.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The Altar Stone, from the north-east of Scotland? Strong evidence. The exact place? Open question. A calendar that counts all the days of the year? Awaiting evidence. Merlin? Ruled out.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? One rock on Salisbury Plain that was clearly carried by ice. Or one cliff in Scotland, with the same crystals.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the ice? A few researchers still argue for it, and that is fair. But every new test points the other way. It points to people.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now look at the list again. Stones from Wales. A stone from Scotland. Pigs from the north, and people from the west. To us, this does not look like a delivery. It looks like a gift. As if everybody was asked to bring a piece of home.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So here is our question. If your town had to send one thing, to stand for five thousand years, what would you put in the box? Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Built by the farmers of Britain",
+   "grade": "Established"
+  },
+  {
+   "claim": "Bluestones moved by people",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "Altar Stone from Scotland",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "Its exact source",
+   "grade": "Open question"
+  },
+  {
+   "claim": "Merlin",
+   "grade": "Ruled out"
+  }
+ ],
+ "comment_prompt": "Wales sent stones. Scotland sent a stone, and pigs. If your town had to send one thing to Stonehenge, what would it send?",
+ "description": "Delivery for Stonehenge! Giant stones from up the road, smaller ones from Wales, and one six-tonne stone from somewhere in Scotland. We read the labels hidden inside the rocks. One parcel still has no sender.\n\n{chapters}\n\nThe verdicts\nBuilt in stages by the farmers of Britain: Established\nBluestones from Wales, moved by people: Strong evidence\nThe Altar Stone from north-east Scotland: Strong evidence\nIts exact source: Open question\nA calendar of 365 days: Awaiting evidence\nMerlin's stones from Ireland: Ruled out\n\nWhat would change our minds: one rock on Salisbury Plain clearly carried there by ice, or one cliff in Scotland with matching crystals.\n\nSources\nClarke et al. 2024, doi:10.1038/s41586-024-07652-1\nBevins et al. 2024, doi:10.1016/j.jasrep.2024.104738\nClarke et al. 2026, doi:10.1002/jqs.70080\nClarke et al. 2026, doi:10.1038/s43247-025-03105-3\nBevins et al. 2023, doi:10.1016/j.jasrep.2023.104215\nParker Pearson et al. 2024, doi:10.14324/ai.27.1.13\nNash et al. 2020, doi:10.1126/sciadv.abc0133\nThomas, H. H. 1923, doi:10.1017/S0003581500005096\nParker Pearson et al. 2015, doi:10.15184/aqy.2015.177\nParker Pearson et al. 2019, doi:10.15184/aqy.2018.111\nParker Pearson et al. 2021, doi:10.15184/aqy.2020.239\nParker Pearson et al. 2022, doi:10.15184/aqy.2022.132\nBevins et al. 2022, doi:10.1016/j.jasrep.2022.103556\nKellaway, G. A. 1971, doi:10.1038/233030a0\nBevins et al. 2025, doi:10.1016/j.jasrep.2025.105303\nHarris, B. 2016, doi:10.1080/14655187.2016.1261250\nEvans et al. 2025, doi:10.1016/j.jas.2025.106269\nBayliss, A., Bronk Ramsey, C. & McCormac, F. G. 1997, Dating Stonehenge, in Cunliffe, B. & Renfrew\nDarvill et al. 2012, doi:10.1017/S0003598X00048225\nWillis et al. 2016, doi:10.15184/aqy.2016.26\nSnoeck et al. 2018, doi:10.1038/s41598-018-28969-8\nBrace et al. 2019, doi:10.1038/s41559-019-0871-9\nRuggles, C. 1997, Astronomy and Stonehenge, in Cunliffe, B. & Renfrew, C. (eds), Science and Stonehe\nDarvill, T. 2022, doi:10.15184/aqy.2022.5\nMagli et al. 2023, doi:10.15184/aqy.2023.33\nWright et al. 2014, doi:10.1016/j.jas.2014.09.009\nMadgwick et al. 2019, doi:10.1126/sciadv.aau6078\nParker Pearson et al. 2007, doi:10.1017/S0003598X00095624\nGeoffrey of Monmouth, c. 1136, Historia Regum Britanniae, book 8; ed. M. D. Reeve, trans. N. Wright\nEnglish Heritage, The Stones of Stonehenge and Building Stonehenge (online guides, 2024 to 2026): mo\nPirrie, D. et al. 2026, doi:10.1144/jgs2026-090\nBritish Geological Survey 2025, the Stonehenge cow (jaw found in 1924, tooth cut into nine sections)\nEnglish Heritage, 8 May 2019, the Stonehenge core returned (108 cm, drilled in 1958)\nUniversity of Bradford, 24 November 2025, the pits around Durrington Walls\nBBC News, 29 June 2000, and Archaeology magazine 2000, the Millennium Stone that sank off Wales",
+ "caption": "Delivery for Stonehenge! Giant stones from up the road. Smaller ones from Wales. And a six-tonne stone from somewhere in Scotland that still has no sender: in November 2026, the best suspect failed the test. Moved by people? Strong evidence. From exactly where? Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Stonehenge #AltarStone #Archaeology #Scotland #Wales #WeighItYourself",
+ "sources": [
+  "Clarke, A. J. I., Kirkland, C. L., Bevins, R. E., Pearce, N. J. G., Glorie, S. & Ixer, R. A. 2024, A Scottish provenance for the Altar Stone of Stonehenge, Nature 632: 570-575, doi:10.1038/s41586-024-07652-1",
+  "Bevins, R. E., Pearce, N. J. G., Hillier, S., Pirrie, D., Ixer, R. A., Ando, S., Barbarano, M., Power, M. & Turner, P. 2024, Was the Stonehenge Altar Stone from Orkney? Journal of Archaeological Science: Reports 58: 104738, doi:10.1016/j.jasrep.2024.104738",
+  "Clarke, A. J. I., Veness, R. L. J., Kirkland, C. L., Clark, C. D., Gandy, N., Emery, A., Bradley, S. L., Ely, J. C. & Igneczi, A. 2026, From Highlands to Henge: Refining the Provenance and Transport Pathways of Stonehenge's Altar Stone, Journal of Quaternary Science 41(6): 888-895, doi:10.1002/jqs.70080",
+  "Clarke, A. J. I. & Kirkland, C. L. 2026, Detrital zircon-apatite fingerprinting challenges glacial transport of Stonehenge's megaliths, Communications Earth & Environment 7: 54, doi:10.1038/s43247-025-03105-3",
+  "Bevins, R. E., Pearce, N. J. G., Ixer, R. A., Pirrie, D., Ando, S., Hillier, S., Turner, P. & Power, M. 2023, The Stonehenge Altar Stone was probably not sourced from the Old Red Sandstone of the Anglo-Welsh Basin, Journal of Archaeological Science: Reports 51: 104215, doi:10.1016/j.jasrep.2023.104215",
+  "Parker Pearson, M., Bevins, R., Bradley, R., Ixer, R., Pearce, N. & Richards, C. 2024, Stonehenge and its Altar Stone: the significance of distant stone sources, Archaeology International 27(1): 113-137, doi:10.14324/ai.27.1.13",
+  "Nash, D. J., Ciborowski, T. J. R., Ullyott, J. S., Parker Pearson, M., Darvill, T., Greaney, S., Maniatis, G. & Whitaker, K. A. 2020, Origins of the sarsen megaliths at Stonehenge, Science Advances 6(31): eabc0133, doi:10.1126/sciadv.abc0133",
+  "Thomas, H. H. 1923, The source of the stones of Stonehenge, The Antiquaries Journal 3(3): 239-260, doi:10.1017/S0003581500005096",
+  "Parker Pearson, M., Bevins, R., Ixer, R. et al. 2015, Craig Rhos-y-felin: a Welsh bluestone megalith quarry for Stonehenge, Antiquity 89(348): 1331-1352, doi:10.15184/aqy.2015.177",
+  "Parker Pearson, M., Pollard, J., Richards, C., Welham, K. et al. 2019, Megalith quarries for Stonehenge's bluestones, Antiquity 93(367): 45-62, doi:10.15184/aqy.2018.111",
+  "Parker Pearson, M., Pollard, J., Richards, C. et al. 2021, The original Stonehenge? A dismantled stone circle in the Preseli Hills of west Wales, Antiquity 95(379): 85-103, doi:10.15184/aqy.2020.239",
+  "Parker Pearson, M., Pollard, J., Richards, C. et al. 2022, How Waun Mawn stone circle was designed and built, and when the Bluestones arrived at Stonehenge: a response to Darvill, Antiquity 96(390): 1530-1537, doi:10.15184/aqy.2022.132",
+  "Bevins, R. E., Pearce, N. J. G., Parker Pearson, M. & Ixer, R. A. 2022, Identification of the source of dolerites used at the Waun Mawn stone circle in the Mynydd Preseli, west Wales and implications for the proposed link with Stonehenge, Journal of Archaeological Science: Reports 45: 103556, doi:10.1016/j.jasrep.2022.103556",
+  "Kellaway, G. A. 1971, Glaciation and the stones of Stonehenge, Nature 233: 30-35, doi:10.1038/233030a0",
+  "Bevins, R., Pearce, N., Ixer, R., Scourse, J., Daw, T., Parker Pearson, M., Pitts, M., Field, D., Pirrie, D., Saunders, I. & Power, M. 2025, The enigmatic 'Newall boulder' excavated at Stonehenge in 1924: new data and correcting the record, Journal of Archaeological Science: Reports 66: 105303, doi:10.1016/j.jasrep.2025.105303",
+  "Harris, B. 2016, Profile: Moving Stonehenge, Public Archaeology 15(2-3): 148-156, doi:10.1080/14655187.2016.1261250",
+  "Evans, J., Madgwick, R., Pashley, V., Wagner, D., Savickaite, K., Buckley, M. & Parker Pearson, M. 2025, Sequential multi-isotope sampling through a Bos taurus tooth from Stonehenge, Journal of Archaeological Science 180: 106269, doi:10.1016/j.jas.2025.106269",
+  "Bayliss, A., Bronk Ramsey, C. & McCormac, F. G. 1997, Dating Stonehenge, in Cunliffe, B. & Renfrew, C. (eds), Science and Stonehenge, Proceedings of the British Academy 92: 39-59 (Oxford University Press)",
+  "Darvill, T., Marshall, P., Parker Pearson, M. & Wainwright, G. 2012, Stonehenge remodelled, Antiquity 86(334): 1021-1040, doi:10.1017/S0003598X00048225",
+  "Willis, C., Marshall, P., McKinley, J. et al. 2016, The dead of Stonehenge, Antiquity 90(350): 337-356, doi:10.15184/aqy.2016.26",
+  "Snoeck, C., Pouncett, J., Claeys, P. et al. 2018, Strontium isotope analysis on cremated human remains from Stonehenge support links with west Wales, Scientific Reports 8: 10790, doi:10.1038/s41598-018-28969-8",
+  "Brace, S., Diekmann, Y., Booth, T. J. et al. 2019, Ancient genomes indicate population replacement in Early Neolithic Britain, Nature Ecology & Evolution 3: 765-771, doi:10.1038/s41559-019-0871-9",
+  "Ruggles, C. 1997, Astronomy and Stonehenge, in Cunliffe, B. & Renfrew, C. (eds), Science and Stonehenge, Proceedings of the British Academy 92: 203-229 (Oxford University Press)",
+  "Darvill, T. 2022, Keeping time at Stonehenge, Antiquity 96(386): 319-335, doi:10.15184/aqy.2022.5",
+  "Magli, G. & Belmonte, J. A. 2023, Archaeoastronomy and the alleged 'Stonehenge calendar', Antiquity 97, doi:10.15184/aqy.2023.33",
+  "Wright, E., Viner-Daniels, S., Parker Pearson, M. & Albarella, U. 2014, Age and season of pig slaughter at Late Neolithic Durrington Walls (Wiltshire, UK) as detected through a new system for recording tooth wear, Journal of Archaeological Science 52: 497-514, doi:10.1016/j.jas.2014.09.009",
+  "Madgwick, R., Lamb, A. L., Sloane, H., Nederbragt, A. J., Albarella, U., Parker Pearson, M. & Evans, J. A. 2019, Multi-isotope analysis reveals that feasts in the Stonehenge environs and across Wessex drew people and animals from throughout Britain, Science Advances 5(3): eaau6078, doi:10.1126/sciadv.aau6078",
+  "Parker Pearson, M., Cleal, R., Marshall, P. et al. 2007, The age of Stonehenge, Antiquity 81(313): 617-639, doi:10.1017/S0003598X00095624",
+  "Geoffrey of Monmouth, c. 1136, Historia Regum Britanniae, book 8; ed. M. D. Reeve, trans. N. Wright 2007, The History of the Kings of Britain (Boydell Press)",
+  "English Heritage, The Stones of Stonehenge and Building Stonehenge (online guides, 2024 to 2026): mortise and tenon and tongue and groove joints; sarsen and flint hammerstones; the Altar Stone beneath the fallen stones of the largest trilithon",
+  "Pirrie, D. et al. 2026, the Altar Stone compared with possible sources, Journal of the Geological Society, doi:10.1144/jgs2026-090",
+  "British Geological Survey 2025, the Stonehenge cow (jaw found in 1924, tooth cut into nine sections)",
+  "English Heritage, 8 May 2019, the Stonehenge core returned (108 cm, drilled in 1958)",
+  "University of Bradford, 24 November 2025, the pits around Durrington Walls",
+  "BBC News, 29 June 2000, and Archaeology magazine 2000, the Millennium Stone that sank off Wales"
+ ],
+ "facts": [
+  {
+   "fact": "The Altar Stone (Stone 80) is a recumbent sandstone block of about 4.9 x 1.0 x 0.5 m, weighing about 6 tonnes; it lies beneath two fallen stones of the largest (Great) trilithon.",
+   "source": "Clarke et al. 2024, Nature; English Heritage, The Stones of Stonehenge"
+  },
+  {
+   "fact": "Ages of detrital zircon, apatite and rutile grains from Altar Stone fragments match the Old Red Sandstone of the Orcadian Basin, north-east Scotland, at least 750 km from Stonehenge; the authors suggest transport by sea.",
+   "source": "Clarke et al. 2024, Nature 632: 570-575"
+  },
+  {
+   "fact": "The Altar Stone's chemistry and mineralogy do not match the Old Red Sandstone of the Anglo-Welsh Basin, long proposed as its source (2023).",
+   "source": "Bevins et al. 2023, J. Archaeol. Sci. Rep. 51: 104215"
+  },
+  {
+   "fact": "Comparison with the stones of the Stones of Stenness and the Ring of Brodgar and with Orcadian sandstones shows the Altar Stone was not sourced from Mainland Orkney but from elsewhere in north-east Scotland (2024).",
+   "source": "Bevins et al. 2024, J. Archaeol. Sci. Rep. 58: 104738"
+  },
+  {
+   "fact": "Sandstones from Caithness, on the mainland of north-east Scotland, give the closest match to the Altar Stone's zircon ages; ice could at most have carried such rock part way (towards Dogger Bank), so substantial human transport was needed, perhaps in stages over land, river and coast (2026).",
+   "source": "Clarke et al. 2026, J. Quaternary Sci. 41: 888-895"
+  },
+  {
+   "fact": "The Altar Stone came from more than 700 km away; Stonehenge's sarsens come from about 24 km north and its bluestones from the Preseli Hills about 225 km away; the midwinter sunset falls over the middle of the Altar Stone, between the two largest uprights; the Altar Stone probably arrived around 2500 BCE.",
+   "source": "Parker Pearson et al. 2024, Archaeology International 27: 113-137; UCL News, 20 December 2024"
+  },
+  {
+   "fact": "50 of the 52 surviving sarsens share one chemistry; a core drilled from Stone 58 in the 1958 restoration and returned from the United States in 2018 matches West Woods, Wiltshire, 25 km north of Stonehenge; uprights 26 and 160 differ. Typical uprights weigh about 20 tonnes; about 80 sarsens stood originally.",
+   "source": "Nash et al. 2020, Science Advances 6: eabc0133"
+  },
+  {
+   "fact": "In 1923 H. H. Thomas of the Geological Survey identified sources of the bluestones in the Preseli Hills (Mynydd Preseli) of north Pembrokeshire.",
+   "source": "Thomas 1923, Antiquaries Journal 3: 239-260"
+  },
+  {
+   "fact": "The Preseli Hills lie about 230 km from Stonehenge (225 km in other papers); Carn Goedog and Craig Rhos-y-felin were excavated, showing megalith quarrying around 3000 BCE, the same period as the first stage of Stonehenge; the craig at Rhos-y-felin was discovered as a quarry in 2011.",
+   "source": "Parker Pearson et al. 2019, Antiquity 93: 45-62; Parker Pearson et al. 2015, Antiquity 89: 1331-1352"
+  },
+  {
+   "fact": "At the quarries, the rock forms natural vertical pillars; workers drove wedges into the joints between pillars and lowered them onto man-made platforms of stone and earth; charcoal from both sites dates to around 3000 BCE.",
+   "source": "UCL News, February 2019, on Parker Pearson et al. 2019"
+  },
+  {
+   "fact": "Waun Mawn, about 5 km from the quarries, was proposed in 2021 as a dismantled stone circle of the same diameter as Stonehenge's enclosing ditch (110 m), with a stonehole of pentagonal outline matching Stone 62, and was suggested to be an original Stonehenge moved to Salisbury Plain.",
+   "source": "Parker Pearson et al. 2021, Antiquity 95: 85-103; UCL News, 12 February 2021"
+  },
+  {
+   "fact": "pXRF analyses found that none of the four surviving Waun Mawn monoliths, nor fragments from stonehole 91, match Stone 62 (sourced to Garn Ddu Fach); the Waun Mawn stones come from Cerrig Lladron nearby. Parker Pearson was a co-author.",
+   "source": "Bevins, Pearce, Parker Pearson & Ixer 2022, J. Archaeol. Sci. Rep. 45: 103556"
+  },
+  {
+   "fact": "The Waun Mawn team now describe a construction sequence abandoned before the monument was completed; Darvill (2022) offered an alternative reading of the site, and John (2024) argued that the circle never existed.",
+   "source": "Parker Pearson et al. 2022, Antiquity 96: 1530-1537; Darvill 2022, Antiquity 96; John 2024, E&G Quaternary Sci. J. 73"
+  },
+  {
+   "fact": "Kellaway (1971) proposed that ice sheets, not people, brought the stones to Salisbury Plain; both sides agree direct evidence for either hypothesis was scant.",
+   "source": "Kellaway 1971, Nature 233: 30-35; John 2024; Bevins et al. 2025"
+  },
+  {
+   "fact": "The 'Newall boulder', collected at Stonehenge by Hawley in 1924 and once taken for a glacial erratic, is rhyolite from Craig Rhos-y-felin, most likely a piece of the broken Stone 32d, with no evidence of glacial transport.",
+   "source": "Bevins et al. 2025, J. Archaeol. Sci. Rep. 66: 105303"
+  },
+  {
+   "fact": "U-Pb ages of more than 500 detrital zircon grains (and apatite) from modern streams around Stonehenge show local recycled sediment and no glacial input: Salisbury Plain stayed unglaciated, making direct glacial transport of the megaliths unlikely.",
+   "source": "Clarke & Kirkland 2026, Communications Earth & Environment 7: 54; Curtin University news, 22 January 2026"
+  },
+  {
+   "fact": "In June 2016, UCL students hauled a block of about one tonne on a Y-shaped sycamore sledge over a timber track; 10 people were enough; about 20 people could move a 2-tonne bluestone, the bluestones' average weight.",
+   "source": "Harris 2016, Public Archaeology 15: 148-156; Live Science, 2 June 2016"
+  },
+  {
+   "fact": "A cattle jaw placed beside Stonehenge's south entrance, dated 2995-2900 BCE, has a tooth whose lead isotopes point to older Palaeozoic rocks such as those around the Preseli Hills; the authors raise the possibility that cattle helped haul the stones.",
+   "source": "Evans et al. 2025, J. Archaeol. Sci. 180: 106269; UCL and BGS news, August 2025"
+  },
+  {
+   "fact": "The main Stonehenge ditch was cut in 3015-2935 cal BCE (95%); well over 100 antlers, many used as picks or rakes and worn, lay on the ditch base.",
+   "source": "Bayliss, Bronk Ramsey & McCormac 1997, Proc. British Academy 92: 39-59"
+  },
+  {
+   "fact": "Stonehenge's circular enclosing ditch, with its bank inside, is about 110 m across (the diameter the Waun Mawn team compared).",
+   "source": "Parker Pearson et al. 2021, Antiquity 95: 85-103; Cleal, Walker & Montague 1995"
+  },
+  {
+   "fact": "Pine postholes found in 1966 in the Stonehenge car park (excavated by Faith and Lance Vatcher) were dug in the eighth and seventh millennia BCE, in the Mesolithic.",
+   "source": "Cleal, Walker & Montague 1995; English Heritage blog, Stonehenge 1965-77"
+  },
+  {
+   "fact": "Stonehenge's Neolithic cremated remains are the largest such assemblage in Britain, deposited over about five centuries from c. 3000 to 2500 BCE; earlier cremations were placed in or beside the Aubrey Holes, which had probably held small bluestones.",
+   "source": "Willis et al. 2016, Antiquity 90: 337-356"
+  },
+  {
+   "fact": "The sarsen circle (30 uprights with lintels) and the trilithons date to about 2620-2480 BCE (Stage 2); the bluestones were rearranged in later stages; the Y and Z holes, the last major features, date to around 1600 BCE.",
+   "source": "Darvill et al. 2012, Antiquity 86: 1021-1040; Parker Pearson et al. 2007; Cleal et al. 1995"
+  },
+  {
+   "fact": "The lintels are fixed with mortise and tenon joints to the uprights and tongue and groove joints to each other, techniques of woodworking; sarsen and flint hammerstones and heaps of sarsen and bluestone waste were found at the site.",
+   "source": "English Heritage, The Stones of Stonehenge and Building Stonehenge; Cleal et al. 1995"
+  },
+  {
+   "fact": "Neolithic farming appears in Britain about 4000 BCE; British Neolithic genomes show incoming continental farmers mostly descended from Aegean farmers by the Mediterranean route.",
+   "source": "Brace et al. 2019, Nature Ecology & Evolution 3: 765-771"
+  },
+  {
+   "fact": "Geoffrey of Monmouth (c. 1136) wrote that Merlin brought the Giants' Ring (Giants' Dance) from Mount Killaraus in Ireland, where giants had set up stones brought from Africa for their healing powers.",
+   "source": "Geoffrey of Monmouth, Historia Regum Britanniae, book 8 (trans. Wright 2007)"
+  },
+  {
+   "fact": "Periglacial fissures in the chalk within the Stonehenge Avenue lie on the monument's solstitial axis (midwinter sunset to midsummer sunrise).",
+   "source": "Allen et al. 2016, Antiquity 90: 991-1008"
+  },
+  {
+   "fact": "Darvill (2022) proposed that the sarsen settings encode a solar calendar of 365.25 days: 30 sarsens for the days of a month (12 months), 5 trilithons for 5 extra days, 4 Station Stones for a leap day.",
+   "source": "Darvill 2022, Antiquity 96: 319-335; Bournemouth University news, March 2022"
+  },
+  {
+   "fact": "Magli and Belmonte (2023) reply that the proposal rests on numerology, astronomical error and unsupported analogy: the number 12 is missing from the monument, and near the solstices the Sun's rising position changes too little to count single days.",
+   "source": "Magli & Belmonte 2023, Antiquity 97, doi:10.15184/aqy.2023.33"
+  },
+  {
+   "fact": "Parker Pearson and the Malagasy archaeologist Ramilisonina proposed, by analogy with Madagascar, that stone monuments were for the ancestors and timber ones for the living.",
+   "source": "Parker Pearson & Ramilisonina 1998, Antiquity 72: 308-326"
+  },
+  {
+   "fact": "Strontium isotopes show at least 10 of 25 cremated individuals from Stonehenge did not spend their lives (the last years before death, which cremated bone records) on the Wessex chalk; west Wales is the most plausible origin.",
+   "source": "Snoeck et al. 2018, Scientific Reports 8: 10790"
+  },
+  {
+   "fact": "Darvill and Wainwright suggested Stonehenge was a place of healing: the bluestones were valued for special, perhaps healing, properties; fragments were chipped off as charms into the nineteenth century; burials in the surrounding landscape show injuries and ill health.",
+   "source": "Darvill & Wainwright 2009, Antiquaries Journal 89: 1-19; reports of April and September 2008"
+  },
+  {
+   "fact": "Pigs at Durrington Walls were mostly killed at about nine months old, so born in spring and slaughtered in midwinter; the settlement is about 3 km from Stonehenge and dates to about 2500 BCE.",
+   "source": "Wright et al. 2014, J. Archaeol. Sci. 52: 497-514; English Heritage, Stonehenge midwinter feasts; Parker Pearson et al. 2007"
+  },
+  {
+   "fact": "Isotopes of 131 pigs from Durrington Walls, Marden, Mount Pleasant and West Kennet show animals raised as far away as Scotland, north-east England and west Wales.",
+   "source": "Madgwick et al. 2019, Science Advances 5: eaau6078"
+  },
+  {
+   "fact": "At midsummer the Sun rises along the Avenue near the Heel Stone; at midwinter it sets on the same axis to the south-west, once seen between the uprights of the largest trilithon.",
+   "source": "Ruggles 1997; English Heritage, The Stones of Stonehenge; Parker Pearson et al. 2024"
+  },
+  {
+   "fact": "November 2026: a multi-technique study found no tested location that matches the full set of properties of the Altar Stone; north-east Scotland (Orcadian Basin) remains the leading region.",
+   "source": "Pirrie et al. 2026"
+  },
+  {
+   "fact": "The core from Stone 58 (108 cm) was drilled in 1958 by Van Moppes of Basingstoke, displayed in the office of Robert Phillips, who took it to the United States (last in Aventura, Florida) and asked for its return on the eve of his 90th birthday.",
+   "source": "English Heritage, 8 May 2019"
+  },
+  {
+   "fact": "The Millennium Stone, about 3 tonnes, slung between two curraghs, slipped its ties and sank off the coast of Wales in June 2000; it was later raised.",
+   "source": "BBC News; Archaeology magazine; Stone Pages"
+  },
+  {
+   "fact": "The pits around Durrington Walls (ring more than 2 km wide, pits up to 10 m across and 5 m deep) were shown to be human-made and Late Neolithic in 2025.",
+   "source": "University of Bradford, 24 November 2025"
+  },
+  {
+   "fact": "The cow jaw was found in 1924; the molar was cut into nine sections covering about six months; the lead is consistent with Palaeozoic rocks such as those of west Wales; the animal was probably female.",
+   "source": "BGS; Evans et al. 2025"
+  }
+ ],
+ "names": [
+  {
+   "name": "Salisbury Plain",
+   "say": "SAWLZ-bree PLAYN"
+  },
+  {
+   "name": "Preseli Hills",
+   "say": "preh-SEL-ee HILLZ"
+  },
+  {
+   "name": "Carn Goedog",
+   "say": "KARN GOY-dog"
+  },
+  {
+   "name": "Craig Rhos-y-felin",
+   "say": "KRYG rohss-uh-VEL-in"
+  },
+  {
+   "name": "Waun Mawn",
+   "say": "WINE MOWN (Mawn rhymes with town)"
+  },
+  {
+   "name": "Geoffrey of Monmouth",
+   "say": "JEF-ree of MON-muth (Monmouth in LEX)"
+  },
+  {
+   "name": "Merlin",
+   "say": "MUR-lin"
+  },
+  {
+   "name": "Herbert Thomas",
+   "say": "HUR-bert TOM-us"
+  },
+  {
+   "name": "Mike Parker Pearson",
+   "say": "MYKE PAR-ker PEER-sun"
+  },
+  {
+   "name": "David Nash",
+   "say": "DAY-vid NASH"
+  },
+  {
+   "name": "Anthony Clarke",
+   "say": "AN-tuh-nee KLARK"
+  },
+  {
+   "name": "Curtin University",
+   "say": "KUR-tin"
+  },
+  {
+   "name": "Orkney",
+   "say": "ORK-nee"
+  },
+  {
+   "name": "Caithness",
+   "say": "KAYTH-ness"
+  },
+  {
+   "name": "Durrington Walls",
+   "say": "DUR-ing-tun WAWLZ"
+  },
+  {
+   "name": "Heel Stone",
+   "say": "HEEL STOHN"
+  },
+  {
+   "name": "sarsen, sarsens",
+   "say": "SAR-sun, SAR-sunz"
+  },
+  {
+   "name": "trilithon, trilithons",
+   "say": "try-LITH-on, try-LITH-onz (singular in LEX)"
+  },
+  {
+   "name": "Neolithic",
+   "say": "nee-uh-LITH-ik"
+  },
+  {
+   "name": "zircon",
+   "say": "ZUR-kon"
+  }
+ ],
+ "say_as": {
+  "Preseli": "Press-elly",
+  "sarsens": "sarsens",
+  "Caithness": "Kayth-ness"
+ },
+ "pictures": [
+  "Stonehenge day",
+  "Stonehenge dusk",
+  "Stonehenge air 1906 to 1920s",
+  "Preseli Hills",
+  "Stonehenge winter solstice sunset"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Why did the builders of Stonehenge leave their tools behind?"
+  },
+  {
+   "chapter": 2,
+   "question": "How do you move a two-tonne stone?"
+  },
+  {
+   "chapter": 3,
+   "question": "Why was a piece of Stonehenge in Florida?"
+  },
+  {
+   "chapter": 4,
+   "question": "Which stone at Stonehenge has no sender?"
+  },
+  {
+   "chapter": 5,
+   "question": "Did ice carry the stones of Stonehenge?"
+  },
+  {
+   "chapter": 6,
+   "question": "Why walk across Britain with a pig?"
+  }
+ ],
+ "words": 1519
+}
