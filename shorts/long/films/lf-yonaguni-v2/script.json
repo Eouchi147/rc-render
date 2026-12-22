@@ -1,0 +1,498 @@
+{
+ "id": "lf-yonaguni-v2",
+ "code": "23.57",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "The builder, or the sea?",
+ "title": "Ten Minutes of Air",
+ "yt_title": "Dive Japan's Underwater Pyramid: Built, or Made by the Sea?",
+ "hook": "You have ten minutes of air.",
+ "claim": "Did people carve the steps under the sea at Yonaguni?",
+ "verdict": "Awaiting discovery",
+ "narrator": "f",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "You have ten minutes of air. Below you, giant steps go down into the blue. Flat floors. Straight walls. Sharp corners.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Some people say that this is a drowned temple. Some say that it is just a rock. Both of them have been down here. And they are still arguing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So we are going to dive it. Step by step, all the way to the bottom. Because the answer may be down there, in the mud, under your feet. Breathe slowly. Let us go.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Five metres: the stairs",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Five metres. This is the top step. We are off Yonaguni, the last island in the west of Japan. On a clear day, you can see Taiwan from the shore.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Divers do not come here for stones. They come for sharks. Every winter, big groups of hammerheads swim past. And in {1986|nineteen eighty-six}, a local diver called Kihachiro Aratake was looking for a good place to watch them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He looked down. And he saw stairs. Stairs for giants. So he gave the place a name. Ruins Point. That name has done a lot of work.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now look at the size of it. It is about twenty-five metres high. That is a building with eight floors. And it is more than a hundred metres long. One geologist measured two hundred and seventy, with everything around it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And look how neat it is. A floor that you could dance on. A wall like a cut cake. A long, narrow channel, like the gutter of a street. If you saw this in a field, you would look for the ticket office.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Ten metres: the shapes",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Ten metres. Here is our first guide. Masaaki Kimura is a marine geologist, from the university in Okinawa. He has studied this rock since {1992|nineteen ninety-two}. Let him show you what he sees.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He sees a road, that goes all the way around the hill. Walls, to hold it. A gate, with flat stones in front. And a channel, to carry the water away.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He sees small dents, in the corners of the steps. To him, that is where somebody pushed a wedge into the stone, to break it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And he sees more. A stadium. A giant turtle. And one rock, as tall as a house, that seems to look back at you. A face, he says. With a hat.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Can you see it too? Careful. Your brain loves faces. It finds them in cars, and in clouds, and in burned toast.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But let us be fair to him. Yes, it is all one piece of rock. That is not the end of the idea. People have cut whole temples out of solid rock. At Petra, in Jordan. At Ellora, in India. It can be done.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So that is the case for the builders. Look at the shapes, it says. And the shapes are very good.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Fifteen metres: the rock",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Fifteen metres. Put your hand on the wall. This is sandstone. Close to twenty million years ago, it was only sand and mud, on the floor of a sea. It piled up, layer on layer. Like a very big cake.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And here is the trick. This rock likes to break in two ways. It splits flat, along the layers. And it cracks straight down, in long lines that cross.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So take your cake. Cut it into squares, from the top. Now pull out a few pieces. What do you have? Stairs. Flat floors, straight walls, sharp corners. And nobody measured anything.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "You do not even need to dive to see it. On the coast nearby, the same steps go down to the sea, in the sun. In {2024|twenty twenty-four}, Japan gave that place a title. Natural monument.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Which brings us to our second guide. Robert Schoch, a geologist from America. He loves a good mystery. He is the man who says that the Sphinx is much older than we think. And he came here hoping for a temple.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He dived dozens of times. He took a hammer. And then he wrote it down. More than ninety-five per cent natural. Maybe people touched it up, here and there. But the rock did the work.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is not easy. To come for a temple, and to go home with a rock.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Seventeen metres: the cave",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Seventeen metres. Swim along the coast with me. There is a hole in the rock, as big as a house. It is a cave. Now point your light at the ceiling.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Stalactites. Long fingers of stone, hanging down. They grow one drop at a time, in the air. Under water, they do not grow. So how did they get down here?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They did not go down. The sea came up. In the Ice Age, so much water was frozen on land that the sea was more than a hundred metres lower. These steps were a hill. You could walk around it, in dry shoes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then the ice melted. The water touched the bottom step around ten thousand years ago. By about seven thousand years ago, it was over the top ones. Give or take, because the ground moves here too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The rock even has its own clock. Some small sea creatures grow on it, like a crust. The oldest that Kimura's team dated are about six thousand two hundred years old. So by then, the sea was here.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So if somebody carved it, they did it before that. Long before the pyramids. Kimura also had a later date, if the land sank. But his own dates from the north coast say that this island has hardly moved.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Could people be here that early? Oh, yes. There were humans on these islands thirty thousand years ago. In {2019|twenty nineteen}, five people paddled from Taiwan to Yonaguni, in a hollow tree. It took them forty-five hours.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Twenty metres: the sea at work",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Twenty metres. More than half your air is gone. And down here, something is moving the stones.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "From {2013|twenty thirteen}, a big Japanese team came back, almost every year. They mapped the sea floor with sound. They sent down a robot with cameras. It made a model with a point for every centimetre.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And they found something that nobody talks about. This is not the only one. There are many of these ruins around the island. Flat tops. Straight sides. Either somebody built a whole coast of temples, or it is a whole coast of the same rock.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then they looked closer. And they caught the builder at work. Pieces of rock, coming loose from the walls. Stones, rubbing the floor flat. Round holes, growing in the rock.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Some people had looked at round holes like these, and seen holes for wooden posts. But you can make one with a pebble, and moving water, and time.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the sea is not finished. It is still making steps, right now. And in all those dives, how many signs of people did they find? One tool? One pot? None. Strong evidence, for the sea.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Twenty-five metres: the mud",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Twenty-five metres. This is the bottom. There is not much air now. So stand still, and think about what people leave behind.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Cutting stone is messy. A carpenter leaves sawdust in every corner. A stone cutter leaves chips, and broken tools, and blocks that went wrong. And lunch. Shells, and bones, and the ashes of a fire.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Cut steps of this size, and you would leave tonnes of it. And mud keeps things. It covers them, one layer at a time, like the pages of a book. And every page can have a date.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So has anybody opened the book? Kimura's team did report finds. A flat stone, with lines on it. A round stone, with an animal. But the exact place, and the layer, and the date? As far as we know, those were never published. So nobody else can check.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And a real dig, in this mud, square by square? As far as we know, it has never happened. Forty years of cameras. Not one trowel.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The oldest home that we know on this island is on a beach. It is about four and a half thousand years old. By then, these steps were deep under water. But an older camp would be down here, with us. Under the mud. Look up. It is time to go.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Up we go. Slowly. Let us weigh it on the way.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Is it local rock, that breaks into steps all by itself? Established. Was it dry land in the Ice Age? Established.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Is the sea still cutting steps today? Strong evidence. Did people walk here, when it was dry? Plausible. They were good sailors. And it was a good hill.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And a monument, carved by people? Awaiting discovery. Nothing that we have found so far needs a human hand. But nobody has dug in the one place where the hand would show.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? One stone tool. Or one old fire, in the mud, against a cut wall. And please, let the people who disagree dig it together.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But what if it is only the sea? Then think about that. No plan. No tools. No hurry. And it made something so good that we looked for the architect for forty years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There is the boat. There is the sun. And you still have a little air. So, who made the steps? The builder, or the sea? Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Rock that breaks into steps",
+   "grade": "Established"
+  },
+  {
+   "claim": "Dry land in the Ice Age",
+   "grade": "Established"
+  },
+  {
+   "claim": "The sea still cuts steps",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "People walked here",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "A monument carved by people",
+   "grade": "Awaiting discovery"
+  }
+ ],
+ "comment_prompt": "The builder, or the sea? Say it in one word.",
+ "description": "You have ten minutes of air. Below you, giant steps go down into the sea off Japan. A drowned temple, or just a rock? We dive the Yonaguni formation step by step, from five metres to the mud at the bottom.\n\n{chapters}\n\nThe verdicts\nLocal rock that breaks into steps by itself: Established\nDry land in the Ice Age: Established\nThe sea is still cutting steps today: Strong evidence\nPeople walked here while it was dry: Plausible\nA monument carved by people: Awaiting discovery\n\nWhat would change our minds: a stone tool or an old fire, sealed in the mud against a cut wall.\n\nSources\nKimura 2004, The Yonaguni underwater ruins: present state and protection, Ocean Newsletter 103 (Ocean Policy R\nKimura 2000, doi:10.3759/tropics.10.5\nKimura, Asato, Nakamura, Sugiyama & Matsuura 2002, Radiocarbon dating of the Tuguru-hama site and beachrocks\nKimura, Ichikawa, Yoshimatsu, Furukawa & Nakamura 2005, Submerged age of the Iseki Point area off Yonaguni (Na\nKimura, Furukawa, Nakamura et al. 2007, Dating of submarine structures off Chatan and a re-examination of the\nRyall 2007, Japan's ancient underwater 'pyramid' mystifies scholars, National Geographic News, 19 September 20\nSchoch, The underwater monument at Yonaguni, Japan (author's website, research highlights); Schoch & McNally 1\nYazaki 1982, Geology of the Yonaguni Jima district, 1:50,000 geological map and explanatory text, Geological S\nOgata, Otsubo & Itoh 2020, doi:10.4157/ejgeo.15.44\nAgency for Cultural Affairs, Sanninudai, Place of Scenic Beauty and Natural Monument (designated 21 February 2\nSunamura 1992, Geomorphology of Rocky Coasts, Wiley\nLambeck, Rouby, Purcell, Sun & Sambridge 2014, doi:10.1073/pnas.1411762111\nHijma, Bradley, Cohen, van der Wal et al. 2025, doi:10.1038/s41586-025-08769-7\nFujita et al. 2016, doi:10.1073/pnas.1607857113\nNakagawa et al. 2010, doi:10.1537/ase.091214\nKaifu, Kuo, Kubota & Jan 2020, doi:10.1038/s41598-020-76831-7\nKaifu et al. 2025, doi:10.1126/sciadv.adv5507\nUNESCO World Heritage List: Petra (no. 326) and Ellora Caves (no. 243)\nSuga, H. et al. 2024, Erosional landforms of sandstone on the seafloor off Yonaguni Island, Association of Jap",
+ "caption": "You have ten minutes of air. Giant steps go down into the sea off Japan, and we dive them one by one: the shapes, the rock, a cave that should be dry, and the mud where the answer may be. A monument carved by people: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Yonaguni #Japan #Underwater #ScubaDiving #AncientMystery #WeighItYourself",
+ "sources": [
+  "Kimura 2004, The Yonaguni underwater ruins: present state and protection, Ocean Newsletter 103 (Ocean Policy Research Foundation)",
+  "Kimura 2000, Paleogeography of the Ryukyu Islands, Tropics 10(1): 5-24, doi:10.3759/tropics.10.5",
+  "Kimura, Asato, Nakamura, Sugiyama & Matsuura 2002, Radiocarbon dating of the Tuguru-hama site and beachrocks, Yonaguni (Nagoya University AMS report)",
+  "Kimura, Ichikawa, Yoshimatsu, Furukawa & Nakamura 2005, Submerged age of the Iseki Point area off Yonaguni (Nagoya University AMS report)",
+  "Kimura, Furukawa, Nakamura et al. 2007, Dating of submarine structures off Chatan and a re-examination of the Yonaguni age (Nagoya University AMS report 18)",
+  "Ryall 2007, Japan's ancient underwater 'pyramid' mystifies scholars, National Geographic News, 19 September 2007",
+  "Schoch, The underwater monument at Yonaguni, Japan (author's website, research highlights); Schoch & McNally 1999, Voices of the Rocks (Harmony Books)",
+  "Yazaki 1982, Geology of the Yonaguni Jima district, 1:50,000 geological map and explanatory text, Geological Survey of Japan",
+  "Ogata, Otsubo & Itoh 2020, Geosites of Yonaguni Island, E-journal GEO 15(1): 44-54, doi:10.4157/ejgeo.15.44",
+  "Agency for Cultural Affairs, Sanninudai, Place of Scenic Beauty and Natural Monument (designated 21 February 2024); Okinawa Prefectural Board of Education, report of 20 October 2023",
+  "Sunamura 1992, Geomorphology of Rocky Coasts, Wiley",
+  "Lambeck, Rouby, Purcell, Sun & Sambridge 2014, PNAS 111(43): 15296-15303, doi:10.1073/pnas.1411762111",
+  "Hijma, Bradley, Cohen, van der Wal et al. 2025, Global sea-level rise in the early Holocene revealed from North Sea peats, Nature 639: 652-657, doi:10.1038/s41586-025-08769-7",
+  "Fujita et al. 2016, PNAS 113(40): 11184-11189, doi:10.1073/pnas.1607857113",
+  "Nakagawa et al. 2010, Anthropological Science 118(3): 173-183, doi:10.1537/ase.091214",
+  "Kaifu, Kuo, Kubota & Jan 2020, Palaeolithic voyage for invisible islands beyond the horizon, Scientific Reports 10: 19785, doi:10.1038/s41598-020-76831-7",
+  "Kaifu et al. 2025, Palaeolithic seafaring in East Asia: an experimental test of the dugout canoe hypothesis, Science Advances, doi:10.1126/sciadv.adv5507",
+  "UNESCO World Heritage List: Petra (no. 326) and Ellora Caves (no. 243)",
+  "Suga, H. et al. 2024, Erosional landforms of sandstone on the seafloor off Yonaguni Island, Association of Japanese Geographers, spring meeting 2024, abstract 121 (surveys 2013 to 2022; erosion seen in progress; many ruin-like landforms; no archaeological finds)"
+ ],
+ "facts": [
+  {
+   "fact": "In 1986 a local diver, Kihachiro Aratake, came upon a stair-like structure off Yonaguni's south coast, named the spot 'Iseki Point' (Ruins Point) and began surveying it as a dive site; the University of the Ryukyus survey team under Masaaki Kimura began work in 1992, using scuba, a 3-D sonar (SeaBat), robots, laser and aerial surveys of the land, and beryllium-10 and carbon-14 dating.",
+   "source": "Kimura 2004, Ocean Newsletter 103 (his own account); Ryall 2007, National Geographic News"
+  },
+  {
+   "fact": "Kimura's 'Monument No. 1' (the main hill), about 100 m offshore, rises from about 25 m depth as a stepped form about 270 m east-west, 120 m north-south and about 26 m high.",
+   "source": "Kimura 2004, Ocean Newsletter 103"
+  },
+  {
+   "fact": "Kimura's case: dents at the corners of Monument No. 1 and of retaining walls read as wedge and lever marks; a loop road with megaliths set aside along it; retaining walls; a gate with paving stones; drainage ditches; a stadium, a turtle-shaped 'temple', an obelisk-like stone, and a face rock about 7 m tall; finds including stone tools, an incised stone tablet that came out from behind a fallen megalith of the loop road's wall after a 1994 typhoon, and a round stone about 70 cm across carved with an animal; he compared the main hill to Okinawan gusuku castles such as Shuri Castle; in 1998 his team filed a notice of discovery with the Okinawa Prefectural Board of Education.",
+   "source": "Kimura 2004, Ocean Newsletter 103"
+  },
+  {
+   "fact": "Kimura's age estimates changed: in 2000 'greater than 6,000 years old'; in 2004 'about 10,000 years or earlier', made by people on land; in 2007 he told a conference the ruins were at least 5,000 years old and had sunk in an earthquake; the 2007 Nagoya report proposes formation on land about 3,000 to 2,000 years ago, then submergence by crustal subsidence.",
+   "source": "Kimura 2000, Tropics 10: 5-24; Kimura 2004, Ocean Newsletter 103; Ryall 2007, National Geographic; Kimura et al. 2007, Nagoya University AMS report 18"
+  },
+  {
+   "fact": "Kimura's team dated corals and coralline algae growing on the Iseki Point structures (7 to 30 m depth): a continuous run of ages back to about 6,199 cal BP, from which they concluded the area may have formed on land before then.",
+   "source": "Kimura et al. 2005, Nagoya University AMS report (Submerged age of the Iseki Point area)"
+  },
+  {
+   "fact": "The Hikawa submarine stalactite cave, found in 1998 about 500 m off Hikawa on Yonaguni's south coast at 17 m depth (entrance about 20 m wide and 15 m high), holds stalactites with radiocarbon ages from about 12,600 to over 38,000 years BP (the authors note that dead carbon makes stalactite ages too old and allow a wide margin); stalactites form in air, so the cave was once dry.",
+   "source": "Kimura et al. 2005, Nagoya University AMS report"
+  },
+  {
+   "fact": "Kimura's team dated shells and corals from the Tuguru-hama site and beachrocks on Yonaguni's north coast: the site's lower layer about 4,410 cal BP (the oldest Neolithic date in the Sakishima region), and the north coast has stayed within about 5 m of present sea level since about 6,500 years ago, consistent with the sea-level curve.",
+   "source": "Kimura, Asato, Nakamura, Sugiyama & Matsuura 2002, Nagoya University AMS report; Okinawa Prefecture (Tuguru-hama: Shimotabaru-type culture, no pottery)"
+  },
+  {
+   "fact": "Yonaguni's bedrock is the Miocene Yaeyama Group, a sand-dominated alternation of sandstone and shale (flysch facies); foraminifera correlate it with the Middle Miocene (others give Early Miocene, about 20 million years); the south-east coast from Sanninudai to Arakawabana is a fault-line and wave-cut coast.",
+   "source": "Yazaki 1982, Geological Survey of Japan 1:50,000 map 'Yonaguni Jima'; Schoch, The Underwater Monument at Yonaguni, Japan (author's website)"
+  },
+  {
+   "fact": "Sanninudai, on Yonaguni's south-east coast (about 1.3 km of rocky coast), was designated a national Place of Scenic Beauty and Natural Monument on 21 February 2024: landforms formed by weathering and erosion of sandstone layers with well-developed faults and joints; the strata derive from sand and mud carried from the Eurasian continent and hold trace fossils of sea-floor animals.",
+   "source": "Agency for Cultural Affairs, Cultural Heritage Online, Sanninudai (designation 21 Feb 2024); Okinawa Prefectural Board of Education, report of 20 October 2023; Ryukyu Shimpo, 20 October 2023"
+  },
+  {
+   "fact": "Robert Schoch made dozens of dives at Yonaguni, collecting samples with hammer and chisel; he had hoped to find evidence of monumental stonework from the end of the last Ice Age, but concluded the monument is 'primarily a natural structure' (perhaps 'over 95% natural'), the rock breaking neatly along horizontal and vertical planes, underwater and on the island; parts may have been 'touched up' by people.",
+   "source": "Schoch, The Underwater Monument at Yonaguni, Japan (author's website, research highlights)"
+  },
+  {
+   "fact": "Neither Japan's Agency for Cultural Affairs nor Okinawa Prefecture recognises the Yonaguni formation as an important cultural property, and neither has carried out official research there.",
+   "source": "Ryall 2007, National Geographic News; Kimura 2004 (notice of 1998 filed, no protection given)"
+  },
+  {
+   "fact": "Global mean sea level rose about 37.7 m (2 sigma 29.3 to 42.2 m) between 11,000 and 3,000 years ago by the North Sea record, against 45 to 55 m in far-field curves: specialists still differ by several metres on the early Holocene rise. In Okinawa the rise continued until about 7,000 cal BP, with a mid-Holocene highstand about 2.7 m above present at about 6,760 cal BP.",
+   "source": "Hijma et al. 2025, Nature 639: 652-657; Lambeck et al. 2014, PNAS 111: 15296-15303; Hongo et al. 2015, JpGU abstract"
+  },
+  {
+   "fact": "Modern humans crossed to the Ryukyu Islands about 35,000 to 30,000 years ago (Sakitari Cave, Okinawa, shell tools and fishhooks); human bones from Shiraho-Saonetabaru Cave on Ishigaki date to 20,000 to 16,000 radiocarbon years BP.",
+   "source": "Fujita et al. 2016, PNAS 113: 11184-11189; Kaifu et al. 2020, Scientific Reports 10: 19785; Nakagawa et al. 2010, Anthropological Science 118: 173-183"
+  },
+  {
+   "fact": "In July 2019, five paddlers (four men, one woman) took a 7.5 m dugout made with stone axes from Taiwan to Yonaguni: 225 km in 45 hours 10 minutes, steering by sun, stars and swells.",
+   "source": "Kaifu et al. 2025, Science Advances, doi:10.1126/sciadv.adv5507; National Museum of Nature and Science project page; University of Tokyo press release, 25 June 2025"
+  },
+  {
+   "fact": "The Titanic was 882 ft 9 in (about 269 m) long, about the length Kimura gives for the main mass (about 270 m).",
+   "source": "Encyclopaedia Britannica, Titanic; Kimura 2004"
+  },
+  {
+   "fact": "Taiwan, about 107 to 111 km from Yonaguni at the closest point, is visible from the island on a clear day.",
+   "source": "Yazaki 1982 (110 km); Ogata, Otsubo & Itoh 2020 (outcrops overlooking Taiwan); Cape Irizaki entry (107.4 km)"
+  },
+  {
+   "fact": "Systematic joints in layered sedimentary rock commonly form in sets perpendicular to bedding, often two sets at high angles to each other; waves quarry out joint-bounded blocks on rocky coasts.",
+   "source": "Pollard & Aydin 1988, GSA Bulletin 100: 1181-1204; Sunamura 1992, Geomorphology of Rocky Coasts"
+  },
+  {
+   "fact": "Splitting stone with wedges leaves rows of wedge holes along the line of the split; quarries keep debris, broken tools and abandoned blocks.",
+   "source": "Klemm & Klemm 2008, Stones and Quarries in Ancient Egypt"
+  },
+  {
+   "fact": "Petra's monuments and the Kailasa temple at Ellora are carved out of living rock.",
+   "source": "UNESCO World Heritage List, Petra (326) and Ellora Caves (243)"
+  },
+  {
+   "fact": "In 1986 Aratake was looking for places to watch hammerhead sharks, which gather off Yonaguni in winter.",
+   "source": "Wikipedia, Yonaguni Monument"
+  },
+  {
+   "fact": "Surveys by Kyushu University and partners (diving in 2013 and 2016 to 2022, multibeam sonar in 2017 and 2018, a robot with cameras in 2021, 1 cm grid) found many flat-topped, ruin-like landforms off the western tip and the east coast, saw rock coming loose, abrasion, gravel forming and potholes in progress, and found no artefacts or traces of human activity.",
+   "source": "Suga et al. 2024, Association of Japanese Geographers, abstract 121"
+  },
+  {
+   "fact": "Kimura and colleagues read post-hole-like depressions as possible human work in the 1990s.",
+   "source": "Kimura et al. 1999, as summarised in Japanese reviews"
+  },
+  {
+   "fact": "Robert Schoch is also known for the argument that the Great Sphinx is older than the accepted date.",
+   "source": "Schoch 1992"
+  }
+ ],
+ "names": [
+  {
+   "name": "Yonaguni",
+   "say": "yoh-nah-GOO-nee (in LEX)"
+  },
+  {
+   "name": "Kihachiro Aratake",
+   "say": "kee-HAH-chee-roh ah-rah-TAH-keh"
+  },
+  {
+   "name": "Iseki",
+   "say": "ee-SEH-kee"
+  },
+  {
+   "name": "Ryukyus",
+   "say": "ree-OO-kyooz (University of the Ryukyus)"
+  },
+  {
+   "name": "Masaaki Kimura",
+   "say": "mah-sah-AH-kee kee-MOO-rah (both in LEX)"
+  },
+  {
+   "name": "Robert Schoch",
+   "say": "SHOCK (in LEX)"
+  },
+  {
+   "name": "Okinawa",
+   "say": "oh-kee-NAH-wah"
+  },
+  {
+   "name": "Taiwan",
+   "say": "tie-WAHN"
+  },
+  {
+   "name": "Titanic",
+   "say": "tie-TAN-ik"
+  },
+  {
+   "name": "Petra",
+   "say": "PET-ruh"
+  },
+  {
+   "name": "Ellora",
+   "say": "eh-LOR-uh (in LEX)"
+  },
+  {
+   "name": "Atlantis",
+   "say": "at-LAN-tis"
+  }
+ ],
+ "say_as": {
+  "Yonaguni": "Yoh-nah-goo-nee",
+  "Kihachiro Aratake": "Kee-hah-chee-ro Ah-rah-tah-keh",
+  "Masaaki Kimura": "Mah-sah-kee Kee-moo-rah",
+  "Kimura": "Kee-moo-rah",
+  "Schoch": "Shock",
+  "Ellora": "El-lora"
+ },
+ "pictures": [
+  "yonaguni/steps",
+  "yonaguni/diver",
+  "yonaguni/two",
+  "yonaguni/trench",
+  "yonaguni/terrace",
+  "yonaguni/floor",
+  "yonaguni/gap",
+  "yonaguni/canyon",
+  "yonaguni/isle"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Who found the stairs under the sea?"
+  },
+  {
+   "chapter": 2,
+   "question": "Do you see a face in this rock?"
+  },
+  {
+   "chapter": 3,
+   "question": "How does a rock break into stairs?"
+  },
+  {
+   "chapter": 4,
+   "question": "Why is there a dry cave under the sea?"
+  },
+  {
+   "chapter": 5,
+   "question": "Is the sea still making steps?"
+  },
+  {
+   "chapter": 6,
+   "question": "Why has nobody dug at Yonaguni?"
+  }
+ ],
+ "words": 1544
+}
