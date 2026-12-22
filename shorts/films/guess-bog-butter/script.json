@@ -1,0 +1,92 @@
+{
+ "id": "guess-bog-butter",
+ "code": "22.75",
+ "series": "What Is It?",
+ "engine": "engine-quiz",
+ "title": "The Lump in the Bog",
+ "hook": "It weighs thirteen kilos, it is 2,300 years old, and it came out of a bog.",
+ "claim": "Is the waxy stuff buried in Irish bogs really butter?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This lump came out of a bog in Ireland. It weighs about {13|thirteen} kilos, and it is {2,300|twenty-three hundred} years old. What is it?"
+  },
+  {
+   "say": "It is not alone. Up to {500|five hundred} have turned up in Ireland. Pale, waxy lumps. Some in wooden bowls. One in an animal's bladder."
+  },
+  {
+   "say": "So is it A, candle wax? B, soap? Or C, butter?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Butter. Chemists tested {32|thirty-two} lumps. At least {26|twenty-six} were fat from milk."
+  },
+  {
+   "say": "The oldest is more than {3,600|thirty-six hundred} years old. That is butter from the Bronze Age."
+  },
+  {
+   "say": "How does butter last that long? Think of the bog as a fridge. Acid water, and no air. So very little rots."
+  },
+  {
+   "say": "But why bury it? To save it for later? Or as a gift to the gods? The scientists doubt there was one single reason."
+  },
+  {
+   "say": "Is it butter? Established. Why it is there is still an open question. So, one slice of toast, with Bronze Age butter. Would you take a bite?"
+  }
+ ],
+ "caption": "People in Ireland and Scotland put butter in bogs for thousands of years, and some of it is still there. Chemists have tested it: most of it really is fat from milk. Why they buried it is still open. One slice of toast with Bronze Age butter: yes or no?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Ireland #Archaeology #FoodHistory #BronzeAge #WeighItYourself",
+ "sources": "Smyth and others 2019, Scientific Reports 9, 4559 (doi:10.1038/s41598-019-40975-y) · University College Dublin, 14 March 2019",
+ "checks": [
+  {
+   "claim": "The lump of about 13 kg, 2,325 years old, from Rosberry, County Kildare",
+   "source": "https://www.ucd.ie/newsandopinion/news/2019/march/14/irishbogbutterproventobe3500yearspastitsbestbeforedate/",
+   "quote": "a 2,325-year-old bog butter weighing almost 13.5kgs recovered from Rosberry in County Kildare"
+  },
+  {
+   "claim": "Up to about 500 found in Ireland",
+   "source": "https://link.springer.com/10.1038/s41598-019-40975-y",
+   "quote": "may approach 500 specimens"
+  },
+  {
+   "claim": "Pale and waxy",
+   "source": "https://link.springer.com/10.1038/s41598-019-40975-y",
+   "quote": "large, white to yellow waxy deposits"
+  },
+  {
+   "claim": "Bowls and a bladder",
+   "source": "https://www.ucd.ie/newsandopinion/news/2019/march/14/irishbogbutterproventobe3500yearspastitsbestbeforedate/",
+   "quote": "small, round-based wooden bowls / animal bladder / wooden mether / leather wrap"
+  },
+  {
+   "claim": "32 tested, 26 surely milk fat; three more probably, three could not be told",
+   "source": "https://link.springer.com/10.1038/s41598-019-40975-y",
+   "quote": "twenty-six (81%) of the Irish specimens could confidently be assigned a ruminant dairy fat origin"
+  },
+  {
+   "claim": "The oldest, Knockdrin, 1745 to 1635 BC, so at least 3,650 years",
+   "source": "https://www.ucd.ie/newsandopinion/news/2019/march/14/irishbogbutterproventobe3500yearspastitsbestbeforedate/",
+   "quote": "The earliest dated sample, Knockdrin, from between 1745-1635 BC."
+  },
+  {
+   "claim": "Why it lasts",
+   "source": "https://link.springer.com/10.1038/s41598-019-40975-y",
+   "quote": "the acidic, anaerobic environment of bogs / the remarkable preservative properties of peat bogs are well known"
+  },
+  {
+   "claim": "Why buried: later meals or offerings, and no single reason",
+   "source": "https://www.ucd.ie/newsandopinion/news/2019/march/14/irishbogbutterproventobe3500yearspastitsbestbeforedate/",
+   "quote": "it is unlikely there was a single reason for the deposition of bog butter over four millennia / In certain periods they may have been votive deposits, while at other points in time it may have been more about storage."
+  },
+  {
+   "claim": "Scotland too: six of nine were milk fat, three were meat fat",
+   "source": "https://link.springer.com/10.1038/s41598-019-40975-y",
+   "quote": "six of the bog butters derived from a ruminant dairy source and three from ruminant carcass fat"
+  }
+ ],
+ "ask": "One slice of toast with Bronze Age butter: would you take a bite?"
+}
