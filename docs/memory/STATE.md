@@ -22,6 +22,15 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 - narrators/: the three narrators the owner picked on 6 Dec 2026 (A, D, F, free OpenRouter models). The secret OPENROUTER_API_KEY is not in this repo, so takes come from KINOFORGE's voice lane (D8).
 - assets/ finds pictures on Commons (public domain, CC0, CC BY; no share-alike), research/ reads public view counts.
 
+## New long films, 25.01 to 25.21 (added 22 Dec 2026)
+
+- shorts/long/: 21 films of about ten minutes, 1920 x 1080 (list: topics.json). films/<id>/ holds script.json (words, facts with sources, YouTube text) and film.js (87 to 124 scenes); engine: shorts/engine-long/; guides: SCRIPT_BRIEF.md, LONG.md, SCENE_BRIEF.md. This lane is separate from shorts/long-wide/ (the remakes).
+- Checks: lint.py (words), thin.mjs (layout and missed cues), nan.mjs (dead movements), late.mjs (words that arrive too late to read).
+- Voices: takes.py writes a KINOFORGE voice job; fetch.py brings the newest take of each part. Music: score.py, a key, figure and texture for every chapter.
+- Render: push shorts/long/jobs/<name>.json with mode check, render or preview (workflow long-films.yml). Output goes to the draft release rc-shorts, never to films.
+- Thumbnails: thumb.mjs with thumbs.json. Review page: review.py and review.html.
+- Written, sourced, drawn and looked over on 22 Dec 2026. Not voiced and not approved yet.
+
 ## Not verified on 17 Nov
 
 - The runner queue and the latest runs.

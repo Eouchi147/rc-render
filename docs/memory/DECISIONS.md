@@ -21,3 +21,5 @@ D7 · 21 Dec 2026 · Pictures are public domain, CC0 or CC BY only, with the cre
 D8 · 22 Dec 2026 · The narrations for the New Evidence shorts are recorded in KINOFORGE's voice lane (its branch claude/project-thread-xda1aa, stories rc-*); no key is added here. The picked take of each film is listed in shorts/voices.json. Source: the owner's answer on 22 Dec 2026.
 
 D9 · 22 Dec 2026 · The land around Jerusalem is called Palestine, not Israel, in every film, caption and note. The names of institutions and ancient inscriptions keep their own wording. Source: the owner's message of 22 Dec 2026 (the second sentence is Claude's reading, for the owner to correct).
+
+D10 · 22 Dec 2026 · The new long films use their own lane, shorts/long/ and shorts/engine-long/, and none repeats a topic of the 35 older ones; remakes stay in shorts/long-wide/. Source: the owner's request of 22 Dec 2026 for many more long films.

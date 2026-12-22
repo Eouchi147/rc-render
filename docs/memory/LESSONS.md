@@ -23,3 +23,9 @@ L8 · 22 Dec 2026 · While applying the Palestine rule, a cited paper's real tit
 L9 · 22 Dec 2026 · Runs failed in several batches at the install step: a slow mirror, then `timeout sudo sh -c apt-get` stopped the shell and left apt-get holding the lock, so every retry failed. ubuntu-latest also moved to 26.04, which Playwright 1.56 does not know. Rule: install with shorts/tools/apt.sh, pin ubuntu-24.04, and end an install step with a check that the program is there.
 
 L10 · 22 Dec 2026 · Other batches merged this branch, its job files started again there, and the second runs replaced four finished drafts and four voice takes after they had been checked. Rule: a lane starts nothing on a merge commit, and the file in the release is checked again right before it is published.
+
+L11 · 22 Dec 2026 · About 430 words in the long films came in as their scene ended, too late to read; stills taken at the end of a scene hid it. Rule: measure how long every word is on screen (shorts/long/late.mjs), do not judge it from a still.
+
+L12 · 22 Dec 2026 · Two films had their own copy of a map fix, so when the engine got the same fix their land and sea changed places. Rule: after an engine change, look at every film that draws with that part, and take local copies out.
+
+L13 · 22 Dec 2026 · Picture credits copied from Commons can hold an author's email address. Rule: search new credits for @ before the first commit.
