@@ -87,7 +87,7 @@ function shotsOf(s) {
   for (let k = 1; k < n; k++) { const t = startNear(s, s.t0 + len * k / n); if (out.length && t < out.at(-1).t + 1.8) continue; const second = who.find(w => Math.abs(w[0] - who[0][0]) > 190); out.push(k === 1 ? { t, w: who[0] } : { t, w: second || 0 }); }
   return out;
 }
-function closer(c, s, t) { const k = (s.shots || []).filter(o => t >= o.t).at(-1); if (!k || !k.w) return; const [x0, z0, v, y0] = k.w, z = z0 * (1 + .012 * (t - k.t)), half = 540 / z, x = Math.max(half, Math.min(1080 - half, x0 + (v || 0) * (k.t - s.t0))); if (y0 !== undefined) { const y = Math.max(760 / z, y0); c.translate(540, 760); c.scale(z, z); c.translate(-x, -y); return; } c.translate(540, EDIT.feet); c.scale(z, z); c.translate(-x, -EDIT.feet); }
+function closer(c, s, t) { const k = (s.shots || []).filter(o => t >= o.t).at(-1); if (!k || !k.w) return; const [x0, z0, v, y0] = k.w, z = z0 * (1 + .012 * (t - k.t)), half = 540 / z, x = Math.max(half, Math.min(1080 - half, x0 + (v || 0) * (t - s.t0))); if (y0 !== undefined) { const y = Math.max(760 / z, y0); c.translate(540, 760); c.scale(z, z); c.translate(-x, -y); return; } c.translate(540, EDIT.feet); c.scale(z, z); c.translate(-x, -EDIT.feet); }
 // ---- one scene
 function drawScene(c, s, t) {
   const q = cl((t - s.t0) / (s.t1 - s.t0 + .7)), lt = t - s.t0; s.now = t; if (!s.B) s.B = SETS[s.set].build(s); // cached layers
