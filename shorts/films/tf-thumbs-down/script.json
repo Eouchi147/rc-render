@@ -1,0 +1,87 @@
+{
+ "id": "tf-thumbs-down",
+ "code": "22.39",
+ "series": "True or False?",
+ "engine": "engine-quiz",
+ "title": "Did Thumbs Down Mean Death?",
+ "hook": "Your thumbs up may have killed him.",
+ "claim": "Do Roman writers say that thumbs down meant death for a gladiator?",
+ "verdict": "Open question",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Put your thumb up. In ancient Rome, you may have just killed a man."
+  },
+  {
+   "say": "The gladiator is beaten. The crowd points its thumbs down, and he dies. And Roman writers say so. True, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "False. The poet Juvenal says the crowd ordered a death with a turned thumb. Turned which way? He never says."
+  },
+  {
+   "say": "The picture in your head was painted in {1872|eighteen seventy-two}, by Jean-Léon Gérôme. A row of Vestal Virgins, thumbs pointing down."
+  },
+  {
+   "say": "Then a classicist, Anthony Corbeill, went back to the Roman texts. His reading is the reverse. Thumb up: kill him. Thumb pressed on a closed fist: let him live."
+  },
+  {
+   "say": "And this clay medallion, found in France, shows a draw. Both men, it says, were released still standing. An official makes a sign. Corbeill sees a pressed thumb."
+  },
+  {
+   "say": "So, thumbs down for death? Open question. The turned thumb was real. The direction is lost."
+  },
+  {
+   "say": "Which leaves your like button. Are you saving this gladiator, or finishing him off? Thumb, or fist? Vote below."
+  }
+ ],
+ "caption": "Everyone knows that thumbs down killed the gladiator. But the Romans only wrote of a turned thumb, and never said which way. One classicist thinks thumbs up was the deadly one. So: thumb, or fist? Vote in the comments.\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Gladiator #AncientRome #TrueOrFalse #HistoryMyths #WeighItYourself",
+ "sources": "Juvenal, Satires 3.36 · Corbeill 1997, Thumbs in Ancient Rome, Memoirs of the American Academy in Rome 42 · Gérôme, Pollice Verso, 1872, Phoenix Art Museum",
+ "checks": [
+  {
+   "claim": "Juvenal: the crowd orders the kill with a turn of the thumb (verso pollice); the direction is not known",
+   "source": "https://penelope.uchicago.edu/encyclopaedia_romana/gladiators/polliceverso.html",
+   "quote": "win applause by slaying whomsoever the mob with a turn of the thumb bids them slay / the manner or direction is not known"
+  },
+  {
+   "claim": "Gérôme's painting of 1872, in Phoenix, spread the idea of thumbs down",
+   "source": "https://penelope.uchicago.edu/encyclopaedia_romana/gladiators/polliceverso.html",
+   "quote": "perpetuated that mistaken notion"
+  },
+  {
+   "claim": "The painting shows spectators, Vestals among them, giving the thumbs down; no Roman writer describes the gesture",
+   "source": "https://www.badancient.com/claims/thumbs-up-thumbs-down/",
+   "quote": "the accuracy of the painting was challenged within months of it being publicly displayed"
+  },
+  {
+   "claim": "Corbeill: a reprieve was a closed fist with the thumb outside, and thumb up condemned",
+   "source": "https://www.badancient.com/claims/thumbs-up-thumbs-down/",
+   "quote": "a closed fist, probably with the thumb outside"
+  },
+  {
+   "claim": "Corbeill: thumbs up meant kill, a closed fist with the thumb wrapped round meant spare",
+   "source": "https://en.wikipedia.org/wiki/Pollice_verso",
+   "quote": "a closed fist with a wraparound thumb"
+  },
+  {
+   "claim": "The terracotta medallion from Cavillargues, 16 cm, now in Nîmes, reads STANTES MISSI, released still standing",
+   "source": "https://en.wikipedia.org/wiki/Cavillargues_medallion",
+   "quote": "STANTES MISSI (released [while still] standing)"
+  },
+  {
+   "claim": "Corbeill reads the hand of the official on the right as the pressed thumb, the sign of mercy",
+   "source": "https://en.wikipedia.org/wiki/Cavillargues_medallion",
+   "quote": "Anthony Corbeill believes the right-hand official signals pollices premere, the mercy gesture for a drawn fight (paraphrased by the reader)"
+  }
+ ],
+ "say_as": {
+  "Juvenal": "Joo venal",
+  "Gérôme": "Zhay rohm",
+  "Corbeill": "Cor bile"
+ },
+ "ask": "Thumb, or fist?"
+}
