@@ -1,0 +1,98 @@
+{
+ "id": "gloucester-1682",
+ "code": "18.47",
+ "series": "What Sank It?",
+ "format": "WS",
+ "engine": "engine-lw",
+ "replaces": "hunley",
+ "title": "Who Sank the Ship Carrying the Next King?",
+ "hook": "Hang the pilot. Now.",
+ "claim": "Who was to blame for the loss of HMS Gloucester in 1682?",
+ "verdict": "Open question",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "The future king of England survived this shipwreck. Then he demanded that the pilot be hanged at once."
+  },
+  {
+   "say": "May {1682|sixteen eighty-two}. The Gloucester carries James, Duke of York, past the sandbanks of Norfolk. About {330|three hundred and thirty} aboard."
+  },
+  {
+   "say": "That evening, an argument. The pilot, James Ayres, wants to hug the coast. The ship's master wants the deep sea."
+  },
+  {
+   "say": "The Duke picks a third way: straight down the middle."
+  },
+  {
+   "say": "At half past five in the morning she hits a sandbank. Within an hour, she is gone."
+  },
+  {
+   "say": "The Duke left late, trying to save a strongbox of papers. Between {130|a hundred and thirty} and {250|two hundred and fifty} people drowned."
+  },
+  {
+   "say": "He blamed the pilot, who went to prison and walked out after a year. Some whispered about a plot to kill the Duke."
+  },
+  {
+   "say": "Two brothers found her in {2007|two thousand and seven}, with wine still sealed in the bottles. The bell proved her name. Whose fault was it? Open question."
+  },
+  {
+   "say": "Three years later, the Duke was king. So who sank the Gloucester: the pilot, the master, or the Duke?"
+  }
+ ],
+ "shots": [
+  "HOOK, the striking image: a big two-deck warship of the 1680s aground at dawn, leaning, one small boat rowing away with a crown above it. Huge text 'Hang the pilot. Now.' No gallows, no bodies.",
+  "Map: England's east coast and the North Sea, pin and label 'Off Great Yarmouth, 6 May 1682'. The ship side on in calm evening sea; counter to 330 and the words 'people aboard'. A small crown over the stern, label 'James, Duke of York'.",
+  "The key diagram of the film, seen from above: coast on the left, long pale sandbank shapes in the middle, dark deep water on the right. Two routes draw in turn: 'THE PILOT: hug the coast' and 'THE MASTER: deep sea'. Not to scale, say so small: 'diagram, not to scale'.",
+  "Same diagram, a third line draws between the two, straight towards a sandbank: 'THE DUKE: the middle'. A small crown travels on it.",
+  "Side view: the hull strikes the bank, the ship leans, water rises. Clock 5:30 then 6:30. Label 'Leman and Ower sandbank'.",
+  "A small boat with a chest marked 'papers' beside the sinking ship. Counter '130 to 250 drowned'. Calm sea, no people in the water.",
+  "Detective board, three suspect cards: 'THE PILOT' (blamed, one year in prison), 'THE MASTER' (wanted deep water), 'THE DUKE' (chose the course). A paper slip 'A plot?' with a question mark.",
+  "The wreck on the sea floor: cannon, a bell with '1681' on it, a sealed wine bottle. '2007 found', '2012 bell confirms it', '45 km offshore'. Then the verdict ladder: 'Open question'.",
+  "Crown and '1685' (James becomes king). Closing question card: 'Who sank her?' with 'The pilot · The master · The Duke'."
+ ],
+ "geo": {
+  "lat": 53.0,
+  "lon": 2.0,
+  "label": "off Great Yarmouth",
+  "region": "Norfolk, England"
+ },
+ "data": {
+  "suspects": [
+   "The pilot",
+   "The master",
+   "The Duke"
+  ],
+  "guilty": "Open: the Duke chose the course between the two his officers advised, and blamed the pilot",
+  "routes": {
+   "pilot": "close to the coast",
+   "master": "deep sea",
+   "duke": "middle course"
+  },
+  "aboard_about": 330,
+  "drowned": "130 to 250",
+  "ran_aground": "5:30 am, 6 May 1682",
+  "sank_within": "an hour",
+  "sandbank": "Leman and Ower",
+  "offshore_km": 45,
+  "found": 2007,
+  "bell_cast": 1681,
+  "identified": 2012,
+  "made_public": 2022,
+  "crowned_king": 1685,
+  "names": {
+   "pilot": "James Ayres",
+   "master": "Benjamin Holmes",
+   "duke": "James, Duke of York (later James II)",
+   "finders": "Lincoln and Julian Barnwell"
+  },
+  "note": "wreck position is approximate; do not print coordinates (protected site)"
+ },
+ "caption": "The ship carrying the next king of England hit a sandbank and sank within an hour. His pilot said go left, his ship's master said go right, and the Duke picked the middle. Then he demanded the pilot be hanged. Who sank the Gloucester: the pilot, the master, or the Duke?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#HMSGloucester #Shipwreck #Norfolk #History #WeighItYourself",
+ "sources": "Royal Museums Greenwich, HMS Gloucester · University of East Anglia news release, 10 June 2022 · Wikipedia, HMS Gloucester (1654)",
+ "say_as": {
+  "Gloucester": "Gloster",
+  "Ayres": "Airs"
+ }
+}

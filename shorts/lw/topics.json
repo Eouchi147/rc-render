@@ -508,11 +508,11 @@
   },
   {
    "code": "18.47",
-   "id": "hunley",
+   "id": "gloucester-1682",
    "format": "WS",
    "series": "What Sank It?",
-   "title": "What Killed the Crew of the First Combat Submarine?",
-   "angle": "H.L. Hunley, 1864: sank the USS Housatonic and never returned; raised 2000; the eight men were found at their stations; suspects: its own torpedo's blast wave (Lance et al. 2017, PLOS ONE), suffocation, a lucky shot. The Friends of the Hunley dispute the blast idea.",
+   "title": "Who Sank the Ship Carrying the Next King?",
+   "angle": "HMS Gloucester 1682, the Duke of York aboard; three routes, he took the middle one. Replaces hunley (batch 20 has it).",
    "narrator": "d",
    "mood": "tense",
    "worker": 11
@@ -860,11 +860,11 @@
   },
   {
    "code": "18.79",
-   "id": "herculaneum-ashes",
+   "id": "porcelain-wreck",
    "format": "JI",
    "series": "Just In",
-   "title": "Herculaneum: New From the Ashes",
-   "angle": "Archaeology magazine's top ten of 2026: \"From the Ashes\", Herculaneum. If it is about reading the scrolls, find another angle the catalogue has not used, or take the alternate.",
+   "title": "A Watchmaker Found a Ship Full of Chinese Porcelain",
+   "angle": "Replaces herculaneum-ashes; see films/porcelain-wreck.",
    "narrator": "f",
    "mood": "tense",
    "worker": 7
