@@ -33,3 +33,7 @@ start, strings that grow with the story, almost nothing under the verdict, and t
 
 ## Facts to look at again on the day a film is posted
 wr-luzia (reopening year), wr-hokulea (still sailing), wr-timbuktu (the city's safety), wr-archimedes (two more leaves are still missing), wr-silphium (the count of plants).
+
+## The edit
+Scenes longer than about 6.4 seconds get closer shots by themselves, cut on the start of a phrase (shotsOf in core.js). `near: 0` on a scene keeps it wide,
+`near: [[x, zoom], [x, zoom]]` chooses what the closer shots look at. A scene whose `front` writes words is left alone, so its words are never cropped.

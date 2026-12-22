@@ -54,12 +54,13 @@ async function boot(film, tl, picdir, cred) {
     if (i) events.push([s.t0, 'air']); (s.ev || []).forEach(e => events.push([ref(e[0], s), e[1]]));
     if (s.set === 'record') events.push([ref('@' + S0.verdict.split(' ')[0], s), 'verdict']);
     if (s.slug) { s.slugT = ref(s.slugAt || '+0.35', s); events.push([s.slugT, 'figure']); } });
+  SC.forEach((s, i) => { if (i) s.shots = shotsOf(s); });
   const img = {}; for (const n of [...new Set([f.photo, ...SC.map(s => s.photo)].filter(Boolean).map(p => p.src || p))]) { const m = new Image(); m.src = picdir + '/' + n + '.jpg'; try { await m.decode(); img[n] = m; } catch { (window.MISS ||= []).push('image ' + n); } }
   PHOTO = { img, f: f.photo };
   caps = []; let g = [], len = 0; const flush = () => { if (g.length) caps.push(g); g = []; len = 0; };
   WORDS.forEach(w => { if (g.length && (g[0].beat !== w.beat || len + w.w.length > 34)) flush(); g.push(w); len += w.w.length + 1; if (/[.?!]["”]?$/.test(w.w) || (/[,:]$/.test(w.w) && len > 16)) flush(); }); flush();
   GRAIN = cvs(300, 300); const gc = GRAIN.getContext('2d'), im = gc.createImageData(300, 300), r = rng(3); for (let i = 0; i < im.data.length; i += 4) { const v = r() * 255; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 22; } gc.putImageData(im, 0, 0);
-  seek(0); return { duration: DUR, miss: window.MISS || [], events: events.sort((a, b) => a[0] - b[0]), scenes: SC.map(s => [s.t0, s.t1]) };
+  seek(0); return { duration: DUR, miss: window.MISS || [], events: events.sort((a, b) => a[0] - b[0]), shots: SC.map(s => (s.shots || []).map(o => o.t)), scenes: SC.map(s => [s.t0, s.t1]) };
 }
 let GRAIN;
 // ---- type
@@ -70,10 +71,27 @@ const lines = (c, s, k, size, w) => { font(c, k, size); const out = []; let l = 
 const CAMS = { in: [1, 1.13, 0, 0, 0, 0], out: [1.13, 1, 0, 0, 0, 0], left: [1.05, 1.05, 50, -50, 0, 0], right: [1.05, 1.05, -50, 50, 0, 0], up: [1.05, 1.05, 0, 0, -60, 40], down: [1.05, 1.05, 0, 0, 60, -40], still: [1, 1.035, 0, 0, 0, 0], push: [1, 1.3, 0, 0, 0, 0] };
 function camAt(s, q, d) { const [z0, z1, x0, x1, y0, y1] = CAMS[s.cam || 'in'], e = q * (1.25 - .25 * q), k = .25 + .75 * d; return [1 + (mix(z0, z1, e) - 1) * k, mix(x0, x1, e) * k, mix(y0, y1, e) * k, ...(s.focus || [540, 900])]; }
 function withCam(c, s, q, d, fn) { const [z, x, y, fx, fy] = camAt(s, q, d); c.save(); c.translate(fx + x, fy + y); c.scale(z, z); c.translate(-fx, -fy); fn(); c.restore(); }
+// ---- the edit: a long take gets closer shots, cut on the start of a phrase, so the picture never sits still for long.
+// Only for places with people or things standing in them. near: 0 keeps the wide shot; near: [[x, zoom], ...] chooses the closer ones.
+const EDIT = { len: 6.4, z: 1.36, feet: 1190 };
+const startNear = (s, want) => { const c = WORDS.filter((w, i) => i && w.start > s.t0 + 2.2 && w.start < s.t1 - 1.8 && /[.,:?!;]["”]?$/.test(WORDS[i - 1].w)).map(w => w.start - .1).sort((a, b) => Math.abs(a - want) - Math.abs(b - want))[0]; return c && Math.abs(c - want) < 1.6 ? c : want; };
+function shotsOf(s) {
+  const len = s.t1 - s.t0, say_ = f => f && (f.parts ? f.parts.some(say_) : !f.hud && /\bsay\(/.test(f.toString()));
+  if (s.near === 0 || len < EDIT.len || say_(s.front)) return [];
+  if (['desk', 'stage'].includes(s.set)) { if (s.text || s.front || len < 7.2) return []; const o = (s.items || []).map(i => i[1]).filter(o => !o.out && (o.at === undefined || o.t_at < s.t0 + len * .4)).sort((a, b) => b.h - a.h)[0]; if (!o) return []; const z = Math.min(1.34, 940 / o.h); return z < 1.12 ? [] : [{ t: startNear(s, s.t0 + len * .52), w: [o.x, z, 0, s.set === 'desk' ? o.y : o.y - o.h / 2] }]; }
+  if (!['land', 'sea', 'room', 'cave'].includes(s.set)) return [];
+  const top = s.text || s.slug || s.front ? 620 : 430, who = Array.isArray(s.near) ? s.near : (s.items || []).filter(([k, o]) => o.h > 150 && o.d !== 0 && (o.y ?? 1100) > 850 && !['heads', 'shelf', 'smoke', 'tree', 'bare', 'pine', 'cypress', 'mudwall', 'citywall', 'scaffold', 'ziggurat'].includes(k) && (o.at === undefined || o.t_at < s.t0 + len * .4) && !o.out)
+    .map(([k, o]) => ({ k, x: o.x, y: o.y ?? 1100, h: o.h, v: o.to ? 0 : o.v || 0, m: /man|kid/.test(k) ? 2 : 1 })).sort((a, b) => b.m * b.h - a.m * a.h).map(o => [o.x, Math.min(EDIT.z, (EDIT.feet - top) / (o.h + EDIT.feet - Math.min(EDIT.feet, o.y))), o.v]).filter(([, z]) => z >= 1.14);
+  if (!who.length) return [];
+  const n = len > 10.4 ? 3 : 2, out = [];
+  for (let k = 1; k < n; k++) { const t = startNear(s, s.t0 + len * k / n); if (out.length && t < out.at(-1).t + 1.8) continue; const second = who.find(w => Math.abs(w[0] - who[0][0]) > 190); out.push(k === 1 ? { t, w: who[0] } : { t, w: second || 0 }); }
+  return out;
+}
+function closer(c, s, t) { const k = (s.shots || []).filter(o => t >= o.t).at(-1); if (!k || !k.w) return; const [x0, z0, v, y0] = k.w, z = z0 * (1 + .012 * (t - k.t)), half = 540 / z, x = Math.max(half, Math.min(1080 - half, x0 + (v || 0) * (k.t - s.t0))); if (y0 !== undefined) { const y = Math.max(760 / z, y0); c.translate(540, 760); c.scale(z, z); c.translate(-x, -y); return; } c.translate(540, EDIT.feet); c.scale(z, z); c.translate(-x, -EDIT.feet); }
 // ---- one scene
 function drawScene(c, s, t) {
   const q = cl((t - s.t0) / (s.t1 - s.t0 + .7)), lt = t - s.t0; s.now = t; if (!s.B) s.B = SETS[s.set].build(s); // cached layers
-  c.save(); SETS[s.set].draw(c, s, lt, q, t); c.restore();
+  c.save(); closer(c, s, t); SETS[s.set].draw(c, s, lt, q, t); c.restore();
   if (s.fx) FX(c, s.fx, lt + 5, s); if (s.dim) { c.fillStyle = `rgba(0,0,0,${s.dim})`; c.fillRect(0, 0, W, H); }
   (s.text || []).forEach(o => { const p = cl((t - o.t_at) / .7), out = cl((t - o.t_out) / .4); if (p <= 0 || out >= 1) return; [].concat(o.s).forEach((l, i) => { const e = E.out(cl((t - o.t_at - i * .14) / .8)); if (e > 0) say(c, l, o.x ?? 64, (o.y ?? 360) + i * (o.size || 92) * (o.lh || 1.04) + (1 - e) * 26, o.k || 'n', o.size || 92, o.c || '#fff', { a: e * (1 - out) * (o.op ?? 1), al: o.al, ls: o.ls }); }); });
   if (s.slug) { const e = E.out(cl((t - s.slugT) / .8)); if (e > 0) { const [a, b] = [].concat(s.slug), y = s.slugY || 300; c.fillStyle = s.g.acc; c.globalAlpha = e; c.fillRect(64, y - 34, 74 * e, 4); c.globalAlpha = 1; say(c, a, 64, y + 40, 'n', 66, '#fff', { a: e }); if (b) say(c, b.toUpperCase(), 66, y + 94, 's', 31, '#ffffff', { a: e * .92, ls: 5 }); } }
