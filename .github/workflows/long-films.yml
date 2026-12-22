@@ -1,0 +1,71 @@
+# The new long films (16:9, chapters; shorts/long/ and shorts/engine-long/), one machine a film. Push shorts/long/jobs/<name>.json in the last commit:
+# {"films": ["lf-..."], "mode": "check"}    fetch the voice takes, word-check every part and print where voice and script differ (minutes)
+# {"films": ["lf-..."], "mode": "render"}   the same, then frames + score -> <id>.mp4 (about an hour)
+# {"films": ["lf-..."], "mode": "preview"}  no voice yet: the stand-in timing from the repository and music alone -> <id>.preview.mp4
+# Results go to the DRAFT release rc-shorts: nothing here publishes a film or adds it to the queue.
+name: long-films
+on:
+  push: {paths: ['shorts/long/jobs/*.json']}
+permissions: {contents: write}
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: {ids: '${{ steps.p.outputs.ids }}', mode: '${{ steps.p.outputs.mode }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - id: p
+        run: |
+          if git rev-parse -q --verify HEAD^2 > /dev/null; then echo 'merge commit: nothing to run'; echo 'ids=[]' >> "$GITHUB_OUTPUT"; exit 0; fi
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- shorts/long/jobs/ | tail -1); echo "$f"
+          python3 -c "import json,sys;j=json.load(open(sys.argv[1]));m=j.get('mode','render');assert m in('check','render','preview');print('ids='+json.dumps(j['films']));print('mode='+m)" "$f" >> "$GITHUB_OUTPUT"
+  film:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    strategy: {fail-fast: false, matrix: {id: '${{ fromJSON(needs.plan.outputs.ids) }}'}}
+    env: {ID: '${{ matrix.id }}', MODE: '${{ needs.plan.outputs.mode }}', D: 'shorts/long/films/${{ matrix.id }}', VSCO_DIR: '${{ github.workspace }}/vsco', GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}', PW: '${{ github.workspace }}/node_modules/playwright', CHROME: chrome}
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          bash shorts/tools/apt.sh ffmpeg
+          pip install -q soundfile numpy scipy sherpa-onnx
+      - name: voice
+        if: env.MODE != 'preview'
+        run: |
+          python3 shorts/long/fetch.py "$D" "$RUNNER_TEMP/takes"
+          curl -sSL --retry 4 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2 | tar xj -C "$RUNNER_TEMP"
+          python3 shorts/long/assemble.py "$D" --model "$RUNNER_TEMP/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8" --takes "$RUNNER_TEMP/takes"
+      - name: silence for a preview
+        if: env.MODE == 'preview'
+        run: python3 -c "import json,os,numpy as np,soundfile as sf;d=os.environ['D'];n=int(json.load(open(d+'/timeline.json'))['duration']*48000);sf.write(d+'/voice.wav',np.random.default_rng(1).standard_normal(n)*1e-4,48000)"
+      - uses: actions/cache@v4
+        if: env.MODE != 'check'
+        id: c
+        with: {path: vsco, key: vsco-busier-v1}
+      - if: env.MODE != 'check' && steps.c.outputs.cache-hit != 'true'
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/sgossner/VSCO-2-CE vsco
+          cd vsco
+          git sparse-checkout set "Keys/Upright Piano" "Percussion/Glock" "Percussion/Marimba" "Strings/Cello Section/susvib" "Strings/Harp" \
+            "Strings/Solo Contrabass/Pizz" "Strings/Viola Section/susvib" "Strings/Violin Section" "VSCO 1 Percussion/drums/bass" \
+            "VSCO 1 Percussion/varMetal/Cymbals/susp" "VSCO 1 Percussion/varWood/Camo's Shaker"
+          rm -rf .git
+      - name: frames and score, side by side (a fault in the music stops the job in minutes)
+        if: env.MODE != 'check'
+        run: |
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i --no-save --no-audit --no-fund playwright > /dev/null
+          mkdir -p out; node shorts/render.mjs "$D" shorts/pics video out/pic.mp4 4 & R=$!
+          until [ -s out/pic.events.json ]; do kill -0 $R || exit 1; sleep 2; done; sleep 1
+          python3 shorts/long/score.py "$D" out/pic.events.json out/mix.wav --jobs 2
+          wait $R
+      - name: join, measure, hand over
+        if: env.MODE != 'check'
+        run: |
+          O="$ID"; [ "$MODE" = preview ] && O="$ID.preview"
+          ffmpeg -nostdin -loglevel error -y -i out/pic.mp4 -i out/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest "out/$O.mp4"
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of compact "out/$O.mp4"
+          ffmpeg -nostdin -hide_banner -i "out/$O.mp4" -af ebur128=peak=true -f null - 2>&1 | tail -14
+          cp "$D/timeline.json" "out/$O.timeline.json"
+          gh release upload rc-shorts "out/$O.mp4" "out/$O.timeline.json" --clobber
