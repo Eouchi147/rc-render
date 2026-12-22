@@ -1,0 +1,523 @@
+{
+ "id": "lf-arthur-v2",
+ "code": "23.53",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "What would you give the king?",
+ "title": "Undressing King Arthur",
+ "yt_title": "We Took King Arthur Apart. Is Anybody in There?",
+ "hook": "We are going to undress the king.",
+ "claim": "Was there a real King Arthur?",
+ "verdict": "Open question",
+ "narrator": "a",
+ "mood": "warm",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "This is King Arthur. A gold crown, and shining armour. A magic sword. A castle called Camelot. A round table, and a wizard.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He looks like one man. But he was built, piece by piece, by many people, over a thousand years. And nearly every piece has a date on it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So we are going to do something rude. We are going to undress the king. We start with the newest piece, and we work back, all the way to the year {500|five hundred}.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "If there was a real man inside, that is where he has to be. Is anybody in there?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The shiny bits",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Start with the armour. Steel, from head to toe. That is how knights looked in the fourteen hundreds, when Thomas Malory wrote the version most people know. He wrote it in prison, and he asks the reader to pray that he gets out.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A fighter from the year {500|five hundred} had a cloak, a shield and a spear. If he was rich, he had a shirt made of iron rings. So the shiny suit comes off.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Next, the sword in the stone. A poet put it there, around the year {1200|twelve hundred}. In his story, it was stuck in an anvil, on top of a stone. Take it away.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The Grail. The first time we meet it, in the {1180s|eleven eighties}, it is a beautiful serving dish, in a strange castle. A few years later, another writer made it the cup from the Last Supper.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Sir Lancelot, the best knight of all? He arrives in the {1170s|eleven seventies}. And Camelot, the castle that everybody looks for? Same poem. The poet mentions it once, and moves on.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the round table? That is from {1155|eleven fifty-five}. A poet called Wace says that the king's men kept fighting about who should sit at the top. A round table has no top. Problem solved.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "You can still see one. It hangs on a wall in Winchester, five and a half metres across, and as heavy as a car. For centuries, people said it was the real one. Then scientists counted the rings in the wood. It was made around {1270|twelve seventy}, probably for a king who was a big fan.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The crown",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Now, the big one. Around {1136|eleven thirty-six}, a man called Geoffrey of Monmouth wrote a history of the kings of Britain. And he gave Arthur a whole life.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A magic birth, at Tintagel. A wizard called Merlin. A court full of lords. A war in which he beats half of Europe. And a last journey, to the isle of Avalon.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Geoffrey said he had not made it up. It all came from a very old book, that a friend had given him. Nobody has ever found that book.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It was a hit. More than two hundred copies from the Middle Ages still exist. And every one of them was written by hand.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Not everybody loved it. Another historian, William of Newburgh, was furious. Only someone who knows nothing about the past, he wrote, could doubt how shamelessly this man lies.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But look what a good story can do. In {1233|twelve thirty-three}, the king's brother bought a windy rock at Tintagel, and built a castle on it. It was a strange place for a castle. The best reason anyone has found is Geoffrey's book.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the castle did not make the story. The story made the castle.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "To be fair, Geoffrey did not start from nothing. In Wales, people already told tales about Arthur, with giants and a magic boar. So the crown comes off, and we keep digging.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The grave",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "But wait. Don't we have his grave? In {1191|eleven ninety-one}, the monks of Glastonbury said yes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They dug between two old pillars, and found a cross made of lead. It said: here lies the famous King Arthur, in the isle of Avalon. Under it was a hollow tree trunk, with the bones of a huge man, and of a woman.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A body, with a name tag. What more could you want? Well, look at the date. Seven years earlier, the abbey had burned down. The monks had to build it again, and that costs money. And nothing brings visitors like a famous king.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then look at the name tag. It calls him a king, and it says Avalon. Those are the pieces that Geoffrey had made famous, only fifty-five years before.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Can we test the bones? No. They were moved to a grand tomb, and lost when the abbey was closed, in the {1530s|fifteen thirties}. The cross is gone too. All we have is a drawing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But archaeologists did check the hole. In {2015|twenty fifteen}, a team went through all the old digs again. In the pit were things from the eleventh century to the fifteenth. Nothing in it points to Arthur.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So, the grave of King Arthur? Ruled out. Whoever those two people were, we hope they found some peace.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The soldier",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "No armour. No sword. No table, no castle, no crown. So what is left? A soldier. And he is much older than all of that.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Around the year {829|eight twenty-nine}, someone in Wales wrote a history of the Britons. And here is Arthur, in the oldest book that we can date. He is not a king. He fights next to the kings. The book calls him the leader of battles.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It lists twelve of them. The last one is at Badon Hill. There, it says, {960|nine hundred and sixty} men fell in one day, in one attack, and nobody killed them but Arthur. Think about that. One man. Nine hundred and sixty.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The same book says you can visit a stone with a paw print on it. It was left by Arthur's dog, who was called Cabal. If you carry the stone away, the next day it is back.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So already, in the oldest dated book, he is half a soldier, and half a fairy tale.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There is one more line, and it gives us goosebumps. It is in a Welsh poem about a lost battle. A warrior fights so well that he feeds the ravens. But, says the poet, he was no Arthur. That is all. No explanation. As if everybody knew.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The battle was around the year {600|six hundred}. If the line is that old, it is the first time anyone used his name. But our only copy was made in the twelve hundreds, and a line can be added. Experts still argue about it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The silence",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Now we reach the last layer. The year {500|five hundred}. The Romans have gone. New people, the Saxons, are coming across the sea. And somebody wins a great battle at Badon Hill.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "We have a witness. A churchman, called Gildas. He says that he was born in the year of that battle. He is angry, he names names, and he writes about the war.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He names a leader. Ambrosius. A brave man, he says, and a modest one. And Arthur? Not one word.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is a very loud silence. Maybe there was no Arthur. Or maybe everybody knew. Later, people in Wales told another story. Arthur had killed his brother. So Gildas took every book about him, and threw it in the sea.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So ask the ground. At Cadbury, a hill that people call Camelot, there is a huge wall, built up again around the year {500|five hundred}, and a big wooden hall. Somebody powerful lived there. We do not have a name.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "At Tintagel, under the castle, there was a town. Bowls from Turkey. Glass from Spain. Oysters for dinner. Rich people, at just the right time. And a broken piece of slate, with a name on it. Artognou. So close. But it is another name, like Martin and Martha.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And King Arthur's Hall, in Cornwall? It was tested in {2024|twenty twenty-four}. It is about {5,500|five thousand five hundred} years old. He missed it by four thousand years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So let us weigh the pieces. A great victory at Badon? Strong evidence. Powerful lords at Tintagel and Cadbury? Established.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A castle called Camelot? Awaiting discovery. The grave at Glastonbury? Ruled out.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the man? A fighter called Arthur, around the year {500|five hundred}? Open question. Nobody can show you that he was there. And nobody can show you that he was not.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Some people look for him under other names. A Roman officer called Artorius. A king called Riothamus, who crossed the sea. They were real. But neither one fits the whole story.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? One stone with his name, from his own time. Or one page. And pages do turn up. In {2019|twenty nineteen}, someone in Cambridge looked at the cover of an old property book. It was a story about Merlin, folded up, and sewn on.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now look at him. We took the armour, the sword, the table, the castle and the crown. And you still know his name.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "For a thousand years, every storyteller gave him one more thing. A fair table. A best friend. A home. Maybe the things they wished that a king had. What would you give him? Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "A fighter called Arthur, about 500",
+   "grade": "Open question"
+  },
+  {
+   "claim": "A victory at Badon",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "Lords at Tintagel and Cadbury",
+   "grade": "Established"
+  },
+  {
+   "claim": "A castle called Camelot",
+   "grade": "Awaiting discovery"
+  },
+  {
+   "claim": "The grave at Glastonbury",
+   "grade": "Ruled out"
+  }
+ ],
+ "comment_prompt": "A crown, a sword, a round table, a best friend. Every storyteller gave King Arthur one more thing. What would you give him?",
+ "description": "This is King Arthur: crown, armour, sword, castle, round table, wizard. We undressed him. We took off every piece with a date on it, newest first, and went back a thousand years to see if there is a man inside.\n\n{chapters}\n\nThe verdicts\nA war leader called Arthur, around 500: Open question\nA British victory at Badon: Strong evidence\nPowerful lords at Tintagel and Cadbury around 500: Established\nA castle called Camelot: Awaiting discovery\nThe grave at Glastonbury: Ruled out\n\nWhat would change our minds: one inscription with his name from his own time, or one page older than the year 829.\n\nSources\nGildas, De Excidio et Conquestu Britanniae (On the Ruin of Britain), traditionally dated about 540\nHistoria Brittonum (c. 829-830), ch. 56 (Arthur dux bellorum, the twelve battles, 960 men at Badon)\nAnnales Cambriae, A text (British Library, Harley MS 3859, c. 1100, from a mid-10th-century compilat\nY Gododdin, Book of Aneirin (a manuscript of the second half of the 13th century), the stanza of Gwa\nGeoffrey of Monmouth, Historia Regum Britanniae (c. 1136); trans. L. Thorpe 1966, The History of the\nChretien de Troyes, Lancelot, the Knight of the Cart (1170s), the first mention of Camelot\nWilliam of Newburgh, Historia rerum Anglicarum (to 1198): on Geoffrey of Monmouth\nGerald of Wales, De principis instructione (c. 1193): the Glastonbury exhumation of 1191\nJordanes, Getica (c. 551): Riotimus, king of the Brittones, and his 12,000 men\nCharles-Edwards, T. M. 1991, The Arthur of History, in R. Bromwich, A. O. H. Jarman & B. F. Roberts\nPadel, O. J. 1994, The nature of Arthur, Cambrian Medieval Celtic Studies 27\nHigham, N. J. 2002, King Arthur: Myth-Making and History (Routledge)\nHalsall, G. 2013, Worlds of Arthur: Facts and Fictions of the Dark Ages (Oxford University Press)\nAlcock, L. 1971, Arthur's Britain: History and Archaeology AD 367-634 (Allen Lane); Alcock, L. 1972\nRahtz, P. 1993, English Heritage Book of Glastonbury (Batsford / English Heritage); Rahtz, P. & Watt\nBarrowman, R. C., Batey, C. E. & Morris, C. D. 2007, Excavations at Tintagel Castle, Cornwall, 1990-\nThomas, C. 1993, English Heritage Book of Tintagel: Arthur and Archaeology (Batsford / English Herit\nEnglish Heritage, Tintagel Castle: History, and Research on Tintagel Castle (the Tintagel Castle Arc\nAshe, G. 1981, doi:10.2307/2846937\nWace, Roman de Brut, finished 1155 (the Round Table)\nRobert de Boron, Merlin, about 1200 (the sword in the anvil on the stone; the Grail as the cup of th\nChretien de Troyes, Perceval, the Story of the Grail, 1180s (the grail as a serving dish)\nSir Thomas Malory, Le Morte Darthur, finished about 1470, printed by William Caxton 1485\nBiddle, M. 2000, King Arthur's Round Table: An Archaeological Investigation (Boydell) (Winchester, t\nUniversity of Reading, 23 November 2015, New research rewrites history of Glastonbury Abbey (Gilchri\nGerald of Wales, Descriptio Cambriae (about 1194): Gildas and the books thrown into the sea\nUniversity of St Andrews, November 2024, King Arthur's Hall is five times older than thought\nEnglish Heritage, 15 June 2018, the inscribed window ledge from Tintagel\nUniversity of Cambridge, March 2025, the Merlin manuscript found in a book cover (Suite Vulgate du M",
+ "caption": "We took King Arthur apart, newest piece first. The armour: about 1470. The sword in the stone: about 1200. The round table: 1155. The crown and Merlin: about 1136. So who is left in the year 500? Verdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#KingArthur #Camelot #Merlin #MedievalHistory #Tintagel #WeighItYourself",
+ "sources": [
+  "Gildas, De Excidio et Conquestu Britanniae (On the Ruin of Britain), traditionally dated about 540, perhaps decades earlier: chs 23 (the Saxons invited, three ships, the complaint about monthly supplies), 25 (Ambrosius Aurelianus), 26 (the siege of Mount Badon, in the year of Gildas's birth); trans. M. Winterbottom 1978 (Phillimore); trans. J. A. Giles (Project Gutenberg ebook 1949)",
+  "Historia Brittonum (c. 829-830), ch. 56 (Arthur dux bellorum, the twelve battles, 960 men at Badon) and ch. 73 (the Mirabilia: Cabal's paw print, the grave of Amr); trans. J. Morris 1980, Nennius: British History and the Welsh Annals (Phillimore)",
+  "Annales Cambriae, A text (British Library, Harley MS 3859, c. 1100, from a mid-10th-century compilation): year 72 (c. 516) Badon, year 93 (c. 537) the strife of Camlann; trans. Morris 1980",
+  "Y Gododdin, Book of Aneirin (a manuscript of the second half of the 13th century), the stanza of Gwawrddur: 'though he was no Arthur'; ed. and trans. A. O. H. Jarman 1988, Aneirin: Y Gododdin (Gomer); Koch, J. T. 1997, The Gododdin of Aneirin (University of Wales Press)",
+  "Geoffrey of Monmouth, Historia Regum Britanniae (c. 1136); trans. L. Thorpe 1966, The History of the Kings of Britain (Penguin)",
+  "Chretien de Troyes, Lancelot, the Knight of the Cart (1170s), the first mention of Camelot",
+  "William of Newburgh, Historia rerum Anglicarum (to 1198): on Geoffrey of Monmouth",
+  "Gerald of Wales, De principis instructione (c. 1193): the Glastonbury exhumation of 1191",
+  "Jordanes, Getica (c. 551): Riotimus, king of the Brittones, and his 12,000 men",
+  "Charles-Edwards, T. M. 1991, The Arthur of History, in R. Bromwich, A. O. H. Jarman & B. F. Roberts (eds), The Arthur of the Welsh (University of Wales Press)",
+  "Padel, O. J. 1994, The nature of Arthur, Cambrian Medieval Celtic Studies 27",
+  "Higham, N. J. 2002, King Arthur: Myth-Making and History (Routledge)",
+  "Halsall, G. 2013, Worlds of Arthur: Facts and Fictions of the Dark Ages (Oxford University Press)",
+  "Alcock, L. 1971, Arthur's Britain: History and Archaeology AD 367-634 (Allen Lane); Alcock, L. 1972, 'By South Cadbury is that Camelot' (Thames & Hudson); Alcock, L. 1995, Cadbury Castle, Somerset: The Early Medieval Archaeology (University of Wales Press)",
+  "Rahtz, P. 1993, English Heritage Book of Glastonbury (Batsford / English Heritage); Rahtz, P. & Watts, L. 2003, Glastonbury: Myth and Archaeology (Tempus)",
+  "Barrowman, R. C., Batey, C. E. & Morris, C. D. 2007, Excavations at Tintagel Castle, Cornwall, 1990-1999, Reports of the Research Committee of the Society of Antiquaries of London 74",
+  "Thomas, C. 1993, English Heritage Book of Tintagel: Arthur and Archaeology (Batsford / English Heritage)",
+  "English Heritage, Tintagel Castle: History, and Research on Tintagel Castle (the Tintagel Castle Archaeological Research Project with Cornwall Archaeological Unit, from 2016); English Heritage blog, Discoveries and excavations at Tintagel Castle (2016)",
+  "Ashe, G. 1981, 'A Certain Very Ancient Book': Traces of an Arthurian Source in Geoffrey of Monmouth's History, Speculum 56(2): 301-323, doi:10.2307/2846937",
+  "Wace, Roman de Brut, finished 1155 (the Round Table)",
+  "Robert de Boron, Merlin, about 1200 (the sword in the anvil on the stone; the Grail as the cup of the Last Supper in his Joseph)",
+  "Chretien de Troyes, Perceval, the Story of the Grail, 1180s (the grail as a serving dish)",
+  "Sir Thomas Malory, Le Morte Darthur, finished about 1470, printed by William Caxton 1485",
+  "Biddle, M. 2000, King Arthur's Round Table: An Archaeological Investigation (Boydell) (Winchester, tree rings 1250 to 1280)",
+  "University of Reading, 23 November 2015, New research rewrites history of Glastonbury Abbey (Gilchrist, R. & Green, C. 2015, Glastonbury Abbey: Archaeological Investigations 1904-79)",
+  "Gerald of Wales, Descriptio Cambriae (about 1194): Gildas and the books thrown into the sea",
+  "University of St Andrews, November 2024, King Arthur's Hall is five times older than thought",
+  "English Heritage, 15 June 2018, the inscribed window ledge from Tintagel",
+  "University of Cambridge, March 2025, the Merlin manuscript found in a book cover (Suite Vulgate du Merlin, found 2019)"
+ ],
+ "facts": [
+  {
+   "fact": "Gildas's De Excidio is a sermon in three parts and the only substantial account of 5th to 6th century Britain by a near-contemporary; it has traditionally been dated to the 540s, but Karen George proposes c. 510-530, Stephen Joyce c. 483-485, and Guy Halsall inclines to an 'early Gildas' c. 490. Its oldest manuscript (Cotton Vitellius A. vi) is of the 10th century, damaged by fire in 1731.",
+   "source": "Gildas; Halsall 2013; Wikipedia, Gildas and De Excidio et Conquestu Britanniae (citing George and Joyce)"
+  },
+  {
+   "fact": "Gildas says the Saxons were invited in 'three cyuls' (ships), complained that their monthly supplies were not furnished in sufficient abundance, and threatened to break the treaty; the Britons later fought back under Ambrosius Aurelianus, 'a modest man' whose parents had 'worn the purple', who of all the Roman nation was alone left alive; wins and losses followed until the siege of Badon Hill, in the year of Gildas's birth. Gildas never names the commander at Badon and never mentions Arthur; he names and condemns five kings (Constantine, Aurelius Conanus, Vortiporius, Cuneglasus, Maelgwn).",
+   "source": "Gildas, De Excidio chs 23, 25, 26 (Giles translation); Wikipedia, Gildas; Ambrosius Aurelianus"
+  },
+  {
+   "fact": "The year 402 is the last date of any Roman coinage found in large numbers in Britain; in 407 Constantine III took the remaining mobile Roman soldiers to Gaul; in 410 Honorius is said to have told the British communities to look to their own defence (a rescript whose address is debated).",
+   "source": "Snyder 1998: 18, 21; Wikipedia, End of Roman rule in Britain"
+  },
+  {
+   "fact": "Ancient genomes of 460 north-west Europeans (278 from England) show a large increase of continental northern European ancestry in early medieval England: individuals from eastern England derived up to 76% of their ancestry from the continental North Sea zone (closest to early medieval and present-day people of Germany and Denmark), with variation within sites; men buried with weapons were as likely to be of local ancestry as of immigrant ancestry.",
+   "source": "Gretzinger et al. 2022, Nature 610: 112-119, doi:10.1038/s41586-022-05247-2"
+  },
+  {
+   "fact": "Y Gododdin, preserved in the Book of Aneirin (second half of the 13th century), mourns the men of the Gododdin who fell at Catraeth (probably Catterick) about 600; one stanza says of the warrior Gwawrddur that he fed black ravens on the rampart of a fortress, 'though he was no Arthur'. John Koch's view that the line belongs to a 7th-century version is regarded as unproven; 9th or 10th century dates are often proposed, and Jarman lists the stanza as a possible interpolation.",
+   "source": "Jarman 1988; Koch 1997; Charles-Edwards 1991: 15; Wikipedia, Y Gododdin and King Arthur"
+  },
+  {
+   "fact": "The Historia Brittonum can be dated to about 829 (the fourth year of King Merfyn of Gwynedd); it calls Arthur dux bellorum, 'leader of battles', who fought 'with the kings of the Britons', lists twelve battles (the river Glein, four on the Dubglas, the Bassas, the forest of Celidon, Castellum Guinnion, the City of the Legion, the Tribruit, Mount Agned, Mount Badon) and says that at Badon 960 men fell in one day from one charge by Arthur, 'and no one struck them down except Arthur himself'. Its Mirabilia tell of the paw print of Arthur's dog Cabal in a stone and of the grave of his son Amr, measured at six, nine, twelve or fifteen feet.",
+   "source": "Historia Brittonum chs 56, 73 (trans. Morris 1980); Wikipedia, Historia Brittonum (Dumville on the Nennius attribution)"
+  },
+  {
+   "fact": "The Annales Cambriae (A text, a hand of c. 1100-1130 in Harley MS 3859, from a compilation of the second half of the 10th century) place Badon in year 72 (c. 516) and 'the strife of Camlann, in which Arthur and Medraut fell' in year 93 (c. 537); the Arthurian entries could have been added as late as 970.",
+   "source": "Morris 1980; Wikipedia, Annales Cambriae"
+  },
+  {
+   "fact": "Bede, completing his Ecclesiastical History in 731, takes his account of the settlement largely from Gildas and mentions Badon but not Arthur; Arthur is not named in any surviving manuscript written between 400 and 820.",
+   "source": "Bede (731); Wikipedia, Ecclesiastical History of the English People; King Arthur"
+  },
+  {
+   "fact": "Geoffrey of Monmouth wrote the Historia Regum Britanniae around 1136, claiming to translate 'a very ancient book in the British tongue' from Walter, archdeacon of Oxford (no modern scholar accepts this); his Arthur is conceived at Tintagel through Merlin's magic, defeats the Saxons, conquers most of northern Europe, is mortally wounded at Camlann where Mordred is killed, and is carried to the isle of Avalon; his court is at Caerleon. 215 medieval manuscripts of the Historia survive.",
+   "source": "Geoffrey of Monmouth (trans. Thorpe 1966); Wikipedia, Historia Regum Britanniae (the count of 215 manuscripts); King Arthur"
+  },
+  {
+   "fact": "Camelot is first mentioned, in passing, in Chretien de Troyes's Lancelot, the Knight of the Cart (1170s), which also introduces Lancelot; Geoffrey never names Camelot.",
+   "source": "Wikipedia, Camelot; King Arthur"
+  },
+  {
+   "fact": "William of Newburgh, whose history runs to 1198, wrote that only a person ignorant of ancient history could doubt how shamelessly Geoffrey lies.",
+   "source": "William of Newburgh, Historia rerum Anglicarum; Wikipedia, William of Newburgh (translation of his words)"
+  },
+  {
+   "fact": "A great fire destroyed the monastic buildings of Glastonbury in 1184; in 1191 the abbot Henry de Sully had the cemetery searched south of the Lady Chapel, between two 'pyramids', and the monks reported a lead cross under a covering stone inscribed 'Hic iacet sepultus inclitus rex Arturius in insula Avalonia' and, 16 feet (about 5 m) down, a hollowed oak trunk with two skeletons (the man's bones described as gigantic). Gerald of Wales (c. 1193) says Henry II had learned of the place from an aged Welsh bard. The remains were reburied before the high altar in 1278 in the presence of Edward I and Queen Eleanor and were lost at the Reformation. Historians generally treat the find as a publicity stunt to raise funds for rebuilding, possibly also serving royal politics against Welsh hopes of Arthur.",
+   "source": "Gerald of Wales c. 1193; Rahtz 1993; Wikipedia, Glastonbury Abbey; Glastonbury; Avalon; King Arthur (Gransden 1976; Crick 1999)"
+  },
+  {
+   "fact": "John Leland reported in 1542 that local people held Cadbury Castle (Somerset) to be Camelot. Leslie Alcock's excavations of 1966 to 1970, billed as 'Cadbury-Camelot', showed the site in use from about 470 to after 580, with the innermost Iron Age rampart (the inner bank is 1.2 km long) refortified and a great timber hall about 20 by 10 m, with eastern Mediterranean pottery: the largest reoccupied fortified hilltop of post-Roman Britain. In 1971 Alcock argued that Arthur was a genuine historical figure; Arthur later became 'something of a millstone' to him.",
+   "source": "Alcock 1971, 1972, 1995; Wikipedia, Cadbury Castle, Somerset; Camelot; Leslie Alcock; Historical basis for King Arthur"
+  },
+  {
+   "fact": "From about 450 to about 650 Tintagel was a prosperous high-status site, probably a stronghold of the rulers of Dumnonia, with somewhere around 100 buildings on the headland and more imported Mediterranean pottery (amphorae, fine plates and bowls including Phocaean and African red slip) and glass than any other site in Britain. A slate found in 1998 in a 6th-century context bears three names, including the British name ARTOGNOU ('bear-knowing'), popularly called the 'Arthur stone'. From 2016 English Heritage and Cornwall Archaeological Unit excavated stone buildings with a wall about 1 m thick, slate floors, paving and steps, hundreds of sherds and fine glass; in 2018 a slate window ledge with Latin, Greek and Celtic names and symbols was found.",
+   "source": "Thomas 1993; Barrowman, Batey & Morris 2007; English Heritage, History and Research pages and 2016 blog; Wikipedia, Tintagel Castle; Artognou stone (Koch on the name)"
+  },
+  {
+   "fact": "Richard, Earl of Cornwall, bought the 'Island of Tyntagel' in May 1233 and built the castle there, probably to exploit Tintagel's literary fame from Geoffrey's story.",
+   "source": "English Heritage, History of Tintagel Castle; Wikipedia, Tintagel Castle"
+  },
+  {
+   "fact": "Jordanes (Getica, about 551) says that Riotimus, king of the Brittones, came by the ocean with 12,000 men to the land of the Bituriges to help the emperor Anthemius against Euric's Visigoths (about 470) and was routed; Geoffrey Ashe proposed him as the historical Arthur.",
+   "source": "Jordanes, Getica (c. 551); Ashe 1981, doi:10.2307/2846937; Wikipedia, Riothamus; Jordanes"
+  },
+  {
+   "fact": "Lucius Artorius Castus, prefect of the Sixth Legion (based at York), served in the 2nd or 3rd century and is known from inscriptions at Podstrana, Croatia; Kemp Malone first linked him to Arthur in 1924-1925, a theory most historians judge very unlikely. The most widely accepted etymology of Arthur is the Roman family name Artorius.",
+   "source": "Malone 1925; Koch 2006: 121; Wikipedia, Lucius Artorius Castus; King Arthur"
+  },
+  {
+   "fact": "Thomas Charles-Edwards concluded that 'at this stage of the enquiry, one can only say that there may well have been an historical Arthur [but] the historian can as yet say nothing of value about him'; David Dumville wrote that 'there is no historical evidence about Arthur; we must reject him from our histories'; Guy Halsall reported that 'among the academic community, the sceptics have decisively carried the day'; O. J. Padel argues that Arthur began as a hero of folklore who was later historicised.",
+   "source": "Charles-Edwards 1991: 29; Dumville 1977: 187-188; Halsall 2013; Padel 1994; Higham 2002"
+  },
+  {
+   "fact": "The Round Table first appears in the Roman de Brut of Wace, finished in 1155: made so that barons would not quarrel over rank. The Winchester table is 5.5 m across and weighs 1.2 tonnes; tree rings date it to 1250 to 1280 and the present paint was ordered by Henry VIII.",
+   "source": "Wace; Biddle 2000; Wikipedia, Round Table"
+  },
+  {
+   "fact": "The pit at Glastonbury holds material of the 11th to 15th centuries and nothing that links it to Arthur or Guinevere.",
+   "source": "University of Reading, November 2015"
+  },
+  {
+   "fact": "King Arthur's Hall on Bodmin Moor, once listed as a medieval animal pen, was dated by luminescence to about 5,500 years ago.",
+   "source": "University of St Andrews, November 2024"
+  },
+  {
+   "fact": "A fragment of the Suite Vulgate du Merlin (written 1275 to 1315) was found in 2019 as the cover of a 16th century property record from Huntingfield Manor. Fewer than 40 copies survive.",
+   "source": "University of Cambridge, March 2025"
+  },
+  {
+   "fact": "Gerald of Wales reports a British tradition that Gildas, angry that Arthur had killed his brother, threw his books about Arthur into the sea.",
+   "source": "Gerald of Wales, Descriptio Cambriae"
+  }
+ ],
+ "names": [
+  {
+   "name": "Glastonbury",
+   "say": "GLASS-tun-bree"
+  },
+  {
+   "name": "Avalon",
+   "say": "AV-uh-lon"
+  },
+  {
+   "name": "Gildas",
+   "say": "GIL-das (in LEX)"
+  },
+  {
+   "name": "Badon",
+   "say": "BAY-dun (in LEX)"
+  },
+  {
+   "name": "Ambrosius Aurelianus",
+   "say": "am-BROH-zee-us aw-REE-lee-AH-nus"
+  },
+  {
+   "name": "Gododdin",
+   "say": "go-DOTH-in (the dd as 'th' in 'this')"
+  },
+  {
+   "name": "Cabal",
+   "say": "KAB-al"
+  },
+  {
+   "name": "Camlann",
+   "say": "KAM-lan"
+  },
+  {
+   "name": "Medraut",
+   "say": "MED-rowt (the au as 'ow' in 'cow')"
+  },
+  {
+   "name": "Geoffrey of Monmouth",
+   "say": "JEF-ree of MON-muth (Monmouth in LEX)"
+  },
+  {
+   "name": "Tintagel",
+   "say": "tin-TAJ-ul (in LEX)"
+  },
+  {
+   "name": "Mordred",
+   "say": "MOR-dred"
+  },
+  {
+   "name": "Chretien de Troyes",
+   "say": "kray-TYAN duh TRWAH"
+  },
+  {
+   "name": "Lancelot",
+   "say": "LAHN-suh-lot"
+  },
+  {
+   "name": "Camelot",
+   "say": "KAM-uh-lot"
+  },
+  {
+   "name": "William of Newburgh",
+   "say": "NEW-burr-uh"
+  },
+  {
+   "name": "John Leland",
+   "say": "LEE-lund"
+  },
+  {
+   "name": "Leslie Alcock",
+   "say": "AL-kok"
+  },
+  {
+   "name": "Artognou",
+   "say": "ar-TOG-noo"
+  },
+  {
+   "name": "Riothamus",
+   "say": "ree-OTH-uh-mus (in LEX)"
+  }
+ ],
+ "say_as": {
+  "Gildas": "Gill-dass",
+  "Badon": "Baydon",
+  "Tintagel": "Tintajel",
+  "Artognou": "Artog-noo",
+  "Wace": "Wayce",
+  "Cabal": "Cabbal",
+  "Riothamus": "Rye-othamus"
+ },
+ "pictures": [
+  "Winchester Round Table",
+  "Glastonbury Abbey",
+  "Tintagel Castle",
+  "South Cadbury Castle",
+  "Artognou stone"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Who invented the round table?"
+  },
+  {
+   "chapter": 2,
+   "question": "Who made Arthur a king?"
+  },
+  {
+   "chapter": 3,
+   "question": "Did monks find the grave of King Arthur?"
+  },
+  {
+   "chapter": 4,
+   "question": "What does the oldest book about Arthur say?"
+  },
+  {
+   "chapter": 5,
+   "question": "Why does the only witness never say his name?"
+  }
+ ],
+ "words": 1515
+}
