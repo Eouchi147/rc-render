@@ -1,0 +1,551 @@
+{
+ "id": "lf-sphinx-v2",
+ "code": "23.50",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Which clock do you trust?",
+ "title": "How Old Is the Sphinx?",
+ "yt_title": "How Old Is the Sphinx, Really? We Asked 5 Clocks",
+ "hook": "No birth certificate.",
+ "claim": "Was the Great Sphinx carved thousands of years before the pharaohs?",
+ "verdict": "Awaiting discovery",
+ "narrator": "f",
+ "mood": "warm",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "In front of the pyramids lies a lion as long as a jumbo jet. And it has no birth certificate.",
+     "draw": "The Sphinx in profile, a jet drawn over it to scale; an empty certificate."
+    },
+    {
+     "say": "Not one text from the age of the pyramids tells us who made it, or when. The Egyptians who prayed to it a thousand years later had to guess, just like us.",
+     "draw": "A row of blank scrolls; the later figures kneel."
+    },
+    {
+     "say": "So people argue. Was it the pharaohs? Or somebody thousands of years before them?",
+     "draw": "Two silhouettes, a crown and a question mark, on a timeline."
+    },
+    {
+     "say": "How old is the Sphinx? We are going to ask five clocks. They do not all agree.",
+     "draw": "Title beat: five clocks, all showing different times."
+    }
+   ]
+  },
+  {
+   "title": "Clock one: the quarry",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Fifty million years ago, Giza was the floor of a warm, shallow sea. The stone is still full of shells, shaped like little coins.",
+     "draw": "Shallow sea, coin shells sink and turn into rock."
+    },
+    {
+     "say": "A Greek traveller called Strabo was told they were lentils, left over from the builders' lunch and turned to stone. He thought that was quite likely.",
+     "draw": "A bowl of lentils beside the coin fossils."
+    },
+    {
+     "say": "The rock lies in layers, like a cake. Hard at the bottom. Soft and crumbly in the middle. Hard again at the top. The carvers cut a deep ditch around one block, and shaped what was left.",
+     "draw": "Layers stack; a ditch is cut; the lion appears."
+    },
+    {
+     "say": "That is why the lion has a good head and a terrible body. The head is the good stone.",
+     "draw": "The profile coloured by layers."
+    },
+    {
+     "say": "And the stone from the ditch? In {1980|nineteen eighty}, a geologist called Thomas Aigner went to the temple in front of the lion, and read the fossils in its blocks. All {173|one hundred and seventy-three} of them.",
+     "draw": "The temple plan, blocks lighting one by one to 173."
+    },
+    {
+     "say": "The layers matched. Most of the blocks carry the same yellow band that runs across the lion's chest. Slices of cake, and they still fit the cake.",
+     "draw": "A block with its yellow band slides back to the chest."
+    },
+    {
+     "say": "So the lion and the temple came out of the same hole. And the hole has a neighbour. Its south edge is the edge of the stone road to King Khafre's pyramid.",
+     "draw": "Plan view: ditch, temple, causeway, pyramid."
+    },
+    {
+     "say": "When a flower bed follows a garden path, which one was there first? The path. Khafre built around {2500|twenty-five hundred} BCE. So the first clock says about four and a half thousand years.",
+     "draw": "A garden path with flowers; clock one stamps 2500 BCE."
+    }
+   ]
+  },
+  {
+   "title": "Clock two: the rain",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Around {1990|nineteen ninety}, Robert Schoch, a geologist from Boston, stood in the ditch around the Sphinx, and saw something that should not be in a desert. Rain damage.",
+     "draw": "Photograph of the worn wall; one drop falls."
+    },
+    {
+     "say": "The walls are not cut into sharp lines. They are rounded, like melting ice cream, with long cracks running down from the top. Wind scratches sideways, he said. Water runs down.",
+     "draw": "Two walls: wind arrows sideways, water arrows down."
+    },
+    {
+     "say": "And Egypt has been dry for about five thousand years. Some tombs next door, from Khafre's time, are so fresh that you can still read the writing. So why is the lion so worn?",
+     "draw": "A crisp tomb wall beside a worn lion."
+    },
+    {
+     "say": "With a partner, he sent sound into the floor of the ditch. Stone left in the open goes soft, from the top down. In front of the lion, the soft part was up to two and a half metres deep. Behind it, about half of that.",
+     "draw": "Section: sound waves, deep in front, shallow behind."
+    },
+    {
+     "say": "So he put the first carving at seven to five thousand years BCE. In a later book, he went to twelve thousand years ago. That is a lion before the first farm in Egypt.",
+     "draw": "Clock two spins far back."
+    },
+    {
+     "say": "It is a serious idea, and it comes from a serious look at the rock. But other geologists looked at the same walls, and saw salt.",
+     "draw": "The wall again; white crystals."
+    },
+    {
+     "say": "At night, dew soaks into this stone. By day it dries, and the salt inside grows into crystals. They push the grains apart, like ice in a water pipe. The soft bands crumble. The hard ones stay. No rain needed.",
+     "draw": "Night, day, crystals growing in pores; soft bands retreat."
+    },
+    {
+     "say": "The long cracks may be far older than any lion, opened by water under the ground. And for centuries the ditch was full of damp sand, and the sand went on eating.",
+     "draw": "Cracks underground; sand fills the ditch."
+    },
+    {
+     "say": "How fast does it go? In {1988|nineteen eighty-eight}, a piece of the shoulder fell off. On a windy day, you can watch flakes blow from the wall. This clock is real. But it does not tick evenly.",
+     "draw": "A chunk drops; the clock's hand jumps."
+    }
+   ]
+  },
+  {
+   "title": "Clock three: the wind",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "In a laboratory in New York, in {2023|twenty twenty-three}, three scientists put a lump of clay in running water, and waited for a lion.",
+     "draw": "A tank with a clay lump; bubbles stream."
+    },
+    {
+     "say": "Inside the clay was one hard piece. The water, playing the part of the wind, ate the soft clay and left the hard bit. First a head. Then a neck. Then paws, and a curved back.",
+     "draw": "The lump morphs into a lion shape."
+    },
+    {
+     "say": "Deserts really do this. The wind carves soft rock into long, low hills called yardangs. And some of them look very much like a lion lying down.",
+     "draw": "A row of yardangs at dusk."
+    },
+    {
+     "say": "So some geologists ask a lovely question. What if the hill came first? What if somebody walked past, looked at a rock, and said: that one is already a lion?",
+     "draw": "A figure stops in front of a yardang."
+    },
+    {
+     "say": "It is possible for the head. That hard stone may have stood above the ground before anyone touched it. But the body lies in a ditch with straight sides. And the wind has never dug a straight ditch.",
+     "draw": "Head above ground; ditch cut below."
+    },
+    {
+     "say": "The scientists are careful too. They write that their clay hardly solves the mystery of the Sphinx.",
+     "draw": "The paper with one line underlined."
+    },
+    {
+     "say": "So the wind may have given somebody the idea. It did not do the work. And this clock has no numbers on it. To find numbers, we have to go through the rubbish.",
+     "draw": "A clock with no numerals; a bin."
+    }
+   ]
+  },
+  {
+   "title": "Four and five: dirt and light",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "In {1978|nineteen seventy-eight}, in a corner of the Sphinx's ditch, two archaeologists found a building site. Zahi Hawass and Mark Lehner. The workers had gone. Their mess had not.",
+     "draw": "The corner of the ditch; two figures; debris."
+    },
+    {
+     "say": "Big blocks, abandoned halfway to the temple. Stone hammers, one with specks of copper on it, as if it had just hit a chisel. And half of an ordinary jar.",
+     "draw": "Block, hammer with copper flecks, half jar."
+    },
+    {
+     "say": "Pots change shape over the years, like phones. Show an expert an old phone, and they can tell you when it was made. This jar comes from the age of the pyramids.",
+     "draw": "A row of phones, a row of jars."
+    },
+    {
+     "say": "And the job was never finished. The temple still has rough lumps that nobody smoothed. It looks as if, one day, everybody just went home.",
+     "draw": "The unfinished temple; tools down."
+    },
+    {
+     "say": "Now try the older date. Seven thousand BCE. Egypt has no farms. The first farmers we know of come more than a thousand years later, beside a lake, with baskets full of grain.",
+     "draw": "Timeline with an empty Egypt; the lake and baskets at 5400."
+    },
+    {
+     "say": "Could hunters do it? In Turkey, hunters raised great carved pillars, more than eleven thousand years ago. So never say never. But they left thousands of tools, and the bones of a great many dinners. At Giza, nobody has found that camp.",
+     "draw": "Pillars with a heap of tools and bones; at Giza, an empty square."
+    },
+    {
+     "say": "And there is a fifth clock, the strangest one. Sunlight wipes a stone clean. In the dark, it slowly charges up again. Measure the charge, and you learn when that stone last saw the sun.",
+     "draw": "A stone under the sun, then buried, charging."
+    },
+    {
+     "say": "In {2015|twenty fifteen}, scientists published four such dates from the lion's temple. They fall between about {3100|thirty-one hundred} and {1200|twelve hundred} BCE, with wide margins. None of them comes near the first farmers.",
+     "draw": "Four dates with error bars on a timeline."
+    }
+   ]
+  },
+  {
+   "title": "The second lion",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Around {1400|fourteen hundred} BCE, a young prince lay down in the shadow of the Sphinx, and fell asleep. The lion was drowning in sand.",
+     "draw": "The head above the sand; a small sleeping figure."
+    },
+    {
+     "say": "In his dream, the lion spoke. Clear away this sand, it said, and I will make you king. He did, and he became Thutmose the Fourth. It may be the best job offer in history.",
+     "draw": "A speech bubble; sand drains; a crown lands."
+    },
+    {
+     "say": "He put up a slab to tell the story. It still stands between the paws. And look at the top. There are two lions, back to back.",
+     "draw": "The stele draws itself with two lions."
+    },
+    {
+     "say": "In March {2026|twenty twenty-six}, an Italian radar researcher said on a podcast that the second lion is real, and buried across from the first. He was about {80%|eighty per cent} sure. The news went round the world.",
+     "draw": "A second lion in dashed outline; headlines; 80%."
+    },
+    {
+     "say": "There is something to it. Giza does hide things. In {2023|twenty twenty-three}, a camera looked into a corridor in the Great Pyramid that nobody had seen for four and a half thousand years.",
+     "draw": "The pyramid with its corridor lit."
+    },
+    {
+     "say": "But no scientific paper shows this lion. In dry sand, radar from space reaches a couple of metres. His team says it reads tiny vibrations instead. Other radar experts doubt that it can.",
+     "draw": "Radar rays stop at two metres."
+    },
+    {
+     "say": "And artists liked to draw a scene twice on a slab like this, like a mirror. The text mentions one lion, not two.",
+     "draw": "The stele splits along a mirror line."
+    },
+    {
+     "say": "A second Sphinx? Awaiting discovery. And it could be the easiest mystery in Egypt to solve. Somebody brings a shovel.",
+     "draw": "A shovel stands in the sand."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, put the clocks on the table. The lion and its temple, cut from one quarry? Established. Carved in the time of Khafre, around {2500|twenty-five hundred} BCE? Strong evidence.",
+     "draw": "Ledger rows one and two."
+    },
+    {
+     "say": "Some give it to his father Khufu, or to his brother. That moves the date by a few decades. The geologist Colin Reader reads the water damage as a few centuries older. Open question.",
+     "draw": "Small shifts on a timeline; Open question."
+    },
+    {
+     "say": "A rock that the wind had already shaped? Plausible, for the head. And a Sphinx thousands of years older than the pharaohs? Awaiting discovery.",
+     "draw": "Rows three and four."
+    },
+    {
+     "say": "The worn walls are real. But the clocks with the clearest numbers point to the age of the pyramids. Only the rain points far behind it. And that is the clock that runs fast when the stone is soft.",
+     "draw": "Three clocks together, one far away."
+    },
+    {
+     "say": "What would change our minds? One thing we can date, sealed under the oldest wear in the ditch. Charcoal. A tool. A pot older than the pharaohs. Or a camp, with the dinner bones of the people who did the work.",
+     "draw": "An empty evidence tray with four outlines."
+    },
+    {
+     "say": "When that prince fell asleep, the lion was already more than a thousand years old. He wanted to know what it was, too. He just asked with his eyes closed.",
+     "draw": "The sleeping prince under the head and stars."
+    },
+    {
+     "say": "So which clock do you trust? The rain, the rubbish, or the light? Tell us below. Weigh it yourself.",
+     "draw": "Three clocks to choose from; the Sphinx at dusk."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Lion and temple, one quarry",
+   "grade": "Established"
+  },
+  {
+   "claim": "Carved in Khafre's time",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "The head began as a hill",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "A second Sphinx",
+   "grade": "Awaiting discovery"
+  },
+  {
+   "claim": "Thousands of years older",
+   "grade": "Awaiting discovery"
+  }
+ ],
+ "comment_prompt": "Five clocks, one lion. Which do you trust: the quarry, the rain, the wind, the rubbish or the light?",
+ "description": "A lion as long as a jumbo jet, and nobody wrote down who made it. Was the Great Sphinx carved by the pharaohs around 2500 BCE, or by somebody thousands of years before them?\n\nWe ask five clocks: the quarry it was cut from, the rain that may have worn it, the wind that may have started it, the rubbish the workers left behind, and the light trapped in its temple's stones. Then the second Sphinx that went round the world in March 2026. The clocks do not all agree. Which one do you trust?\n\nChapters\n{chapters}\n\nSources\nLehner, M. 1992, doi:10.1017/S0959774300000421\nLehner, M. 2003, The Sphinx, in Hawass, Z. (ed.), The Treasures of the Pyramids (White Star): 172-189\nLehner, M. & Hawass, Z. 2017, Giza and the Pyramids (Thames & Hudson)\nAERA (Ancient Egypt Research Associates), Geology of the Sphinx; Khafre's Monuments (web pages, M. Lehner)\nHadingham, E. 2010, Uncovering Secrets of the Sphinx, Smithsonian Magazine (February 2010)\nSchoch, R. M. 1992, Redating the Great Sphinx of Giza, KMT 3(2): 52-59, 66-70\nSchoch, R. M. 1995, Habibi 14(2), Spring 1995 (his own summary of the seismic and weathering case)\nDobecki, T. L. & Schoch, R. M. 1992, doi:10.1002/gea.3340070603\nSchoch, R. M. & Bauval, R. 2017, Origins of the Sphinx: Celestial Guardian of Pre-Pharaonic Civilization (Inner Traditions), publisher's description\nGauri, K. L. 1984, Geologic study of the Sphinx, Newsletter of the American Research Center in Egypt 127: 24-43\nGauri, K. L., Sinai, J. J. & Bandyopadhyay, J. K. 1995, doi:10.1002/gea.3340100203\nHarrell, J. A. 1994, The Sphinx controversy: another look at the geological evidence, KMT 5(2): 70-74; and his reply in KMT 5(3): 3-4\nReader, C. D. 2001, doi:10.1111/1475-4754.00009\nLiritzis, I. & Vafiadou, A. 2015, doi:10.1016/j.culher.2014.05.007\nLinseele, V. et al. 2014, doi:10.1371/journal.pone.0108517\nDietrich, L. et al. 2019, doi:10.1371/journal.pone.0215214\nDietrich, O., Heun, M., Notroff, J., Schmidt, K. & Zarnkow, M. 2012, doi:10.1017/S0003598X00047840\nStrabo, Geography 17.1.34 (trans. H. L. Jones, Loeb Classical Library): the 'lentils' at the pyramids\nMallet, D. 1888, The Stele of Thothmes IV, in Sayce, A. H. (ed.), Records of the Past, new series 2 (Bagster): found in 1818 by Caviglia; Khafri named in the damaged midd\nBoury, S., Weady, S. & Ristroph, L. 2023, doi:10.1103/PhysRevFluids.8.110503\nEl-Baz, F. 2001, on the Sphinx as a wind-shaped hill (yardang), Boston University B.U. Bridge, 20 April 2001; Gifts of the Desert, Archaeology 54(2)\nProcureur, S. et al. 2023, doi:10.1038/s41467-023-36351-0\nThe second Sphinx claim of 26 March 2026 was made on the Matt Beall Limitless podcast; no paper on it was found by 22 December 2026",
+ "caption": "A lion as long as a jumbo jet, and nobody wrote down who made it. We asked five clocks how old the Sphinx is: the quarry, the rain, the wind, the rubbish and the light. They do not all agree. Verdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Sphinx #Giza #AncientEgypt #Archaeology #Geology #WeighItYourself",
+ "sources": [
+  "Lehner, M. 1992, Reconstructing the Sphinx, Cambridge Archaeological Journal 2(1): 3-26, doi:10.1017/S0959774300000421",
+  "Lehner, M. 2003, The Sphinx, in Hawass, Z. (ed.), The Treasures of the Pyramids (White Star): 172-189",
+  "Lehner, M. & Hawass, Z. 2017, Giza and the Pyramids (Thames & Hudson)",
+  "AERA (Ancient Egypt Research Associates), Geology of the Sphinx; Khafre's Monuments (web pages, M. Lehner)",
+  "Hadingham, E. 2010, Uncovering Secrets of the Sphinx, Smithsonian Magazine (February 2010)",
+  "Schoch, R. M. 1992, Redating the Great Sphinx of Giza, KMT 3(2): 52-59, 66-70",
+  "Schoch, R. M. 1995, Habibi 14(2), Spring 1995 (his own summary of the seismic and weathering case)",
+  "Dobecki, T. L. & Schoch, R. M. 1992, Seismic investigations in the vicinity of the Great Sphinx of Giza, Egypt, Geoarchaeology 7(6): 527-544, doi:10.1002/gea.3340070603",
+  "Schoch, R. M. & Bauval, R. 2017, Origins of the Sphinx: Celestial Guardian of Pre-Pharaonic Civilization (Inner Traditions), publisher's description",
+  "Gauri, K. L. 1984, Geologic study of the Sphinx, Newsletter of the American Research Center in Egypt 127: 24-43",
+  "Gauri, K. L., Sinai, J. J. & Bandyopadhyay, J. K. 1995, Geologic weathering and its implications on the age of the Sphinx, Geoarchaeology 10(2): 119-133, doi:10.1002/gea.3340100203",
+  "Harrell, J. A. 1994, The Sphinx controversy: another look at the geological evidence, KMT 5(2): 70-74; and his reply in KMT 5(3): 3-4",
+  "Reader, C. D. 2001, A geomorphological study of the Giza necropolis, with implications for the development of the site, Archaeometry 43(1): 149-165, doi:10.1111/1475-4754.00009",
+  "Liritzis, I. & Vafiadou, A. 2015, Surface luminescence dating of some Egyptian monuments, Journal of Cultural Heritage 16(2): 134-150, doi:10.1016/j.culher.2014.05.007",
+  "Linseele, V. et al. 2014, New archaeozoological data from the Fayum 'Neolithic' with a critical assessment of the evidence for early stock keeping in Egypt, PLOS ONE 9(10): e108517, doi:10.1371/journal.pone.0108517",
+  "Dietrich, L. et al. 2019, Cereal processing at Early Neolithic Gobekli Tepe, PLOS ONE 14(5): e0215214, doi:10.1371/journal.pone.0215214",
+  "Dietrich, O., Heun, M., Notroff, J., Schmidt, K. & Zarnkow, M. 2012, The role of cult and feasting in the emergence of Neolithic communities, Antiquity 86: 674-695, doi:10.1017/S0003598X00047840",
+  "Strabo, Geography 17.1.34 (trans. H. L. Jones, Loeb Classical Library): the 'lentils' at the pyramids",
+  "Mallet, D. 1888, The Stele of Thothmes IV, in Sayce, A. H. (ed.), Records of the Past, new series 2 (Bagster): found in 1818 by Caviglia; Khafri named in the damaged middle",
+  "Boury, S., Weady, S. & Ristroph, L. 2023, Sculpting the Sphinx, Physical Review Fluids 8: 110503, doi:10.1103/PhysRevFluids.8.110503",
+  "El-Baz, F. 2001, on the Sphinx as a wind-shaped hill (yardang), Boston University B.U. Bridge, 20 April 2001; Gifts of the Desert, Archaeology 54(2)",
+  "Procureur, S. et al. 2023, Precise characterization of a corridor-shaped structure in Khufu's Pyramid by observation of cosmic-ray muons, Nature Communications 14: 1144, doi:10.1038/s41467-023-36351-0",
+  "The second Sphinx claim of 26 March 2026 was made on the Matt Beall Limitless podcast; no paper on it was found by 22 December 2026"
+ ],
+ "facts": [
+  {
+   "fact": "The Sphinx is carved from the Mokattam Formation, Eocene limestone about 50 million years old, laid down where an ancient sea left a lagoon with shoals and coral reef.",
+   "source": "AERA, Geology of the Sphinx (Lehner)"
+  },
+  {
+   "fact": "Three members: Member I, the hard, brittle rock of an ancient reef, forms the base (rising to about 12 ft at the rump and 2 to 3 ft at the paws); Member II, layers alternating softer and harder, forms most of the body; Member III, softer at the neck and harder at the head, good building stone, forms the head.",
+   "source": "AERA, Geology of the Sphinx; Gauri 1984, ARCE Newsletter 127 (Member II about 10 m thick, beds 1 to 2 m)"
+  },
+  {
+   "fact": "Strabo describes chips 'like lentils in both form and size' in the heaps in front of the pyramids, said to be the petrified leftovers of the workmen's food, which he thought 'not improbable' (these are nummulite fossils).",
+   "source": "Strabo, Geography 17.1.34"
+  },
+  {
+   "fact": "The builders quarried a U-shaped ditch out of the natural limestone, leaving a core that they sculpted as the Sphinx; the ditch opens east to a terrace.",
+   "source": "Lehner 1992, Cambridge Archaeological Journal, doi:10.1017/S0959774300000421; Lehner 2003"
+  },
+  {
+   "fact": "In 1980 Thomas Aigner, a geologist from the University of Tubingen, studied the layers of the Sphinx, its ditch and each of the 173 core blocks of the Sphinx Temple, using their fossils; the layers run continuously through adjacent blocks.",
+   "source": "Lehner 2003, The Sphinx, in Hawass (ed.), The Treasures of the Pyramids"
+  },
+  {
+   "fact": "Blocks from the upper layers (at head level and possibly higher) went into Khafre's Valley Temple; as the ditch deepened, blocks were dragged directly east to build the Sphinx Temple; most of these carry a yellow band like the layers at the Sphinx's chest and shoulder height; blocks weigh up to 100 tons.",
+   "source": "Lehner 2003"
+  },
+  {
+   "fact": "Khafre built the second pyramid at Giza around 2500 BCE; he was Khufu's son.",
+   "source": "Lehner 2003; Lehner & Hawass 2017"
+  },
+  {
+   "fact": "Khafre's causeway is about 494.6 m long, from his pyramid temple down to the Valley Temple; the Sphinx sits at its valley end.",
+   "source": "Pyramid of Khafre survey figure (Wikipedia); Lehner 1992"
+  },
+  {
+   "fact": "The south side of the Sphinx quarry is the north side of the foundation of Khafre's causeway, so the causeway precedes the quarry in the construction sequence.",
+   "source": "AERA, Khafre's Monuments"
+  },
+  {
+   "fact": "Ricke recognised that the builders had completed the granite bench, and probably the whole granite casing, of the Valley Temple before building the Sphinx Temple's wall of large limestone blocks, whose end block fits over a granite block of that bench.",
+   "source": "Lehner 2003 (after Ricke)"
+  },
+  {
+   "fact": "The Sphinx Temple's masonry, multi-toned limestone core blocks with granite casing, matches Khafre's Valley Temple; the two stand on the same terrace.",
+   "source": "Lehner 1992"
+  },
+  {
+   "fact": "In 1978 Zahi Hawass and Mark Lehner found blocks abandoned in a corner of the quarry while being dragged to build the Sphinx Temple; a small mound of debris in the north-east corner of the ditch held half of a common Fourth Dynasty jar and hammer stones, one with copper flecks on its striking end.",
+   "source": "Hadingham 2010, Smithsonian Magazine; Lehner 2003; AERA, Khafre's Monuments (blocks intended for the third course)"
+  },
+  {
+   "fact": "The Sphinx Temple was left unfinished (extra stock left on its huge corner core blocks), and no titles of priests or priestesses of the Sphinx are known from the hundreds of Old Kingdom tombs at Giza.",
+   "source": "Lehner 2003; AERA, Khafre's Monuments"
+  },
+  {
+   "fact": "Some Egyptologists credit Khufu (the face is compared with his only known statuette) or Djedefre (who ruled briefly and was buried at Abu Roash); Lehner judges Khafre the most probable owner.",
+   "source": "AERA, Khafre's Monuments"
+  },
+  {
+   "fact": "Schoch began his Sphinx work around 1990; he read the rounded, rolling profile and the vertical fissures of the enclosure walls as precipitation weathering, and noted that Fourth Dynasty tombs nearby are so little weathered that their inscriptions can still be read.",
+   "source": "Schoch 1992, KMT 3(2); Schoch 1995, Habibi 14(2)"
+  },
+  {
+   "fact": "The 1991 seismic survey (Dobecki and Schoch) found the floor of the enclosure weathered up to 6 to 8 ft (about 1.8 to 2.4 m) deep in front and along the sides, but about 4 ft (about 1.2 m) behind the Sphinx; the abstract states that subsurface weathering is not uniform and reports cavities flanking the Sphinx and between its paws.",
+   "source": "Schoch 1995, Habibi 14(2); Dobecki & Schoch 1992, Geoarchaeology, doi:10.1002/gea.3340070603"
+  },
+  {
+   "fact": "Schoch held that Khafre had the back of the Sphinx carved free from the cliff, and from 50 to 100 percent deeper weathering in front estimated the initial carving at about 7000 to 5000 BCE; he also argued that the temples' limestone cores weathered before their granite facing was added and that the head is too small for the body.",
+   "source": "Schoch 1995, Habibi 14(2); Schoch 1992, KMT 3(2)"
+  },
+  {
+   "fact": "In 2017 Schoch and Robert Bauval argued that the Sphinx was first built by a pre-pharaonic civilisation about 12,000 years ago, contemporaneous with Gobekli Tepe.",
+   "source": "Schoch & Bauval 2017, Origins of the Sphinx (Inner Traditions), publisher's description"
+  },
+  {
+   "fact": "Reader reads the uneven erosion as rainfall runoff rather than direct rainfall, documents runoff at Giza through the late Fifth Dynasty, and suggests the Sphinx may predate Khufu (a few centuries, not thousands of years).",
+   "source": "Reader 2001, Archaeometry, doi:10.1111/1475-4754.00009; Bordeau summary in Hall of Maat (as used in LF.01)"
+  },
+  {
+   "fact": "Gauri and colleagues showed that weathering in an arid climate can produce the rounded profile and that the channels in the walls are pre-Pliocene karst features formed by underground water; the salts in the beds are gypsum and halite.",
+   "source": "Gauri, Sinai & Bandyopadhyay 1995, Geoarchaeology, doi:10.1002/gea.3340100203; Gauri 1984"
+  },
+  {
+   "fact": "Harrell argues that sand filling the enclosure, periodically wetted by Nile floods and rain, weathered the soft beds; that the seismic low-velocity layer may reflect the rock's original character rather than weathering; and that the limestone was cut to fit the irregular backs of the granite, not the reverse; the 4,500 years since Khafre are enough.",
+   "source": "Harrell 1994, KMT 5(2): 70-74; Harrell 1994, KMT 5(3): 3-4"
+  },
+  {
+   "fact": "Thutmose IV (about 1401 BCE) covered the eroded body with large limestone casing slabs and built mud-brick walls more than eight metres tall around the ditch, 'like a giant cartouche'; later repairs date to the 26th Dynasty and to Greek and Roman times.",
+   "source": "Lehner 2003; Lehner 1992"
+  },
+  {
+   "fact": "In the 1980s two sizeable stones fell: masonry veneer from the left hind paw in 1981 and a large piece of bedrock from the right shoulder in 1988; on windy days flakes of limestone blow off the quarry walls; the 1990s restoration lasted a decade.",
+   "source": "AERA, Geology of the Sphinx"
+  },
+  {
+   "fact": "The earliest domesticated plants and animals in the Fayum date from about 5400 BC (Merimde from about 4900 BC); the Fayum sites show hearths and basket-lined granaries with emmer and barley.",
+   "source": "Linseele et al. 2014, PLOS ONE, doi:10.1371/journal.pone.0108517"
+  },
+  {
+   "fact": "Gobekli Tepe (about 9500 to 8000 BCE) has yielded more than 7,000 food-processing artefacts, flint tools and the bones of hunted animals.",
+   "source": "Dietrich L. et al. 2019, PLOS ONE, doi:10.1371/journal.pone.0215214; Dietrich O. et al. 2012, Antiquity, doi:10.1017/S0003598X00047840"
+  },
+  {
+   "fact": "Surface luminescence dates for Sphinx Temple stones: 2220 +/- 220 BC (limestone), 2740 +/- 640, 3100 +/- 540 and 1190 +/- 340 BC (granite); the authors say none of the dates for the Sphinx Temple or Giza corroborates a prehistoric age, though a pre-Khafre date cannot be ruled out.",
+   "source": "Liritzis & Vafiadou 2015, Journal of Cultural Heritage, doi:10.1016/j.culher.2014.05.007"
+  },
+  {
+   "fact": "The Dream Stele: granite, about 3.6 m tall and 15 tons, set between the paws in year 1 of Thutmose IV (about 1401 BCE); in the dream the god asks to be saved from the sand and promises the kingship; it is a reused lintel from a doorway of one of Khafre's temples.",
+   "source": "Lehner 2003; Mallet 1888, Records of the Past n.s. 2 (translation); Dream Stele dimensions as given by Lehner and standard references"
+  },
+  {
+   "fact": "Nineteenth-century copies of the stele show part of Khafre's name in its damaged middle; that part has since flaked off (gone by the re-excavation of the 1920s).",
+   "source": "Mallet 1888 (Khafri named in the damaged middle); Colavito 2001 on Henry Salt's 1820 copy; Hassan 1953 as summarised in standard references"
+  },
+  {
+   "fact": "In spring 1978 an SRI team drilled five four-inch holes on the strongest resistivity and seismic anomalies (three in the temple area, two in the bedrock floor); a borehole television camera showed only minor natural cracks.",
+   "source": "Dolphin 1999, Geophysical studies around the Sphinx"
+  },
+  {
+   "fact": "The 1991 seismic anomalies under the Sphinx's front lay in front of the front left paw; in 1997 Hawass said that permission would not be given to drill into the Sphinx on the basis of anomalies, conservation being the priority.",
+   "source": "Lehner & Hawass 1997, NOVA Online, Pyramids: The Inside Story (PBS); Dobecki & Schoch 1992, Geoarchaeology, doi:10.1002/gea.3340070603"
+  },
+  {
+   "fact": "Around 2008 to 2009 Cairo University's Engineering Center drilled groundwater test holes into the bedrock of the Sphinx enclosure for the antiquities authority (four holes 20 m deep with cameras lowered, one bored beside the left paw at an angle under the monument); the water table lay about 15 ft beneath the statue and pumps were installed; the report states that no tunnels or rooms were found. No report I found says whether any hole crossed the 1991 anomaly.",
+   "source": "Hadingham 2010, Saving the Sphinx, NOVA (PBS); Heritage Key 2011, Drilling Under the Sphinx (video report)"
+  },
+  {
+   "fact": "Lehner reads the head as a reserved block about 20 by 20 royal cubits and the body as about one head-length too long, perhaps extended to get past the major fissure that cuts through all layers.",
+   "source": "Lehner 1992; Lehner 2003"
+  },
+  {
+   "fact": "Arithmetic for the pictures: 73 m of Sphinx against a Boeing 747-400 of about 71 m; 6 to 8 ft = 1.8 to 2.4 m, said 'up to two and a half metres'; 4 ft = 1.2 m, said 'a little over one'; 2500 BCE to 1400 BCE = 1,100 years.",
+   "source": "Arithmetic on the cited figures"
+  },
+  {
+   "fact": "In a water tunnel at New York University, a half ellipsoid of bentonite clay with a hard plastic cylinder inside eroded into a lion-like form: the hard piece became a head facing the flow, undercut into a neck, with paws at the base and an arched back. The authors write that the findings \"hardly resolve the mysteries behind yardangs and the Great Sphinx\".",
+   "source": "Boury, Weady & Ristroph 2023, doi:10.1103/PhysRevFluids.8.110503"
+  },
+  {
+   "fact": "On 26 March 2026 Filippo Biondi said on the Matt Beall Limitless podcast that satellite radar shows a second Sphinx across from the first, with about 80 per cent confidence, and cited the two sphinxes on the Dream Stele; no peer-reviewed paper shows it, and Zahi Hawass rejects it.",
+   "source": "Press reports of 26 to 31 March 2026 (Vice; Indian Defence Review), read 22 Dec 2026"
+  },
+  {
+   "fact": "Satellite radar reaches about two metres at most in dry sand; the team says it reads small vibrations instead, and radar experts doubt it can; the method paper on the Great Pyramid was retracted in August 2026 and the authors disagree.",
+   "source": "As in the short khafre-v2: Remote Sensing retraction 2026, doi:10.3390/rs18162679; Retraction Watch, 31 August 2026"
+  },
+  {
+   "fact": "The sealed corridor in the Great Pyramid was found with cosmic-ray muons and seen by an endoscope camera in 2023.",
+   "source": "Procureur et al. 2023, doi:10.1038/s41467-023-36351-0"
+  }
+ ],
+ "names": [
+  {
+   "name": "Strabo",
+   "say": "STRAY-boh (in LEX)"
+  },
+  {
+   "name": "Thomas Aigner",
+   "say": "TOM-us AYG-ner (German, hard g)"
+  },
+  {
+   "name": "Khafre",
+   "say": "KAF-ray (in LEX)"
+  },
+  {
+   "name": "Khufu",
+   "say": "KOO-foo (in LEX)"
+  },
+  {
+   "name": "Zahi Hawass",
+   "say": "ZAH-hee ha-WAHSS (in LEX)"
+  },
+  {
+   "name": "Mark Lehner",
+   "say": "LAY-ner (in LEX)"
+  },
+  {
+   "name": "Robert Schoch",
+   "say": "SHOCK (in LEX)"
+  },
+  {
+   "name": "Colin Reader",
+   "say": "KOL-in REE-der (plain English)"
+  },
+  {
+   "name": "yardang",
+   "say": "YAR-dang"
+  },
+  {
+   "name": "Thutmose",
+   "say": "TOOT-mohz"
+  }
+ ],
+ "say_as": {
+  "Schoch": "Shock",
+  "Khafre's": "Kaf-ray's",
+  "Khafre": "Kaf-ray",
+  "Lehner": "Lay-ner",
+  "yardangs": "yar-dangs"
+ },
+ "pictures": [
+  "Great Sphinx enclosure wall erosion",
+  "Great Sphinx front",
+  "Sphinx Temple Giza",
+  "Dream Stele Sphinx",
+  "Yardang White Desert Egypt",
+  "Nummulites Giza",
+  "Valley Temple Khafre",
+  "Gobekli Tepe pillar",
+  "Great Sphinx 19th century photograph sand"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Where did the Sphinx come from?"
+  },
+  {
+   "chapter": 2,
+   "question": "Did rain carve the Sphinx?"
+  },
+  {
+   "chapter": 3,
+   "question": "Did the wind make a lion first?"
+  },
+  {
+   "chapter": 4,
+   "question": "What did the Sphinx builders leave behind?"
+  },
+  {
+   "chapter": 5,
+   "question": "Is there a second Sphinx?"
+  }
+ ],
+ "words": 1538
+}
