@@ -1,0 +1,585 @@
+{
+ "id": "lf-piri-reis-v2",
+ "code": "23.67",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "What mark would you give him, out of ten?",
+ "title": "Did He Just Run Out of Paper?",
+ "yt_title": "Did He Just Run Out of Paper? (The Piri Reis Map)",
+ "hook": "This homework is five hundred years late.",
+ "claim": "Does the Piri Reis map show Antarctica before the ice?",
+ "verdict": "Ruled out",
+ "narrator": "d",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Class, sit down, please. Today I am marking one piece of homework. It is late. It is about five hundred years late. The task was simple. Draw the world.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Here it is. It is drawn on the skin of a gazelle. Most of it is missing. There are monsters on the left side. And at the bottom, there is a long coast, where our maps have only sea.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Some people look at that coast, and they say, this is Antarctica! And they say, it has no ice on it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So somebody mapped it before the ice came. Others say, no. The boy just ran out of paper. So, which is it? Let me get my red pen.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The new pupil",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "First, the name. Piri Reis. Reis means captain. He was a sailor in the Ottoman navy, from Gallipoli, in the north-west of Turkey.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He learned the sea from his uncle, Kemal Reis. The uncle was a pirate first, and then the sultan gave him a job. It is a good way to stop a pirate.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1513|fifteen thirteen}, he finished this map. He signed it. And he wrote on it, nobody in this age has a map like this. So, he is not shy. But we like a pupil who believes in himself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He gave it to the sultan. And then, nothing. For about four hundred years, nobody talked about it. In {1929|nineteen twenty-nine}, the old palace in Istanbul became a museum. And there it was, in a bundle that nobody wanted.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "About one third of it is left. It shows Spain, and West Africa. Then the Atlantic. And on the other side, a new land, that Europe had known for only twenty-one years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The rest of the world is torn off. No, class. The dog did not eat it. We do not know who did.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Show your sources",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Now, my favourite part. What do I always say? Show me your sources! And look. He did. He wrote them on the map. He says he used about twenty maps. Some were very old. He thought they came from the time of Alexander the Great.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "One was an Arab map of India. Four were new maps, from Portugal. And then he writes, I also used a map of the western lands, drawn by Colombo. Class, who is Colombo? Yes. It is Columbus.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So how do you get a map from Columbus? You do not ask. The uncle caught a Spanish sailor, in a sea fight.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The sailor said, I went to those lands three times, with Colombo. We do not know if the map was in his bag. But it is a very good bag.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And this is why the map is so important. Columbus made maps of the new lands. And those maps are lost. So this is probably the closest thing that we have. The best copy of his homework is in somebody else's homework.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The same mistakes",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "But is it true? Did he really copy from Columbus? Here is a secret, from every teacher. How do I catch a pupil who copied?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "I do not look at the right answers. I look at the wrong ones. If two of you make the same strange mistake, I know.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So, mistake number one. This big island is Hispaniola. Today it is Haiti and the Dominican Republic. It lies flat, from west to east.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But on the map, it stands up. Why? Columbus thought that he had found Japan. And on the old maps, Japan stood up, like this.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Mistake number two. Where is Cuba? There is no island. There is a long coast. And Columbus said that Cuba was not an island.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It was a piece of Asia. He even made his sailors promise to say the same. So, two pupils, and one wrong answer. Interesting.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And number three. There is a little name on that coast. Ornofay. Columbus wrote that name down on his second journey. It is on no other old map that we have.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So did Piri copy? The evidence is strong. And he told us himself! That is not cheating. That is a good footnote.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The funny answers",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Now, let me read you some of his notes. They are wonderful. First, the ocean. He says that the sailors have a new name for it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is Ovo Sano. And he explains it. He says, it means a healthy egg. Class, what did he hear? Oceano. Somebody said ocean, and he wrote egg.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then this. Two people are sitting on a fish, and they are making a fire. They think that it is an island. It is an old story about a saint, called Brendan.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And Piri says where he found it. It was in the old maps, and not in the new ones. Even here, he shows his source!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And here are the monsters. This one has a face, but no neck. It is as tall as you, class.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And next to it, he writes, they are harmless souls. Harmless souls! He met nobody like this. But he still wanted you to be kind to them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He also made some mistakes that are all his own. He wrote the wrong year for Columbus. And some small islands are on the map twice.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That can happen, when you put twenty maps together, and each one has a different size. You try it, with glue.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The bottom line",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "So, now, the big one. The coast at the bottom. In {1956|nineteen fifty-six}, a man called Arlington Mallery looked at it. He studied old maps.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And he said on the radio, this is Antarctica. It is a part called Queen Maud Land. And it is drawn without the ice.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A history teacher, Charles Hapgood, liked the idea. A real teacher! And he gave it to his students, as homework. In {1960|nineteen sixty}, he asked the American Air Force.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And an officer wrote back. He said, yes, it looks like the land under the ice. And we have no idea how they knew it in {1513|fifteen thirteen}.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is a real letter. You can read it today. And we should be fair. It is a strange thing to read, from an air force. So Hapgood wrote a book.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He said that a lost people of sailors had mapped the whole world, in the Ice Age. And Piri had a copy, of a copy, of a copy.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is a beautiful idea. And the red pen is very quiet now. Because if it is right, it is not one point. It is all the points. So we have to check it. Not with the feeling. With a ruler.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The end of the page",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Check one. Follow the coast with your finger. It goes down South America, and it turns, and it goes on. There is no gap. But the real Antarctica is an island.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Between the two, there are about eight hundred kilometres of wild sea. To make it fit, Hapgood had to cut out that sea, and a long piece of coast, too. If I may cut, my cat fits, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Check two. What does Piri say about this land? He wrote a note, right on it. He says that nobody lives there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There are large snakes. And it is said to be very hot. Class, put up your hand if you have met a hot penguin.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Check three. The ice. In {2025|twenty twenty-five}, scientists put together {82 million|eighty-two million} measurements. The ice is about two kilometres thick.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In that same Queen Maud Land, one drill hole goes back {150,000|a hundred and fifty thousand} years, page after page, with no gap. And the ice sheet itself is millions of years old. There were no sailors. There were no people.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So why does the coast turn? Look at the skin. It is not a square. It has a round corner. He was drawing south, and the skin came to an end.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So maybe he turned. We do that with a birthday card. Happy birthday to my dear grand, and then, mother goes up the side.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Or maybe he drew the big southern land, that many people believed in then. Nobody had seen it. It was a guess, with a good hat on. We do not know which. But he tried again.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1528|fifteen twenty-eight}, he drew a second map. Now Cuba is an island. And where he does not know, he leaves it empty. That is my favourite answer in the world. I do not know yet.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, class, here are your marks. Did Piri Reis draw this map, in {1513|fifteen thirteen}? Established. He signed it. Did a part of it come from Columbus? Strong evidence. They have the same mistakes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Did he run out of skin? That is plausible. But what is the bottom coast, really? It is an open question. And Antarctica, before the ice? Ruled out. It is too hot, too close, and too late.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? An older map, with that real coast on it. Or mud from the sea there, that says, there was no ice here, a few thousand years ago.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "If you find it, bring it to me. I will change the mark. I have a lot of red ink.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Because the true story is better. A captain sat at a table, with twenty maps, and they did not agree. And he made one world out of them. He told us where he found it. And he told us that the monsters were nice.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So, what mark would you give him, out of ten? Write it down for me. And show your sources. Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Drawn by Piri Reis in 1513",
+   "grade": "Established"
+  },
+  {
+   "claim": "Partly copied from Columbus",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "He ran out of skin",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "What the bottom coast is",
+   "grade": "Open question"
+  },
+  {
+   "claim": "Antarctica before the ice",
+   "grade": "Ruled out"
+  }
+ ],
+ "comment_prompt": "What mark would you give Piri Reis, out of ten? Show your sources.",
+ "description": "One piece of homework, five hundred years late. In 1513, an Ottoman captain drew the world on a gazelle skin, listed his sources, copied from Columbus, and called the ocean a healthy egg. And at the bottom he drew a coast that some people call Antarctica before the ice. We get the red pen.\n\n{chapters}\n\nThe verdicts\nDrawn by Piri Reis in 1513: Established\nPartly copied from Columbus: Strong evidence\nHe ran out of skin: Plausible\nWhat the bottom coast is: Open question\nAntarctica before the ice: Ruled out\n\nWhat would change our minds: a map older than 1513 with that real coastline on it, or sea floor mud showing that this coast had no ice a few thousand years ago.\n\nSources\nThe notes on the map in English, after Yusuf Akcura 1935, Piri Reis Haritasi\nSecond Piri Reis map, 1528, Topkapi Palace Museum\nPritchard et al. 2025, doi:10.1038/s41597-025-04672-y\nDutch, S. 2010, The Piri Reis Map, University of Wisconsin Green Bay\nPiri Reis 1513\nMcIntosh, G. C. 2000, The Piri Reis Map of 1513\nSoucek, S. 1992, Islamic Charting in the Mediterranean, in J. B. Harley & D. Woodward\nKahle 1933, doi:10.2307/209247\nHapgood, C. H. 1966, Maps of the Ancient Sea Kings\nHancock, G. 1995, Fingerprints of the Gods\nFretwell et al. 2013, doi:10.5194/tc-7-375-2013\nRuth et al. 2007, doi:10.5194/cp-3-475-2007\nEPICA 2006, doi:10.1038/nature05301\nDeConto et al. 2003, doi:10.1038/nature01290\nHublin et al. 2017, doi:10.1038/nature22336",
+ "caption": "This homework is five hundred years late. An Ottoman captain drew the world on a gazelle skin. He copied from Columbus, and he said so. He called the ocean a healthy egg. And at the bottom, some people see Antarctica before the ice. Or did he just run out of paper? Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#PiriReis #OldMaps #Columbus #Antarctica #History #WeighItYourself",
+ "sources": [
+  "The notes on the map in English, after Yusuf Akcura 1935, Piri Reis Haritasi (the boast, the sources, the Spanish sailor, the sound egg, the harmless souls, the snakes and the heat)",
+  "Second Piri Reis map, 1528, Topkapi Palace Museum: fragment of the northwest corner, with unexplored parts left empty",
+  "Pritchard, H. D. et al. 2025, Bedmap3 updated ice bed, surface and thickness gridded datasets for Antarctica, Scientific Data 12, doi:10.1038/s41597-025-04672-y",
+  "Dutch, S. 2010, The Piri Reis Map, University of Wisconsin Green Bay",
+  "Piri Reis 1513 (919 AH), world map on gazelle-skin parchment, fragment, Topkapı Palace Museum Library, Istanbul; its notes as translated in McIntosh 2000 and in the appendix of Hapgood 1966",
+  "McIntosh, G. C. 2000, The Piri Reis Map of 1513 (University of Georgia Press)",
+  "Soucek, S. 1992, Islamic Charting in the Mediterranean, in J. B. Harley & D. Woodward (eds), The History of Cartography, vol. 2, book 1 (University of Chicago Press), ch. 14, on Piri Reis pp. 266-277",
+  "Kahle, P. 1933, A Lost Map of Columbus, Geographical Review 23(4): 621-638, doi:10.2307/209247",
+  "Hapgood, C. H. 1966, Maps of the Ancient Sea Kings: Evidence of Advanced Civilization in the Ice Age (2nd ed. 1979, E. P. Dutton; reissued 1996, Adventures Unlimited Press, the edition consulted), with the letter of Lt Col H. Z. Ohlmeyer, 8th Reconnaissance Technical Squadron, Westover Air Force Base, 6 July 1960",
+  "Hancock, G. 1995, Fingerprints of the Gods (Crown), chapter 1, A Map of Hidden Places",
+  "Fretwell, P., Pritchard, H. D., Vaughan, D. G. et al. 2013, Bedmap2: improved ice bed, surface and thickness datasets for Antarctica, The Cryosphere 7(1): 375-393, doi:10.5194/tc-7-375-2013",
+  "Ruth, U., Barnola, J.-M., Beer, J. et al. 2007, EDML1: a chronology for the EPICA deep ice core from Dronning Maud Land, Antarctica, over the last 150 000 years, Climate of the Past 3(3): 475-484, doi:10.5194/cp-3-475-2007",
+  "EPICA Community Members 2006, One-to-one coupling of glacial climate variability in Greenland and Antarctica, Nature 444: 195-198, doi:10.1038/nature05301",
+  "DeConto, R. M. & Pollard, D. 2003, Rapid Cenozoic glaciation of Antarctica induced by declining atmospheric CO2, Nature 421: 245-249, doi:10.1038/nature01290",
+  "Hublin, J.-J., Ben-Ncer, A., Bailey, S. E. et al. 2017, New fossils from Jebel Irhoud, Morocco and the pan-African origin of Homo sapiens, Nature 546: 289-292, doi:10.1038/nature22336"
+ ],
+ "facts": [
+  {
+   "fact": "Piri Reis lived about 1470 to 1554 (875 to 961 AH); tradition places his birth at Gallipoli, then the Ottomans' main naval base. From about 1481 he sailed with his uncle Kemal Reis, a corsair in Ottoman service; after Kemal's death in 1511 he returned to Gallipoli and began his cartographic work.",
+   "source": "Soucek 1992, pp. 266-267; Wikipedia, 'Piri Reis' (born c. 1465-1470, Gelibolu)"
+  },
+  {
+   "fact": "With Kemal Reis he fought the Venetian fleet (Zonchio, 1499; Modon, 1500) and raided the coasts of Spain (1501); Kemal Reis drowned in a storm at sea in 1511.",
+   "source": "Wikipedia, 'Piri Reis' (citing Soucek and others)"
+  },
+  {
+   "fact": "The Kitab-ı Bahriye (Book of the Sea): a first version of 1521 with 130 chapters and charts, a second of 1526 with 210 charts; it tours the whole Mediterranean counter-clockwise, starting at Bozcaada (first version) or the Dardanelles fortresses (second); its charts mark shallows with small dots and submerged rocks with crosses.",
+   "source": "Soucek 1992, pp. 272-273, 277"
+  },
+  {
+   "fact": "More than 40 manuscript copies of the Kitab-ı Bahriye survive, with more than 5,700 maps between them.",
+   "source": "Wikipedia, 'Kitab-ı Bahriye' and 'Piri Reis' (citing Goodrich 2004, appendix 1)"
+  },
+  {
+   "fact": "The 1513 map was begun around 1511 and finished at Gallipoli, dated 919 AH (1513), on gazelle hide of about 90 x 63 cm (87 x 63 cm in another measurement); only its Atlantic part survives, about a third of the original world map. Piri was then a sea captain (reis); he became admiral of the Indian Ocean fleet only in 1547.",
+   "source": "Soucek 1992, pp. 269-270, 272; Wikipedia, 'Piri Reis map' (citing Van de Waal 1969; Soucek 1992, p. 272 for 1511) and 'Piri Reis'"
+  },
+  {
+   "fact": "Piri Reis presented the map to Sultan Selim I after the Ottoman conquest of Egypt in 1517; it then disappears from the record until 1929.",
+   "source": "Wikipedia, 'Piri Reis map' and 'Piri Reis'"
+  },
+  {
+   "fact": "In late 1929, while Topkapı Palace was being converted into a museum, its director Halil Edhem found the parchment in a disregarded bundle; Paul Kahle identified in it a copy of a lost map by Columbus.",
+   "source": "Wikipedia, 'Piri Reis map' (citing Gerber 2010, p. 199); Kahle 1933"
+  },
+  {
+   "fact": "Piri's notes name his sources: about twenty charts and mappae mundi, among them charts from the days of Alexander (eight 'Jaferiye', Ptolemaic maps), an Arab map of India, four new Portuguese maps, and a map of the western parts drawn by Columbus.",
+   "source": "Soucek 1992, p. 270; the translated notes in Hapgood 1966 (appendix); McIntosh 2000"
+  },
+  {
+   "fact": "A note on the map says Kemal Reis had captured a Spaniard who said he had been to those lands three times with Columbus; the Columbus material reached Piri this way.",
+   "source": "The translated notes in Hapgood 1966 (appendix); Soucek 1992, p. 270; Wikipedia, 'Piri Reis' (the capture, 1501)"
+  },
+  {
+   "fact": "Columbus's fingerprints on the map: Hispaniola drawn huge and north-south (Columbus identified it with Marco Polo's Japan); Cuba merged into a mainland coast (he believed it part of Asia); the name Ornofay, recorded by Columbus in Cuba, on no other map; McIntosh dates the Columbus source to the second voyage (1493-1496), not the third.",
+   "source": "McIntosh 2000 (pp. 95-96, 104-105, as cited in Wikipedia, 'Piri Reis map'); McIntosh 2014 and Pinto 2012 (as cited there); University of Georgia Press description of McIntosh 2000; Wikipedia, 'Voyages of Christopher Columbus'"
+  },
+  {
+   "fact": "The map holds the only known (partial) copy of Columbus's lost chart. (It is not the oldest surviving map of the Americas: Juan de la Cosa's map of 1500 and the Cantino planisphere of 1502 are older.)",
+   "source": "Wikipedia, 'Piri Reis map' (citing Gerber 2010, p. 199; McIntosh 2014, p. 367); Kahle 1933"
+  },
+  {
+   "fact": "Arlington H. Mallery, an engineer and navigator who studied old maps, proposed on a Georgetown University radio panel on 26 August 1956 that the southern coast was Queen Maud Land, Antarctica, mapped before the ice; Charles Hapgood took the idea up with his classes at Keene State College, New Hampshire.",
+   "source": "Hapgood 1966, ch. 1 and bibliography (1996 reissue, pp. 2, 17-18, 311)"
+  },
+  {
+   "fact": "On 6 July 1960, Lt Col Harold Z. Ohlmeyer, commander of the 8th Reconnaissance Technical Squadron (SAC), Westover Air Force Base, wrote to Hapgood that the lower part of the map agreed remarkably with the seismic profile made across the ice cap by the Norwegian-British-Swedish expedition of 1949, that the coast had been mapped before the ice covered it, and that the ice there is about a mile thick.",
+   "source": "The letter as reproduced in Hapgood 1966 (1996 reissue, pp. 258-259)"
+  },
+  {
+   "fact": "Hapgood's 1966 book argued that an unknown advanced civilisation mapped the world in the Ice Age and that its maps reached Piri Reis through later copies; he argued that about 900 miles (about 1,450 km) of South America's east coast and the Drake Passage were left out of the map when sources were joined.",
+   "source": "Hapgood 1966, ch. 1-3 (1996 reissue, pp. 85-98); Wikipedia, 'Charles Hapgood'"
+  },
+  {
+   "fact": "Graham Hancock's Fingerprints of the Gods (1995) opens, in chapter 1, 'A Map of Hidden Places', with Ohlmeyer's letter about the Piri Reis map.",
+   "source": "Hancock 1995, ch. 1"
+  },
+  {
+   "fact": "The Drake Passage between Cape Horn and the South Shetland Islands is about 800 km wide; the map shows no sea there.",
+   "source": "Wikipedia, 'Drake Passage'; the Short 'piri-reis'"
+  },
+  {
+   "fact": "The map is drawn on the shoulder of an animal hide, naturally curved in one corner; mapmakers of the time adjusted the orientation of a coast to fit the surface available (Soucek's example: a chart by Hajji Abu al-Hasan); Soucek calls the Antarctica reading one of the most improbable.",
+   "source": "Soucek 1992, pp. 271-272"
+  },
+  {
+   "fact": "The southernmost feature on the map that can be firmly identified is a stretch of Brazil's coast with Cabo Frio and probably Cananéia, about 25 degrees south.",
+   "source": "McIntosh 2000, pp. 36-38 (as cited in Wikipedia, 'Piri Reis map'); Morison 1971 (cited there)"
+  },
+  {
+   "fact": "The Portuguese Miller Atlas of 1519 (Lopo Homem, Pedro and Jorge Reinel) shows the ocean enclosed by the known continents and a New World joined to a southern unknown land, the unexplored tip of South America folding east.",
+   "source": "Wikipedia, 'Miller Atlas'; D. Cuoghi, The Mysteries of the Piri Reis Map (web essay)"
+  },
+  {
+   "fact": "Piri's note on the southern land says it is a wasteland where large snakes are said to live, so the Portuguese did not land there, and that it is said to be very hot; a small snake is drawn beside it.",
+   "source": "The translated notes in Hapgood 1966 (1996 reissue, p. 238); D. Cuoghi (web essay); Wikipedia, 'Piri Reis map' (the snakes, citing McIntosh 2000)"
+  },
+  {
+   "fact": "Queen Maud Land was the first part of Antarctica to be sighted: on 27 January 1820 Bellingshausen's ships Vostok and Mirny saw ice fields at about 69 degrees 21 minutes south, within twenty miles of the mainland.",
+   "source": "Wikipedia, 'Queen Maud Land' and 'Fabian Gottlieb von Bellingshausen' (citing A. G. E. Jones)"
+  },
+  {
+   "fact": "The coast of Queen Maud Land is a wall of ice 20 to 30 m high almost throughout; the territory's mean elevation is about 2,000 m.",
+   "source": "Wikipedia, 'Queen Maud Land'"
+  },
+  {
+   "fact": "Bedmap2 (2013) combined 25 million measurements of Antarctic ice thickness (radar and seismic): ice volume about 27 million cubic km; mean thickness of the grounded ice 2,126 m (1,937 m with the ice shelves); 44.7 percent of the grounded area has its bed below sea level.",
+   "source": "Fretwell et al. 2013"
+  },
+  {
+   "fact": "The EPICA ice core from Dronning (Queen) Maud Land, drilled at Kohnen station, holds a continuous record dated back to 150,000 years, reached at 2,417 m depth.",
+   "source": "Ruth et al. 2007; EPICA Community Members 2006"
+  },
+  {
+   "fact": "Antarctica glaciated at the Eocene-Oligocene boundary, about 34 million years ago; the East Antarctic Ice Sheet, which covers Queen Maud Land, has persisted since, with minimal retreat onto land in the past 8 million years.",
+   "source": "DeConto & Pollard 2003; Wikipedia, 'East Antarctic Ice Sheet' (citing Galeotti et al. 2016 and Shakun et al. 2018); the Short 'piri-reis'"
+  },
+  {
+   "fact": "Homo sapiens is about 300,000 years old (fossils from Jebel Irhoud, about 315,000 years).",
+   "source": "Hublin et al. 2017; the Short 'piri-reis'"
+  },
+  {
+   "fact": "On a 100 m pitch for 34 million years, 300,000 years is about 0.9 m and the 513 years since 1513 about 1.5 mm, roughly a coin's thickness.",
+   "source": "arithmetic"
+  },
+  {
+   "fact": "Ice presses down the rock beneath it; when it is removed, the land rises again (isostatic rebound), so the rock coast under today's ice is not the coast an ice-free Antarctica would have.",
+   "source": "Wikipedia, 'Antarctic ice sheet' (isostatic rebound of West Antarctica, citing Pan et al. 2021); Wikipedia, 'Piri Reis map' (P. Heinrich on rebound)"
+  },
+  {
+   "fact": "Ovo Sano: the note says that is to say, sound egg; the word behind it is Oceano.",
+   "source": "Note XXII, translation after Akcura 1935"
+  },
+  {
+   "fact": "The monsters are seven spans long, with one span between the eyes, but they are harmless souls.",
+   "source": "Note XXIV"
+  },
+  {
+   "fact": "The southern land is uninhabited, everything is in ruin, large snakes are found there and it is said to be very hot.",
+   "source": "Note X"
+  },
+  {
+   "fact": "The note dates the discovery to the year 896 of the Islamic calendar, which ended in November 1491, before Columbus sailed.",
+   "source": "Note V"
+  },
+  {
+   "fact": "On the 1528 map Cuba is an island and unexplored coasts are left empty; only the northwest corner survives, so its south cannot be checked.",
+   "source": "Second Piri Reis map 1528"
+  },
+  {
+   "fact": "Bedmap3: 82 million points, mean ice thickness 1,948 m with ice shelves, 2,148 m without.",
+   "source": "Pritchard et al. 2025; Newcastle University 13 March 2025"
+  }
+ ],
+ "names": [
+  {
+   "name": "Piri Reis",
+   "say": "PEE-ree RICE (in LEX)"
+  },
+  {
+   "name": "Kemal Reis",
+   "say": "keh-MAHL RICE"
+  },
+  {
+   "name": "Gallipoli",
+   "say": "guh-LIP-uh-lee"
+  },
+  {
+   "name": "Dardanelles",
+   "say": "dar-duh-NELZ"
+  },
+  {
+   "name": "Kitab-i Bahriye",
+   "say": "kee-TAHB-uh bah-ree-YEH"
+  },
+  {
+   "name": "Selim",
+   "say": "seh-LEEM"
+  },
+  {
+   "name": "Topkapi",
+   "say": "TOP-kah-puh"
+  },
+  {
+   "name": "Istanbul",
+   "say": "iss-tan-BOOL"
+  },
+  {
+   "name": "Hispaniola",
+   "say": "hiss-pan-YOH-luh"
+  },
+  {
+   "name": "Ornofay",
+   "say": "or-noh-FYE"
+  },
+  {
+   "name": "Gregory McIntosh",
+   "say": "MACK-in-tosh"
+  },
+  {
+   "name": "Arlington Mallery",
+   "say": "AR-ling-tun MAL-uh-ree"
+  },
+  {
+   "name": "Georgetown",
+   "say": "JORJ-town"
+  },
+  {
+   "name": "Charles Hapgood",
+   "say": "HAP-good"
+  },
+  {
+   "name": "Harold Ohlmeyer",
+   "say": "HAIR-uld OHL-my-er"
+  },
+  {
+   "name": "Graham Hancock",
+   "say": "GRAY-um HAN-kock (in LEX)"
+  },
+  {
+   "name": "Svat Soucek",
+   "say": "SVAHT SOH-chek"
+  },
+  {
+   "name": "Fabian von Bellingshausen",
+   "say": "FAH-bee-un fon BELL-ingz-how-zen"
+  },
+  {
+   "name": "Queen Maud Land",
+   "say": "MAWD"
+  },
+  {
+   "name": "Antarctica",
+   "say": "ant-ARK-tik-uh (with the first k)"
+  }
+ ],
+ "say_as": {
+  "Piri": "Peer-ee",
+  "Reis": "Ray-iss",
+  "Ornofay": "Orno-fie",
+  "Hispaniola": "Hispan-yola",
+  "Ovo": "Oh-vo",
+  "Oceano": "Oh-chay-ahno",
+  "Mallery": "Mallory"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Who drew this map?"
+  },
+  {
+   "chapter": 2,
+   "question": "How do you get a map from Columbus?"
+  },
+  {
+   "chapter": 3,
+   "question": "How do you catch a copier?"
+  },
+  {
+   "chapter": 4,
+   "question": "Why is the ocean an egg?"
+  },
+  {
+   "chapter": 5,
+   "question": "Is this Antarctica?"
+  },
+  {
+   "chapter": 6,
+   "question": "Did he run out of skin?"
+  }
+ ],
+ "words": 1583
+}
