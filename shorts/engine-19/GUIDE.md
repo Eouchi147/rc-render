@@ -233,3 +233,4 @@ Settings: `sky(top, bottom)`, `glow`, `peaks`, `dune`, `cloud`, `locator` (a rou
 - Titles end near y 540. Anything taller (a flame, a rope from the ceiling, a statue) crosses them: hang ropes from a beam at y 556.
 - Avoid "this month" and "this year" in the voice: a film may be posted months later. Say the month and the year.
 - `b19/look.sh <id>` builds the sheet and runs the checks; look again after the real voice is in, since the timing moves.
+- Before a render: `node shorts/engine-19/look19.mjs <id>` then `python3 shorts/tools/empty.py /tmp/look/<id>` lists every moment of 1.6 s or more with no picture. `thin19` misses them, because it counts the title.
