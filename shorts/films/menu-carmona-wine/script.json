@@ -14,7 +14,7 @@
    "say": "In {2019|twenty nineteen}, a family in southern Spain had builders in. Under the house was a Roman tomb, sealed for two thousand years."
   },
   {
-   "say": "Inside stood a glass urn, full to the brim. Nearly five litres of reddish-brown liquid. And at the bottom, the burned bones of a man, and a gold ring."
+   "say": "Inside stood a glass urn, full to the brim: nearly five litres of reddish-brown liquid. At the bottom: a man's burned bones, and a gold ring."
   },
   {
    "say": "So what is the liquid? A, water that seeped in. B, olive oil. Or C, wine?"
@@ -23,19 +23,19 @@
    "say": "Three. Two. One."
   },
   {
-   "say": "C. Wine. Chemists in Córdoba found seven of the compounds that mark a wine, and salts that match the sherries still made nearby."
+   "say": "C. Wine. The urn next to it was bone dry, so nothing leaked in. And chemists found seven compounds that local wines still have."
   },
   {
-   "say": "One thing was missing: the acid that red wine leaves behind as it breaks down. So this was a white. Time turned it brown."
+   "say": "One thing was missing: an acid that old red wine leaves behind. So this was a white. Time turned it brown."
   },
   {
-   "say": "The oldest wine still liquid? Strong evidence. The old record, a bottle from Speyer in Germany, is three centuries younger, and nobody has ever tested it."
+   "say": "The oldest wine still liquid? Strong evidence. The old record, a bottle from Speyer in Germany, is three centuries younger, and no lab has confirmed what is in it."
   },
   {
-   "say": "The chemist says it is not toxic. He still said no to a glass: it has spent two thousand years with a dead Roman. Would you taste it?"
+   "say": "The lead chemist says it is not toxic, but he said no to a glass. It sat with a dead Roman for two thousand years. His colleague took a sip: salty. Would you taste it?"
   }
  ],
- "caption": "A Roman tomb in Carmona, Spain, sealed for 2,000 years. In a glass urn: nearly five litres of liquid, a man's cremated bones and a gold ring. Chemistry says it is white wine, the oldest still liquid. Not toxic, says the chemist. Would you taste it?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "caption": "A Roman tomb in Carmona, Spain, sealed for 2,000 years. In a glass urn: nearly five litres of liquid, a man's cremated bones and a gold ring. Chemistry says it is white wine, the oldest still liquid. Not toxic, says the chemist. Salty, says the colleague who tried it. Would you?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#Wine #AncientRome #Spain #Archaeology #WeighItYourself",
  "sources": "Cosano et al. 2024, Journal of Archaeological Science: Reports 57, 104636 (doi:10.1016/j.jasrep.2024.104636)",
  "checks": [
@@ -55,15 +55,23 @@
    "quote": "seven specific polyphenols also present in those modern wines / The absence of syringic acid suggested a white wine / compared with current Montilla-Moriles, Jerez, and Sanlucar wines"
   },
   {
+   "claim": "The liquid did not leak in or condense: the urn in the next niche, under the same conditions, was completely dry",
+   "source": "https://telepolis.pl/images/2024/06/j.jasrep.2024.104636.pdf",
+   "quote": "could not have reached the inside of the urn through flooding or leakage / completely dry / confirmed with a high certainty that the liquid was wine and, more specifically, white wine"
+  },
+  {
    "claim": "The Speyer bottle, about 325 to 350 CE, was never confirmed by chemical analysis; Carmona is about 300 years older",
    "source": "https://www.nbcnews.com/news/world/worlds-oldest-wine-discovered-southern-spain-rcna157894",
    "quote": "dated between A.D. 325 and 350 / This assumption has never been confirmed by chemical analysis"
   },
   {
-   "claim": "The lead chemist says it is not toxic but declined a glass",
+   "claim": "The lead chemist says it is not toxic but declined a glass; co-author Daniel Cosano tasted it; the flavour is salty",
    "source": "https://www.smithsonianmag.com/smart-news/this-brown-fluid-is-the-worlds-oldest-liquid-wine-too-bad-its-flavored-with-dead-roman-180984566/",
-   "quote": "It's not in the least bit toxic / has spent 2,000 years in contact with the cremated body of a dead Roman"
+   "quote": "It's not in the least bit toxic / has spent 2,000 years in contact with the cremated body of a dead Roman / did opt to sample the ancient wine / The flavor is salty"
   }
  ],
+ "say_as": {
+  "Speyer": "Shpyer"
+ },
  "ask": "Would you taste it?"
 }
