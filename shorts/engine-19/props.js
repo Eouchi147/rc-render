@@ -26,6 +26,7 @@ const POSE = {
   strike: { lean: 10, l1: [-8, -25, -16, 0], l2: [9, -26, 12, 0], a1: [12, -66, 24, -62], a2: [16, -70, 28, -66] },
   point: { lean: 0, l1: [-6, -24, -8, 0], l2: [6, -24, 8, 0], a1: [-13, -64, -9, -50], a2: [16, -76, 34, -78] },
   hold: { lean: 0, l1: [-6, -24, -8, 0], l2: [6, -24, 8, 0], a1: [5, -62, 20, -62], a2: [10, -64, 22, -66] },
+  throw: { lean: -10, l1: [-10, -24, -18, 0], l2: [12, -26, 18, 0], a1: [14, -80, 28, -84], a2: [-21, -78, -30, -97] },
   sit: { lean: 4, l1: [17, -46, 18, -22], l2: [20, -45, 22, -22], a1: [6, -64, 18, -58], a2: [10, -66, 22, -60] },
   kneel: { lean: 12, l1: [4, -20, -14, 0], l2: [14, -24, 14, 0], a1: [12, -52, 26, -44], a2: [15, -54, 30, -46], hip: -30 },
 };
@@ -83,6 +84,13 @@ const hall = (x, y, w, a, o = {}) => { const c = o.c || '#B8322A', r = o.r || '#
 // tools for a man's hand: tool: HAMMER, tool: SPEAR (small units, the body is about 100 tall)
 const HAMMER = '<path d="M-2,2L16,-14" stroke="#7A4A24" stroke-width="4" stroke-linecap="round"/><path d="M8,-22L24,-6" stroke="#4A4E54" stroke-width="9"/>';
 const SPEAR = '<path d="M-26,8L40,-14" stroke="#7A4A24" stroke-width="3" stroke-linecap="round"/><path d="M38,-17L56,-19L41,-10Z" fill="#AEB6BC"/>';
+// a true crank: a pin at radius R on a wheel at (cx, cy) turning w degrees a second, a rod of length L to a part that slides. side -1: the part is on the left, 1: on the right. inner: svg drawn around (0, 0), the end of the rod
+const crank = (cx, cy, R, L, w, side, inner, c = '#6E4526', pin = '#D9432E') => { const o = R1(w * Math.PI / 180 * 1000) / 1000, x = cx + side * L, th = R1(R / L * 57.3); return `<g data-l="spin ${w}"><circle cx="${cx}" cy="${cy}" r="${R + 30}" fill="none"/><circle cx="${cx}" cy="${cy + side * R}" r="20" fill="${pin}"/></g>` +
+  `<g data-l="slide ${R1(-side * R)} ${o}">` + `<g data-l="swing ${th} ${o} -1.5708"><circle cx="${x}" cy="${cy}" r="${L + 30}" fill="none"/>` + P(`M${x},${cy}H${cx}`, c, 20, '') + C(cx, cy, 13, pin) + '</g>' + mk(inner, x, cy) + '</g>'; };
+// an ox, feet at (x, y), facing right, about 230 px tall at k = 1. o: c body, d shadow, still
+const ox = (x, y, k = 1, a, o = {}) => { const c = o.c || '#A8703E', d = o.d || '#74471F';
+  const leg = (px, q, f) => `<g data-l="swing ${o.still ? 0 : 11} 5 ${q}"><circle cx="${px}" cy="-90" r="94" fill="none"/>` + P(`M${px},-96V-10`, f, 26, '') + P(`M${px - 10},-6h22`, '#2A1A10', 13, '') + '</g>';
+  return mk(shad(10, 4, 190, 12, .25) + leg(-96, 0, d) + leg(84, 3, d) + P('M-150,-170Q-176,-120 -166,-70', d, 9, '') + F('M-150,-160C-150,-206 -100,-210 -40,-202C0,-198 30,-206 56,-232C84,-244 110,-226 126,-206L150,-196C176,-200 196,-190 226,-160C236,-140 226,-124 204,-124C176,-122 160,-136 140,-140C130,-100 100,-84 40,-82C-40,-78 -146,-76 -150,-160Z', c, '') + F('M-146,-126C-90,-104 40,-104 134,-140C122,-100 96,-84 40,-82C-40,-78 -138,-78 -146,-126Z', d, '') + F('M206,-158C230,-150 232,-126 206,-124C190,-126 190,-150 206,-158Z', '#E2C49A', '') + P('M150,-198Q138,-240 176,-250', '#F1E6CC', 13, '') + P('M166,-198Q172,-236 206,-236', '#F1E6CC', 13, '') + C(182, -172, 6, '#1E120A') + P('M136,-186L112,-178', d, 14, '') + leg(-122, 3, c) + leg(100, 0, c), x, y, k, a, o); };
 // a horse, feet at (x, y), facing right, about 300 px tall at k = 1. o: c body, d shadow, m mane, still, rear (degrees up)
 const horse = (x, y, k = 1, a, o = {}) => { const c = o.c || '#8A5230', d = o.d || '#5E3620', m = o.m || '#2A1710';
   const leg = (px, q, f, s) => `<g data-l="swing ${o.still ? 0 : 15} 7 ${q}"><circle cx="${px}" cy="-120" r="124" fill="none"/>` + P(`M${px},-122L${px + (s || 4)},-62L${px - 4},-10`, f, 19, '') + P(`M${px - 6},-6h20`, m, 13, '') + '</g>';

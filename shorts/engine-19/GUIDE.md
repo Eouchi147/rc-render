@@ -88,6 +88,7 @@ Loops go in `data-l`, one per element, and run for the whole scene. Example: `G(
 | `flick 0` | a flame flicker (phase). `flame` builds this |
 | `wave 40 120` | slides a wave sideways: px a second, wavelength. `water` builds this |
 | `bob 60 0 6` | rocks to and fro: px sideways, px up and down, speed (a saw, a boat, a bellows) |
+| `slide 60 2.6 0` | glides left and right in step with `spin` and `swing` of the same scene: px, speed, phase (a saw on a crank) |
 | `pulse 3` | breathes in brightness |
 | `drift 80 0` | one slow move across the whole scene: dx dy |
 | `kb 1.04 1.14 0 0` | slow zoom on a picture |
