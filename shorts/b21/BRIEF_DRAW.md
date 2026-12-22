@@ -54,3 +54,16 @@ Kit quirks found while drawing the first 23 (believe these)
 - The small line under a verdict must be readable for at least one full second: give it an early cue such as `sat: '@established+0.3'`.
 - 9 to 16 scenes is right when each is a new picture; the first drawn films run 12 to 18 and hold up well.
 - `timer()` takes its digit colour from the scene's `bg`: pass `bg` and `fg` on a dark scene. A globe mark's label cannot be hidden on a cue: draw your own.
+
+More quirks (from films 24 to 62)
+- `clip-path="circle()"` or `"polygon()"` in CSS on an SVG group is measured from the group's own box: use a real `<clipPath>` element.
+- `tx` line masks clip the tail of a comma at large sizes: use `label` there. `ph()` nested in a div loses its position, and its credit line does not
+  wrap: set `crx` and `cry` by hand for a long credit.
+- `@word` takes the first match (`@in#2` for the second). An offset after a cue that already has one is written `~0.1`. A caption unit with a space
+  ("Mariner 4") cannot be a cue: use a neighbouring word.
+- Inside `live()`, never set `visibility = 'visible'`: it shows the element while its scene is hidden. Use `''` or opacity.
+- `num()` is invisible until its cue. `world()` with `box` leaves a square of sea unless you pass `sea: 'none', flat: 1`.
+- Heavy condensed type runs about 0.35 x size per letter, so headlines can go larger than the guide says.
+- A headline that waits for a late word leaves the top of the frame empty: bring it in at the start of the scene.
+- A drawing that stands for real photographs or data says so in small type ("drawn here, not the originals").
+- Covers already used: do not repeat a volcano line-up, a police line-up, a gravestone with a face, a gondola, a school class seen from behind.
