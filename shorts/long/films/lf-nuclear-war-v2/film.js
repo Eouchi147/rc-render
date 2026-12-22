@@ -119,5 +119,5 @@ function FILM() {
     { b: 54, tr: 'slab', bg: night, html: svg(G(range(5, i => card(i, 300 + i * 330, 560, .9, `pop +${(.05 + i * .07).toFixed(2)} .3`)), 'fadeo @egypt-0.4 .5')) + box(0, 0, 1920, 1080, 'radial-gradient(circle at 66% 48%, #F1DE5A66, #F1DE5A00 46%)', 'fade @beetle-0.4 .8') + svg(ring(1270, 510, 330, gold, 26, 'pop @beetle-0.4 .5') + scarab(1270, 500, 1.15, 'pop @beetle-0.3 .5')) + head('Which one fooled you?', '@which-0.1', { size: 150, out: '@egypt-0.4' }) + head(['Weigh it', 'yourself.'], '@weigh-0.1', { size: 200 }), ev: [['@fooled', 'tap'], ['@beetle', 'low'], ['@weigh', 'figure']] },
   ]; })(),
   };
-  return { pal: { bg: night, ink: cream, hot, cap: cream, capink: ink, caphot: '#C23A17' }, scenes: Object.values(sceneOf).flat() };
+  return { art: k => k < 6 ? card(k - 1, 1480, 540, 2.15) : range(5, i => `<g transform="rotate(${(i - 2) * 11} 1530 1250)">${card(i, 1530, 520, .82)}</g>`), pal: { bg: night, ink: cream, hot, cap: cream, capink: ink, caphot: '#C23A17' }, scenes: Object.values(sceneOf).flat() };
 }

@@ -1,0 +1,41 @@
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:Bri;src:url(../engine/fonts/bricolage.woff2);font-weight:200 800;font-stretch:75% 100%}
+@font-face{font-family:News;src:url(../engine/fonts/newsreader-latin-standard-normal.woff2);font-weight:200 800}
+@font-face{font-family:News;font-style:italic;src:url(../engine/fonts/newsreader-latin-standard-italic.woff2);font-weight:200 800}
+*{box-sizing:border-box;margin:0}
+#stage{position:absolute;inset:0;isolation:isolate}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#000}
+body{font-family:Bri;color:var(--ink);-webkit-font-smoothing:antialiased}
+.sc{position:absolute;inset:0;overflow:hidden;background:var(--bg);color:var(--ink);visibility:hidden}
+.sc>*{position:absolute}
+.sc>svg,.full{left:0;top:0;width:1920px;height:1080px;overflow:visible}
+.ph{overflow:hidden}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 50%}
+.t{white-space:pre;line-height:.94;letter-spacing:-.02em;font-weight:800}
+.t.n{font-family:News;font-weight:500;letter-spacing:-.015em;line-height:1.02}
+.t.i{font-style:italic}
+.t.c{font-stretch:75%}
+.t.s{font-weight:600;letter-spacing:0;line-height:1.2}
+.ln{display:block;overflow:hidden;padding:.06em .08em .14em 0;margin-bottom:-.2em}.ln>span{display:inline-block}
+.cr{font:500 20px/1.2 Bri;letter-spacing:.01em;color:#fff;opacity:.82;white-space:nowrap;text-shadow:0 1px 5px #000b}
+.chip{font:700 34px/1 Bri;letter-spacing:0;padding:15px 24px 17px;white-space:nowrap;border-radius:4px}
+#cap{position:absolute;left:0;bottom:68px;z-index:50}
+#cap .row{width:max-content;background:var(--cap);color:var(--capink);font-weight:700;font-size:46px;line-height:1.05;letter-spacing:-.015em;padding:9px 26px 13px 96px;white-space:pre}
+#cap .row+.row{margin-top:-1px}
+#cap i{font-style:normal;opacity:.45}#cap i.on{opacity:1}#cap i.now{opacity:1;color:var(--caphot,var(--hot))}
+#hud{position:absolute;inset:0;z-index:55;pointer-events:none;color:#fff;mix-blend-mode:difference;font:600 19px/1 Bri;letter-spacing:.2em;text-transform:uppercase}
+#hud div{position:absolute;top:40px;opacity:.7;white-space:nowrap}
+#prog{position:absolute;left:0;bottom:0;width:1920px;height:8px;z-index:85;background:#0006}
+#progf{position:absolute;inset:0;background:var(--hot);transform-origin:0 0}
+#prog b{position:absolute;top:0;width:3px;height:8px;background:#000a}
+#grain{position:absolute;inset:-60px;width:2040px;height:1200px;z-index:90;opacity:.06;mix-blend-mode:overlay;pointer-events:none}
+#wipe{position:absolute;inset:0;z-index:40;pointer-events:none}
+#ttl,#card{position:absolute;inset:0;overflow:hidden;visibility:hidden;background:var(--cap);color:var(--capink)}
+#ttl{z-index:45}#card{z-index:65}
+#ttl>*,#card>*{position:absolute}
+text{font-family:Bri;font-weight:600}
+.ni{font-family:News;font-style:italic;font-weight:500}
+</style><body><div id="stage"></div><svg id="wipe" viewBox="0 0 1920 1080"><path id="wp"/></svg>
+<div id="ttl"></div><div id="cap"></div><div id="hud"><div id="hudl" style="left:96px"></div><div id="hudr" style="right:96px"></div></div>
+<div id="card"></div><div id="prog"><div id="progf"></div></div><canvas id="grain" width="1020" height="600"></canvas>
+<script src="land.js"></script><script src="kit.js"></script>

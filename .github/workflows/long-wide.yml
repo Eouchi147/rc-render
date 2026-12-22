@@ -1,0 +1,47 @@
+# Long films in the new look (16:9, chapters; shorts/long-wide/ and shorts/engine-wide/), on one machine: voice parts -> word times
+# -> frames -> music chapter by chapter -> mp4, about 45 minutes for ten minutes of film. Push shorts/long-wide/jobs/<name>.json:
+# {"films": ["lf-..."]}. The result goes to the DRAFT release rc-shorts: nothing here publishes a film or adds it to the queue.
+name: long-wide
+on:
+  push: {paths: ['shorts/long-wide/jobs/*.json']}
+permissions: {contents: write}
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: {ids: '${{ steps.p.outputs.ids }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - id: p
+        run: |
+          if git rev-parse -q --verify HEAD^2 > /dev/null; then echo 'merge commit: nothing to run'; echo 'ids=[]' >> "$GITHUB_OUTPUT"; exit 0; fi
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- shorts/long-wide/jobs/ | tail -1); echo "$f"
+          python3 -c "import json,sys;print('ids='+json.dumps(json.load(open(sys.argv[1]))['films']))" "$f" >> "$GITHUB_OUTPUT"
+  film:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy: {fail-fast: false, matrix: {id: '${{ fromJSON(needs.plan.outputs.ids) }}'}}
+    env: {ID: '${{ matrix.id }}', D: 'shorts/long/films/${{ matrix.id }}', VSCO_DIR: '${{ github.workspace }}/vsco', GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}', PW: '${{ github.workspace }}/node_modules/playwright', CHROME: chrome}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with: {path: vsco, key: vsco-busier-v1, fail-on-cache-miss: true}
+      - run: |
+          bash shorts/tools/apt.sh ffmpeg
+          pip install -q soundfile numpy scipy sherpa-onnx; PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i --no-save --no-audit --no-fund playwright > /dev/null
+      - name: word times
+        run: |
+          curl -sSL --retry 4 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2 | tar xj -C "$RUNNER_TEMP"
+          ASR="$RUNNER_TEMP/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8" python3 shorts/long-wide/voice.py join "$D"
+      - name: frames
+        run: mkdir -p out; node shorts/render.mjs "$D" shorts/pics video out/pic.mp4 4
+      - name: score and join
+        run: |
+          python3 shorts/long-wide/sound.py "$D" out/pic.events.json out/mix.wav
+          ffmpeg -nostdin -loglevel error -y -i out/pic.mp4 -i out/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest "out/$ID.mp4"
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of compact "out/$ID.mp4"
+          ffmpeg -nostdin -hide_banner -i "out/$ID.mp4" -af ebur128=peak=true -f null - 2>&1 | tail -14
+          cp "$D/timeline.json" "out/$ID.timeline.json"
+          gh release upload rc-shorts "out/$ID.mp4" "out/$ID.timeline.json" --clobber

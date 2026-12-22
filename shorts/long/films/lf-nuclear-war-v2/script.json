@@ -7,7 +7,7 @@
   1920,
   1080
  ],
- "engine": "engine-long",
+ "engine": "engine-wide",
  "title": "An Ancient Nuclear War?",
  "yt_title": "Was There an Ancient Nuclear War? 5 Exhibits, Weighed",
  "hook": "What melts a desert?",
@@ -15,6 +15,7 @@
  "verdict": "Ruled out",
  "narrator": "d",
  "mood": "tense",
+ "end_q": "Which of the five fooled you the longest?",
  "chapters": [
   {
    "title": "Cold open",
