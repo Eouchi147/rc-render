@@ -23,3 +23,7 @@ L8 · 22 Dec 2026 · While applying the Palestine rule, a cited paper's real tit
 L9 · 22 Dec 2026 · Runs failed in several batches at the install step: a slow mirror, then `timeout sudo sh -c apt-get` stopped the shell and left apt-get holding the lock, so every retry failed. ubuntu-latest also moved to 26.04, which Playwright 1.56 does not know. Rule: install with shorts/tools/apt.sh, pin ubuntu-24.04, and end an install step with a check that the program is there.
 
 L10 · 22 Dec 2026 · Other batches merged this branch, its job files started again there, and the second runs replaced four finished drafts and four voice takes after they had been checked. Rule: a lane starts nothing on a merge commit, and the file in the release is checked again right before it is published.
+
+L-wr1 · 22 Dec 2026 · Long scenes held one framing for 8 to 14 seconds, which reads as a slide on a phone. Rule: no framing longer than about 7 seconds in this series; the engine cuts to a closer shot on the start of a phrase.
+
+L-wr2 · 22 Dec 2026 · "Where is it today" facts age within months: a lost page of the Archimedes manuscript turned up in March 2026 after the first draft was written from older pages. Rule: search the news for the object by name before a script is called finished.

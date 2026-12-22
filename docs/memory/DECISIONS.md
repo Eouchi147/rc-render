@@ -21,3 +21,7 @@ D7 · 21 Dec 2026 · Pictures are public domain, CC0 or CC BY only, with the cre
 D8 · 22 Dec 2026 · The narrations for the New Evidence shorts are recorded in KINOFORGE's voice lane (its branch claude/project-thread-xda1aa, stories rc-*); no key is added here. The picked take of each film is listed in shorts/voices.json. Source: the owner's answer on 22 Dec 2026.
 
 D9 · 22 Dec 2026 · The land around Jerusalem is called Palestine, not Israel, in every film, caption and note. The names of institutions and ancient inscriptions keep their own wording. Source: the owner's message of 22 Dec 2026 (the second sentence is Claude's reading, for the owner to correct).
+
+D-wr1 · 22 Dec 2026 · A cinematic story series, "What Remains" (24.01 to 24.40), inside the 500 shorts: each film ends on the object that survives, and that is the only real photograph in it. Reason: the owner asked for a series "more cinematic, more storytelling driven". The name and the end ritual are Claude's choice, for the owner to correct.
+
+D-wr2 · 22 Dec 2026 · The series has its own slow score (sound.py, moods cine-warm, cine-tense, cine-bright), added beside the three older moods, which are unchanged. Still real recorded instruments only.

@@ -22,6 +22,10 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 - narrators/: the three narrators the owner picked on 6 Dec 2026 (A, D, F, free OpenRouter models). The secret OPENROUTER_API_KEY is not in this repo, so takes come from KINOFORGE's voice lane (D8).
 - assets/ finds pictures on Commons (public domain, CC0, CC BY; no share-alike), research/ reads public view counts.
 
+## What Remains (added 22 Dec 2026)
+
+- shorts/films/wr-*: 40 story films drawn in code by shorts/engine-remains/, one real photograph each at the end (pics/wr, credits.json). Not voiced or rendered yet, not approved. See shorts/remains/.
+
 ## Not verified on 17 Nov
 
 - The runner queue and the latest runs.
