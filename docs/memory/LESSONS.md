@@ -21,5 +21,6 @@ L7 · 22 Dec 2026 · A film's last word ("guess") lost its soft ending to the tr
 L8 · 22 Dec 2026 · While applying the Palestine rule, a cited paper's real title (Galili et al. 1993) was reworded in the Atlantis source list. Rule: never reword a citation; keep the title exact, or name only the author, year and journal.
 
 L9 · 22 Dec 2026 · Runs failed in several batches at the install step: a slow mirror, then `timeout sudo sh -c apt-get` stopped the shell and left apt-get holding the lock, so every retry failed. ubuntu-latest also moved to 26.04, which Playwright 1.56 does not know. Rule: install with shorts/tools/apt.sh, pin ubuntu-24.04, and end an install step with a check that the program is there.
-- 22 Dec 2026: a renamed file in shorts/jobs/ starts no render, because the workflow looks for added files. Rule: always add a new job file, one per push, in the last commit.
-- 22 Dec 2026: shorts/tools/check.py on many films at once runs past five minutes. Rule: two processes at a time, three films each.
+L10 · 22 Dec 2026 · A renamed file in shorts/jobs/ starts no render, because the workflow looks for added files. Rule: always add a new job file, one per push, in the last commit.
+
+L11 · 22 Dec 2026 · shorts/tools/check.py on many films at once runs past five minutes. Rule: two processes at a time, three films each.
