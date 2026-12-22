@@ -1,0 +1,423 @@
+{
+ "id": "lf-dancing-plague",
+ "code": "25.18",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-long",
+ "title": "Why Did They Dance in 1518?",
+ "yt_title": "Why Did Hundreds of People Dance and Not Stop in 1518?",
+ "hook": "The doctors prescribed more music",
+ "claim": "What made a crowd of people in Strasbourg dance without stopping in the summer of 1518?",
+ "verdict": "Plausible",
+ "narrator": "d",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "The doctors had a cure for the dancing. More music. It's July {1518|fifteen eighteen}, in the city of Strasbourg, and people are dancing in the streets who can't make themselves stop.",
+     "draw": "Night street of tall timbered houses. Long shadows of dancers cross the walls, arms up, never in step. A doctor's hand writes a prescription: a lute."
+    },
+    {
+     "say": "They aren't celebrating. Their families are called before the city council. The council sends for physicians, and the physicians send for instruments.",
+     "draw": "A council table with candles. A line of worried parents on one side; on the other, a lute, a fiddle and a small organ are carried in."
+    },
+    {
+     "say": "So why did hundreds of people dance in {1518|fifteen eighteen}? You've probably heard a version of this one. We went back to the city's own papers, and they tell a stranger story.",
+     "draw": "Title card: 'Why Did They Dance in 1518?' A pile of modern headlines slides off a desk and uncovers one old letter with a seal."
+    }
+   ]
+  },
+  {
+   "title": "It began with one woman",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Strasbourg stands on the Rhine, rich, crowded and proud, under a cathedral spire a hundred and forty-two metres high. In the middle of July, a woman steps out into a narrow street, and starts to dance.",
+     "draw": "Map pin at Strasbourg (48.58 N, 7.75 E) on the Rhine, then the city with its single-spired cathedral, 142 m marked. A lane below: one small figure starts to turn."
+    },
+    {
+     "say": "There is no music, the story goes. She keeps going until she drops, sleeps, gets up, and starts again. Later chronicles call her Frau Troffea. The council's own letter just says that it began with a woman.",
+     "draw": "The figure turns, falls, rests, rises: a loop under a sun and moon that swap places. Two labels: 'Frau Troffea' in lilac, 'later chronicles'; 'a woman' in white, 'the council, 25 July 1518'."
+    },
+    {
+     "say": "Picture being her neighbour. On the first day, it's funny. On the second, it's odd. By the third you're closing the shutters, and keeping a careful eye on your own feet.",
+     "draw": "Three windows of the same house across three days: a laughing face, a puzzled one, then closed shutters with a line of light at the bottom."
+    },
+    {
+     "say": "Then it spreads. One chronicle says more than thirty people within the week. Another says four hundred within the month. How many were there really? Dozens, certainly. Perhaps hundreds. Nobody kept a register.",
+     "draw": "Dots gather in the streets of a city plan: about 34, then 400. The big number is drawn with a wobbly outline and the tag 'one family's chronicle'."
+    },
+    {
+     "say": "The physician Paracelsus, who settled in the city eight years later, had a theory about her. She did it to annoy her husband, he said. Paracelsus had never been married.",
+     "draw": "Engraved portrait of Paracelsus. A speech scroll unrolls with his theory; a small ring box beside him is empty."
+    },
+    {
+     "say": "But one woman, however annoyed, is a curiosity. By the {23rd|twenty-third} of July, the council has something else on its hands. A room full of parents.",
+     "draw": "A calendar page turns to 23 July 1518. The door of the council chamber opens on a crowd of mothers and fathers."
+    }
+   ]
+  },
+  {
+   "title": "The city opens a file",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "In the archives of Strasbourg, there is a note dated the {23rd|twenty-third} of July, {1518|fifteen eighteen}. The council has called in families whose children are dancing. Yes. Children.",
+     "draw": "An archive box opens: a sheet of handwritten German with the date underlined (photograph of the document if licensed). Small shoes line up at the edge of the light."
+    },
+    {
+     "say": "The rule is simple. Keep your child safe at home, or pay towards the care. One poor servant, Staden Jerg, asks if his son can stay with the others. The money is raised. Fifteen shillings.",
+     "draw": "A father with his hat in his hands before a clerk. Fifteen coins drop, one at a time, onto the ledger beside his name."
+    },
+    {
+     "say": "Two days later, the council writes to the bishop. The physicians have seen the sick, and they are calm. This is a natural illness, they say, brought on by the stars and the hot weather.",
+     "draw": "A letter to Bishop Wilhelm, dated 25 July 1518, sealed. In the margin a small sun and a line of planets."
+    },
+    {
+     "say": "Think how that could have gone. In that century, a city that saw its people jerking in the street might have gone looking for a witch. Strasbourg asked for a second opinion.",
+     "draw": "Two doors: behind one, torches; behind the other, a desk with a lamp and a medical book. The council's hand opens the second."
+    },
+    {
+     "say": "And they write a prescription. Barley water, no wine. And music, but only the gentle kind. Lutes, fiddles, a small organ. No drums. No fifes. Somebody had thought hard about this playlist.",
+     "draw": "The prescription builds as a list of drawings: a jug of barley water ticked, a wine cup crossed; lute, fiddle, small organ ticked; drum and fife crossed."
+    },
+    {
+     "say": "The sick are gathered in the halls of the carpenters' and the tanners' guilds, where they can dance it out in safety. You can see the logic. If you can't stop a flood, dig it a channel.",
+     "draw": "Plan of the old town with two guildhalls lit: carpenters, tanners. Inside one, tables pushed to the walls and straw on the floor; the crowd is guided in."
+    },
+    {
+     "say": "It was careful, humane and practical. Which is not how anybody remembers it.",
+     "draw": "The calm hall freezes into an ink drawing, then a louder, wilder picture is pasted over it."
+    }
+   ]
+  },
+  {
+   "title": "The stage, the band, the shoes",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "The most famous scene of the dancing plague is a stage in the horse market. The city builds platforms, hires pipers and drummers, even pays people to dance along with the sick. And the music makes it worse. More people join in.",
+     "draw": "A bright carnival scene: a wooden stage in a market square, fifes and drums, hired partners dancing with the sick. The crowd at the edge begins to sway."
+    },
+    {
+     "say": "It's irresistible. But look at who tells it. Daniel Specklin, an architect, writing around {1580|fifteen eighty}. That's about sixty years later. And the physicians of {1518|fifteen eighteen} had ruled out exactly the instruments he puts on the stage.",
+     "draw": "The carnival scene is revealed as a page in a book marked 'about 1580'. A gauge from 1518 to 1580 stretches across. The prescription returns: drum and fife crossed out."
+    },
+    {
+     "say": "That doesn't make him a liar. He may have copied older pages that are lost. But the wildest scene in the story is also the one furthest from the event, and that is always worth writing in the margin.",
+     "draw": "Specklin's page beside an empty slot labelled 'his source?'. A pencil adds a small question mark in the margin."
+    },
+    {
+     "say": "What is certain is the turn. On the {2nd|second} of August, the city bans public dancing. The order carries the name of its clerk, Sebastian Brant. Years before, he had written a bestseller called The Ship of Fools. It has a chapter on dancers. He's against them.",
+     "draw": "The ordinance of 2 August 1518 with Brant's name. Next to it, a woodcut from The Ship of Fools (1494) of fools dancing."
+    },
+    {
+     "say": "Then comes the last remedy. People of the time linked this dancing with Saint Vitus. So the sick are put on carts, and taken to his shrine, in a cave above Saverne, about forty kilometres away.",
+     "draw": "Map: a dotted cart track from Strasbourg north west to Saverne (48.74 N, 7.36 E). Three carts climb towards a wooded hill with a cave chapel."
+    },
+    {
+     "say": "There, says Specklin, they are given small crosses, and red shoes. Mass is said. And nearly all of them get better. Whatever was holding these people, they walked home without it.",
+     "draw": "A row of plain red shoes on stone, one pair after another lit by candles. Then the shoes walk, out of frame, in ordinary steps."
+    },
+    {
+     "say": "Notice the calendar, too. The letter to the bishop, on the {25th|twenty-fifth} of July, already says the sickness is coming to its end. So where do all the bodies come from?",
+     "draw": "Timeline: about 14 July first dancer; 23 July parents; 25 July 'coming to its end'; 2 August ban. Beyond it a grey block labelled 'the internet's months of dancing' slides off. Then a dark question mark."
+    }
+   ]
+  },
+  {
+   "title": "Fifteen a day",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Fifteen people a day danced themselves to death in Strasbourg. That line is on half the internet. Do the sum for one month, and you get four hundred and fifty funerals.",
+     "draw": "The number 15 stamps itself on a stack of screens. A calendar fills with rows of small plain crosses until a counter reaches 450."
+    },
+    {
+     "say": "The number is real, in a way. It comes from a later account, and every time it is passed on, it sounds a little more certain. The word perhaps tends to fall off in the post.",
+     "draw": "A quotation is passed from an old book to a modern book to a phone. On the way a small tag marked 'perhaps' comes loose and drops."
+    },
+    {
+     "say": "Now look for those funerals in the city's papers. The note about the parents: nothing. The letter to the bishop: nothing. The dancing ban: nothing. Not one death.",
+     "draw": "Three documents under a magnifying glass, one after another. Under each, the box 'deaths mentioned' stays empty."
+    },
+    {
+     "say": "This is a city that wrote down fifteen shillings for one servant's boy. You'd think it might have mentioned fifteen funerals a day.",
+     "draw": "The ledger again: fifteen coins, neatly recorded. Beside it a blank page."
+    },
+    {
+     "say": "That silence isn't an answer. People danced to exhaustion in a hot July, and some may well have died. Specklin says many did. But he's sixty years away again, and much of what the city once kept burned in the war of {1870|eighteen seventy}.",
+     "draw": "Shelves of chronicles; flames take them, and the date 24 August 1870 appears. Loose surviving pages float down."
+    },
+    {
+     "say": "There is a simple test for a number like this. Ask how close the pen was to the street. The closer the pen to this street, the quieter it is about the dead.",
+     "draw": "A street seen from above with four pens standing at growing distances: July 1518, about 1520s, about 1580, today. Above each, the size of the claimed toll grows."
+    },
+    {
+     "say": "So we have a real event, and a toll nobody can confirm. Which leaves the bigger question. What gets into a person's legs, and won't let go?",
+     "draw": "The blank page folds into a pair of dancing feet, drawn as a single line that never closes."
+    }
+   ]
+  },
+  {
+   "title": "Three suspects",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "The first suspect lives in bread. Ergot is a fungus that grows on damp rye, and it's a chemical cousin of the drug LSD. Eat enough, and you can twitch, convulse and see things. In a poor year, with bad grain, it sounds perfect.",
+     "draw": "Ear of rye in close-up with dark purple ergot spurs. The grain becomes flour, then a loaf. A molecule sketch sits beside it."
+    },
+    {
+     "say": "But ergot also chokes the blood supply to the hands and feet. The historian John Waller's objection is simple. People poisoned like that can barely stand. They don't dance for days.",
+     "draw": "Diagram of a leg with blood vessels narrowing; the foot goes pale and the dancing line figure folds down onto a stool."
+    },
+    {
+     "say": "There's another problem. Bread is eaten by whole households, all over the map. This doesn't seem to have followed the bakers. It followed people watching other people.",
+     "draw": "A town plan: delivery lines from a bakery reach every house, but only the houses facing the square light up."
+    },
+    {
+     "say": "Suspect two: a secret sect, dancing on purpose. The trouble is that the city didn't treat them as rebels. It treated them as sick people who wanted to stop, and couldn't. It sent carts, not soldiers.",
+     "draw": "Two carts drawn side by side: one with straw and blankets, ticked; one with guards and spears, crossed out."
+    },
+    {
+     "say": "Suspect three is harder to draw. Strasbourg had been through failed harvests, new diseases, and bread at its dearest for a generation. It also shared a very particular fear, of a curse that made you dance. The great outbreak of {1374|thirteen seventy-four}, along the Rhine, came months after one of the worst floods the river had seen.",
+     "draw": "Map of the Rhine and Moselle. The Rhine swells for the flood of 1374, then dots for that year's dancing appear along it; then Strasbourg 1518, further up the same river. Small icons for empty grain sacks and a loaf with a rising price."
+    },
+    {
+     "say": "Waller's idea is that desperate people can slip into a trance, and that a trance follows the script it's given. Here, the script said dance. It's called mass psychogenic illness. The suffering is real. The germ is an idea.",
+     "draw": "One figure casts a shadow that dances before the figure does. The shadow touches the next person's shadow, and the next, across the square."
+    },
+    {
+     "say": "Sounds too neat? In {1962|nineteen sixty-two}, at a girls' school in what is now Tanzania, three pupils began to laugh and cry by turns, and couldn't stop. Ninety-five of the hundred and fifty-nine caught it. The school had to close. Nobody found a poison there, either.",
+     "draw": "A school on a hill near Lake Victoria (Kashasha, 1962). Counters: 3, then 95 of 159. Desks empty one by one; the laughter is drawn as ripples, not as jokes."
+    },
+    {
+     "say": "One warning, though. In London, in {1990|nineteen ninety}, children fell ill, and it looked exactly like this. It was pesticide, on the cucumbers. It's all in the mind is an easy thing to say about other people.",
+     "draw": "A plate of cucumber sandwiches on a paper cloth. A label 'mass hysteria' is stuck on it, then peeled off; under it, a small chemical warning diamond."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, let's weigh it. In July {1518|fifteen eighteen}, a crowd of people in Strasbourg danced and couldn't stop: Established. We have the paperwork, down to the barley water.",
+     "draw": "Balance scale: the city letter, the note of 23 July and the ordinance settle one pan firmly. Grade: Established."
+    },
+    {
+     "say": "Fifteen deaths a day? Mixed record. A later account says so. The city's own papers, as far as we can find, never do.",
+     "draw": "The number 15 on one pan, three silent documents on the other. Grade: Mixed record."
+    },
+    {
+     "say": "Poisoned bread? Mixed record, and that's generous. It fits the fits. It doesn't fit the dancing.",
+     "draw": "The loaf on the scale; the dancing line figure steps off the other side. Grade: Mixed record."
+    },
+    {
+     "say": "And the headline: a frightened, hungry city, a story everyone believed, and an illness that spread from mind to mind? Plausible. It explains the most. But you can't put a crowd from {1518|fifteen eighteen} on a couch.",
+     "draw": "The square of linked shadows returns. The headline grade Plausible lands. An empty couch stands in the middle of the medieval square."
+    },
+    {
+     "say": "What would change our minds? A burial list for that summer. A store of rye from {1518|fifteen eighteen} with ergot in it. Or another letter, still folded in the wrong box, from somebody who was dancing.",
+     "draw": "Three objects in turn: a parish list with blank lines, a charred handful of grain under a lens, a folded letter in an archive box."
+    },
+    {
+     "say": "Because that's the voice we don't have. Physicians, clerks and schoolmasters all wrote about it. Not one dancer did. So, what do you think they'd have told us?",
+     "draw": "Quills and seals on one side. On the other an empty chair and a pair of worn red shoes."
+    },
+    {
+     "say": "A schoolmaster who lived through it, Hieronymus Gebwiler, wrote that these events should be remembered for a thousand years. We're halfway there. Weigh it yourself.",
+     "draw": "A line in a chronicle, a hand closing the book. A bar from 1518 to 2518 fills to just past the middle. The cathedral at first light, the streets still."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "The dancing really happened",
+   "grade": "Established"
+  },
+  {
+   "claim": "Fifteen deaths a day",
+   "grade": "Mixed record"
+  },
+  {
+   "claim": "Ergot in the bread",
+   "grade": "Mixed record"
+  },
+  {
+   "claim": "An illness spread by belief",
+   "grade": "Plausible"
+  }
+ ],
+ "comment_prompt": "Not one dancer left us a word. What do you think they would have said?",
+ "description": "July 1518. In Strasbourg, on the Rhine, people begin to dance in the street and cannot make themselves stop. The city calls the physicians, and the physicians prescribe music.\n\nYou may have heard the version with the stage, the hired band and fifteen deaths a day. This film goes back to the papers the city wrote while it was happening: a note about parents and children, a letter to a bishop, a ban on dancing. They agree that it was real. They are much quieter about the rest. Then three suspects: poisoned bread, a secret sect, and a fear that spread from one person to the next.\n\nChapters\n{chapters}\n\nSources\nMusees de la Ville de Strasbourg 2018, 1518, la fievre de la danse, Musee de l'Oeuvre Notre-Dame, exhibition dossier with the city documents of 1518 (Archives de la Ville AMS III 200/15; ADBR 12J 1495)\nWaller 2008, A Time to Dance, a Time to Die, Icon Books\nWaller 2008, Endeavour 32(3), 117-121, doi:10.1016/j.endeavour.2008.05.001\nWaller 2009, The Lancet 373, 624-625, doi:10.1016/S0140-6736(09)60386-X\nWaller 2009, Dancing plagues and mass hysteria, The Psychologist, British Psychological Society\nMiller 2017, Dance Research 35(2), 149-164, doi:10.3366/drs.2017.0199\nPennant-Rea 2018, The Dancing Plague of 1518, The Public Domain Review\nRankin and Philip 1963, Central African Journal of Medicine 9, 167-170\n\nDrawings are reconstructions. More at residualcontinuum.com",
+ "caption": "July 1518, Strasbourg: people dance in the streets and can't stop, and the doctors prescribe more music. The city's own papers survive, and they tell a stranger story than the internet does. Verdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#DancingPlague #Strasbourg #MedievalHistory #HistoryMystery #1518 #WeighItYourself",
+ "sources": [
+  "Musees de la Ville de Strasbourg 2018, 1518, la fievre de la danse, Musee de l'Oeuvre Notre-Dame, exhibition dossier with the city documents of 1518 (Archives de la Ville AMS III 200/15; ADBR 12J 1495)",
+  "Waller 2008, A Time to Dance, a Time to Die, Icon Books",
+  "Waller 2008, Endeavour 32(3), 117-121, doi:10.1016/j.endeavour.2008.05.001",
+  "Waller 2009, The Lancet 373, 624-625, doi:10.1016/S0140-6736(09)60386-X",
+  "Waller 2009, Dancing plagues and mass hysteria, The Psychologist, British Psychological Society",
+  "Miller 2017, Dance Research 35(2), 149-164, doi:10.3366/drs.2017.0199",
+  "Pennant-Rea 2018, The Dancing Plague of 1518, The Public Domain Review",
+  "Rankin and Philip 1963, Central African Journal of Medicine 9, 167-170"
+ ],
+ "facts": [
+  {
+   "fact": "23 July 1518: the council's commission hears the families of dancing children; they must keep them at home or share the cost; the servant Staden Jerg asks that his son stay with the others; 15 shillings are collected",
+   "source": "1518, la fievre de la danse, exhibition dossier 2018, pp. 10-12 (AMS III 200/15)"
+  },
+  {
+   "fact": "25 July 1518: letter to Bishop Wilhelm: it began with a woman (unnamed); the illness is natural, from a conjunction of the stars and the heat; it is 'nearing its end'; the sick are sent to Saint Vitus",
+   "source": "1518, la fievre de la danse, exhibition dossier 2018, pp. 10-12 (ADBR 12J 1495)"
+  },
+  {
+   "fact": "Physicians' advice: barley water, not wine; music only on citterns, fiddles, lutes or small organs, not drums or fifes",
+   "source": "1518, la fievre de la danse, exhibition dossier 2018, pp. 10-12 (ADBR 12J 1495)"
+  },
+  {
+   "fact": "Dancers were gathered in the halls of the carpenters' and tanners' guilds; the stages in the horse and grain markets are not attested in the documents of 1518",
+   "source": "1518, la fievre de la danse, exhibition dossier 2018, pp. 10-12, map p. 10"
+  },
+  {
+   "fact": "The stage, fifes and drums, crosses and red shoes, 'nearly all' cured, and 'many danced to death' come from Daniel Specklin, about 1580",
+   "source": "1518, la fievre de la danse, exhibition dossier 2018, pp. 10-12, p. 12"
+  },
+  {
+   "fact": "2 August 1518: ban on public dancing, signed Sebastian Brant",
+   "source": "1518, la fievre de la danse, exhibition dossier 2018, pp. 10-12, image credits (AVES 1 MR3, f. 72r)"
+  },
+  {
+   "fact": "Gebwiler, a contemporary, wrote that these events should be remembered for a thousand years; he gives no number of dancers",
+   "source": "1518, la fievre de la danse, exhibition dossier 2018, pp. 10-12, p. 11"
+  },
+  {
+   "fact": "'Within a month the plague had seized four hundred citizens' is from the Imlin family chronicle",
+   "source": "Pennant-Rea 2018, The Public Domain Review"
+  },
+  {
+   "fact": "No source from the time of the events notes any deaths; the figure of fifteen a day rests on a later account used by Waller",
+   "source": "Waller 2008, Endeavour; review of the sources in the encyclopaedia entry on the plague; exhibition dossier 2018"
+  },
+  {
+   "fact": "Ergot restricts blood flow to the extremities, so a poisoned person could not dance for days",
+   "source": "Waller 2008 and 2009"
+  },
+  {
+   "fact": "The 1374 outbreaks map on to the areas worst hit by a severe Rhine flood earlier that year (34 feet)",
+   "source": "Waller 2009, The Psychologist"
+  },
+  {
+   "fact": "In the 1510s bread prices in Strasbourg reached their highest levels for a generation; syphilis was new",
+   "source": "Waller 2009, The Psychologist"
+  },
+  {
+   "fact": "London 1990: children's symptoms looked like mass hysteria but came from pesticide on cucumbers",
+   "source": "Waller 2009, The Psychologist"
+  },
+  {
+   "fact": "Kashasha school, Tanganyika, 1962: three pupils first, 95 of 159 affected, school closed",
+   "source": "Rankin and Philip 1963 (standard figures); no organic cause found, Pringle 2013, PMC4988490"
+  }
+ ],
+ "names": [
+  {
+   "name": "Strasbourg",
+   "say": "STRAZ-burg"
+  },
+  {
+   "name": "Troffea",
+   "say": "trof-FAY-uh"
+  },
+  {
+   "name": "Frau",
+   "say": "FROW, as in how"
+  },
+  {
+   "name": "Paracelsus",
+   "say": "parra-SEL-sus"
+  },
+  {
+   "name": "Staden Jerg",
+   "say": "SHTAH-den YERK"
+  },
+  {
+   "name": "Specklin",
+   "say": "SHPEK-lin"
+  },
+  {
+   "name": "Sebastian Brant",
+   "say": "seh-BASS-tee-an BRANT"
+  },
+  {
+   "name": "Saverne",
+   "say": "sa-VAIRN"
+  },
+  {
+   "name": "Saint Vitus",
+   "say": "saint VY-tus"
+  },
+  {
+   "name": "Gebwiler",
+   "say": "GEB-vee-ler"
+  },
+  {
+   "name": "Hieronymus",
+   "say": "heer-ON-ih-mus"
+  },
+  {
+   "name": "ergot",
+   "say": "UR-got"
+  },
+  {
+   "name": "Moselle",
+   "say": "moh-ZEL"
+  }
+ ],
+ "say_as": {},
+ "pictures": [
+  "Hendrick Hondius dancing mania pilgrimage Molenbeek engraving Bruegel",
+  "Strasbourg Cathedral",
+  "Strasbourg woodcut Nuremberg Chronicle",
+  "Sebastian Brant portrait",
+  "Ship of Fools woodcut dance",
+  "Paracelsus portrait",
+  "Claviceps purpurea ergot rye",
+  "Saint Vitus painting",
+  "Saverne Hohlenstein grotto Saint-Vit",
+  "Strasbourg timber framed houses Petite France",
+  "Strasbourg library fire 1870"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Who started the dancing plague?"
+  },
+  {
+   "chapter": 2,
+   "question": "What did the doctors prescribe in 1518?"
+  },
+  {
+   "chapter": 3,
+   "question": "Did the city really hire a band?"
+  },
+  {
+   "chapter": 4,
+   "question": "Did fifteen people a day die dancing?"
+  },
+  {
+   "chapter": 5,
+   "question": "What made them dance?"
+  }
+ ],
+ "words": 1486
+}

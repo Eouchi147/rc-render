@@ -1,0 +1,481 @@
+{
+ "id": "lf-dating",
+ "code": "25.10",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-long",
+ "title": "How Do We Know How Old Things Are?",
+ "yt_title": "How Do We Actually Know How Old Anything Is?",
+ "hook": "The trees wrote it down.",
+ "claim": "Can we trust the dates scientists give to ancient things?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Something hit the Earth in {774|seven seventy-four}. The trees wrote it down.",
+     "draw": "Night forest, seen from inside a tree trunk's cross-section: rings glow outward one by one; a pulse of pale light sweeps down from the sky and one single ring flares white. Tag '774'."
+    },
+    {
+     "say": "In England, a chronicle recalls a red cross in the sky after sunset. And from Japan to Germany, trees stored the same tiny jolt in a single year's wood.",
+     "draw": "A small red cross of light over an Anglo-Saxon shoreline at dusk. Then a map: pins in Japan and Germany, a tree ring beside each, the same one ring flaring in both."
+    },
+    {
+     "say": "But a tree doesn't carry a calendar. A skull has no label. So when somebody tells you it's one and three quarter million years old, how do they know? Did they just make it up?",
+     "draw": "A child's hand holds up a blank luggage label next to a fossil skull (drawn with care, on a museum stand). Numbers spin on the label and refuse to settle."
+    },
+    {
+     "say": "How do we know how old things are? Six clocks, one stubborn habit, and a way to catch a date that's wrong.",
+     "draw": "Title card 'How Do We Know How Old Things Are?' Six small clock icons light up in a row: a ring, a candle, a grain of sand, layers, a drip, a flame of lava."
+    }
+   ]
+  },
+  {
+   "title": "The log that closed the gap",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "At Show Low, Arizona, in June {1929|nineteen twenty-nine}, two diggers brush the dirt off a burned log. It doesn't look like much. It's about to date dozens of ancient towns.",
+     "draw": "Map pin on Show Low, Arizona (34.25 N, 110.03 W). Two figures kneel at a shallow pit; a charred stub of beam wrapped in string. Tag 'June 1929'."
+    },
+    {
+     "say": "They're working for Andrew Douglass, an astronomer. He'd gone looking for the moods of the Sun, and found them written in wood.",
+     "draw": "A figure at a telescope by night; the Sun's disc with spots turns slowly into the end of a sawn log with the same circle."
+    },
+    {
+     "say": "A tree adds one ring a year. Wide in a wet year, thin in a dry one. So the rings make a barcode. If an old beam and a living tree share a stretch of the same barcode, they lived through the same years.",
+     "draw": "Rings unroll into a strip of thick and thin bars. Strip one from a living pine, strip two from a roof beam slide along each other until one stretch clicks and glows."
+    },
+    {
+     "say": "Overlap enough beams, and you can walk backwards through time. Douglass had one chain from his own day back into the twelve hundreds. And he had a second one, hundreds of years long, from the great ruins of the Southwest. The two didn't touch.",
+     "draw": "Two long barcode chains on one timeline: the right one runs from 1929 back to the 1200s, the left one floats, with no dates on it. A dark gap sits between them."
+    },
+    {
+     "say": "So he knew exactly how much older one ruin was than another, and had no idea how old any of them were. Like a family photo album with no dates at all.",
+     "draw": "An open photo album of stone ruins in the right order, with blank captions."
+    },
+    {
+     "say": "The burned log overlapped both. The gap closed. In one summer, ruins that had floated in time for centuries got their calendar years.",
+     "draw": "The log's strip drops into the gap and locks on both sides. A wave of light runs left along the floating chain; dates pop under the ruins one after another."
+    },
+    {
+     "say": "Today the longest chain, mostly oak and pine from central Europe, runs year by year for more than twelve thousand years. No gaps, no guessing. Its one weakness is that you need wood. What if all you have is a bone?",
+     "draw": "The chain stretches back across the screen: a counter runs to 'more than 12,000 years', passing Rome, the pyramids, the first farmers. It ends beside a single small bone."
+    }
+   ]
+  },
+  {
+   "title": "The clock that starts at death",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "In Chicago, in {1949|nineteen forty-nine}, the chemist Willard Libby tests a clock that starts ticking when something dies.",
+     "draw": "Map pin on Chicago. A laboratory counter clicks beside a small piece of ancient wood. Tag '1949'."
+    },
+    {
+     "say": "Living things take in carbon, and a tiny share of it is radioactive. That's carbon fourteen. While you live, you keep topping it up. When you die, the topping up stops, and it burns down like a candle.",
+     "draw": "A tree and a deer glow with tiny gold dots streaming in from the air. The deer lies down (gentle, a silhouette); the stream stops; a candle beside it is lit."
+    },
+    {
+     "say": "After about {5,730|five thousand seven hundred and thirty} years, half is gone. After another {5,730|five thousand seven hundred and thirty}, half of the half. See how much candle is left, and you know how long it's been burning.",
+     "draw": "The candle shrinks to a half, a quarter, an eighth; a scale beside it reads 5,730, 11,460, 17,190 years."
+    },
+    {
+     "say": "But how do you test a clock for the dead? You ask it about things you've already dated another way. So Libby tried wood from Egyptian royal tombs. The candle did well.",
+     "draw": "A graph with a smooth falling curve; points drop on as named: 'tomb wood, Egypt', 'tree rings'. They land on or near the curve."
+    },
+    {
+     "say": "Then, as the measuring improved, it began to slip. For the age of the pyramids, it came out centuries too young. The critics were right. The air hasn't always held the same amount of carbon fourteen.",
+     "draw": "The same graph, zoomed: the points for the pyramids slide off the curve by about four centuries, marked with a red bracket 'centuries too young'. Behind it, the air's gold dots thicken and thin over time."
+    },
+    {
+     "say": "So they set one clock by another. Take a ring whose year you know. Measure its carbon. Write down the error. Now do that for thousands of rings, and you have a correction for every century.",
+     "draw": "The ring chain from before lies along the bottom; each ring sends a dot up; the dots join into a wiggly line, 'the correction curve'."
+    },
+    {
+     "say": "And where the trees run out, a lake takes over. At Lake Suigetsu, in Japan, every year leaves a thin pair of stripes in the mud, like a page in a diary. Between the pages lie fallen leaves. Count the pages, date the leaves.",
+     "draw": "Section through a calm lake to a striped mud core: light, dark, light, dark. A fossil leaf lies between two stripes. A counter counts pairs; the correction curve extends far to the left."
+    },
+    {
+     "say": "With caves and corals added, that curve now reaches back about fifty-five thousand years. After that, there isn't enough candle left to see. For anything older, or anything that was never alive, you need a different clock.",
+     "draw": "The curve's far left end fades at '55,000 years'. The candle gutters out; a single grain of sand catches the last of the light."
+    }
+   ]
+  },
+  {
+   "title": "When sand last saw the sun",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "At White Sands, in New Mexico, somebody's children walked across wet mud beside a lake, and their footprints are still there.",
+     "draw": "Pale gypsum flats under a huge sky; a line of small bare footprints crosses drying mud. Map pin on White Sands (32.8 N, 106.3 W)."
+    },
+    {
+     "say": "Seeds in those layers gave a radiocarbon age of twenty-one to twenty-three thousand years. That's the middle of an ice age, and thousands of years before people were supposed to be in the Americas.",
+     "draw": "Section: footprint layers stacked between seed layers. A timeline: 'the old textbook date' about 13,000 to 16,000 years; the footprints far to its left at 21,000 to 23,000."
+    },
+    {
+     "say": "The critics made a fair point. The seeds came from a plant that lives under water, and lake water can hold old carbon. Old carbon in, old date out.",
+     "draw": "The underwater plant drinks in grey 'old carbon' dots from the lake bed; its label ticks upwards, too old."
+    },
+    {
+     "say": "So the team went to a clock with no carbon in it at all. The sand. A buried grain slowly charges up from the faint radioactivity around it, like a phone on a very slow charger. Sunlight empties it in a moment.",
+     "draw": "One quartz grain, close. In the sun, its battery icon drains to zero. Mud covers it; in the dark the battery fills, bar by bar, over thousands of years."
+    },
+    {
+     "say": "In a dark laboratory, you shine a light on the grain, and it glows, handing back what it stored. The brighter the glow, the longer the night.",
+     "draw": "Red-lit laboratory; a thin beam touches the grain, the grain answers with a blue glow. A dial 'years in the dark' climbs."
+    },
+    {
+     "say": "The sand had been in the dark for at least twenty-one and a half thousand years, give or take two thousand. Then they dated pine pollen, which takes its carbon from the air. It agreed as well.",
+     "draw": "Three horizontal bars stack up on one time axis: 'seeds' 21,000 to 23,000; 'pollen' about 23,000; 'sand' about 21,500 with a wide error bar. A vertical band shows the overlap."
+    },
+    {
+     "say": "Some researchers still want more. But notice the habit. One clock can be fooled. Fooling three of them, in three different ways, by the same amount, is much harder.",
+     "draw": "Three different clock faces, a leaf, a pollen grain, a sand grain, all pointing to the same hour."
+    }
+   ]
+  },
+  {
+   "title": "The skin over the hand",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "In a cave on Muna, an island in Indonesia, there's the outline of a human hand, and time has grown a skin over it.",
+     "draw": "Map pin on Muna, off Sulawesi (about 4.9 S, 122.5 E). A dim cave wall; a faded red hand stencil; a thin glassy crust creeps over part of it. Real photograph if available."
+    },
+    {
+     "say": "It's the same thing that grows inside your kettle. Limescale. Water seeps down the wall, and leaves a thin crust of stone.",
+     "draw": "A kettle cut in half with a white crust, beside the cave wall cut in half with the same crust over the paint."
+    },
+    {
+     "say": "Here's the lovely part. Water can carry a little uranium. It carries almost no thorium. So a new crust starts with uranium, and hardly any thorium. Then, very slowly, the uranium turns into thorium, on a steady timetable.",
+     "draw": "A drop slides down carrying gold 'uranium' dots while grey 'thorium' dots stay behind in the rock. In the crust, gold dots turn grey one at a time."
+    },
+    {
+     "say": "So a laser takes a tiny sip of the crust, a machine counts both, and out comes an age. At least {67,800|sixty-seven thousand eight hundred} years, give or take a few thousand. It's one of the oldest pictures we know of, anywhere.",
+     "draw": "A pinpoint laser touches the crust; two columns, gold and grey, settle; the number '67,800 years, at least' appears with '+/- 3,800'."
+    },
+    {
+     "say": "Why 'at least'? Because the crust is what was dated. The hand was there before the skin. And that's the small print on every date you will ever hear. It belongs to the sample, and only to the sample.",
+     "draw": "Three layers slide apart like cards: crust, paint, wall. The date tag sticks to the crust only; an arrow points behind it, 'older'."
+    },
+    {
+     "say": "Reuse an old beam in a new house, and you'll date the tree. Dig up old soil under a wall, and you'll date the soil. Many a lost civilisation has been built on somebody else's dirt.",
+     "draw": "A new house with one ancient beam, tag stuck to the beam. A wall standing on dark old soil, tag stuck to the soil. A grand imaginary temple in lilac dashes rises over the soil and gently pops."
+    }
+   ]
+  },
+  {
+   "title": "A stopwatch in the lava",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "At Olduvai Gorge, in Tanzania, in {1959|nineteen fifty-nine}, Mary Leakey finds a skull, with no idea how old it really is.",
+     "draw": "The striped walls of Olduvai Gorge (2.99 S, 35.35 E). A figure with a brush at the foot of the slope, two Dalmatians waiting in the shade. Tag '1959'. The skull shown whole, with dignity."
+    },
+    {
+     "say": "It lay just under volcanic ash. That's a gift, because lava and ash carry a stopwatch. They hold potassium, and a tiny part of it turns, terribly slowly, into argon, a gas.",
+     "draw": "Section: bone bed under a pale ash layer. Inside an ash crystal, orange potassium dots; one in a long while turns into a clear bubble of argon."
+    },
+    {
+     "say": "While the rock is molten, the gas escapes, like the fizz from an open bottle. When it cools, the cap goes on. From then on, every bubble counts.",
+     "draw": "A bottle fizzing with its cap off next to glowing lava; both cool; the cap clicks on; bubbles start to gather, one by one."
+    },
+    {
+     "say": "The answer, in {1961|nineteen sixty-one}, was one and three quarter million years. The first guess had been about a third of that. In one short paper, the human story had tripled in length.",
+     "draw": "A timeline bar for 'the human story' at about 600,000 years snaps out to 1.75 million. Counter runs up."
+    },
+    {
+     "say": "Now for the best objection of all. Nobody was there. How can you check a clock that ticks in millions of years? Well, somebody was there once. Pompeii.",
+     "draw": "The gorge fades to an open question mark over a volcano; the clouds part and it is Vesuvius above a Roman town."
+    },
+    {
+     "say": "Pliny the Younger watched Vesuvius erupt in {79|seventy-nine} CE, and wrote it down. So in {1997|nineteen ninety-seven}, a team in Berkeley took crystals from that very eruption, and put them through a sharper version of the same clock.",
+     "draw": "A young Roman figure at a desk across the bay, the great cloud like a pine tree above the volcano. Then a crystal of pumice falls into a glowing furnace. Tag '1997'."
+    },
+    {
+     "say": "True age: {1,918|one thousand nine hundred and eighteen} years. The stopwatch said {1,925|one thousand nine hundred and twenty-five}. Seven years out, on a clock built for millions.",
+     "draw": "Two numbers face each other: 'Pliny: 1,918' and 'argon: 1,925 (+/- 94)'. A tiny gap of '7' between them."
+    }
+   ]
+  },
+  {
+   "title": "The year the sky hit",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "In Japan, in {2012|twenty twelve}, Fusa Miyake is measuring old cedar wood, one ring at a time, when one ring jumps.",
+     "draw": "Map pin on Yakushima or Nagoya, Japan. A huge cedar disc; a needle passes over the rings; at one ring it leaps. Tag '2012'."
+    },
+    {
+     "say": "Between {774|seven seventy-four} and {775|seven seventy-five}, carbon fourteen leaps by about one per cent, some twenty times the usual change. The leading suspect today is a gigantic storm on the Sun. And the jump is in trees all over the world.",
+     "draw": "A level wiggly line with one cliff at 774 to 775. The Sun throws a burst; the globe's forests light up at the same ring."
+    },
+    {
+     "say": "Think what that means. One ring, in every tree alive, with the year stamped on it. Find the stamp in a piece of old wood, count out to the bark, and you know the year the axe fell.",
+     "draw": "A stamp comes down on a single ring. A finger counts rings outward to the bark; an axe icon lands on the last one."
+    },
+    {
+     "say": "There's another stamp in {993|nine ninety-three}. At L'Anse aux Meadows, in Newfoundland, three pieces of wood cut with metal blades carry it. Count out to the bark, and all three say the same thing. {1021|ten twenty-one}. Vikings, in America, that year.",
+     "draw": "Turf houses on a green shore (51.6 N, 55.5 W). Three wood pieces side by side, the same ring lit at 993, a counter running 28 rings on to '1021' under each."
+    },
+    {
+     "say": "And in {2026|twenty twenty-six}, a team led by Charlotte Pearson matched ancient timbers from Turkey, a volcano in Alaska, and Babylonian notes about the planet Venus. They put the first fall of Babylon in about {1587|fifteen eighty-seven} BCE. The rival dates had been spread over more than a century.",
+     "draw": "Three lines converge on one point of a timeline: a timber from Anatolia, an erupting Alaskan volcano (Aniakchak) with an ice core, a clay tablet with Venus above it. The point reads 'about 1587 BCE'. Old rival dates sit greyed out around it."
+    },
+    {
+     "say": "A tree, a volcano and a planet, all telling the same story. That's as close as history gets to a witness statement.",
+     "draw": "The three icons lean together like witnesses at a table, their clocks showing the same time."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So how do we know how old things are? Not by trusting a clock. By making the clocks check each other.",
+     "draw": "The six clock icons in a ring, thin lines crossing between them; each line lights when two agree."
+    },
+    {
+     "say": "Tree rings that count single years: Established. Vikings in Newfoundland in {1021|ten twenty-one}: Established. Footprints at White Sands from deep in the last ice age, more than twenty thousand years ago: Strong evidence.",
+     "draw": "Ledger rows light one by one: ring, axe and turf house, footprint. Chips 'Established', 'Established', 'Strong evidence'."
+    },
+    {
+     "say": "The exact year Babylon first fell: Plausible, and brand new, so others still have to test it. And that every date you read is right: Ruled out. Samples get dirty. Labels get swapped. Headlines round up.",
+     "draw": "Row four: clay tablet with Venus, chip 'Plausible'. Row five: a newspaper with a huge round number, chip 'Ruled out'."
+    },
+    {
+     "say": "And the headline, can the clocks be trusted when several of them agree? Established.",
+     "draw": "The ring of six clocks, all lines lit. Large chip 'Established'."
+    },
+    {
+     "say": "So here's how to catch a bad date. Ask two questions. What exactly was dated? And did a second clock agree?",
+     "draw": "Two cards turn over: 'What exactly was dated?' and 'Did a second clock agree?'"
+    },
+    {
+     "say": "What would change our minds? Two good clocks, on the same object, that disagree, and go on disagreeing. It has happened before. That's how carbon got its correction. We'd love another one.",
+     "draw": "Two clocks on one object pointing to different hours; the correction curve from the carbon chapter draws itself between them."
+    },
+    {
+     "say": "Your turn. Which famous date would you test again, and which clock would you use? Weigh it yourself.",
+     "draw": "A blank luggage label on a string, turning slowly in lamplight, waiting for a number. Hold for the end card."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Independent clocks agree",
+   "grade": "Established"
+  },
+  {
+   "claim": "Vikings in Newfoundland in 1021",
+   "grade": "Established"
+  },
+  {
+   "claim": "White Sands footprints: Ice Age",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "Babylon fell about 1587 BCE",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "Every published date is right",
+   "grade": "Ruled out"
+  }
+ ],
+ "comment_prompt": "Which famous date would you test again, and which clock would you use on it?",
+ "description": "Something hit the Earth in 774, and the trees wrote it down. Every mystery on this channel hangs on a number, twelve thousand years, four and a half thousand, one and three quarter million. So where do those numbers come from, and could they be wrong?\n\nSix clocks, each with one everyday picture: tree rings, radiocarbon, a lake that keeps a diary, sand that remembers the Sun, the limescale over a painted hand, and gas trapped in lava. We watch each clock get tested by the others, including the time a million-year clock was checked against Pliny and Pompeii. Then the single years science can now name: 1021 for Vikings in Newfoundland, and a new answer for the fall of Babylon. When several clocks agree, can we trust them? Established.\n\nChapters\n{chapters}\n\nSources\nDouglass, A. E. 1929, The secret of the Southwest solved by talkative tree rings, National Geographic 56(6): 736-770\nReimer, P. J. et al. 2020, The IntCal20 Northern Hemisphere radiocarbon age calibration curve (0-55 cal kBP), Radiocarbon 62: 725-757, doi:10.1017/RDC.2020.41\nArnold, J. R. and Libby, W. F. 1949, Age determinations by radiocarbon content: checks with samples of known age, Science 110: 678-680, doi:10.1126/science.110.2869.678\nBronk Ramsey, C. et al. 2012, A complete terrestrial radiocarbon record for 11.2 to 52.8 kyr B.P., Science 338: 370-374, doi:10.1126/science.1226660\nBennett, M. R. et al. 2021, Evidence of humans in North America during the Last Glacial Maximum, Science 373: 1528-1531, doi:10.1126/science.abg7586\nPigati, J. S. et al. 2023, Independent age estimates resolve the controversy of ancient human footprints at White Sands, Science 382: 73-75, doi:10.1126/science.adh5007\nRhode, D. et al. 2024, PaleoAmerica 10: 10-27, doi:10.1080/20555563.2024.2345979 (the case against)\nRhodes, E. J. 2011, Optically stimulated luminescence dating of sediments over the past 200,000 years, Annual Review of Earth and Planetary Sciences 39: 461-488, doi:10.1146/annurev-earth-040610-133425\nOktaviana, A. A. et al. 2026, Nature, doi:10.1038/s41586-025-09968-y (the hand stencil on Muna)\nLeakey, L. S. B., Evernden, J. F. and Curtis, G. H. 1961, Age of Bed I, Olduvai Gorge, Tanganyika, Nature 191: 478-479, doi:10.1038/191478a0\nRenne, P. R. et al. 1997, 40Ar/39Ar dating into the historical realm: calibration against Pliny the Younger, Science 277: 1279-1280, doi:10.1126/science.277.5330.1279\nMiyake, F. et al. 2012, A signature of cosmic-ray increase in AD 774-775 from tree rings in Japan, Nature 486: 240-242, doi:10.1038/nature11123\nMekhaldi, F. et al. 2015, Nature Communications 6: 8611, doi:10.1038/ncomms9611 (the Sun as the cause)\nKuitems, M. et al. 2022, Evidence for European presence in the Americas in AD 1021, Nature 601: 388-391, doi:10.1038/s41586-021-03972-8\nPearson, C. et al. 2026, PNAS 123(44): e2615871123, doi:10.1073/pnas.2615871123 (the fall of Babylon)",
+ "caption": "Trees that recorded a solar storm. Sand that remembers daylight. A lava clock checked against Pliny himself, and only seven years out. How we know how old things are, and how to catch a date that is wrong. Verdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Archaeology #RadiocarbonDating #TreeRings #HistoryMysteries #Science #WeighItYourself",
+ "sources": [
+  "Douglass, A. E. 1929, The secret of the Southwest solved by talkative tree rings, National Geographic 56(6): 736-770",
+  "Reimer, P. J. et al. 2020, The IntCal20 Northern Hemisphere radiocarbon age calibration curve (0-55 cal kBP), Radiocarbon 62: 725-757, doi:10.1017/RDC.2020.41",
+  "Arnold, J. R. and Libby, W. F. 1949, Age determinations by radiocarbon content: checks with samples of known age, Science 110: 678-680, doi:10.1126/science.110.2869.678",
+  "Bronk Ramsey, C. et al. 2012, A complete terrestrial radiocarbon record for 11.2 to 52.8 kyr B.P., Science 338: 370-374, doi:10.1126/science.1226660",
+  "Bennett, M. R. et al. 2021, Evidence of humans in North America during the Last Glacial Maximum, Science 373: 1528-1531, doi:10.1126/science.abg7586",
+  "Pigati, J. S. et al. 2023, Independent age estimates resolve the controversy of ancient human footprints at White Sands, Science 382: 73-75, doi:10.1126/science.adh5007",
+  "Rhode, D. et al. 2024, PaleoAmerica 10: 10-27, doi:10.1080/20555563.2024.2345979 (the case against)",
+  "Rhodes, E. J. 2011, Optically stimulated luminescence dating of sediments over the past 200,000 years, Annual Review of Earth and Planetary Sciences 39: 461-488, doi:10.1146/annurev-earth-040610-133425",
+  "Oktaviana, A. A. et al. 2026, Nature, doi:10.1038/s41586-025-09968-y (the hand stencil on Muna)",
+  "Leakey, L. S. B., Evernden, J. F. and Curtis, G. H. 1961, Age of Bed I, Olduvai Gorge, Tanganyika, Nature 191: 478-479, doi:10.1038/191478a0",
+  "Renne, P. R. et al. 1997, 40Ar/39Ar dating into the historical realm: calibration against Pliny the Younger, Science 277: 1279-1280, doi:10.1126/science.277.5330.1279",
+  "Miyake, F. et al. 2012, A signature of cosmic-ray increase in AD 774-775 from tree rings in Japan, Nature 486: 240-242, doi:10.1038/nature11123",
+  "Mekhaldi, F. et al. 2015, Nature Communications 6: 8611, doi:10.1038/ncomms9611 (the Sun as the cause)",
+  "Kuitems, M. et al. 2022, Evidence for European presence in the Americas in AD 1021, Nature 601: 388-391, doi:10.1038/s41586-021-03972-8",
+  "Pearson, C. et al. 2026, PNAS 123(44): e2615871123, doi:10.1073/pnas.2615871123 (the fall of Babylon)"
+ ],
+ "facts": [
+  {
+   "fact": "Carbon 14 in Japanese cedar rings rose by about 12 per mille (1.2%) from 774 to 775, about 20 times the change expected from ordinary solar modulation. The 2012 authors thought a solar flare unlikely; later beryllium 10 and chlorine 36 data point to the Sun.",
+   "source": "Miyake et al. 2012, doi:10.1038/nature11123; Mekhaldi et al. 2015, doi:10.1038/ncomms9611"
+  },
+  {
+   "fact": "The Anglo-Saxon Chronicle, in its entry for 774, records a red crucifix in the heavens after sunset. Whether it has anything to do with the event is unknown, so the film only sets the two side by side.",
+   "source": "Anglo-Saxon Chronicle, year 774"
+  },
+  {
+   "fact": "In June 1929 at Show Low, Arizona, Lyndon Hargrave and Emil Haury, working for A. E. Douglass, found the charred beam HH-39, which joined his dated tree-ring sequence (back into the 13th century) to his floating sequence from the ruins.",
+   "source": "Douglass 1929, National Geographic 56(6): 736-770; Laboratory of Tree-Ring Research, University of Arizona"
+  },
+  {
+   "fact": "Securely dated tree rings cover the last 12,310 years; the curve is fully atmospheric, based on tree rings, back to about 13,910 years; it reaches 55,000 years with lake sediments, cave deposits and corals.",
+   "source": "Reimer et al. 2020, doi:10.1017/RDC.2020.41"
+  },
+  {
+   "fact": "Arnold and Libby tested radiocarbon on samples of known age in 1949, among them wood from the tombs of the pharaohs Djoser and Sneferu and a tree-ring sample.",
+   "source": "Arnold and Libby 1949, doi:10.1126/science.110.2869.678"
+  },
+  {
+   "fact": "Carbon 14 half-life: 5,730 years.",
+   "source": "Standard physical half-life (Godwin 1962, Nature 195: 984); Libby's first value was 5,568 years"
+  },
+  {
+   "fact": "At pyramid age (about 2600 BCE) uncorrected radiocarbon dates come out about four to five centuries too young.",
+   "source": "Read from IntCal20, Reimer et al. 2020 (a raw age near 4,100 BP for about 2600 BCE)"
+  },
+  {
+   "fact": "Lake Suigetsu's yearly layers hold fossil leaves; together they carry the radiocarbon record from 11,200 to 52,800 years ago.",
+   "source": "Bronk Ramsey et al. 2012, doi:10.1126/science.1226660"
+  },
+  {
+   "fact": "61 human tracks at White Sands Locality 2, many of teenagers and children; seeds of an aquatic plant (Ruppia) dated to about 23,000 to 21,000 years ago.",
+   "source": "Bennett et al. 2021, doi:10.1126/science.abg7586"
+  },
+  {
+   "fact": "Conifer pollen from the same layers: 23,400 to 22,600 years (plus or minus about 2,400); luminescence of quartz: at least about 21,500 plus or minus 1,900 years.",
+   "source": "Pigati et al. 2023, doi:10.1126/science.adh5007"
+  },
+  {
+   "fact": "Critics answered that the pollen may be reworked and the sand only partly bleached.",
+   "source": "Rhode et al. 2024, doi:10.1080/20555563.2024.2345979"
+  },
+  {
+   "fact": "The hand stencil in Liang Metanduno, Muna, Sulawesi has a minimum age of 67,800 plus or minus 3,800 years, from laser-ablation uranium-series dating of the calcite over it.",
+   "source": "Oktaviana et al. 2026, doi:10.1038/s41586-025-09968-y"
+  },
+  {
+   "fact": "Mary Leakey found the skull OH 5 (Zinjanthropus) at Olduvai on 17 July 1959; potassium-argon gave about 1.75 million years in 1961; the first estimate had been about 600,000 years.",
+   "source": "Leakey, Evernden and Curtis 1961, doi:10.1038/191478a0"
+  },
+  {
+   "fact": "Argon-argon dating of sanidine from the Vesuvius eruption gave 1,925 plus or minus 94 years; the true age in 1997 was 1,918 years.",
+   "source": "Renne et al. 1997, doi:10.1126/science.277.5330.1279; UC Berkeley press release, 28 August 1997"
+  },
+  {
+   "fact": "Three wooden items from L'Anse aux Meadows, from three trees, cut with metal tools: the 993 spike lies 28 rings before the last ring, so all three were felled in 1021.",
+   "source": "Kuitems et al. 2022, doi:10.1038/s41586-021-03972-8; Miyake et al. 2013, doi:10.1038/ncomms2783"
+  },
+  {
+   "fact": "Tree rings and single-year radiocarbon from Anatolian timbers, the Aniakchak eruption in Alaska (about 1628 to 1627 BCE) and the Venus observations put the first fall of Babylon in about 1587 BCE. Older chronologies ranged from about 1651 to 1499 BCE.",
+   "source": "Pearson et al. 2026, doi:10.1073/pnas.2615871123 (read through Archaeology Magazine's report of 17 November 2026)"
+  }
+ ],
+ "names": [
+  {
+   "name": "Show Low",
+   "say": "SHOH LOH"
+  },
+  {
+   "name": "Andrew Douglass",
+   "say": "DUG-lus"
+  },
+  {
+   "name": "Willard Libby",
+   "say": "LIB-ee"
+  },
+  {
+   "name": "Suigetsu",
+   "say": "soo-ee-GET-soo"
+  },
+  {
+   "name": "Muna",
+   "say": "MOO-na"
+  },
+  {
+   "name": "Olduvai",
+   "say": "OHL-doo-vy"
+  },
+  {
+   "name": "Mary Leakey",
+   "say": "LEE-kee"
+  },
+  {
+   "name": "Pliny",
+   "say": "PLIN-ee"
+  },
+  {
+   "name": "Vesuvius",
+   "say": "veh-SOO-vee-us"
+  },
+  {
+   "name": "Fusa Miyake",
+   "say": "FOO-sa mee-YAH-keh"
+  },
+  {
+   "name": "L'Anse aux Meadows",
+   "say": "LANSS oh MED-ohz"
+  },
+  {
+   "name": "thorium",
+   "say": "THOR-ee-um"
+  },
+  {
+   "name": "argon",
+   "say": "AR-gon"
+  }
+ ],
+ "say_as": {},
+ "pictures": [
+  "dendrochronology tree ring cross section",
+  "A. E. Douglass astronomer tree rings",
+  "Pueblo Bonito Chaco Canyon beams",
+  "Willard Libby radiocarbon",
+  "Lake Suigetsu varve core",
+  "White Sands footprints fossil",
+  "Sulawesi cave hand stencil",
+  "Olduvai Gorge",
+  "Paranthropus boisei OH 5 skull",
+  "Vesuvius Pompeii",
+  "L'Anse aux Meadows turf house",
+  "Venus tablet of Ammisaduqa"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "How did a burned log date lost cities?"
+  },
+  {
+   "chapter": 2,
+   "question": "Can we trust carbon dating?"
+  },
+  {
+   "chapter": 3,
+   "question": "Can sand remember the last sunlight?"
+  },
+  {
+   "chapter": 4,
+   "question": "How old is the oldest hand on Earth?"
+  },
+  {
+   "chapter": 5,
+   "question": "Who checked the million-year clock?"
+  },
+  {
+   "chapter": 6,
+   "question": "What hit the Earth in the year 774?"
+  }
+ ],
+ "words": 1627
+}

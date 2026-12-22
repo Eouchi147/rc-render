@@ -1,0 +1,481 @@
+{
+ "id": "lf-great-year",
+ "code": "25.09",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-long",
+ "title": "Did They Know the Sky Was Turning?",
+ "yt_title": "Did the Ancients Know the Sky Was Slowly Turning?",
+ "hook": "The North Star has not always been north.",
+ "claim": "Did ancient people know about the slow turn of the sky long before the Greeks wrote it down?",
+ "verdict": "Awaiting discovery",
+ "narrator": "d",
+ "mood": "warm",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "The North Star has not always been north. When the pyramids were rising in Egypt, a different star held the job. In about twelve thousand years, it will be somebody else's turn.",
+     "draw": "A night sky in long exposure, star trails wheeling around Polaris above a quiet landscape. The centre of the wheel slides to Thuban with a pyramid below, then to bright blue-white Vega. Labels 'then', 'now', 'in 12,000 years'."
+    },
+    {
+     "say": "The whole sky is slipping. So slowly that you could watch it every night of your life, and it would move by about one degree. One finger, held at arm's length.",
+     "draw": "A person sits on a hill from childhood to old age as a star creeps sideways. An outstretched arm, one raised finger, covers the whole gap: 'about 1 degree'."
+    },
+    {
+     "say": "So who noticed first? And could they have noticed thousands of years before anybody wrote it down?",
+     "draw": "The star chart fades into silhouettes: a carved stone pillar, a clay tablet, a pyramid, a Viking storyteller by a fire. A question mark hangs over the row."
+    },
+    {
+     "say": "Did the ancients know the sky was slowly turning? We will need a spinning top, some very old notes, and Hamlet.",
+     "draw": "Title beat: 'Did They Know the Sky Was Turning?' over turning star trails. A wooden top, a rolled papyrus and a small theatrical skull sit in the foreground."
+    }
+   ]
+  },
+  {
+   "title": "The wobbling top",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Set a spinning top going on the kitchen table, and watch its handle. As it leans over, the handle starts to draw a slow circle in the air, while the top spins fast underneath.",
+     "draw": "A wooden top spins on a kitchen table; its tilted handle traces a thin gold circle. Fast spin and slow wobble marked with two arrows."
+    },
+    {
+     "say": "The Earth is doing that right now. It is a little fat around the middle, and the Sun and the Moon keep tugging on the bulge. So the axis draws a circle too.",
+     "draw": "The top becomes the Earth, tilted, with a slightly thick equator. Sun and Moon tug on it with thin lines; the axis above the North Pole traces a gold ring on the stars."
+    },
+    {
+     "say": "One full circle takes about {25,772|twenty-five thousand seven hundred and seventy-two} years. It is called precession, and it shifts every star in the sky by about one degree in {72|seventy-two} years.",
+     "draw": "The gold ring closes as a counter runs to '25,772 years'. A slice of the ring lights up: '1 degree, 72 years'."
+    },
+    {
+     "say": "Wherever the axis points, that is north. Today it points close to Polaris. Nearly five thousand years ago, it was a modest star in the Dragon, called Thuban.",
+     "draw": "The gold ring over a star chart with three marked stops: Thuban in Draco (about 2800 BCE), Polaris (today), Vega (about 14,000 CE). The pointer moves along it."
+    },
+    {
+     "say": "It moves the backdrop of the seasons as well. The stars behind the Sun on the first day of spring slowly change. That is why people talk about the age of Pisces, and the age of Aquarius. There is a song about it.",
+     "draw": "Sun, Earth and the band of the zodiac. On the first day of spring a line runs from Earth through the Sun to the stars of Pisces and creeps towards Aquarius."
+    },
+    {
+     "say": "Now, no human eye can see a drift like that. But a wall can. Line up a temple with a rising star, and your great-grandchildren will stand in the doorway, watching it come up in the wrong place.",
+     "draw": "A stone doorway frames a bright star on the horizon. Generations of figures replace each other in it; the star rises a little further to the side each time, until it hides behind the jamb."
+    },
+    {
+     "say": "So you do not need a genius to discover it. You need old notes that somebody bothered to keep. And the first person we know of who had them lived in Greece.",
+     "draw": "A shelf of papyrus rolls, dust on all but one. A hand reaches for it. A map pin drops on the island of Rhodes."
+    }
+   ]
+  },
+  {
+   "title": "The man with the old notes",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "On the island of Rhodes, around {130|one hundred and thirty} BCE, an astronomer called Hipparchus measured a bright star called Spica.",
+     "draw": "Rhodes at night: a terrace above a harbour, a man at a bronze ring instrument sighting a blue-white star. Spica labelled in Virgo."
+    },
+    {
+     "say": "Then he did what good scientists do. He looked up what somebody else had written. About a hundred and sixty years earlier, in Alexandria, Timocharis had measured the same star.",
+     "draw": "Two papyri side by side: 'Timocharis, Alexandria, about 290 BCE' and 'Hipparchus, about 130 BCE', the same star drawn on each."
+    },
+    {
+     "say": "Timocharis put Spica eight degrees from the autumn equinox. Hipparchus found six. Either one of them was careless, or the sky had moved.",
+     "draw": "One arc of sky with a fixed line, 'autumn equinox'. Spica sits at 8 degrees; a dotted copy slides to 6. The gap of two degrees lights gold."
+    },
+    {
+     "say": "He checked, and he was careful. At least one degree in a century, he said. The words at least are doing a lot of work. The true figure is about one in {72|seventy-two} years.",
+     "draw": "A ruler of 100 years with a gold mark '1 degree, at least'. Below it the true ruler, 72 years long, slides in."
+    },
+    {
+     "say": "Nearly three centuries later, Ptolemy took that cautious minimum and used it as the answer. Astronomers argued about the number for a thousand years. Always read the small print.",
+     "draw": "Ptolemy's open book: '1 degree in 100 years', the words 'at least' falling off the page like loose letters. A long timeline runs from Alexandria to medieval Baghdad."
+    },
+    {
+     "say": "Hipparchus made a star catalogue too, and it was lost. Then in {2022|twenty twenty-two}, scholars reported lines of it under the ink of a medieval parchment, scraped clean and written over by monks. In January {2026|twenty twenty-six}, a particle accelerator in California was reading more of it with X-rays.",
+     "draw": "A brown parchment page of Syriac writing. Coloured lights sweep across it and faint Greek letters rise from beneath, glowing; then a thin X-ray beam scans a second page. Tags '2022' and 'SLAC, 2026'."
+    },
+    {
+     "say": "And the scholars could tell how old the measurements were, from where the stars stood. The slow turn of the sky had stamped the page: about {129|one hundred and twenty-nine} BCE. The man who caught the wobble was dated by it.",
+     "draw": "The Greek numbers lift off the page and set the stars of the Northern Crown on a turning sky; a dial clicks round and stops at 'about 129 BCE'."
+    }
+   ]
+  },
+  {
+   "title": "Babylon says nothing",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "In Babylon, in what is now Iraq, scribes watched the sky and wrote it down on clay for some six hundred years.",
+     "draw": "Babylon at night, a scribe on a roof pressing a reed into a damp tablet. The tablet joins a shelf, then a wall of shelves, as a counter runs to '600 years'."
+    },
+    {
+     "say": "If anybody was going to notice a slow drift, it was them. It would be like being robbed very slowly, in a house full of cameras.",
+     "draw": "Rows of tablets like a bank of security screens, the same star on each, creeping one step to the side from the first to the last."
+    },
+    {
+     "say": "In the nineteen twenties, a German scholar, Paul Schnabel, thought he had caught them. A Babylonian called Kidinnu, he argued, had found precession before Hipparchus.",
+     "draw": "A 1920s study: tablets, a typewriter, a cone of lamplight. Two tablets are pushed together and a dotted arrow goes from one to the other, 'Kidinnu?'."
+    },
+    {
+     "say": "The clue looked superb. One set of Babylonian tables puts the spring equinox at ten degrees of Aries. Another set puts it at eight. Two degrees of drift, written in clay.",
+     "draw": "Two tablets above one ruler of Aries: 'System A, 10 degrees' and 'System B, 8 degrees'. The gap glows, matching the two degrees seen with Spica."
+    },
+    {
+     "say": "Then in {1950|nineteen fifty}, Otto Neugebauer took the claim apart. And the tablets show both systems in use during the same period. They were not a before and an after. They were two clocks in one house, set a little differently.",
+     "draw": "The two tablets slide onto one timeline and overlap. They turn into two wall clocks in one hallway, two minutes apart."
+    },
+    {
+     "say": "But here is the twist. Hipparchus used Babylonian numbers. Even the length he gives for the year of the stars seems to have come from them.",
+     "draw": "A caravan route draws itself from Babylon to Rhodes; small clay tokens with numbers travel along it and land on Hipparchus's table."
+    },
+    {
+     "say": "So Babylon may have supplied the pieces, without ever seeing the picture. Or the tablet that says so is still waiting, unread, in a museum drawer.",
+     "draw": "A nearly finished jigsaw of a star circle, one hand drawing back from it. Cut to a museum drawer of small tablets with paper labels, one in shadow."
+    }
+   ]
+  },
+  {
+   "title": "The pyramids that drifted",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "On the ceiling of a chapel at Dendera, in Egypt, somebody carved the whole sky in a circle, with a bull, a lion, and a hippopotamus.",
+     "draw": "The round zodiac of Dendera, drawn accurately from the original in the Louvre: a disc held up by standing figures. Bull, lion and hippopotamus light up in turn."
+    },
+    {
+     "say": "When it was carried off to Paris in the early {1820s|eighteen twenties}, people said it was many thousands of years old, and that it held the secret of the turning sky.",
+     "draw": "A barge on the Nile with the great stone lashed on deck. A crowd in top hats peers up at the disc in Paris; speech marks hold 'tens of thousands of years?'."
+    },
+    {
+     "say": "Then scholars looked at the planets on it. Mercury, Venus, Mars, Jupiter and Saturn sit where they stood around {50|fifty} BCE. That is Cleopatra's lifetime, and about eighty years after Hipparchus.",
+     "draw": "Five planet figures light up on the disc; the same five points shine on a real sky map with matching positions. Timeline: 'Hipparchus, about 130 BCE', 'Dendera, about 50 BCE'."
+    },
+    {
+     "say": "So the famous zodiac is too young to help. But the pyramids have something stranger. Their sides point to true north, better than most houses do today. And yet, each one is off by a hair.",
+     "draw": "The Giza pyramids from above with a gold north line; a magnifier on one edge shows a tiny angle between the wall and true north, 'a few hundredths of a degree'."
+    },
+    {
+     "say": "In {2000|two thousand}, the Egyptologist Kate Spence put those tiny errors in order. For most of them, the error creeps steadily, from king to king. As it would, Spence argued, if the builders sighted a pair of stars, and the sky was turning.",
+     "draw": "A small chart: pyramids along the bottom from Meidum to Menkaure, a dot above each for its error; the dots fall on one slanting line. Two stars, one above the other, hang on a plumb line."
+    },
+    {
+     "say": "Others prefer different stars, or the Sun. But if Spence is right, it is a lovely thing. The builders felt the wobble. It left a mark on their greatest monuments. And nobody noticed.",
+     "draw": "A builder checks a plumb line against the stars, nods, and walks off. Behind him the pyramid's edge glows with the tiny error."
+    },
+    {
+     "say": "Unless they noticed, and never said. Which is where Hamlet comes in.",
+     "draw": "Desert sand turns to grey sea foam. A great millstone turns slowly under the water."
+    }
+   ]
+  },
+  {
+   "title": "Hamlet's Mill",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Long before Shakespeare, the storytellers of the north knew a Hamlet with a mill. It stood in the sea, it was turned by nine maidens, and it ground the sand on the shore.",
+     "draw": "A Norse carving style scene: a huge quern beneath the waves, nine women turning it, sand pouring onto a beach."
+    },
+    {
+     "say": "In {1969|nineteen sixty-nine}, two historians of science, Giorgio de Santillana and Hertha von Dechend, said the mill was the sky.",
+     "draw": "A plain dark book, 'Hamlet's Mill, 1969' set as clean type. The millstone lifts from the sea and becomes the wheel of stars."
+    },
+    {
+     "say": "It is a gorgeous idea. The axle is the axis of the world. In story after story, the mill breaks, or the axle slips. That, they said, is precession, spotted some six thousand years ago and passed down as a tale.",
+     "draw": "The axle of the mill runs up to the pole star. It tilts, the star wheel grinds, and the axle settles on a new star. Dotted lines: this is the claim."
+    },
+    {
+     "say": "Then there are the numbers. In a Norse poem, Valhalla has {540|five hundred and forty} doors, with {800|eight hundred} warriors to each. Multiply, and you get {432,000|four hundred and thirty-two thousand}. India gives the same number to one of its ages of the world.",
+     "draw": "A hall with rows of doors, warriors marching out; '540 x 800 = 432,000' builds. Beside it an Indian manuscript wheel of ages with '432,000 years'."
+    },
+    {
+     "say": "And {432,000|four hundred and thirty-two thousand} divides by {72|seventy-two}. I know. I had to sit down as well.",
+     "draw": "The number splits into neat blocks of 72 until exactly 6,000 blocks line up. An empty chair slides in."
+    },
+    {
+     "say": "But try it with sixty. Two times sixty, times sixty, times sixty. The same number. It is a very round one if you count in sixties, as the Babylonians did. Numbers like that turn up everywhere, wobble or no wobble.",
+     "draw": "60 x 60 = 3,600; x 60 = 216,000; x 2 = 432,000 stacks up like bricks. Around it: a clock face, a protractor, a crate of eggs in dozens."
+    },
+    {
+     "say": "The anthropologist Edmund Leach reviewed the book, and did not believe a word of it. A myth will happily agree with any theory you bring. So could a stone do better? One in Turkey has been asked.",
+     "draw": "A torn-out review page, 'I do not believe a word of it'. The mill sinks. A tall T-shaped pillar rises from a hillside in its place."
+    }
+   ]
+  },
+  {
+   "title": "The vulture stone",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "At Gobekli Tepe, in Turkey, there is a pillar with a vulture on it, a scorpion, and a disc that seems to float above the vulture's wing.",
+     "draw": "Pillar 43 at Gobekli Tepe (37.22 N, 38.92 E), drawn accurately: T-shaped limestone, vulture with raised wing, disc, scorpion below, row of bag-like shapes at the top."
+    },
+    {
+     "say": "In {2017|twenty seventeen}, Martin Sweatman and Dimitrios Tsikritsis read it as a star map. The vulture is part of Sagittarius, the disc is the Sun. And because the sky turns, a star map carries a date. They got about {10,950|ten thousand nine hundred and fifty} BCE.",
+     "draw": "Dotted star patterns settle over the carvings; the disc becomes the Sun. A sky dial spins back and stops at 'about 10,950 BCE'. All dotted: the claim."
+    },
+    {
+     "say": "If so, people understood the wobble more than ten thousand years before Hipparchus.",
+     "draw": "A timeline: 'Hipparchus, about 130 BCE' on the right, a dotted mark over ten thousand years to the left. The gap stretches across the whole frame."
+    },
+    {
+     "say": "The excavators answered the same year. Nobody has shown that those hunters saw our constellations. It is like finding a stranger's doodle, and reading it with your own alphabet. And the oldest date for the building is some seven hundred to a thousand years too young.",
+     "draw": "The same stars get joined three different ways, a bird, a boat, a ladder. Then the enclosure in cross-section with its dated plaster, set on a timeline well to the right of the dotted date."
+    },
+    {
+     "say": "There are more than sixty of these carved pillars, too. If you may choose which pillar, and which animal is which star, the sky will always find you a date.",
+     "draw": "Dozens of T-shaped pillars in rows; a hand picks out one, then swaps animals between star groups, and the sky dial jumps to a different date each time."
+    },
+    {
+     "say": "The pillar is real, and it is magnificent. It just does not come with a key.",
+     "draw": "The carved stone in raking evening light, no overlays at all. A small empty label holder in front of it."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Time to put it all on the scales. The sky slowly turns? Established, and measured to the year. The Greeks had caught it by about {130|one hundred and thirty} BCE? Established, and there is a page to go with it.",
+     "draw": "A balance. The spinning top lands on the pan, then the glowing parchment. Two stamps, 'Established'."
+    },
+    {
+     "say": "Babylon got there first? Awaiting discovery. The famous clue was two systems in use at the same time. The pyramids recorded the wobble by accident? Open question.",
+     "draw": "The two clocks, 'Awaiting discovery'; the pyramid with its tiny angle, 'Open question'."
+    },
+    {
+     "say": "And myth makers who knew it thousands of years before the Greeks, and hid it in mills, warriors and vultures? Awaiting discovery.",
+     "draw": "Mill, doors and vulture stand together under a dotted star wheel. The headline verdict 'Awaiting discovery' sets itself above them."
+    },
+    {
+     "say": "That is not the same as saying nobody noticed. People watched the sky with enormous care. Somebody's grandmother may well have said, that star is not where it used to be. She just did not leave a note.",
+     "draw": "An old woman and a child at a doorway at night; she points at a star just off the edge of the frame."
+    },
+    {
+     "say": "What would change our minds? One tablet from Babylon that says the stars have moved. A row of temples of known age, each turned a little further after the same star. Or a text older than Hipparchus that gives a rate.",
+     "draw": "Three empty frames fill in turn: a tablet with one line glowing, a row of temples each rotated slightly, a papyrus with a blank for a number."
+    },
+    {
+     "say": "And now it is your turn. You want to tell people five thousand years from now that the sky turns. Do you carve it in stone, or hide it in a story? Weigh it yourself.",
+     "draw": "A hand holds a chisel, another holds a child's hand by a fire. Above both the star trails turn, very slowly. Closing line 'Weigh it yourself.'"
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Hipparchus caught it",
+   "grade": "Established"
+  },
+  {
+   "claim": "Pyramids recorded it by accident",
+   "grade": "Open question"
+  },
+  {
+   "claim": "Babylon knew first",
+   "grade": "Awaiting discovery"
+  },
+  {
+   "claim": "Older myths hide it",
+   "grade": "Awaiting discovery"
+  }
+ ],
+ "comment_prompt": "You want to tell people 5,000 years from now that the sky turns. Do you carve it in stone, or hide it in a story?",
+ "description": "The North Star has not always been the North Star. The whole sky slips by about one degree in a lifetime, and takes about 25,772 years to come full circle. Did somebody notice long before the Greeks, and hide it in myth?\n\nWe start with a spinning top on a kitchen table, meet Hipparchus and his old notes, search Babylon's tablets, measure the pyramids, open Hamlet's Mill, and stand in front of the vulture stone of Gobekli Tepe. Every claim at its strongest, then weighed.\n\nChapters\n{chapters}\n\nSources\nToomer G. J. 1978, Hipparchus, Dictionary of Scientific Biography 15: 207-224\nPtolemy, Almagest VII.1 to VII.3, translated by G. J. Toomer 1984, Duckworth\nCapitaine N., Wallace P. T., Chapront J. 2003, Astronomy and Astrophysics 412: 567-586, doi:10.1051/0004-6361:20031539\nGysembergh V., Williams P. J., Zingg E. 2022, Journal for the History of Astronomy 53: 383-393, doi:10.1177/00218286221128289\nSLAC National Accelerator Laboratory, news release, 29 January 2026 (X-ray scans of the Codex Climaci Rescriptus)\nNeugebauer O. 1950, The Alleged Babylonian Discovery of the Precession of the Equinoxes, Journal of the American Oriental Society 70: 1-8, doi:10.2307/595428\nAubourg E. 1995, La date de conception du zodiaque du temple d'Hathor a Dendera, Bulletin de l'Institut Francais d'Archeologie Orientale 95: 1-10\nSpence K. 2000, Nature 408: 320-324, doi:10.1038/35042510\nde Santillana G., von Dechend H. 1969, Hamlet's Mill, Gambit\nLeach E. 1970, Bedtime Story, The New York Review of Books, 12 February 1970\nSweatman M. B., Tsikritsis D. 2017, Mediterranean Archaeology and Archaeometry 17(1): 233-250, doi:10.5281/zenodo.400780\nNotroff J. et al. 2017, More than a vulture, Mediterranean Archaeology and Archaeometry 17(2): 57-63, doi:10.5281/zenodo.581724",
+ "caption": "The North Star has not always been north. The whole sky is slowly turning, by about one finger's width in a lifetime. Did ancient people know, thousands of years before the Greeks wrote it down? Hipparchus, Babylon, the pyramids, Hamlet and a stone vulture, weighed. Verdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Precession #Astronomy #GobekliTepe #AncientHistory #Mythology #Pyramids #WeighItYourself",
+ "sources": [
+  "Toomer G. J. 1978, Hipparchus, Dictionary of Scientific Biography 15: 207-224",
+  "Ptolemy, Almagest VII.1 to VII.3, translated by G. J. Toomer 1984, Duckworth",
+  "Capitaine N., Wallace P. T., Chapront J. 2003, Astronomy and Astrophysics 412: 567-586, doi:10.1051/0004-6361:20031539",
+  "Gysembergh V., Williams P. J., Zingg E. 2022, Journal for the History of Astronomy 53: 383-393, doi:10.1177/00218286221128289",
+  "SLAC National Accelerator Laboratory, news release, 29 January 2026 (X-ray scans of the Codex Climaci Rescriptus)",
+  "Neugebauer O. 1950, The Alleged Babylonian Discovery of the Precession of the Equinoxes, Journal of the American Oriental Society 70: 1-8, doi:10.2307/595428",
+  "Aubourg E. 1995, La date de conception du zodiaque du temple d'Hathor a Dendera, Bulletin de l'Institut Francais d'Archeologie Orientale 95: 1-10",
+  "Spence K. 2000, Nature 408: 320-324, doi:10.1038/35042510",
+  "de Santillana G., von Dechend H. 1969, Hamlet's Mill, Gambit",
+  "Leach E. 1970, Bedtime Story, The New York Review of Books, 12 February 1970",
+  "Sweatman M. B., Tsikritsis D. 2017, Mediterranean Archaeology and Archaeometry 17(1): 233-250, doi:10.5281/zenodo.400780",
+  "Notroff J. et al. 2017, More than a vulture, Mediterranean Archaeology and Archaeometry 17(2): 57-63, doi:10.5281/zenodo.581724"
+ ],
+ "facts": [
+  {
+   "fact": "Precession: one full turn in about 25,772 years; about 1 degree in 71.6 years",
+   "source": "Capitaine et al. 2003, A&A 412: 567 (rate about 50.29 arcseconds a year); the channel's short on the Great Year"
+  },
+  {
+   "fact": "Thuban was closest to the pole around 2800 BCE; the Great Pyramid is usually dated to the mid 2500s BCE; Vega will be the bright star nearest the pole in about 12,000 years",
+   "source": "standard precession calculation; pole positions are for the picture author to compute"
+  },
+  {
+   "fact": "Timocharis observed Spica in 294 and 283 BCE; Hipparchus's equinox observations run from 162 to 128 BCE; he found Spica had moved about 2 degrees in some 160 years and set the shift at no less than 1/100 degree a year; the sidereal year he used is of Babylonian origin",
+   "source": "Toomer 1978, Hipparchus, Dictionary of Scientific Biography"
+  },
+  {
+   "fact": "Spica 8 degrees (Timocharis) and 6 degrees (Hipparchus) from the autumn equinox",
+   "source": "Ptolemy, Almagest VII.2 (Toomer translation 1984)"
+  },
+  {
+   "fact": "Lines of Hipparchus's star catalogue found by multispectral imaging under a Syriac text, Codex Climaci Rescriptus, 2022; values correct to about a degree; the epoch, worked out from precession, is about 129 BCE",
+   "source": "Gysembergh, Williams and Zingg 2022, Journal for the History of Astronomy 53: 383; CNRS release, October 2022; Nature news in Scientific American, October 2022"
+  },
+  {
+   "fact": "Pages of the same manuscript scanned with X-rays at the Stanford Synchrotron Radiation Lightsource, SLAC, announced 29 January 2026",
+   "source": "SLAC National Accelerator Laboratory news, 29 January 2026"
+  },
+  {
+   "fact": "Neugebauer rejected Schnabel's claim that Kidinnu found precession; System A places the equinox at 10 degrees of Aries and System B at 8",
+   "source": "Neugebauer 1950, JAOS 70: 1-8"
+  },
+  {
+   "fact": "No written record that states precession is known before Hipparchus, in Babylon or Egypt",
+   "source": "Magli 2004, On the possible discovery of precessional effects in ancient astronomy, arXiv physics/0407108"
+  },
+  {
+   "fact": "Dendera zodiac: planets match 50 BCE; reached Paris in 1821, in the Louvre since 1922; age claims ran to tens of thousands of years",
+   "source": "Aubourg 1995 and Cauville 1997, BIFAO 95 and 97; Louvre D 38, summarised on the Dendera zodiac page of Wikipedia"
+  },
+  {
+   "fact": "Great Pyramid's east side about 3 arcminutes (0.05 degrees) from true north; errors at most Giza age pyramids follow the date of each king; Spence proposed Mizar and Kochab; two pyramids have the opposite sign",
+   "source": "Spence 2000, Nature 408: 320; American Scientist, Astronomy and the Great Pyramid"
+  },
+  {
+   "fact": "Hamlet's Mill (1969) argued that a culture of about 4000 BCE encoded precession in myth; Leach: 'I do not believe a word of it'",
+   "source": "Leach 1970, New York Review of Books, 12 February 1970"
+  },
+  {
+   "fact": "The quern Grotti and the sea mill: 'nine maidens of the skerries' grind Amlodi's meal, the sand",
+   "source": "Snorri Sturluson, Prose Edda, Skaldskaparmal (verse of Snaebjorn)"
+  },
+  {
+   "fact": "Valhalla: 540 doors, 800 warriors through each, 432,000; the Kali Yuga lasts 432,000 years; 432,000 = 2 x 60 x 60 x 60 = 72 x 6,000",
+   "source": "Grimnismal 23; Surya Siddhanta; arithmetic (540 and 800 may be long hundreds, see notes)"
+  },
+  {
+   "fact": "Pillar 43 read as a sky map with a date of 10,950 BCE, plus or minus 250 years",
+   "source": "Sweatman and Tsikritsis 2017, MAA 17(1): 233"
+  },
+  {
+   "fact": "Excavators' reply: the date is 700 to 1,000 years older than the oldest radiocarbon date for Enclosure D; more than 60 pillars, selection looks arbitrary; hunters need not have seen our constellations",
+   "source": "Notroff et al. 2017, MAA 17(2): 57; the channel's long film on Gobekli Tepe"
+  }
+ ],
+ "names": [
+  {
+   "name": "Hipparchus",
+   "say": "hi-PAR-kus"
+  },
+  {
+   "name": "Timocharis",
+   "say": "tim-OCK-uh-ris"
+  },
+  {
+   "name": "Ptolemy",
+   "say": "TOL-uh-mee"
+  },
+  {
+   "name": "Thuban",
+   "say": "THOO-ban"
+  },
+  {
+   "name": "Spica",
+   "say": "SPY-kuh"
+  },
+  {
+   "name": "Vega",
+   "say": "VEE-guh"
+  },
+  {
+   "name": "Kidinnu",
+   "say": "ki-DIN-oo"
+  },
+  {
+   "name": "Neugebauer",
+   "say": "NOY-guh-bow-er"
+  },
+  {
+   "name": "Schnabel",
+   "say": "SHNAH-bul"
+  },
+  {
+   "name": "Dendera",
+   "say": "DEN-duh-ruh"
+  },
+  {
+   "name": "de Santillana",
+   "say": "day san-tee-YAH-nah"
+  },
+  {
+   "name": "Hertha von Dechend",
+   "say": "HAIR-tuh fon DEKH-ent"
+  },
+  {
+   "name": "Gobekli Tepe",
+   "say": "guh-BEK-lee TEP-eh"
+  },
+  {
+   "name": "Tsikritsis",
+   "say": "tsik-RIT-sis"
+  },
+  {
+   "name": "Precession",
+   "say": "pree-SESH-un"
+  }
+ ],
+ "say_as": {
+  "Neugebauer": "Noygabower",
+  "Kidinnu": "Kidinnoo",
+  "Timocharis": "Timockariss",
+  "Dechend": "Dekhent",
+  "Gobekli": "Gobeklee",
+  "Tsikritsis": "Tsikritsiss"
+ },
+ "pictures": [
+  "Gobekli Tepe Pillar 43 vulture stone",
+  "Dendera zodiac Louvre",
+  "Star trails Polaris long exposure",
+  "Great Pyramid of Giza aerial",
+  "Codex Climaci Rescriptus",
+  "Babylonian astronomical tablet British Museum",
+  "Farnese Atlas celestial globe",
+  "Spinning top wooden",
+  "Temple of Hathor Dendera ceiling",
+  "Hipparchus astronomer engraving",
+  "Norse quern stone",
+  "Precession of the equinoxes north celestial pole map"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Why won't the North Star stay the North Star?"
+  },
+  {
+   "chapter": 2,
+   "question": "Who first caught the whole sky moving?"
+  },
+  {
+   "chapter": 3,
+   "question": "Did Babylon find it before the Greeks?"
+  },
+  {
+   "chapter": 4,
+   "question": "Why are the pyramids off by a hair?"
+  },
+  {
+   "chapter": 5,
+   "question": "Is there a secret inside Hamlet's Mill?"
+  },
+  {
+   "chapter": 6,
+   "question": "Is this carved vulture a 13,000-year-old star map?"
+  }
+ ],
+ "words": 1590
+}

@@ -1,0 +1,438 @@
+{
+ "id": "lf-taurids",
+ "code": "25.07",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-long",
+ "title": "Is a Broken Comet Stalking the Earth?",
+ "yt_title": "Is a Broken Comet Stalking the Earth? The Taurids, Weighed",
+ "hook": "Something kept hitting the Moon.",
+ "claim": "Did a giant comet break up near the Earth, and are its pieces still coming for us?",
+ "verdict": "Mixed record",
+ "narrator": "f",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "In June {1975|nineteen seventy-five}, something kept hitting the Moon. The astronauts had gone home, but their seismometers were still listening, and the rate of strikes jumped about tenfold.",
+     "draw": "The grey lunar surface at night, Earth small above the horizon. An Apollo seismometer sits in the foreground; small flashes pop on the plain one after another and a needle trace beside the instrument jumps with each. Tag 'June 1975'."
+    },
+    {
+     "say": "Here on Earth, the timing raised eyebrows. That same month, we were passing the densest part of a trail left by a broken comet.",
+     "draw": "Pull back to the Sun, Earth and Moon seen from above. A long oval ring of dust draws itself around the Sun with one bright, dense clump in it; Earth and Moon slide past the clump. Label 'the swarm' on the clump."
+    },
+    {
+     "say": "So, the question any child would ask. Is it coming for us next?",
+     "draw": "The clump glows; a dotted line reaches from it to the small blue Earth and stops halfway, with a question mark."
+    },
+    {
+     "say": "Is a broken comet stalking the Earth? One of the scariest stories in the sky, weighed against the people who went out and counted the rocks.",
+     "draw": "Title beat: 'Is a Broken Comet Stalking the Earth?' over the dark ring of dust, a telescope dome in silhouette below, its slit opening."
+    }
+   ]
+  },
+  {
+   "title": "The comet that sheds",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Look up on a clear night in early November, and you may catch a fireball: a slow, bright streak that outshines Venus.",
+     "draw": "Night landscape with bare trees, a person looking up. One orange-gold fireball crosses slowly from right to left and lights the field; Venus sits low as a small point for comparison."
+    },
+    {
+     "say": "These are the Taurids, because they seem to pour out of Taurus, the bull. They turn up around Halloween, which is either a coincidence or excellent marketing.",
+     "draw": "The stars of Taurus with the Pleiades; thin lines radiate from one point in the bull. A small carved pumpkin sits on a fence post at the bottom edge."
+    },
+    {
+     "say": "In {1940|nineteen forty}, the American astronomer Fred Whipple took a few Taurids caught on photographs, and worked out their paths. It is like seeing a ball land, and tracing it back to the hand that threw it.",
+     "draw": "A glass photographic plate with a broken white streak across stars. The streak extends backwards as a gold line, off the plate and out into the solar system. Tag 'Whipple, 1940'."
+    },
+    {
+     "say": "The hand belonged to a comet called Encke. It was first spotted in {1786|seventeen eighty-six}, and it races around the Sun every {3.3|three point three} years, one of the shortest trips of any known comet.",
+     "draw": "The solar system from above: Sun, Earth's orbit, Mars, Jupiter. Encke's long oval draws itself from inside Mercury's orbit out to short of Jupiter; a counter runs to '3.3 years' as the comet makes one lap."
+    },
+    {
+     "say": "Its solid heart is less than five kilometres across. Each time it nears the Sun it warms up and sheds dust and grit, like somebody eating a biscuit over a carpet. Do that for thousands of years, and the crumbs go all the way round.",
+     "draw": "Close on the dark lumpy nucleus, scale bar '4.8 km'. Jets of dust wake as sunlight reaches it; grains trail behind and spread along the orbit until the whole oval is dusted."
+    },
+    {
+     "say": "Earth crosses the crumbs twice a year. In autumn, at night. And in June, when they come from the direction of the Sun, and burn up in broad daylight, where almost nobody notices.",
+     "draw": "Earth goes round and meets the ring at two marked points: 'October and November, night side' and 'June and early July, day side'. At the second, faint streaks fade against a blue sky."
+    },
+    {
+     "say": "But there is a puzzle. For one small comet, that is a ridiculous amount of crumbs. The trail is broad, heavy, and it seems to have whole asteroids in it. So two astronomers asked: what if Encke is only the biggest piece left?",
+     "draw": "The small nucleus beside a set of scales: the ring of dust and a few dark asteroids weigh the other pan down hard. Then the outline of a much larger dotted body appears around the nucleus."
+    }
+   ]
+  },
+  {
+   "title": "The giant",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Victor Clube and Bill Napier were professional astronomers, and in {1982|nineteen eighty-two} they published a book with a wonderful title. The Cosmic Serpent.",
+     "draw": "A desk under a lamp: star charts, a slide rule, and a plain dark book, 'The Cosmic Serpent, 1982' set as clean type (no copy of the real cover). A comet with a long curling tail draws itself on the chart behind."
+    },
+    {
+     "say": "Their big idea, in its later form: at least twenty thousand years ago, a giant comet, up to a hundred kilometres across, was caught on a short path around the Sun. And it fell apart. Encke is one piece. The rest is still out there.",
+     "draw": "Scale drawing: Encke at 4.8 km beside a dotted giant about 100 km wide. The giant drifts inward from the dark, loops the Sun, cracks and spreads into a stream. Tag '20,000 to 30,000 years ago'. All dotted: this is the claim."
+    },
+    {
+     "say": "Most years, Earth meets only dust. But now and then, they argued, we meet the lumps. Picture driving behind a gravel lorry. Usually, grit on the windscreen. One day, the tailgate opens.",
+     "draw": "A small car follows a lorry; grit ticks on the windscreen, then the tailgate drops and stones bounce out. The picture dissolves to Earth moving through the stream as it thickens."
+    },
+    {
+     "say": "And think who was watching. Cultures all over the world tell of serpents in the sky, and fire thrown from heaven. What if some of those stories began as eyewitness reports?",
+     "draw": "A ridge at night with people around a fire. Above them a comet with a sinuous split tail reads as a serpent; three bright streaks fall from it. Drawn in the style of an old wall painting, tag 'the claim'."
+    },
+    {
+     "say": "In {2021|twenty twenty-one}, the idea got a boost. A team led by Auriane Egal ran the orbits backwards, for Encke and {51|fifty-one} asteroids. Encke and a few of them drew together between five and six thousand years ago.",
+     "draw": "A tangle of thin orbits rewinds. A counter runs back from today; near '5,000 to 6,000 years ago' Encke's orbit and four asteroid orbits slide on top of each other and glow, the rest stay scattered."
+    },
+    {
+     "say": "That is about when people in Mesopotamia were starting to write. You can feel the hair rise on your arms.",
+     "draw": "A clay tablet with early pictographic signs, a reed pressing the last mark. Through the window behind it, one bright streak in a night sky. Tag 'about 3200 BCE'."
+    },
+    {
+     "say": "Then comes the twist, and the team wrote it themselves. Gravity alone can bring orbits together, with nothing breaking at all. Two people at the same bus stop did not necessarily fall out of the same car.",
+     "draw": "Two strangers at a bus stop, dotted lines showing their quite different routes there. Then two orbits drifting under Jupiter's tug until they line up, no break-up in sight."
+    },
+    {
+     "say": "So neither the myths nor the maths can settle it. We need something that actually hit the ground.",
+     "draw": "The orbits fade. The camera drops through cloud towards a dark endless forest, a river bending through it."
+    }
+   ]
+  },
+  {
+   "title": "The morning the forest fell",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "On {30|the thirtieth of} June {1908|nineteen oh eight}, the sky exploded over Siberia. No crater. Just forest, more than two thousand square kilometres of it, laid flat like combed hair.",
+     "draw": "Dawn over the taiga near the Stony Tunguska river (60.9 N, 101.9 E). A white flash in the air, then trees fall outwards in a butterfly-shaped pattern seen from above. Counter '2,000+ square kilometres'. An empty dotted circle at the centre, 'no crater'."
+    },
+    {
+     "say": "People were there. When researchers went back through the accounts, they counted at least {30|thirty} in or near the falling trees. Many were knocked unconscious. At least three died.",
+     "draw": "A quiet river camp of conical tents, drawn from a distance, at first light. No injury shown. Thirty small lamp glows appear across the map of the fall; three dim gently."
+    },
+    {
+     "say": "Now, the case for a Taurid. Late June is exactly when Earth crosses the daytime stream. And the object seems to have come from roughly the right part of the sky.",
+     "draw": "A calendar strip of June and July with the daytime Taurid stream shaded; the 30th lights up inside it. Beside it, a compass and a low slanting arrow over the forest, matched with a dotted arrow, 'Beta Taurids'."
+    },
+    {
+     "say": "In {1978|nineteen seventy-eight}, the Slovak astronomer Lubor Kresak put it in a title: was the Tunguska object a fragment of comet Encke?",
+     "draw": "A journal page with the title line 'The Tunguska Object: a Fragment of Comet Encke?' (1978) and a dotted line from the nucleus of Encke to the forest."
+    },
+    {
+     "say": "It is a lovely fit. But sharing a birthday with somebody does not make you their cousin. So in {2001|two thousand one} another team took the evidence of the trees and the witnesses, and worked out {886|eight hundred and eighty-six} possible paths.",
+     "draw": "From the point over the forest, a fan of 886 thin lines opens out into the solar system; the counter runs to 886."
+    },
+    {
+     "say": "About {83%|eighty-three per cent} of them led back to the asteroids. Only {17%|seventeen per cent} looked like the path of a comet.",
+     "draw": "The fan sorts itself into two bundles: a thick one, '83%', curving to the asteroid belt, and a thin one, '17%', curving out along a comet's long path."
+    },
+    {
+     "say": "There is another catch. For years the blast was put as high as thirty megatons. Newer modelling suggests it may have been nearer three to five. A smaller blast needs only a smaller rock, and smaller rocks are far more common.",
+     "draw": "Two stacked bars: '30 megatons' and '3 to 5 megatons'. As the tall one shrinks to the short one, the drawn rock beside it shrinks too, and many more small rocks appear in the background."
+    },
+    {
+     "say": "So the culprit left the scene, and nobody has found a piece that everyone accepts. But in {2015|twenty fifteen}, its suspected relatives walked straight past the cameras.",
+     "draw": "The empty bog at the centre today, mist on water. Then a cut to a small domed camera on a rooftop, its lens turned to the stars."
+    }
+   ]
+  },
+  {
+   "title": "Caught on camera",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "In the autumn of {2015|twenty fifteen}, automatic cameras in central Europe began to catch fireball after fireball. A Czech team led by Pavel Spurny measured {144|one hundred and forty-four} Taurids.",
+     "draw": "A map of central Europe with a dozen camera stations; streaks cross it one after another as a counter runs to 144. Tag 'autumn 2015'."
+    },
+    {
+     "say": "When they plotted the orbits, {113|one hundred and thirteen} of them fell into one narrow lane. A new branch of the Taurids, hiding in plain sight.",
+     "draw": "144 thin orbits draw in grey; 113 of them turn gold and bunch into one tight band. Labels '113' and 'the new branch'."
+    },
+    {
+     "say": "And that lane keeps time. Everything in it goes around the Sun seven times while Jupiter goes around twice. It is like a push on a swing: get the rhythm right, and it all holds together.",
+     "draw": "Sun, the gold lane and Jupiter. Two counters tick, 'lane: 7' and 'Jupiter: 2', landing together. A child on a swing, small in the corner, gets a push in time with the beat."
+    },
+    {
+     "say": "So the pieces stay in a clump, instead of spreading out like cream in coffee. That clump is the Taurid swarm. Some years, Earth misses it. In {2015|twenty fifteen}, we clipped it.",
+     "draw": "Two rings side by side: in one, dots spread evenly like cream stirred in; in the other they stay bunched. Earth passes along the edge of the bunch."
+    },
+    {
+     "say": "The heaviest one they measured was about {1,300|one thousand three hundred} kilograms, moving at {33|thirty-three} kilometres a second. That is Paris to London in about ten seconds, and no queue for passports.",
+     "draw": "A boulder the size of a small car enters the air and glows, '1,300 kg'. Below, a map with Paris and London; a dot covers the gap (about 340 km) while a counter runs '10 seconds'."
+    },
+    {
+     "say": "Here is the strange part. You would expect the big ones to be the tough ones. It was the other way round. The crumbs were firm, and everything over {300|three hundred} grams was very fragile.",
+     "draw": "A row of bodies from pebble to boulder. As each meets the air, the small ones hold their shape deep into the sky; the larger ones crumble high up like dry cake. Marker at '300 grams'."
+    },
+    {
+     "say": "That is comet stuff. But in the same lane were two asteroids, each {200|two hundred} to {300|three hundred} metres wide. The team warned that bodies like these could cause regional, or even continental damage.",
+     "draw": "The gold lane again; two dark bodies pop up in it, drawn to scale next to the Eiffel Tower (330 m). Labels '2015 TX24' and '2005 UR', '200 to 300 m each'."
+    },
+    {
+     "say": "And those are only the ones we know about. How many more?",
+     "draw": "The two bodies hang in the lane. Behind them the dark part of the swarm fills with faint question marks, then goes black."
+    }
+   ]
+  },
+  {
+   "title": "Counting the big ones",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "On two nights in October {2022|twenty twenty-two}, a telescope on Palomar Mountain in California went looking for the big pieces.",
+     "draw": "The dome of the 1.2 metre Samuel Oschin telescope at Palomar (33.36 N, 116.86 W) at dusk, slit open. Tags '29 October' and '31 October 2022'."
+    },
+    {
+     "say": "Its camera swallows a patch of sky as big as two hundred full Moons in a single shot. Over those two nights, it swept nearly the whole of the predicted swarm.",
+     "draw": "A square of sky, 47 square degrees, fills with a grid of about 200 small full Moons. Then 33 such squares tile across the dotted outline of the swarm until 99% is covered."
+    },
+    {
+     "say": "The logic is simple. Break a wardrobe, and you should find some doors. Break a comet a hundred kilometres wide, and there should be big pieces all over the place.",
+     "draw": "A wardrobe falls apart: doors, drawers, a rail. It dissolves into the dotted giant comet breaking into many large lumps, each over 100 metres."
+    },
+    {
+     "say": "They found none that were new. From that silence, Jasmine Li's team worked out the most that could still be hiding: nine to fourteen bodies wider than a hundred metres. And that hints at a parent about ten kilometres across.",
+     "draw": "The tiled sky, empty. A counter runs down from many to '9 to 14 at most'. Then three circles to scale: Encke 4.8 km, 'parent, about 10 km', and the giant at 100 km, which fades to a thin dotted outline."
+    },
+    {
+     "say": "Ten. Not a hundred. The giant, they wrote, is exceedingly unlikely. And there was already a hint. In {2014|twenty fourteen}, astronomers read the light of six big asteroids linked to the Taurids. Five looked like ordinary stony rock. Gatecrashers, at the comet's family reunion.",
+     "draw": "Six asteroids in a row under a prism; each gives a small spectrum. Five turn stony grey-brown, one stays dark. Around a long table, five rocks sit under a sign 'Encke family'."
+    },
+    {
+     "say": "So, can we relax? Mostly. The odds in any one year are tiny. But that search looked at the swarm from the side. In November {2032|twenty thirty-two}, Earth passes almost through the middle, in the dark, our closest autumn pass since {1971|nineteen seventy-one}.",
+     "draw": "The swarm as a clump on its ring. In 2022 Earth looks across at it from a distance; the date rolls on to 'November 2032' and Earth passes almost through its heart, night side facing it."
+    },
+    {
+     "say": "Then in June {2036|twenty thirty-six} we meet it again, from the sunny side. The closest June pass since {1975|nineteen seventy-five}. The month the Moon was hit, again and again.",
+     "draw": "The date rolls to 'June 2036'; Earth and Moon pass the clump with the Sun behind it. The year flips back to 1975 and the lunar needle from the cold open jumps once more."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, let's weigh it. The Taurid swarm, bunched up by Jupiter? Established. We have the cameras, the orbits and the dates. Comet Encke as a parent of the stream? Strong evidence.",
+     "draw": "A balance. The gold lane settles on the solid side with the stamp 'Established'; Encke follows with 'Strong evidence'."
+    },
+    {
+     "say": "Tunguska as a Taurid? Open question. The right week, roughly the right direction, and no agreed piece of the thing itself.",
+     "draw": "The flattened forest with the calendar page '30 June' and an empty specimen box beside it. Stamp 'Open question'."
+    },
+    {
+     "say": "And a giant comet, behind ancient disasters and tales of dragons? Awaiting discovery. The big pieces it should have left have not turned up. Nor has any layer in the ground been firmly tied to it, including the great cold snap called the Younger Dryas.",
+     "draw": "The dotted giant beside an empty shelf marked for large pieces; below, a cut through soil layers with a dotted line and a question mark. Stamp 'Awaiting discovery'."
+    },
+    {
+     "say": "Put it all together, and our stalking comet gets a mixed record. The swarm is real. The giant is missing. And the danger, in any single year, is very small.",
+     "draw": "The two pans: the glowing swarm on one, the faint dotted giant on the other. The verdict 'Mixed record' sets itself between them."
+    },
+    {
+     "say": "What would change our minds? November {2032|twenty thirty-two}. Point telescopes into the heart of the swarm, and count. Dozens of big dark bodies, made of the same stuff as Encke, and Clube and Napier were on to something. Only gravel, and the giant fades.",
+     "draw": "A row of telescope domes turns towards the clump. Two outcomes split the screen: many dark bodies ringed in gold, or only fine gravel."
+    },
+    {
+     "say": "A real piece of the Tunguska object would do it too. Somebody, please, check behind the trees.",
+     "draw": "A lone figure with a sieve in a Siberian bog, a single tiny speck glinting in the mesh."
+    },
+    {
+     "say": "So here is one for you. If they find a big rock in there in {2032|twenty thirty-two}, should they tell us the same night, or wait until they are sure? Weigh it yourself.",
+     "draw": "A telescope screen with one new dot circled, a phone lying beside it, a hand hovering over it. Closing line 'Weigh it yourself.' under a quiet night sky with one slow fireball."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "The Taurid swarm is real",
+   "grade": "Established"
+  },
+  {
+   "claim": "Encke feeds the Taurids",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "Tunguska was a Taurid",
+   "grade": "Open question"
+  },
+  {
+   "claim": "A giant comet behind ancient disasters",
+   "grade": "Awaiting discovery"
+  }
+ ],
+ "comment_prompt": "If astronomers find a big rock in the Taurid swarm in 2032, should they tell us the same night, or wait until they are sure?",
+ "description": "In June 1975, the seismometers the Apollo astronauts left on the Moon recorded a burst of impacts, just as Earth was passing the densest part of a trail left by comet Encke. Some astronomers think that trail is the wreck of a giant comet, and that its pieces have struck us before.\n\nWe weigh that claim at its strongest: the Halloween fireballs, the Siberian blast of 1908, the 144 fireballs of 2015, and the telescope that went looking for the big pieces. Then we name the date of the next real test.\n\nChapters\n{chapters}\n\nSources\nWhipple F. L. 1940, Proceedings of the American Philosophical Society 83: 711-745 (Photographic meteor studies III, the Taurid shower)\nNASA Science, comet 2P/Encke (discovery, orbit, size)\nClube V., Napier B. 1982, The Cosmic Serpent, Faber and Faber\nClube S. V. M., Napier W. M. 1984, Monthly Notices of the Royal Astronomical Society 211: 953-968, doi:10.1093/mnras/211.4.953\nNapier W. M. 2010, Monthly Notices of the Royal Astronomical Society 405: 1901-1906, doi:10.1111/j.1365-2966.2010.16579.x\nEgal A. et al. 2021, Monthly Notices of the Royal Astronomical Society 507: 2568-2591, doi:10.1093/mnras/stab2237\nDuennebier F. K. et al. 1976, Science 192: 1000-1002, doi:10.1126/science.192.4243.1000\nKresak L. 1978, Bulletin of the Astronomical Institutes of Czechoslovakia 29: 129-134\nFarinella P. et al. 2001, Astronomy and Astrophysics 377: 1081-1097, doi:10.1051/0004-6361:20011054\nJenniskens P. et al. 2019, Icarus 327: 4-18, doi:10.1016/j.icarus.2019.01.001\nSpurny P. et al. 2017, Astronomy and Astrophysics 605: A68, doi:10.1051/0004-6361/201730787\nPopescu M. et al. 2014, Astronomy and Astrophysics 572: A106, doi:10.1051/0004-6361/201424064\nLi J. et al. 2025, The Planetary Science Journal 6: 94, doi:10.3847/PSJ/adbe74\nBoslough M. et al. 2026, Acta Astronautica, doi:10.1016/j.actaastro.2025.09.069",
+ "caption": "In June 1975 something kept hitting the Moon, just as Earth passed the wreckage of a broken comet. Is it stalking us? We follow the Taurids from Halloween fireballs to Siberia in 1908, and to the telescope that went out and counted the big pieces. Verdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Taurids #Comet #Tunguska #Astronomy #Space #History #WeighItYourself",
+ "sources": [
+  "Whipple F. L. 1940, Proceedings of the American Philosophical Society 83: 711-745 (Photographic meteor studies III, the Taurid shower)",
+  "NASA Science, comet 2P/Encke (discovery, orbit, size)",
+  "Clube V., Napier B. 1982, The Cosmic Serpent, Faber and Faber",
+  "Clube S. V. M., Napier W. M. 1984, Monthly Notices of the Royal Astronomical Society 211: 953-968, doi:10.1093/mnras/211.4.953",
+  "Napier W. M. 2010, Monthly Notices of the Royal Astronomical Society 405: 1901-1906, doi:10.1111/j.1365-2966.2010.16579.x",
+  "Egal A. et al. 2021, Monthly Notices of the Royal Astronomical Society 507: 2568-2591, doi:10.1093/mnras/stab2237",
+  "Duennebier F. K. et al. 1976, Science 192: 1000-1002, doi:10.1126/science.192.4243.1000",
+  "Kresak L. 1978, Bulletin of the Astronomical Institutes of Czechoslovakia 29: 129-134",
+  "Farinella P. et al. 2001, Astronomy and Astrophysics 377: 1081-1097, doi:10.1051/0004-6361:20011054",
+  "Jenniskens P. et al. 2019, Icarus 327: 4-18, doi:10.1016/j.icarus.2019.01.001",
+  "Spurny P. et al. 2017, Astronomy and Astrophysics 605: A68, doi:10.1051/0004-6361/201730787",
+  "Popescu M. et al. 2014, Astronomy and Astrophysics 572: A106, doi:10.1051/0004-6361/201424064",
+  "Li J. et al. 2025, The Planetary Science Journal 6: 94, doi:10.3847/PSJ/adbe74",
+  "Boslough M. et al. 2026, Acta Astronautica, doi:10.1016/j.actaastro.2025.09.069"
+ ],
+ "facts": [
+  {
+   "fact": "June 1975 daytime swarm pass associated with an order of magnitude increase in the lunar impact rate on the Apollo seismometers",
+   "source": "Boslough et al. 2026, Acta Astronautica, citing Duennebier et al. 1976, Science 192: 1000; ESA page '24 June'"
+  },
+  {
+   "fact": "Whipple 1940 linked the Taurids to comet 2P/Encke from a few photographic Taurids",
+   "source": "Egal et al. 2021, MNRAS (introduction); Egal et al. 2022, MNRAS (arXiv 2202.05141)"
+  },
+  {
+   "fact": "Encke first seen by Mechain on 17 January 1786; period 3.30 years; nucleus about 4.8 km across; Taurids peak October and November; fireballs as bright as or brighter than Venus",
+   "source": "NASA Science, 2P/Encke"
+  },
+  {
+   "fact": "The claim: a comet 50 to 100 km wide, on a short orbit since about 20,000 to 30,000 years ago (Napier); summaries by others say it broke up 10,000 to 20,000 years ago",
+   "source": "Napier 2010, MNRAS 405: 1901 (arXiv 1003.0744); Li et al. 2025, PSJ (introduction)"
+  },
+  {
+   "fact": "51 near-Earth asteroids and Encke traced back; convergence of Encke with 2004 TG10, 2005 TF50, 2005 UR, 2015 TX24 about 5,000 to 6,000 years ago, around 3200 BCE; may also be explained by purely dynamical processes",
+   "source": "Egal et al. 2021, MNRAS 507: 2568"
+  },
+  {
+   "fact": "Tunguska: at least 30 people in or near the tree fall, many lost consciousness, at least 3 died, then or later",
+   "source": "Jenniskens et al. 2019, Icarus 327: 4"
+  },
+  {
+   "fact": "886 possible orbits, 83% asteroidal, 17% cometary",
+   "source": "Farinella et al. 2001, A&A 377: 1081"
+  },
+  {
+   "fact": "Tunguska energy estimates from 3 up to 30 megatons; 3 to 5 megatons in Boslough's modelling; trajectory fits a Beta Taurid within uncertainty",
+   "source": "Boslough et al. 2026, Acta Astronautica; University of New Mexico release, EurekAlert 1103927"
+  },
+  {
+   "fact": "144 Taurid fireballs in 2015; 113 in one branch; encountered 25 October to 17 November; 7:2 resonance with Jupiter; largest about 1,300 kg at 33.07 km/s; all over 300 g very fragile, those under 30 g much more compact; asteroids 2015 TX24 and 2005 UR, 200 to 300 m",
+   "source": "Spurny et al. 2017, A&A 605: A68 (arXiv 1705.08633)"
+  },
+  {
+   "fact": "ZTF on Palomar's 1.2 m telescope, 29 and 31 October 2022, 47 square degree field, 33 pointings, 99% of the modelled swarm; no more than 9 to 14 bodies wider than about 100 m; parent about 10 km; a 100 km parent 'exceedingly unlikely'",
+   "source": "Li et al. 2025, PSJ 6: 94 (arXiv 2503.08670)"
+  },
+  {
+   "fact": "Five of six large asteroids linked to the Taurids resemble the stony S complex; the sixth may be a primitive C type",
+   "source": "Popescu et al. 2014, A&A 572: A106"
+  },
+  {
+   "fact": "November 2032 night pass within about 1 degree of the swarm centre, closest inbound pass since 1971; June 2036 day pass, closest outbound pass since 1975; the 2022 pass was about 17 degrees away",
+   "source": "Boslough et al. 2026, Acta Astronautica, table 1"
+  },
+  {
+   "fact": "Paris to London about 340 km in a straight line, about 10 seconds at 33 km/s; a full Moon covers about 0.2 square degrees, so 47 square degrees is about 235 Moons",
+   "source": "arithmetic"
+  }
+ ],
+ "names": [
+  {
+   "name": "Taurids",
+   "say": "TOR-ids"
+  },
+  {
+   "name": "Encke",
+   "say": "ENG-kuh"
+  },
+  {
+   "name": "Whipple",
+   "say": "WIP-ul"
+  },
+  {
+   "name": "Clube",
+   "say": "KLOOB"
+  },
+  {
+   "name": "Napier",
+   "say": "NAY-pee-er"
+  },
+  {
+   "name": "Auriane Egal",
+   "say": "oh-ree-AHN ay-GAL"
+  },
+  {
+   "name": "Lubor Kresak",
+   "say": "LOO-bor KRESS-ahk"
+  },
+  {
+   "name": "Pavel Spurny",
+   "say": "PAH-vel SPOOR-nee"
+  },
+  {
+   "name": "Tunguska",
+   "say": "tun-GOOS-kuh"
+  },
+  {
+   "name": "Palomar",
+   "say": "PAL-uh-mar"
+  },
+  {
+   "name": "Younger Dryas",
+   "say": "younger DRY-ass"
+  }
+ ],
+ "say_as": {
+  "Encke": "Enkuh",
+  "Dryas": "Dryus",
+  "Spurny": "Spoornee",
+  "Kresak": "Kressahk",
+  "Clube": "Kloob"
+ },
+ "pictures": [
+  "Taurid fireball 2015",
+  "Tunguska event fallen trees Kulik 1927",
+  "Comet Encke Spitzer",
+  "Palomar Observatory Samuel Oschin telescope dome",
+  "Apollo passive seismic experiment Moon",
+  "Fred Whipple astronomer",
+  "Zwicky Transient Facility",
+  "Taurus constellation Pleiades night sky",
+  "European Fireball Network camera",
+  "Podkamennaya Tunguska river taiga"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Where do the Halloween fireballs come from?"
+  },
+  {
+   "chapter": 2,
+   "question": "Did a giant comet once terrify the ancient world?"
+  },
+  {
+   "chapter": 3,
+   "question": "What flattened a Siberian forest in 1908?"
+  },
+  {
+   "chapter": 4,
+   "question": "What did the cameras catch in 2015?"
+  },
+  {
+   "chapter": 5,
+   "question": "Is anything big hiding in the Taurid swarm?"
+  }
+ ],
+ "words": 1516
+}

@@ -1,0 +1,519 @@
+{
+ "id": "lf-naledi",
+ "code": "25.20",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-long",
+ "title": "Did a Small-Brained Human Bury Its Dead?",
+ "yt_title": "Did a Small-Brained Human Bury Its Dead?",
+ "hook": "Breathe out. The gap is this wide.",
+ "claim": "Did Homo naledi, a human relative with a brain the size of an orange, deliberately bury its dead?",
+ "verdict": "Open question",
+ "narrator": "d",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Breathe out. The gap below you is barely {20|twenty} centimetres wide.",
+     "draw": "First person, looking down a black slot between two rock faces, a helmet lamp on wet stone. A ruler draws itself across the slot: about 20 cm. A paperback book held beside it for scale."
+    },
+    {
+     "say": "You slide twelve metres down, in the dark, with your ribs touching rock on both sides. And at the bottom, on the floor, there are bones. Hundreds of them. None belongs to any species you know.",
+     "draw": "The camera drops down the chute in cross-section, a tiny caver for scale, and opens into a chamber; pale bone shapes on brown sediment, drawn with restraint."
+    },
+    {
+     "say": "No daylight. No tooth marks. The first scientists down here find no sign of a flood. So how did they all get in?",
+     "draw": "The empty chamber. Three question outlines appear and fade: a wave of water, a leopard, a light in a hand."
+    },
+    {
+     "say": "Did a small-brained human bury its dead? It's the most tender idea in the story of our family, and one of its fiercest arguments.",
+     "draw": "Title card: DID A SMALL-BRAINED HUMAN BURY ITS DEAD? An orange and a modern human brain outline drawn side by side."
+    }
+   ]
+  },
+  {
+   "title": "The narrowest job interview",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Rising Star is a cave about fifty kilometres north-west of Johannesburg, in South Africa. In September {2013|twenty thirteen}, two cavers, Steven Tucker and Rick Hunter, squeeze down a crack that isn't on their map.",
+     "draw": "Map of South Africa, Johannesburg marked, a line of 50 km to Rising Star (26.02 S, 27.71 E). Then a cave cross-section with two lamps moving through it."
+    },
+    {
+     "say": "They take photographs to the palaeoanthropologist Lee Berger, who has one large problem. He's too big for the gap.",
+     "draw": "A printed photograph of a jaw on brown soil; beside it, the outline of a broad-shouldered man and the outline of the 20 cm slot. They do not match."
+    },
+    {
+     "say": "So he puts an advert on Facebook. Wanted: scientists with digging experience, no fear of tight places, and a slim build. Six women get the job. They become known as the underground astronauts.",
+     "draw": "A simple job advert card builds line by line; then six helmet lamps switch on in a row."
+    },
+    {
+     "say": "In two short seasons they bring up more fossils of one kind of human relative than any site in Africa had ever given. More than {1,550|fifteen hundred and fifty} pieces, from at least fifteen individuals: babies, children, adults, the old.",
+     "draw": "A counter runs to 1,550 as bone outlines lay themselves out in the shape of fifteen figures of different heights."
+    },
+    {
+     "say": "In {2015|twenty fifteen}, the team gives them a name. Homo naledi. In the Sesotho language, naledi means star.",
+     "draw": "The word naledi over a star field that becomes the cave ceiling. Label: Dinaledi Chamber, the chamber of stars."
+    },
+    {
+     "say": "It stood about as tall as an eleven-year-old child. Its wrists and feet were a lot like ours. Its shoulders and curved fingers belonged to a climber. And its brain was about the size of an orange.",
+     "draw": "A figure about 1.45 m tall beside a door frame; parts light up in turn: hand, foot, shoulder, fingers, then the braincase, with an orange beside it."
+    },
+    {
+     "say": "Everybody had the same thought. A body like that must be ancient. Two million years, perhaps. Everybody was wrong.",
+     "draw": "A timeline with a figure placed confidently at two million years ago; the marker begins to slide right."
+    }
+   ]
+  },
+  {
+   "title": "The wrong age",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Dating the bones of Rising Star took years, and several laboratories, some of which weren't told what the others had found.",
+     "draw": "Several closed envelopes on a bench, each from a different lab, opening one by one."
+    },
+    {
+     "say": "They measured the flowstone above the bones, a skin of rock left by dripping water. They measured the soil grains beneath. And they measured the teeth themselves, which soak up natural radiation the way a badge does in an X-ray room.",
+     "draw": "Layered section: flowstone, sediment, tooth. A radiation badge darkens beside the tooth. Each layer gets its own clock."
+    },
+    {
+     "say": "The answer came in {2017|twenty seventeen}. The bones were between {236,000|two hundred and thirty-six thousand} and {335,000|three hundred and thirty-five thousand} years old.",
+     "draw": "The timeline marker slides from two million years all the way to about 300,000 and locks between 335,000 and 236,000."
+    },
+    {
+     "say": "In human history, that's this morning. The earliest known people of our own kind were already alive in Africa. Two very different sorts of human, on one continent, at the same time.",
+     "draw": "A map of Africa: Rising Star glows in the south, Jebel Irhoud in Morocco, about 300,000 years old, glows in the north."
+    },
+    {
+     "say": "Then the cave gave up a second chamber, Lesedi, with an adult skeleton so well preserved that the team named it Neo, which means a gift.",
+     "draw": "Cave plan: Dinaledi and Lesedi, joined by a winding route; a nearly complete skull drawn turning slowly."
+    },
+    {
+     "say": "Two chambers. Both hard to reach. Both holding naledi, and almost nothing else. A cave that catches animals by accident usually catches all sorts. This one seemed to have a guest list.",
+     "draw": "Two bowls of bones: a normal cave trap with antelope, hyena and monkey outlines; and Rising Star, one species repeated."
+    },
+    {
+     "say": "The discoverers had raised one idea from the very start. Now they began to say it louder. Perhaps somebody was bringing them here.",
+     "draw": "A small light moves along the passage carrying a second, unlit shape. Silhouettes only."
+    }
+   ]
+  },
+  {
+   "title": "The claim",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "In June {2023|twenty twenty-three}, Lee Berger's team made three announcements at once, and the ground moved under the whole field.",
+     "draw": "Three documents land in turn: burial, engravings, meaning. Label: June 2023, preprints."
+    },
+    {
+     "say": "The first: on the floor of the Dinaledi Chamber were shallow, oval hollows, with bodies in them. The team argued that naledi had dug the holes, laid the dead inside, and covered them with the soil they'd taken out.",
+     "draw": "Plan view of the chamber floor: an oval outline, a curled skeleton shown only as a soft line drawing inside it. Then a cross-section: cut, body, fill."
+    },
+    {
+     "say": "Their best evidence is quiet. Some bones were still joined as they'd been in life. The delicate parts, hands and feet, were in place. That suggests soil held the body together before it came apart.",
+     "draw": "Two hands side by side: one scattered, one still articulated and supported on all sides by soil."
+    },
+    {
+     "say": "In another passage, a child's remains lay in one small block of earth. By the hand was a stone. In the scans, it looked a little like a tool.",
+     "draw": "A plaster block turns under a scanner beam; inside, a small stone lights up near a hand outline. Label: tool-shaped, not confirmed as a tool."
+    },
+    {
+     "say": "The second: on a wall nearby, crossed lines and shapes on hard rock. The team said naledi had carved them.",
+     "draw": "A slab of dark dolomite, raking light reveals crossed lines like a hashtag. A dotted label: undated."
+    },
+    {
+     "say": "And if that's right, sit down for a moment. The oldest widely accepted graves of our own species are around a hundred thousand years old. These would be more than twice that, made by someone whose brain was little more than a third the size of ours.",
+     "draw": "Timeline: 100,000 years, the oldest widely accepted Homo sapiens burials; then a long jump to more than 236,000 years. Two brain outlines, one three times the other."
+    },
+    {
+     "say": "The third announcement was what it all might mean. That caring for the dead doesn't need a big brain. That it doesn't even need us.",
+     "draw": "Two figures of different species stand side by side looking down at the same small mound of earth."
+    }
+   ]
+  },
+  {
+   "title": "The reviewers",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "The journal eLife does something unusual. It publishes the paper and the experts' verdict on it, side by side, for everybody to read.",
+     "draw": "A page splits down the middle: paper on the left, reviews on the right, both open."
+    },
+    {
+     "say": "In {2023|twenty twenty-three}, the verdict was blunt. The evidence for burial was graded inadequate. All four reviewers agreed: the methods, the data and the analysis didn't support the main conclusion.",
+     "draw": "The review side fills with lines; the scale tips. The one word INADEQUATE is quoted from eLife's assessment of 11 July 2023."
+    },
+    {
+     "say": "Their questions were good ones. How do you know it's a pit, and not a natural dip? Where's the edge, where the digging stopped? Could a body have settled in a hollow, and mud done the rest?",
+     "draw": "The oval cross-section again; its edge turns to a dotted line; a natural dip with a body shape and creeping mud is drawn beside it."
+    },
+    {
+     "say": "Later that year, a group led by María Martinón-Torres put their answer in the title. No scientific evidence that Homo naledi buried their dead and produced rock art.",
+     "draw": "The paper's title sets itself in type. Label: Journal of Human Evolution, 2023."
+    },
+    {
+     "say": "In {2024|twenty twenty-four}, another team, led by Kimberly Foecke, went back to the soil chemistry. The original paper said the soil in the hollow was different from the soil around it. They ran the numbers again, and found no such difference.",
+     "draw": "Two scatter clouds of dots, pit soil and surrounding soil: first drawn apart, then plotted again on top of each other."
+    },
+    {
+     "say": "Nobody was saying it was impossible. They were saying something smaller, and harder to hear. Not shown yet.",
+     "draw": "Two rubber stamps on a desk: IMPOSSIBLE stays in the drawer, NOT YET SHOWN comes down."
+    },
+    {
+     "say": "That's not science going wrong. That's what it sounds like when it's working. It's just rarely done with the microphones on.",
+     "draw": "A ring of chairs, a lamp, and a microphone lowering into the middle."
+    }
+   ]
+  },
+  {
+   "title": "The answer",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Berger's team went back to Rising Star, and in {2025|twenty twenty-five} they published a much longer version.",
+     "draw": "The thin paper is replaced by a thick one landing on the desk. Label: eLife, 2025."
+    },
+    {
+     "say": "This time there was far more detail on the soil, and on how each body had come apart. And it went back to the reviewers, in public, again. The editors now called it a possible landmark finding.",
+     "draw": "Pages fan out: scans, soil sections, a body outline studied joint by joint. The page splits down the middle again, reviews on the right."
+    },
+    {
+     "say": "One reviewer had called the burials unconvincing in {2023|twenty twenty-three}. Now the same reviewer wrote that the findings convincingly show intentional burial. In public. With the old review still on the page.",
+     "draw": "The same review page, two dates. The word UNCONVINCING on the left, CONVINCINGLY on the right, exact words from the reviews."
+    },
+    {
+     "say": "Another reviewer wasn't there yet, and judged the evidence incomplete. Quite a lot is still unclear, they wrote. For one: was the squeeze always the only way in? If there was once an easier door, now blocked, the whole journey changes.",
+     "draw": "The cave cross-section again. A second passage, dotted, appears on the far side and is blocked by fallen rock."
+    },
+    {
+     "say": "That's a small, honest wonder. Two careful people, one set of bones, two answers.",
+     "draw": "Two reading lamps over the same page, one warm, one cool."
+    },
+    {
+     "say": "What about the wall carvings? That paper was judged important, but incomplete. It isn't settled who made the marks, or when, or even whether a hand made them at all. And the fires the team has described, soot and hearths, have still not been published in full.",
+     "draw": "Raking light over the lines; a question mark for a date. Then a hearth drawing with the label: not yet published in full."
+    },
+    {
+     "say": "So the case for the graves got stronger, and the art and the fire are still waiting outside.",
+     "draw": "Three doors: burial half open, engravings and fire closed, each with a lamp above."
+    }
+   ]
+  },
+  {
+   "title": "Where are the males?",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "In June {2026|twenty twenty-six}, scientists announced what they'd found inside {23|twenty-three} teeth from the Dinaledi Chamber. Or rather, what they hadn't.",
+     "draw": "Twenty-three small teeth in rows on black; a scanner line passes over them, one by one."
+    },
+    {
+     "say": "Tooth enamel holds on to its proteins long after DNA has rotted away. One of them comes in two versions, and the second is made only by males, like an extra name tag sewn into a coat.",
+     "draw": "A tooth in section; two versions of a protein chain drawn as name tags: gold (everyone has it) and blue (males only). Label: amelogenin."
+    },
+    {
+     "say": "They tested teeth from at least twenty people. They looked for the male tag. They didn't find it once.",
+     "draw": "Twenty figures in a row; each coat opens: a gold tag, and an empty space where a blue one would be, all the way along."
+    },
+    {
+     "say": "Toss a coin twenty times and get twenty heads. The odds are about one in a million. So either something strange happened in the genes, or something strange happened in that cave.",
+     "draw": "A coin tossed twenty times, twenty heads; a counter climbs to 1 in 1,048,576."
+    },
+    {
+     "say": "The careful answer comes first. A few men alive today have lost the male version of this gene, and a Neanderthal man had too. If all naledi males had lost it, they'd be hiding in plain sight.",
+     "draw": "One male silhouette whose name tag is blank; then a row of them, blending into the gold tags."
+    },
+    {
+     "say": "The other answer is the one that keeps you awake. If only females ended up down there, that doesn't look like a flood, or a leopard, or bad luck. It starts to look like a choice.",
+     "draw": "The slot from above; a line of small lights going down into it, one after another."
+    },
+    {
+     "say": "How the bodies got there, the scientists say, is still unresolved. And one of them asked the question out loud. If they're all females, then where are the males?",
+     "draw": "The cave plan expands beyond the known edges into dotted dark, with one unlit chamber."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Let's weigh it. Established: a new kind of human, small-brained, and more than fifteen hundred of its fossils, in one of the hardest rooms to reach on Earth.",
+     "draw": "The scale; the small braincase and the counter 1,550 settle on the established side."
+    },
+    {
+     "say": "Alive in Africa at the same time as the first people like us? Strong evidence. Several clocks, read by several laboratories, agree.",
+     "draw": "The envelopes from the dating chapter, all open, all pointing to the same band."
+    },
+    {
+     "say": "Did it carve the walls? Open question. The lines are there. Their maker and their age are not.",
+     "draw": "The crossed lines in raking light, a blank date tag."
+    },
+    {
+     "say": "Did it use fire down there? Awaiting discovery, or at least awaiting the full paper.",
+     "draw": "An empty journal page with a small drawn flame in the margin."
+    },
+    {
+     "say": "And the big one. Did Homo naledi bury its dead? Open question. The case is stronger than it was. It has won over one hard critic, but not everybody.",
+     "draw": "Verdict chip: Deliberate burial, OPEN QUESTION. The scale trembles close to level."
+    },
+    {
+     "say": "What would change our minds? A grave nobody has touched, opened slowly, with rival experts in the room, and the edge of the pit there for everyone to see. A second way in, found or ruled out. Or one male.",
+     "draw": "Three panels: an untouched oval in the floor ringed by several lamps; a dotted passage with a question mark; one blue name tag."
+    },
+    {
+     "say": "Suppose it's true. Suppose a mind a third the size of yours stood in the dark, and couldn't leave its dead behind. Would you call that human? Weigh it yourself.",
+     "draw": "A small figure with a light stands at the edge of the chamber, looking down. The light stays on as the picture darkens."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "A new, small-brained kind of human",
+   "grade": "Established"
+  },
+  {
+   "claim": "Alive alongside early Homo sapiens",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "Homo naledi buried its dead",
+   "grade": "Open question"
+  },
+  {
+   "claim": "Homo naledi carved the walls",
+   "grade": "Open question"
+  },
+  {
+   "claim": "Homo naledi used fire there",
+   "grade": "Awaiting discovery"
+  }
+ ],
+ "comment_prompt": "If a mind a third the size of yours couldn't leave its dead behind, would you call it human?",
+ "description": "Deep in a South African cave, past a gap so narrow you have to breathe out to pass, lay more than 1,500 fossils of a human relative with a brain the size of an orange. In 2023 its discoverers said it buried its dead. The reviewers said the evidence was not there. In 2025 one of them changed their mind, in public. And in 2026 the teeth added a puzzle nobody had expected.\n\nThis is a live argument between living scientists, so we give each side in its own strongest form, from the papers and the published reviews, and then weigh it.\n\nChapters\n{chapters}\n\nSources\nBerger et al. 2015, eLife, doi:10.7554/eLife.09560\nDirks et al. 2017, eLife, doi:10.7554/eLife.24231\nHawks et al. 2017, eLife, doi:10.7554/eLife.24232\nBerger et al. 2025, eLife, with its public reviews of 2023 and 2025, doi:10.7554/eLife.89106\nBerger et al. 2023 and 2025, eLife (engravings), doi:10.7554/eLife.89102\nMartinon-Torres et al. 2024, Journal of Human Evolution\nFoecke, Queffelec and Pickering, PaleoAnthropology\nMadupe et al. 2026, Cell, Proteomic analysis of dental enamel from 20 Homo naledi individuals",
+ "caption": "A gap you have to breathe out to pass, and beneath it, more than 1,500 fossils of a human with a brain the size of an orange. Did it bury its dead? The experts are still arguing, in public. Verdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#HomoNaledi #HumanEvolution #RisingStar #SouthAfrica #Archaeology #WeighItYourself",
+ "sources": [
+  "Berger et al. 2015, eLife 4, doi:10.7554/eLife.09560",
+  "Dirks et al. 2015, eLife 4, doi:10.7554/eLife.09561",
+  "Dirks et al. 2017, eLife 6, doi:10.7554/eLife.24231",
+  "Hawks et al. 2017, eLife 6, doi:10.7554/eLife.24232",
+  "Berger et al. 2025, Evidence for deliberate burial of the dead by Homo naledi, eLife 12:RP89106, doi:10.7554/eLife.89106",
+  "eLife public reviews and assessments of RP89106, 11 July 2023 and 26 March 2025",
+  "Berger et al. 2023, revised 2025, An initial report of circa 241,000- to 335,000-year-old rock engravings and their relation to Homo naledi, eLife 12:RP89102, doi:10.7554/eLife.89102",
+  "Martinon-Torres et al. 2024 (online November 2023), Journal of Human Evolution",
+  "Foecke, Queffelec and Pickering 2024, No Sedimentological Evidence for Deliberate Burial by Homo naledi, PaleoAnthropology",
+  "Madupe et al. 2026, Proteomic analysis of dental enamel from 20 Homo naledi individuals shows no male markers, Cell, 24 June 2026",
+  "Richter et al. 2017, Nature (Jebel Irhoud, about 315,000 years)"
+ ],
+ "facts": [
+  {
+   "fact": "Steven Tucker and Rick Hunter entered the Dinaledi Chamber in September 2013",
+   "source": "Dirks et al. 2015, eLife 4, doi:10.7554/eLife.09561"
+  },
+  {
+   "fact": "The way in is a 12 metre vertical fissure with squeezes as tight as about 20 centimetres (popular accounts say 18)",
+   "source": "Dirks et al. 2015, eLife 4, doi:10.7554/eLife.09561"
+  },
+  {
+   "fact": "Six women were chosen for the first excavation, through an advert Lee Berger placed on Facebook in October 2013",
+   "source": "Berger and Hawks 2017, Almost Human; University of the Witwatersrand"
+  },
+  {
+   "fact": "More than 1,550 fossil pieces from at least fifteen individuals of all ages, the largest collection of one hominin species found in Africa",
+   "source": "Berger et al. 2015, eLife 4, doi:10.7554/eLife.09560"
+  },
+  {
+   "fact": "Naledi means star in Sesotho; Dinaledi is the chamber of stars",
+   "source": "Berger et al. 2015, eLife 4, doi:10.7554/eLife.09560"
+  },
+  {
+   "fact": "About 1.45 metres tall, brain about 465 to 610 cubic centimetres, human-like hands, wrists and feet, climbing shoulders and curved fingers",
+   "source": "Berger et al. 2015, eLife 4, doi:10.7554/eLife.09560; Hawks et al. 2017"
+  },
+  {
+   "fact": "No carnivore tooth marks and no sign of flood transport in the first studies",
+   "source": "Dirks et al. 2015, eLife 4, doi:10.7554/eLife.09561"
+  },
+  {
+   "fact": "Bones dated to between 236,000 and 335,000 years ago, with teeth measured blind by two laboratories",
+   "source": "Dirks et al. 2017, eLife 6, doi:10.7554/eLife.24231"
+  },
+  {
+   "fact": "Later papers give 241,000 to 335,000 years",
+   "source": "Madupe et al. 2026, Proteomic analysis of dental enamel from 20 Homo naledi individuals shows no male markers, Cell, 24 June 2026"
+  },
+  {
+   "fact": "Homo sapiens fossils at Jebel Irhoud, Morocco, are about 315,000 years old",
+   "source": "Richter et al. 2017, Nature (Jebel Irhoud, about 315,000 years)"
+  },
+  {
+   "fact": "Lesedi Chamber, second chamber, with the adult skeleton Neo (LES1), cranial capacity about 610 cubic centimetres",
+   "source": "Hawks et al. 2017, eLife 6, doi:10.7554/eLife.24232"
+  },
+  {
+   "fact": "June 2023: three preprints on burial, engravings and their meaning",
+   "source": "Berger et al. 2025, Evidence for deliberate burial of the dead by Homo naledi, eLife 12:RP89106, doi:10.7554/eLife.89106; Berger et al. 2023, revised 2025, An initial report of circa 241,000- to 335,000-year-old rock engravings and their relation to Homo naledi, eLife 12:RP89102, doi:10.7554/eLife.89102"
+  },
+  {
+   "fact": "Burial claim: oval hollows, bodies covered with sediment, bones in articulation; Hill Antechamber feature with a child's remains and a stone near the right hand, not freed from the block",
+   "source": "Berger et al. 2025, Evidence for deliberate burial of the dead by Homo naledi, eLife 12:RP89106, doi:10.7554/eLife.89106"
+  },
+  {
+   "fact": "First eLife assessment, 11 July 2023: evidence for the claims considered inadequate; four reviewers in strong consensus that the methods, data and analyses do not support the primary conclusions",
+   "source": "eLife public reviews and assessments of RP89106, 11 July 2023 and 26 March 2025"
+  },
+  {
+   "fact": "Revised version, 26 March 2025: a possible landmark finding; one reviewer convinced, another finds the evidence incomplete",
+   "source": "eLife public reviews and assessments of RP89106, 11 July 2023 and 26 March 2025"
+  },
+  {
+   "fact": "Reviewer 2 found the evidence unconvincing in 2023 and in 2025 wrote that the findings now convincingly demonstrate intentional burial",
+   "source": "eLife public reviews and assessments of RP89106, 11 July 2023 and 26 March 2025"
+  },
+  {
+   "fact": "Reviewer 1, 2025: quite a lot is still unclear; asks for fuller treatment of a possible alternative entrance (Robbins et al. 2021)",
+   "source": "eLife public reviews and assessments of RP89106, 11 July 2023 and 26 March 2025"
+  },
+  {
+   "fact": "Paper title: No scientific evidence that Homo naledi buried their dead and produced rock art",
+   "source": "Martinon-Torres et al. 2024 (online November 2023), Journal of Human Evolution"
+  },
+  {
+   "fact": "Reanalysis of the soil chemistry found no evidence that the sediment of the feature is distinct from its surroundings",
+   "source": "Foecke, Queffelec and Pickering 2024, No Sedimentological Evidence for Deliberate Burial by Homo naledi, PaleoAnthropology"
+  },
+  {
+   "fact": "23 teeth from at least 20 individuals of the Dinaledi Chamber; no male amelogenin (AMELY) found in any",
+   "source": "Madupe et al. 2026, Proteomic analysis of dental enamel from 20 Homo naledi individuals shows no male markers, Cell, 24 June 2026"
+  },
+  {
+   "fact": "Deletion of the AMELY gene is known in some living men and in one Neanderthal man; the authors keep this explanation open",
+   "source": "Madupe et al. 2026, Proteomic analysis of dental enamel from 20 Homo naledi individuals shows no male markers, Cell, 24 June 2026; Max Planck Society release, 24 June 2026"
+  },
+  {
+   "fact": "Twenty coin tosses all heads: 1 in 1,048,576",
+   "source": "Arithmetic: 2 to the power 20"
+  },
+  {
+   "fact": "Enrico Cappellini, senior author: if they are all females, then where are the males?",
+   "source": "Max Planck Society release, 24 June 2026"
+  },
+  {
+   "fact": "The oldest widely accepted graves of our own species are around 100,000 years old",
+   "source": "Martinon-Torres et al. 2021, Nature (review of early burials)"
+  },
+  {
+   "fact": "The composition of the proposed burial features and the surrounding sediment fully overlaps, and the sampling could not have shown a difference, according to the reanalysis",
+   "source": "Foecke, Queffelec and Pickering 2024, No Sedimentological Evidence for Deliberate Burial by Homo naledi, PaleoAnthropology"
+  },
+  {
+   "fact": "The rock engravings have not been directly dated; the age in the title is that of the fossils nearby",
+   "source": "Berger et al. 2023, revised 2025, An initial report of circa 241,000- to 335,000-year-old rock engravings and their relation to Homo naledi, eLife 12:RP89102, doi:10.7554/eLife.89102"
+  },
+  {
+   "fact": "Assessment of the revised engravings paper, July 2025: findings important, study incomplete; more work needed on whether the marks were made by a hand, their age and their author",
+   "source": "Berger et al. 2023, revised 2025, An initial report of circa 241,000- to 335,000-year-old rock engravings and their relation to Homo naledi, eLife 12:RP89102, doi:10.7554/eLife.89102, PMC12283075"
+  },
+  {
+   "fact": "Fire: announced in a public lecture in December 2022, not found published in full",
+   "source": "Archaeology Magazine, 6 December 2022"
+  }
+ ],
+ "names": [
+  {
+   "name": "naledi",
+   "say": "nuh-LEH-dee"
+  },
+  {
+   "name": "Dinaledi",
+   "say": "dee-nuh-LEH-dee"
+  },
+  {
+   "name": "Lesedi",
+   "say": "leh-SEH-dee"
+  },
+  {
+   "name": "Sesotho",
+   "say": "seh-SOO-too"
+  },
+  {
+   "name": "Lee Berger",
+   "say": "lee BUR-ger"
+  },
+  {
+   "name": "Johannesburg",
+   "say": "joh-HAN-iss-burg"
+  },
+  {
+   "name": "Martinón-Torres",
+   "say": "mar-tee-NON TOR-ress"
+  },
+  {
+   "name": "Foecke",
+   "say": "FECK-ee (uncertain, check)"
+  },
+  {
+   "name": "palaeoanthropologist",
+   "say": "PAL-ee-oh-an-throh-POL-oh-jist"
+  },
+  {
+   "name": "eLife",
+   "say": "EE-life"
+  },
+  {
+   "name": "Neanderthal",
+   "say": "nee-AN-der-tahl"
+  }
+ ],
+ "say_as": {
+  "eLife": "E Life"
+ },
+ "pictures": [
+  "Homo naledi skeletal specimens Dinaledi",
+  "Homo naledi skull LES1 Neo",
+  "Rising Star Cave South Africa",
+  "Homo naledi hand",
+  "Homo naledi reconstruction",
+  "Cradle of Humankind landscape",
+  "Dinaledi Chamber cave map",
+  "Homo naledi teeth"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Who can fit through a twenty centimetre gap?"
+  },
+  {
+   "chapter": 2,
+   "question": "How old is Homo naledi, really?"
+  },
+  {
+   "chapter": 3,
+   "question": "Did another kind of human dig graves?"
+  },
+  {
+   "chapter": 4,
+   "question": "Why did experts reject the burial claim?"
+  },
+  {
+   "chapter": 5,
+   "question": "What made one critic change their mind?"
+  },
+  {
+   "chapter": 6,
+   "question": "Why are all the naledi teeth female?"
+  }
+ ],
+ "words": 1504
+}
