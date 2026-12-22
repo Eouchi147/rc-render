@@ -50,3 +50,6 @@ all at once on the runners. Then `python3 shorts/tools/final.py <id> ...`: lengt
 Copy `shorts/engine/` to `shorts/engine-<name>/` and set `"engine": "engine-<name>"` in script.json. The page must offer `boot(FILM, timeline, picsUrl, credits)`
 returning {duration, miss, events, scenes} and `seek(t)`, which draws any moment on its own. For 16:9 or 4:5 set `size` and change the sizes in page.html, kit.js (W, H, svg viewBox, verdict, lockup).
 Keep the closing lockup at the last word's end + 0.55 s: the music's last chord lands there. thin.mjs knows the vertical look only.
+
+## 8. After the owner approves
+Push `shorts/publish/<name>.json` {"films": [...], "approved": "date, by the owner"}: it copies the films to the release `films`. Then add their entries to studio/plan.json in residual-continuum. Never before the approval.
