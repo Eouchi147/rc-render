@@ -17,7 +17,7 @@ film("words-pompeii-graffiti", 77, "In Their Own Words", "Pompeii Had a Comments
  "Jokes, insults, a bad review, a missing pot and a love triangle: all of it scratched or painted on the walls of Pompeii before AD 79. Every one has a number in the great catalogue of Latin inscriptions. What would you scratch on the wall?",
  "#Pompeii #AncientRome #Graffiti #History", "Corpus Inscriptionum Latinarum IV: 64, 1816, 1904, 2409a, 3948, 8258, 8259, 8792 · World History Encyclopedia, Pompeii: Graffiti, Signs and Electoral Notices · Fordham Ancient History Sourcebook",
  [("The wall that has not collapsed", W, "I admire you, wall, for not having collapsed at having to carry the tedious scribblings of so many writers."),
-  ("The same, number and place: CIL IV 1904, the Basilica (VIII.2)", P, "VIII.2, in the basilica, 1904; also the page title 'CIL IV, 1904' at sententiaeantiquae.com (search extract)"),
+  ("The same: CIL IV 1904, with the Latin and the Basilica", "https://sententiaeantiquae.com/2012/03/21/cil-iv-1904/", "admiror, paries, te non cecidisse ruinis, qui tot scriptorum taedia sustineas / I am amazed, wall, that you have not fallen in ruins, you who bear the weight of so many boring inscriptions."),
   ("Epaphra is bald: CIL IV 1816, the Basilica", P, "VIII.2, basilica, 1816: Epaphra, you are bald!"),
   ("The innkeeper", W, "You deserve to pay for all your tricks, innkeeper. Selling us water and keeping the good wine for yourself!"),
   ("The innkeeper, number, Latin and place: CIL IV 3948, an inn at I.2.24", "https://nunc.ch/en/too-much-water-in-wine-is-cheating/", "Innkeeper, may you in turn fall victim to such lies: you sell water, and drink the neat wine yourself!"),
