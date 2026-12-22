@@ -1,0 +1,539 @@
+{
+ "id": "lf-nuclear-war-v2",
+ "code": "23.49",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-long",
+ "title": "An Ancient Nuclear War?",
+ "yt_title": "Was There an Ancient Nuclear War? 5 Exhibits, Weighed",
+ "hook": "What melts a desert?",
+ "claim": "Do melted glass, skeletons, burned forts and an old reactor show a nuclear war before history?",
+ "verdict": "Ruled out",
+ "narrator": "d",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "A king was buried with a piece of an explosion. In Tutankhamun's treasure there is a jewel, and in its middle sits a beetle of yellow glass.",
+     "draw": "Black. The pectoral's scarab, drawn big in glowing yellow-green glass set in gold, lights up from the centre; a slow push in."
+    },
+    {
+     "say": "Nobody in Egypt made that glass. It was lying in the desert, already melted. So what melts a desert?",
+     "draw": "The gold falls away; the glass sinks into a drawn dune sea; the sand around it flashes white, then cools to green-yellow lumps."
+    },
+    {
+     "say": "Some say they know: a nuclear war, thousands of years before ours. And they have five pieces of evidence.",
+     "draw": "Five evidence slabs slam in one after another, face down, numbered 1 to 5, on a dark table."
+    },
+    {
+     "say": "Was there an ancient nuclear war? Let's open the case, and weigh all five.",
+     "draw": "Title beat: the film's title large; the five slabs flip to show glass, black glass, bones, a wall, an atom."
+    }
+   ]
+  },
+  {
+   "title": "Exhibit one: desert glass",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "In December {1932|nineteen thirty-two}, a surveyor called Patrick Clayton was driving across the Great Sand Sea, in the far west of Egypt. And there, on the bare ground between the dunes, lay something that should not be there.",
+     "draw": "Map of Egypt, pin on the Great Sand Sea (25.4 N, 25.5 E); then a drawn car track across dunes and a glint of yellow."
+    },
+    {
+     "say": "Glass. Yellow-green glass, scattered over {80|eighty} kilometres of empty desert. Some lumps weighed more than a newborn baby.",
+     "draw": "Scale bar 80 km counts up over the dune corridors, yellow lumps popping in; a lump on a balance against a baby (4.5 kg)."
+    },
+    {
+     "say": "And here the claim is strong. In {1945|nineteen forty-five}, the first atomic bomb test, in New Mexico, turned the sand into green glass. Bomb, sand, glass. It really does happen.",
+     "draw": "Split screen: a drawn tower and fireball over sand, then green glass (trinitite), next to the yellow lump."
+    },
+    {
+     "say": "So, when was this desert melted? The glass carries its own clock. It holds a little uranium. Now and then an atom splits, and leaves a tiny scar. Count the scars, and you can read the age.",
+     "draw": "Zoom inside the glass: dots of uranium, one splits, a short track is left; tally marks count up beside it."
+    },
+    {
+     "say": "Twenty-nine million years. There were no pharaohs. There were no people. There were not even apes that walked.",
+     "draw": "The number 29,000,000 counts up huge; a timeline shoots left, with humans a hair at the right end."
+    },
+    {
+     "say": "Then who dropped the bomb? Look closer, inside tiny crystals called zircon. They remember a pressure that no volcano and no wildfire can make. In nature, only one thing does that. A rock from space, hitting very hard.",
+     "draw": "A zircon crystal, drawn, squeezed by arrows; the pressure gauge passes 30 gigapascals; a rock from space streaks in behind."
+    },
+    {
+     "say": "The melt went past {2,750|two thousand seven hundred and fifty} degrees. That is more than twice as hot as lava.",
+     "draw": "A thermometer rises: lava at about 1,200, then on to 2,750, where the glass boils."
+    },
+    {
+     "say": "One thing is still missing: the hole. Nobody has confirmed a crater. Some think the rock blew up in the air. Others think the crater was there, and the wind has had twenty-nine million years to rub it out.",
+     "draw": "Two panels: an airburst over sand; a crater whose rim wears flat as the years count."
+    },
+    {
+     "say": "So a jeweller picked up a drop of a cosmic crash, and carved a beetle for a boy king. Pretty, for a bomb site. But the next exhibit is far younger.",
+     "draw": "The lump is carved, step by step, into the scarab; it drops into its gold setting; exhibit 1 gets a stamp 'melted by a space rock'."
+    }
+   ]
+  },
+  {
+   "title": "Exhibit two: the burned city",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "The Empty Quarter of Arabia is the largest sea of sand on Earth. In {1932|nineteen thirty-two}, the same year, a British explorer called Philby rode into it to find a city destroyed by fire from heaven.",
+     "draw": "Map of Arabia, pin at Wabar (21.5 N, 50.5 E); a camel line crosses a ridge at dusk."
+    },
+    {
+     "say": "His guides called it Wabar. A place of ruins, they said, and of a great piece of iron.",
+     "draw": "A storybook city on the horizon under falling fire, with a question mark; a lump of iron beside it."
+    },
+    {
+     "say": "He climbed the last dune and looked down. No city. Two black rings in the sand, full of burned glass. He thought he had found a volcano.",
+     "draw": "Reveal from behind a dune: two crater rings with black glass rims; a tiny figure on the ridge."
+    },
+    {
+     "say": "It was a meteorite. Three and a half thousand tonnes of iron, or more, came down here. The blast was about as strong as the bomb on Hiroshima.",
+     "draw": "The iron body falls and strikes; the crater opens; a bar for the blast grows level with a bar marked Hiroshima, 1945."
+    },
+    {
+     "say": "So it is a fair question. If a bomb and a falling rock hit equally hard, how do you tell them apart?",
+     "draw": "Two identical fireballs side by side, a question mark between them."
+    },
+    {
+     "say": "You read what is mixed into the glass. A bomb leaves bits of bomb. This glass is full of tiny beads of iron and nickel. That is what space iron is made of.",
+     "draw": "Two magnified glass beads: left holds fission products and plutonium dots; right holds shining iron and nickel beads."
+    },
+    {
+     "say": "And sand can tell the time. In the dark it charges up slowly, like a battery. Great heat empties it. Measure the charge today, and the fire at Wabar was about three hundred years ago.",
+     "draw": "A row of battery-shaped sand grains, emptied by the flash, then slowly filling to the mark '300 years'."
+    },
+    {
+     "say": "Three hundred years. Isaac Newton was alive, or nearly. This is no lost war. It is almost the news.",
+     "draw": "Timeline: Wabar about 1700 beside a small telescope; the ancient war's supposed date far to the left."
+    },
+    {
+     "say": "Two exhibits, two rocks from space. But a rock does not explain the third one. Because the third one is people.",
+     "draw": "Exhibits 1 and 2 slide aside with stamps; exhibit 3 turns over in quiet dark blue."
+    }
+   ]
+  },
+  {
+   "title": "Exhibit three: the skeletons",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Mohenjo-daro, in Pakistan, was one of the first great cities on Earth. Straight streets. Brick houses. Bathrooms, with drains, more than four thousand years ago.",
+     "draw": "Map pin at Mohenjo-daro (27.3 N, 68.1 E); then a street plan draws itself, brick houses and a drain rising in cross-section."
+    },
+    {
+     "say": "The story online goes like this. Skeletons were found lying in the streets, holding hands, as if everybody died in one second. And the bones were radioactive.",
+     "draw": "A dark street with a phone screen telling the story; the words 'one second' and 'radioactive' in type; no bodies shown."
+    },
+    {
+     "say": "If that is true, it is the strongest exhibit of all. So go back to the people who held the shovels. What did they write down?",
+     "draw": "Old excavation notebooks fan out; one opens."
+    },
+    {
+     "say": "They dug for nine years, and found about {37|thirty-seven} people outside proper graves. Fourteen were in one room. Nine were in another part of town, and at least five of those were children.",
+     "draw": "The street plan with small quiet lights: 14 in one room, 9 in another block, the rest in lanes; the count reaches 37."
+    },
+    {
+     "say": "Now the detail that changes everything. They were not lying at the same depth. And a buried city is a book. Every layer is a page.",
+     "draw": "Cross-section of the mound as pages of a book; the lights sit on different pages."
+    },
+    {
+     "say": "Some of them lay on top of houses that were already in ruins. So they did not die in one second. They died on different pages, perhaps generations apart.",
+     "draw": "One light above a fallen wall; a page turns between it and the others."
+    },
+    {
+     "say": "In {1964|nineteen sixty-four}, the archaeologist George Dales went through all the records again. No layer of destruction. No sign of a great fire.",
+     "draw": "The cross-section is swept by a scanning line: no burnt layer; two empty boxes stay unticked."
+    },
+    {
+     "say": "And the radioactive bones? Ask for the laboratory. Ask for the sample. Ask for the number. In every published report we could find, there is none.",
+     "draw": "Three empty form fields: laboratory, sample, reading; each stays blank with a soft thud."
+    },
+    {
+     "say": "The city did not end in a flash. The rains grew weaker, and over generations, people walked away. Those in the lanes were somebody's family. They deserve their real story.",
+     "draw": "The monsoon clouds thin over the city; small groups of figures walk east; the lights stay on."
+    }
+   ]
+  },
+  {
+   "title": "Exhibit four: melted forts",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "On hilltops in Scotland stand stone walls that have melted. Not cracked. Melted, like candle wax, and set again as glass.",
+     "draw": "Map of Scotland with several pins; a hilltop fort in outline; its wall sags and shines."
+    },
+    {
+     "say": "There are about two hundred of these forts in Europe. To melt that rock, you need around a thousand degrees, for hours. Iron Age farmers had no furnace that size. So, a flash from the sky?",
+     "draw": "The count 200 over a map of Europe; a thermometer to 1,000 degrees; a wall under a question-mark flash."
+    },
+    {
+     "say": "In {1937|nineteen thirty-seven}, two men in Scotland got tired of arguing, and built a wall. They built it the old way, stone packed around wooden beams. Then they set fire to it.",
+     "draw": "The wall builds up in layers: stone, timber, stone; two small figures; a match."
+    },
+    {
+     "say": "Five hours later it was at its hottest. The next morning it was still smoking. And when it cooled, they looked inside.",
+     "draw": "A clock turns; the wall glows red to white, then smokes at dawn."
+    },
+    {
+     "say": "Glass. The stones had run together, and you could still see the shape of the burned beams.",
+     "draw": "The wall opens in cross-section: fused stone with the hollow casts of beams."
+    },
+    {
+     "say": "To be fair, it is not easy. In {1980|nineteen eighty}, others burned a much bigger wall, for more than a day. They got three kilograms of glass. Imagine explaining that to the neighbours.",
+     "draw": "A big wall burns; the reward: a tiny lump on kitchen scales reading 3 kg; a neighbour's window."
+    },
+    {
+     "say": "So the wood is enough, if everything goes right. What we do not know is why. An attack? A ceremony? A way to end a fort for ever?",
+     "draw": "Three doors or three small scenes light up in turn, each with a question mark."
+    },
+    {
+     "say": "Four exhibits down, and not one atom split. Now for the last one. And this time, the reactor is real.",
+     "draw": "Exhibit 4 stamped 'burned with wood'; exhibit 5 turns over and glows."
+    }
+   ]
+  },
+  {
+   "title": "Exhibit five: the reactor",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "In {1972|nineteen seventy-two}, a factory in France was checking uranium from Oklo, a mine in Gabon. And some of the uranium was missing.",
+     "draw": "Map: Gabon to France; then a tray of ore; a counter reads short."
+    },
+    {
+     "say": "In every rock on Earth, about seven uranium atoms in a thousand are the kind that splits easily. At Oklo there were fewer. As if somebody had already used them.",
+     "draw": "A grid of 1,000 dots, seven of them bright; then some of the seven go dark."
+    },
+    {
+     "say": "There is only one way to use them up. This mine had already been a nuclear reactor. Two billion years ago.",
+     "draw": "The mine in cross-section; one seam lights up; the number 2,000,000,000 counts up."
+    },
+    {
+     "say": "Two billion years ago, there were no animals. No plants. The cleverest thing on Earth was slime. So who built it?",
+     "draw": "A quiet ancient shore of stromatolites and green slime; a hard hat lands on the slime."
+    },
+    {
+     "say": "Nobody. Uranium was richer then, about as rich as the fuel in a modern reactor. All it needed was water, seeping into the rock, to slow the atoms' tiny bullets down.",
+     "draw": "Bar of rare uranium: 0.7 per cent today, about 3.7 then, beside modern fuel; water drips into the seam; neutrons slow from streaks to dots."
+    },
+    {
+     "say": "And it switched itself on. Half an hour of heat, until the water boiled away. Then two and a half hours of rest. Then on again. It ran like that for more than a hundred thousand years.",
+     "draw": "A rhythm: the seam glows for 30 minutes, steam leaves, dark for two and a half hours; the beat repeats, faster, as years count past 100,000."
+    },
+    {
+     "say": "A chemist, Paul Kuroda, had said nature could do this, sixteen years before anyone found one.",
+     "draw": "A typed page dated 1956 slides beside the 1972 ore tray; the gap counts 16."
+    },
+    {
+     "say": "So the fifth exhibit is real nuclear fire, with no war. But it also gives us the best clue of all. After two billion years, the reactor's fingerprints were still in the rock.",
+     "draw": "The seam cools, and a fingerprint made of isotope dots stays in the stone."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, weigh them. The yellow glass, melted by a rock from space? Strong evidence. Only the crater is missing. Wabar, an iron meteorite? Established.",
+     "draw": "The scales; exhibits 1 and 2 drop on with their grades."
+    },
+    {
+     "say": "Everybody at Mohenjo-daro killed in one blast? Ruled out. Radioactive bones? Awaiting discovery, because nobody has shown a measurement. Walls melted by burning wood? Established. Why? Open question. And Oklo, a natural reactor? Established.",
+     "draw": "Exhibits 3, 4 and 5 drop on with their grades, one after another."
+    },
+    {
+     "say": "Now the thing itself. An ancient nuclear war? Ruled out. And not only because each exhibit has a simpler answer.",
+     "draw": "The headline verdict falls off the bottom of the ladder of grades: Ruled out."
+    },
+    {
+     "say": "A nuclear war signs its name. The bomb tests of the {1950s|nineteen fifties} left plutonium in lake mud and in polar ice, all over the world. One kind of it, plutonium two four four, takes eighty million years to fade by half.",
+     "draw": "A core of lake mud with a thin bright band at the 1950s; the globe gets the same band; a decay curve stretches 80 million years."
+    },
+    {
+     "say": "So a war four thousand years ago would show. A war in the time of the last dinosaurs could still show. People have drilled the mud, and they have drilled the ice. Nobody has ever reported that line.",
+     "draw": "The core runs down past 4,000 years: clean layers all the way; then the timeline to the dinosaurs with the curve still above zero."
+    },
+    {
+     "say": "What would change our minds? Plutonium, in a layer thousands of years old, found by two laboratories that do not know each other. Show us that, and we will reopen the case.",
+     "draw": "An empty evidence slab, number 6, with a blank line for each of two laboratories."
+    },
+    {
+     "say": "The old epics are not on trial here. They belong to the people who love them. Only the glass, the bones and the stones were.",
+     "draw": "The five exhibits, lit gently; a closed old book rests beside them, untouched."
+    },
+    {
+     "say": "Which of the five fooled you the longest? Tell us below. And somewhere in Egypt, a beetle still glows, from an explosion that no one was there to hear. Weigh it yourself.",
+     "draw": "The five slabs with a tick box each; then back to the glowing scarab, slowly going dark."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Desert glass: a rock from space",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "Wabar: an iron meteorite",
+   "grade": "Established"
+  },
+  {
+   "claim": "Mohenjo-daro: one single blast",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "Forts melted by burning wood",
+   "grade": "Established"
+  },
+  {
+   "claim": "An ancient nuclear war",
+   "grade": "Ruled out"
+  }
+ ],
+ "comment_prompt": "Which of the five exhibits fooled you the longest: the glass, the burned city, the skeletons, the forts or the reactor?",
+ "description": "In Tutankhamun's treasure sits a beetle carved from yellow glass. The same glass lies in the Sahara, already melted. Some writers read it, with the black glass of Arabia, the skeletons of Mohenjo-daro, Scotland's melted forts and the reactor at Oklo, as the traces of a nuclear war before history.\n\nWe open all five exhibits, each at its strongest, and weigh them: what melted the desert, what the diggers at Mohenjo-daro wrote down, what happens when you set fire to a wall, and how a rock ran a reactor by itself. Then the one line in the mud that a real nuclear war could not hide.\n\nChapters\n{chapters}\n\nSources\nClayton, P. A. & Spencer, L. J. 1934, doi:10.1180/minmag.1934.023.145.01\nRoe, D. A., Olsen, J. W., Underwood, J. R. & Giegengack, R. F. 1982, doi:10.1017/S0003598X00100821\nCavosie, A. J. & Koeberl, C. 2019, doi:10.1130/G45974.1\nKoeberl, C. & Ferriere, L. 2019, doi:10.1111/maps.13250\nKovaleva, E., Helmy, H., Belkacim, S., Schreiber, A., Wilke, F. D. H. & Wirth, R. 2023, doi:10.2138/am-2022-8759\nBoslough, M. B. E. & Crawford, D. A. 2008, doi:10.1016/j.ijimpeng.2008.07.053\nLonginelli, A., Sighinolfi, G., de Michele, V. & Selmo, E. 2011, doi:10.1111/j.1945-5100.2010.01147.x\nEby, N., Hermes, R., Charnley, N. & Smoliga, J. A. 2010, doi:10.1111/j.1365-2451.2010.00767.x\nParekh, P. P. et al. 2006, doi:10.1016/j.jenvrad.2005.01.017\nWynn, J. C. & Shoemaker, E. M. 1998, doi:10.1038/scientificamerican1198-64\nPrescott, J. R., Robertson, G. B., Shoemaker, C., Shoemaker, E. M. & Wynn, J. 2004, doi:10.1029/2003JE002136\nGnos, E. et al. 2013, doi:10.1111/maps.12218\nGiosan, L. et al. 2012, doi:10.1073/pnas.1112743109\nMcCloy, J. S. et al. 2021, doi:10.1038/s41598-020-80485-w\nKuroda, P. K. 1956, doi:10.1063/1.1743058\nGauthier-Lafaye, F., Holliger, P. & Blanc, P.-L. 1996, doi:10.1016/S0016-7037(96)00245-1\nMeshik, A. P., Hohenberg, C. M. & Pravdivtseva, O. V. 2004, doi:10.1103/PhysRevLett.93.182302\nBentridi, S.-E., Gall, B., Gauthier-Lafaye, F., Seghour, A. & Medjadi, D.-E. 2011, doi:10.1016/j.crte.2011.09.008\nShlyakhter, A. I. 1976, doi:10.1038/264340a0\nDamour, T. & Dyson, F. 1996, doi:10.1016/S0550-3213(96)00467-1\nMcCarthy, F. M. G. et al. 2023, doi:10.1177/20530196221149281\nArienzo, M. M. et al. 2016, doi:10.1021/acs.est.6b01108\nSchmidt, G. A. & Frank, A. 2019, doi:10.1017/S1473550418000095",
+ "caption": "A pharaoh was buried with a beetle carved from a melted desert. Some say a bomb did it, thousands of years before ours. We opened all five exhibits. Verdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientHistory #Tutankhamun #MohenjoDaro #Oklo #Archaeology #WeighItYourself",
+ "sources": [
+  "Clayton, P. A. & Spencer, L. J. 1934, Silica-glass from the Libyan Desert, Mineralogical Magazine 23: 501-508, doi:10.1180/minmag.1934.023.145.01 (found on 29 December 1932; at least 80 by 25 km; lumps up to 10 lb; 97.58% SiO2; worked flakes)",
+  "Roe, D. A., Olsen, J. W., Underwood, J. R. & Giegengack, R. F. 1982, A handaxe of Libyan Desert glass, Antiquity 56(217): 88-92, doi:10.1017/S0003598X00100821 (linear dunes up to 100 m high, corridors 2 to 5 km wide)",
+  "Cavosie, A. J. & Koeberl, C. 2019, Overestimation of threat from 100 Mt-class airbursts? High-pressure evidence from zircon in Libyan Desert Glass, Geology 47(7): 609-612, doi:10.1130/G45974.1",
+  "Koeberl, C. & Ferriere, L. 2019, Libyan Desert Glass area in western Egypt: shocked quartz in bedrock points to a possible deeply eroded impact structure in the region, Meteoritics & Planetary Science 54(10): 2398-2408, doi:10.1111/maps.13250",
+  "Kovaleva, E., Helmy, H., Belkacim, S., Schreiber, A., Wilke, F. D. H. & Wirth, R. 2023, Libyan Desert Glass: new evidence for an extremely high-pressure-temperature impact event from nanostructural study, American Mineralogist 108(10): 1906-1923, doi:10.2138/am-2022-8759",
+  "Boslough, M. B. E. & Crawford, D. A. 2008, Low-altitude airbursts and the impact threat, International Journal of Impact Engineering 35(12): 1441-1448, doi:10.1016/j.ijimpeng.2008.07.053",
+  "Longinelli, A., Sighinolfi, G., de Michele, V. & Selmo, E. 2011, delta18O and chemical composition of Libyan Desert Glass, country rocks, and sands: new considerations on target material, Meteoritics & Planetary Science 46: 218-227, doi:10.1111/j.1945-5100.2010.01147.x (Kebira rocks do not match the glass)",
+  "de Michele, V. 1998, The 'Libyan Desert Glass' scarab in Tutankhamen's pectoral, Sahara 10: 107-109",
+  "de Michele, V. (ed.) 1997, Proceedings of the Silica '96 Meeting (Pyramids, Segrate): Bigazzi & de Michele, new fission-track ages of Libyan Desert Glass, p. 49; Horn et al., potassium-argon and fission-track dating of Libyan Desert Glass, p. 59",
+  "Carter, H. 1933, The Tomb of Tut.ankh.Amen, vol. III (Cassell, London), p. 76, pl. XIX (object 267d, the 'lunar and solar' pectoral, Cairo JE 61884); Griffith Institute, Tutankhamun: Anatomy of an Excavation, object record 267d and journal of 29 October to 3 November 1926",
+  "Eby, N., Hermes, R., Charnley, N. & Smoliga, J. A. 2010, Trinitite: the atomic rock, Geology Today 26(5): 180-185, doi:10.1111/j.1365-2451.2010.00767.x",
+  "Parekh, P. P. et al. 2006, Radioactivity in trinitite six decades later, Journal of Environmental Radioactivity 85(1): 103-120, doi:10.1016/j.jenvrad.2005.01.017",
+  "Philby, H. St J. B. 1933, The Empty Quarter (Constable, London)",
+  "Wynn, J. C. & Shoemaker, E. M. 1998, The day the sands caught fire, Scientific American 279(5): 64-71, doi:10.1038/scientificamerican1198-64",
+  "Prescott, J. R., Robertson, G. B., Shoemaker, C., Shoemaker, E. M. & Wynn, J. 2004, Luminescence dating of the Wabar meteorite craters, Saudi Arabia, Journal of Geophysical Research 109(E1): E01008, doi:10.1029/2003JE002136",
+  "Gnos, E. et al. 2013, The Wabar impact craters, Saudi Arabia, revisited, Meteoritics & Planetary Science 48(10): 2000-2014, doi:10.1111/maps.12218",
+  "Marshall, J. (ed.) 1931, Mohenjo-daro and the Indus Civilization (Arthur Probsthain, London)",
+  "Mackay, E. J. H. 1938, Further Excavations at Mohenjo-daro (Government of India, Delhi)",
+  "Wheeler, R. E. M. 1947, Harappa 1946: the defences and cemetery R 37, Ancient India 3: 58-130",
+  "Dales, G. F. 1964, The mythical massacre at Mohenjo-daro, Expedition 6(3): 36-43 (Penn Museum)",
+  "Kenoyer, J. M. 1998, Ancient Cities of the Indus Valley Civilization (Oxford University Press, Karachi)",
+  "Giosan, L. et al. 2012, Fluvial landscapes of the Harappan civilization, PNAS 109(26): E1688-E1694, doi:10.1073/pnas.1112743109",
+  "Childe, V. G. & Thorneycroft, W. 1938, The experimental production of the phenomena distinctive of vitrified forts, Proceedings of the Society of Antiquaries of Scotland 72: 44-55",
+  "Ralston, I. 1986, The Yorkshire Television vitrified wall experiment at East Tullos, City of Aberdeen District, Proceedings of the Society of Antiquaries of Scotland 116: 17-40",
+  "McCloy, J. S. et al. 2021, Reproduction of melting behavior for vitrified hillforts based on amphibolite, granite, and basalt lithologies, Scientific Reports 11: 1272, doi:10.1038/s41598-020-80485-w",
+  "Kuroda, P. K. 1956, On the nuclear physical stability of the uranium minerals, Journal of Chemical Physics 25(4): 781-782, doi:10.1063/1.1743058",
+  "Gauthier-Lafaye, F., Holliger, P. & Blanc, P.-L. 1996, Natural fission reactors in the Franceville basin, Gabon: a review of the conditions and results of a 'critical event' in a geologic system, Geochimica et Cosmochimica Acta 60(23): 4831-4852, doi:10.1016/S0016-7037(96)00245-1",
+  "Meshik, A. P., Hohenberg, C. M. & Pravdivtseva, O. V. 2004, Record of cycling operation of the natural nuclear reactor in the Oklo/Okelobondo area in Gabon, Physical Review Letters 93: 182302, doi:10.1103/PhysRevLett.93.182302",
+  "Bentridi, S.-E., Gall, B., Gauthier-Lafaye, F., Seghour, A. & Medjadi, D.-E. 2011, Inception and evolution of Oklo natural nuclear reactors, Comptes Rendus Geoscience 343: 738-748, doi:10.1016/j.crte.2011.09.008",
+  "Shlyakhter, A. I. 1976, Direct test of the constancy of fundamental nuclear constants, Nature 264: 340, doi:10.1038/264340a0",
+  "Damour, T. & Dyson, F. 1996, The Oklo bound on the time variation of the fine-structure constant revisited, Nuclear Physics B 480: 37-54, doi:10.1016/S0550-3213(96)00467-1",
+  "McCarthy, F. M. G. et al. 2023, The varved succession of Crawford Lake, Milton, Ontario, Canada as a candidate Global boundary Stratotype Section and Point for the Anthropocene series, The Anthropocene Review 10(1): 146-176, doi:10.1177/20530196221149281",
+  "Arienzo, M. M. et al. 2016, A method for continuous 239Pu determinations in Arctic and Antarctic ice cores, Environmental Science & Technology 50(13): 7066-7073, doi:10.1021/acs.est.6b01108",
+  "Schmidt, G. A. & Frank, A. 2019, The Silurian hypothesis: would it be possible to detect an industrial civilization in the geological record?, International Journal of Astrobiology 18: 142-150, doi:10.1017/S1473550418000095 (plutonium-244, half-life 80.8 million years, as a lasting trace of a nuclear exchange)"
+ ],
+ "facts": [
+  {
+   "fact": "Patrick A. Clayton of the Desert Survey of Egypt found the glass on 29 December 1932, lying on Nubian sandstone in the sand-free corridors between the north-south dune ranges of the south-western Great Sand Sea; it was scattered over an area at least 80 by 25 km; lumps reached up to 10 lb (about 4.5 kg); analysis gave 97.58% silica; at least 10% of small pieces showed old fractures that may be human working.",
+   "source": "Clayton & Spencer 1934, Mineralogical Magazine 23: 501-508, doi:10.1180/minmag.1934.023.145.01"
+  },
+  {
+   "fact": "The dunes of the area are linear, trending almost exactly north-south, up to 100 m high and tens of km long, separated by corridors 2 to 5 km wide; a handaxe made of the glass was found there on 23 June 1979.",
+   "source": "Roe et al. 1982, Antiquity 56: 88-92, doi:10.1017/S0003598X00100821"
+  },
+  {
+   "fact": "The glass is about 29 million years old (fission-track and argon dating); fission tracks are the damage trails left by the spontaneous fission of uranium atoms in the glass, counted to give its age.",
+   "source": "Cavosie & Koeberl 2019 (about 29 Ma), doi:10.1130/G45974.1; Bigazzi & de Michele and Horn et al. in Silica '96 (de Michele ed. 1997, Pyramids, Segrate)"
+  },
+  {
+   "fact": "Zircon grains in the glass preserve evidence of former reidite, a high-pressure form of zircon that needs shock pressures above 30 GPa; the authors conclude the glass formed in a crater-forming impact rather than an airburst.",
+   "source": "Cavosie & Koeberl 2019, Geology 47: 609-612, doi:10.1130/G45974.1"
+  },
+  {
+   "fact": "The melts that made the glass were above 2,750 degrees C, approaching the boiling point of silica, and orthorhombic zirconia records pressures above 13.5 GPa.",
+   "source": "Kovaleva et al. 2023, American Mineralogist 108: 1906-1923, doi:10.2138/am-2022-8759"
+  },
+  {
+   "fact": "Quartz in bedrock in the glass area carries shock features (planar fractures and planar deformation features) formed at at least 16 GPa; the authors infer a physical impact, not just an airburst, and a crater almost completely eroded since.",
+   "source": "Koeberl & Ferriere 2019, Meteoritics & Planetary Science 54: 2398-2408, doi:10.1111/maps.13250"
+  },
+  {
+   "fact": "The 31 km Kebira structure, proposed in 2007 as the glass's source crater, failed field and isotope tests: Orti et al. (2008) found no clear evidence of impact, and the oxygen isotopes of its sandstones do not match the glass.",
+   "source": "Longinelli et al. 2011, Meteoritics & Planetary Science 46: 218-227, doi:10.1111/j.1945-5100.2010.01147.x; Orti et al. 2008, Meteoritics & Planetary Science"
+  },
+  {
+   "fact": "Airburst models show that a large low-altitude airburst could melt desert sand without leaving a crater; the Libyan Desert Glass was one of the cases discussed.",
+   "source": "Boslough & Crawford 2008, International Journal of Impact Engineering 35: 1441-1448, doi:10.1016/j.ijimpeng.2008.07.053"
+  },
+  {
+   "fact": "The pectoral with the scarab (Carter object 267d, Cairo JE 61884) came from casket 267 in the Treasury, cleared in the 1926-27 season (the casket was moved to the laboratory on 29-30 October 1926); Carter published it in 1933; the scarab, earlier described as chalcedony, was identified as Libyan Desert Glass by the mineralogist Vincenzo de Michele (noticed in 1996, published in 1998).",
+   "source": "Griffith Institute, object record 267d and Carter's journal of the 5th season; Carter 1933, The Tomb of Tut.ankh.Amen vol. III (Cassell); de Michele 1998, Sahara 10: 107-109"
+  },
+  {
+   "fact": "Trinitite, the glass of the Trinity test of 16 July 1945, contains melted bits of the bomb and its tower and radionuclides formed in the detonation (still measurable decades later: americium-241, caesium-137, europium-152 and plutonium).",
+   "source": "Eby et al. 2010, Geology Today 26: 180-185, doi:10.1111/j.1365-2451.2010.00767.x; Parekh et al. 2006, Journal of Environmental Radioactivity 85: 103-120, doi:10.1016/j.jenvrad.2005.01.017"
+  },
+  {
+   "fact": "Philby reached the Wabar site in 1932 while crossing the Rub' al Khali in search of the legendary city and first took the site for volcanic; the craters are 116 m and 64 m across (plus an 11 m crater); the impactor was an iron meteorite of at least 3,500 tonnes, and the explosion released about as much energy as the Hiroshima bomb.",
+   "source": "Wynn & Shoemaker 1998, Scientific American 279(5): 64-71, doi:10.1038/scientificamerican1198-64; Philby 1933, The Empty Quarter (Constable)"
+  },
+  {
+   "fact": "The largest iron mass, the Camel's Hump, weighs about 2 tonnes (about 2,040 kg in meteorite catalogues) and was recovered in the 1960s.",
+   "source": "Gnos et al. 2013, doi:10.1111/maps.12218; meteorite catalogue entries for Wabar"
+  },
+  {
+   "fact": "Luminescence dating of the impactite and the sand under it gives an age of 290 plus or minus 38 years for the Wabar craters.",
+   "source": "Prescott et al. 2004, Journal of Geophysical Research 109: E01008, doi:10.1029/2003JE002136"
+  },
+  {
+   "fact": "In March 2008 only two Wabar craters were visible; Philby-A was completely covered by sand; the seif dunes migrate about 1 to 2 m a year; the black impact glass is a mixture of dune sand and iron meteorite, with nickel in unoxidized metal droplets; coesite and stishovite and shocked quartz occur in shock-lithified sand.",
+   "source": "Gnos et al. 2013, Meteoritics & Planetary Science 48: 2000-2014, doi:10.1111/maps.12218"
+  },
+  {
+   "fact": "Nine years of excavation at Mohenjo-daro (1922-31) yielded some 37 skeletons in non-burial contexts, in a few groups: 14 in Room 74 of House V (HR area), 9 in Block 10A of the DK area (at least five of them children), 6 in a lane of the VS area, 3 in a courtyard and 1 in 'Deadman Lane'; the excavators disagreed (Hargreaves saw a tragedy, Marshall thought the 14 had been intentionally interred within a few hours of death); Dales found the remains not demonstrably contemporary: four of the fourteen lay above the ruins of the room's southern wall, and the courtyard group and the Deadman Lane skeleton lay in debris laid down after those places fell into disuse; a couple seemed to have been killed where they lay, but most were careless burials, with no destruction level over the latest city and no sign of extensive burning.",
+   "source": "Dales 1964, Expedition 6(3): 36-43; Marshall 1931 (Probsthain); Mackay 1938 (Government of India)"
+  },
+  {
+   "fact": "Wheeler read the Mohenjo-daro skeletons as victims of a massacre by invaders ('Indra stands accused').",
+   "source": "Wheeler 1947, Ancient India 3: 58-130; discussed in Dales 1964"
+  },
+  {
+   "fact": "No measurement of radioactivity in the Mohenjo-daro skeletons has been reported in any excavation report or scientific paper; the claim appears in popular books from the 1960s and 1970s without a laboratory, a sample or a figure.",
+   "source": "Absence in Marshall 1931, Mackay 1938 and Dales 1964; the claim's history traced by J. Colavito (blog post, 16 May 2018) from Soviet popular literature of the 1960s (Gorbovsky) to C. Berlitz (1972)"
+  },
+  {
+   "fact": "Harappan cities deurbanised after about 3,900 years ago as monsoon rains declined; the process was gradual and regionally varied, with settlement shifting east, not a sudden collapse.",
+   "source": "Giosan et al. 2012, PNAS 109: E1688-E1694, doi:10.1073/pnas.1112743109"
+  },
+  {
+   "fact": "About 200 vitrified hillforts are known in Europe (about 3% of Scotland's hillforts); vitrification needs about 1,000 to 1,250 degrees C (as low as 850 to 900 with long heating); explanations include destruction by enemies, ritual decommissioning and deliberate firing to strengthen walls.",
+   "source": "McCloy et al. 2021, Scientific Reports 11: 1272, doi:10.1038/s41598-020-80485-w"
+  },
+  {
+   "fact": "On 11 March 1937 at Plean Colliery, Stirlingshire, Childe and the mining engineer Wallace Thorneycroft built a timber-laced wall 12 ft long, 6 ft wide and 6 ft high (basalt rubble core, fireclay brick faces, about a ton of pit-props) and set it alight at 11 a.m.; it was hottest five hours later and still smouldering the next morning, 20 hours after it was lit; the rubble core vitrified, with casts of timber and inclusions of charcoal.",
+   "source": "Childe & Thorneycroft 1938, Proceedings of the Society of Antiquaries of Scotland 72: 44-55"
+  },
+  {
+   "fact": "The 1980 East Tullos experiment near Aberdeen burned a timber-laced wall 9.4 m long, 4 m wide and 2.45 m high for about 28 hours and produced only about 3 kg of vitrified stone.",
+   "source": "Ralston 1986, Proceedings of the Society of Antiquaries of Scotland 116: 17-40"
+  },
+  {
+   "fact": "The natural reactors operated about 1,950 million years ago, when uranium-235 made up about 3.7% of uranium (235U/238U); the reactions lasted 85,000 to 620,000 years depending on the zone; natural reactors are known only in the Franceville basin of Gabon (Oklo, Okelobondo, Bangombe); water acted as the neutron moderator.",
+   "source": "Gauthier-Lafaye et al. 1996, Geochimica et Cosmochimica Acta 60: 4831-4852, doi:10.1016/S0016-7037(96)00245-1"
+  },
+  {
+   "fact": "Xenon isotopes in the Oklo/Okelobondo ores show the reactors cycled: about 30 minutes active, then about 2.5 hours dormant, for about 150,000 years in the zone studied.",
+   "source": "Meshik et al. 2004, Physical Review Letters 93: 182302, doi:10.1103/PhysRevLett.93.182302"
+  },
+  {
+   "fact": "Paul Kuroda, a chemist at the University of Arkansas, predicted in 1956 that a natural uranium deposit could sustain a chain reaction; the Oklo reactors were found in 1972, sixteen years later.",
+   "source": "Kuroda 1956, Journal of Chemical Physics 25: 781-782, doi:10.1063/1.1743058; Encyclopedia of Arkansas, Paul Kazuo Kuroda"
+  },
+  {
+   "fact": "Oklo's isotopes limit any change of the fine-structure constant over about two billion years to about one part in ten million (Damour and Dyson: between minus 0.9 and plus 1.2 parts in ten million).",
+   "source": "Shlyakhter 1976, Nature 264: 340, doi:10.1038/264340a0; Damour & Dyson 1996, Nuclear Physics B 480: 37-54, doi:10.1016/S0550-3213(96)00467-1"
+  },
+  {
+   "fact": "Plutonium from nuclear weapons tests appears in the varved sediments of Crawford Lake from about 1950 and peaks in the mid-1960s, proposed as the primary marker of the Anthropocene; annual plutonium fallout records also exist in ten Arctic and Antarctic ice cores.",
+   "source": "McCarthy et al. 2023, The Anthropocene Review 10: 146-176, doi:10.1177/20530196221149281; Arienzo et al. 2016, Environmental Science & Technology 50: 7066-7073, doi:10.1021/acs.est.6b01108"
+  },
+  {
+   "fact": "Plutonium-239 has a half-life of about 24,100 years, so about 89% of it would remain after 4,000 years.",
+   "source": "Evaluated nuclear data (ENSDF/NNDC), plutonium-239 half-life 24,110 years"
+  },
+  {
+   "fact": "Plutonium-244 has a half-life of 80.8 million years; with curium-247 it would be detectable for a large fraction of the last hundreds of millions of years if deposited in sufficient quantity, for example by a nuclear weapon exchange; no known natural sources on Earth.",
+   "source": "Schmidt & Frank 2019, section 2.6, doi:10.1017/S1473550418000095"
+  }
+ ],
+ "names": [
+  {
+   "name": "Tutankhamun",
+   "say": "toot-ahng-KAH-moon (in LEX)"
+  },
+  {
+   "name": "Patrick Clayton",
+   "say": "PAT-rick KLAY-tun"
+  },
+  {
+   "name": "Philby",
+   "say": "FIL-bee"
+  },
+  {
+   "name": "Wabar",
+   "say": "WAH-bar"
+  },
+  {
+   "name": "Hiroshima",
+   "say": "hih-roh-SHEE-muh"
+  },
+  {
+   "name": "Mohenjo-daro",
+   "say": "moh-HEN-joh DAH-roh"
+  },
+  {
+   "name": "George Dales",
+   "say": "JORJ DAYLZ"
+  },
+  {
+   "name": "Oklo",
+   "say": "OH-kloh (in LEX)"
+  },
+  {
+   "name": "Gabon",
+   "say": "gah-BON"
+  },
+  {
+   "name": "Paul Kuroda",
+   "say": "POLL koo-ROH-duh (in LEX)"
+  },
+  {
+   "name": "zircon",
+   "say": "ZUR-kon"
+  }
+ ],
+ "say_as": {},
+ "pictures": [
+  "Tutankhamun pectoral scarab Libyan desert glass",
+  "Libyan desert glass",
+  "Trinitite",
+  "Wabar meteorite",
+  "Mohenjo-daro street",
+  "Tap o Noth vitrified fort",
+  "Oklo reactor",
+  "Great Sand Sea Egypt",
+  "Rub al Khali dunes"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "What melted this desert?"
+  },
+  {
+   "chapter": 2,
+   "question": "Who burned the lost city of Wabar?"
+  },
+  {
+   "chapter": 3,
+   "question": "Did a whole city die in one second?"
+  },
+  {
+   "chapter": 4,
+   "question": "How do you melt a stone wall?"
+  },
+  {
+   "chapter": 5,
+   "question": "Who built a reactor before animals?"
+  }
+ ],
+ "words": 1500
+}
