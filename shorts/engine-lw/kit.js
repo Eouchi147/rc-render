@@ -32,7 +32,7 @@ const verdict = (level, o = {}) => { // the ladder leans on the right edge; the 
   const k = LADDER.indexOf(level), W2 = [150, 210, 280, 360, 450, 550], rows = LADDER.map((l, i) => { const y = 1200 - i * 94, on = i === k;
     return `<rect x="${1080 - W2[i]}" y="${y}" width="${W2[i] + 4}" height="${on ? 84 : 74}" fill="${on ? 'var(--hot)' : 'var(--ink)'}" opacity="${on ? 1 : .13}" ${A(`left +${(.05 + i * .06).toFixed(2)} .6 500`)}/>` + (on ? '' : T(l, 1080 - W2[i] - 18, y + 48, 28, 'var(--ink)', `fade +${(.35 + i * .05).toFixed(2)} .3`, 'text-anchor="end" opacity=".55"')); }).join('');
   const w = level.split(' '), at = '@' + w[0].toLowerCase();
-  return svg(rows + G(F(`M${1080 - W2[k] - 60},${1200 - k * 94 + 16}l44,26l-44,26z`, 'var(--hot)'), `left ${at}-0.15 .5 -400`)) + tx(w, 66, o.y ?? 250, o.size ?? (w.length > 1 ? 168 : 158), { k: 'c', at: at + '-0.1', c: 'var(--ink)' }) + (o.sub ? tx(o.sub, 72, w.length > 1 ? 588 : 430, 54, { k: 'n i', at: o.sat || at + '+1.2' }) : '') + tx(o.q || '', 72, o.qy ?? 168, 46, { k: 'n i', at: '+0.05', c: 'var(--ink)' });
+  return (o.sub ? '<!--hold .55-->' : '') + svg(rows + G(F(`M${1080 - W2[k] - 60},${1200 - k * 94 + 16}l44,26l-44,26z`, 'var(--hot)'), `left ${at}-0.15 .5 -400`)) + tx(w, 66, o.y ?? 250, o.size ?? (w.length > 1 ? 168 : 158), { k: 'c', at: at + '-0.1', c: 'var(--ink)' }) + (o.sub ? tx(o.sub, 72, w.length > 1 ? 588 : 430, 54, { k: 'n i', at: o.sat || at + '+0.1' }) : '') + tx(o.q || '', 72, o.qy ?? 168, 46, { k: 'n i', at: '+0.05', c: 'var(--ink)' });
 };
 const lockup = () => `<div id="lock" style="position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:80;visibility:hidden"><svg viewBox="0 0 1080 1920" class="full" style="position:absolute"><path id="lk1" fill="var(--hot)"/><path id="lk2" fill="var(--cap)"/></svg>
 <div id="lkt" style="position:absolute;left:72px;top:1010px;color:var(--capink)"><div class="t c" style="font-size:150px;line-height:.84">Residual<br>Continuum</div><div class="t s" style="font-size:42px;margin-top:44px;color:var(--caphot,var(--hot))">residualcontinuum.com</div><div class="t s" style="font-size:31px;margin-top:10px;font-weight:500;opacity:.75;white-space:normal;width:760px">${SRC}</div></div></div>`;
@@ -82,6 +82,8 @@ async function boot(film, tl, picdir, cred) {
   window.PICS = picdir; TL = tl; WORDS = tl.words; DUR = tl.duration; SRC = tl.sources || '';
   const f = film(); for (const [k, v] of Object.entries(f.pal)) document.documentElement.style.setProperty('--' + k, v);
   SC = f.scenes; SC.forEach((s, i) => { s.t0 = s.at ? ref(s.at, { b: s.b, t0: 0 }) - .12 : i ? tl.beats[s.b].start - .15 : 0; });
+  // verdicts and quiz answers stay up a little longer (<!--hold .55--> in their HTML, or hold on the scene), so the note under them can be read; the next scene keeps at least 1.3 s
+  SC.forEach((s, i) => { const p = SC[i - 1], h = p && (p.hold ?? +(p.html.match(/<!--hold ([\d.]+)-->/)?.[1] || 0)), end = SC[i + 1]?.t0 ?? DUR; if (h) s.t0 = Math.max(s.t0, Math.min(s.t0 + h, end - 1.3)); });
   SC.forEach((s, i) => { s.t1 = i + 1 < SC.length ? SC[i + 1].t0 : DUR; });
   document.getElementById('stage').innerHTML = SC.map((s, i) => `<div class="sc" style="z-index:${i};${st({ '--bg': s.bg, '--ink': s.ink, '--hot': s.hot })}">${s.html}</div>`).join('') + lockup();
   document.querySelectorAll('.sc').forEach((el, i) => { const s = SC[i]; s.el = el; s.items = [];

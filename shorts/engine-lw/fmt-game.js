@@ -169,15 +169,15 @@ const GAME = (() => {
         + tx(o.text || ['Which', 'is the', 'lie?'], 60, 690, o.size ?? 170, { k: 'c', at: '+0.02', lh: .88, c: L.ink }) + ring({ x: 770, y: 960, r: 176, plate: L.cink, trk: L.deep, c: L.hot, ink: L.card, ...o.ring }),
       // the reveal: the three filed cards, the lie struck out and stamped, and the true version written on the big card. lie = 0, 1 or 2.
       lie: (ST, lie, o = {}) => { const y = 262 + lie * 126, at = o.at || '+0.25', big = [].concat(o.big || ST[lie].lines), bs = o.size ?? fit(big, 820, 100), ty = 700 + big.length * bs * .98 + 60;
-        return ST.map((p, i) => slim(L, i + 1, p.short, 262 + i * 126, '')).join('') + svg(P(`M96,${y + 56}H1000`, NO, 9, `draw ${at} .3`), { z: 7 }) + stampit('False', 742, y - 22, 84, { at: later(at, .15), rot: 7, bg: L.card })
+        return (o.truth ? '<!--hold .8-->' : '') + ST.map((p, i) => slim(L, i + 1, p.short, 262 + i * 126, '')).join('') + svg(P(`M96,${y + 56}H1000`, NO, 9, `draw ${at} .3`), { z: 7 }) + stampit('False', 742, y - 22, 84, { at: later(at, .15), rot: 7, bg: L.card })
           + group(card(56, 660, 968, 610, { c: L.card, deck: 1, dc: L.deep }), 'rise +-0.2 .5 200', { z: 3 }) + tx(big, 104, 706, bs, { k: 'c', c: L.cink, at: '+0.05', lh: .98, op: .5, z: 6 })
           + svg(big.map((l, j) => P(`M100,${706 + (j + .52) * bs * .98}h${Math.min(880, cw(l) * bs + 14).toFixed(0)}`, NO, 10, `draw ${later(at, .1 + j * .12)} .3`)).join(''), { z: 7 })
           + (o.card ? group(svg(o.card, { z: 5 }), 'fade +0 .3', { z: 5 }) : '') + (o.truth ? lab(o.tlabel || 'What is true', 106, ty, 28, { c: o.tcol || OK, z: 6, a: `fade ${o.tat || later(at, .9)} .3` }) + tx(o.truth, 104, ty + 44, o.tsize ?? fit(o.truth, 860, 66, 'n'), { k: 'n i', c: L.cink, at: o.tat || later(at, .9), lh: 1.1, z: 6 }) : '') + (o.art || ''); },
       // the two truths, ticked: T2 = [{n, lines, proof, at}] (n = its number on the cards)
-      truths: (T2, o = {}) => (o.title ? tx(o.title, 58, 176, 60, { k: 'n i', c: L.ink, at: '+-0.6' }) : '') + T2.map((t, j) => { const y = (o.y ?? 290) + j * 500, ls = [].concat(t.lines), size = t.size ?? fit(ls, 700, 84), at = t.at || '+' + (.3 + j * .5).toFixed(1);
+      truths: (T2, o = {}) => (T2.some(t => t.proof) ? '<!--hold .7-->' : '') + (o.title ? tx(o.title, 58, 176, 60, { k: 'n i', c: L.ink, at: '+-0.6' }) : '') + T2.map((t, j) => { const y = (o.y ?? 290) + j * 500, ls = [].concat(t.lines), size = t.size ?? fit(ls, 700, 84), at = t.at || '+' + (.3 + j * .5).toFixed(1);
         return group(card(56, y, 968, 440, { c: L.card, deck: 1, dc: L.deep }) + disc(t.n, 880, y - 36, 120, { c: L.cink, ink: L.card, rot: 6, k: .72 }), `rise +-0.2~${(j * .12).toFixed(2)} .5 200`, { z: 3 })
           + tick(150, y + 110, 124, at) + lab('True', 232, y + 88, 44, { c: OK, z: 6, a: `fade ${at} .25` }) + tx(ls, 100, y + 180, size, { k: 'c', c: L.cink, at: '+0.1', lh: .96, z: 6 })
-          + (t.proof ? tx(t.proof, 102, y + 180 + ls.length * size * .96 + 14, 46, { k: 'n i', c: L.cink, at: t.pat || later(at, .3), lh: 1.12, z: 6 }) : ''); }).join('') + (o.art || ''),
+          + (t.proof ? tx(t.proof, 102, y + 180 + ls.length * size * .96 + 14, 46, { k: 'n i', c: L.cink, at: t.pat || later(at, .05), lh: 1.12, z: 6 }) : ''); }).join('') + (o.art || ''),
       // the last scene: "Which fact did you pick?"
       close: (o = {}) => tiles(L, { q: ['Which fact', 'did you pick?'], labels: ['', '', ''], ...o }),
     }; };
