@@ -1,0 +1,618 @@
+{
+ "id": "lf-knossos-v2",
+ "code": "23.60",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Would you buy it?",
+ "title": "For Sale: One Labyrinth",
+ "yt_title": "For Sale: 1 Palace, 100s of Rooms, Maybe a Monster",
+ "hook": "For sale. One palace.",
+ "claim": "Was the palace of Knossos the Labyrinth of the myth?",
+ "verdict": "Plausible",
+ "narrator": "f",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "For sale. One palace, on a sunny island in Greece. It has hundreds of rooms, several floors, and a very big cellar. It is about three and a half thousand years old. It needs some work.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Oh, and one more thing. People say that the last owner kept a monster in the basement. Half man, half bull. We do not put that in the advert. But everybody asks.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So come in. I will show you around. And at the end, you tell me. Is this the house from the story? Please stay close. People get lost in here.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "What the neighbours say",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Before we go in, let us talk about the last owner. The neighbours say that he was called King Minos. In their story, the sea sent him a beautiful white bull.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He promised to give it back. And he did not. So he was punished. His wife had a baby, and the baby had the head of a bull.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The king called a builder. His name was Daedalus. And he built a home for that baby, with so many turns that nobody could find the way out. That is the Labyrinth. In one version, even the builder nearly got lost.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But the monster was hungry. So the city of Athens had to send seven boys, and seven girls. Until a young man called Theseus came.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A girl called Ariadne gave him a ball of thread. He went in. He killed the monster. And he followed the thread back to the door.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is a great story. But ask the neighbours when they heard it. The long versions were written down more than a thousand years after this palace burned.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And one of those writers had also heard a quieter story. There was no monster. The Labyrinth was only a prison. And there was a general that everybody hated. His name was Taurus. That means bull.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The viewing",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Here is the front door. In {1900|nineteen hundred}, an Englishman called Arthur Evans came here to dig. But he was not the first.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A man from the town had already found the cellar, more than twenty years before. And his name, believe it or not, was Minos.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now look at what Evans found. Rooms. And behind the rooms, more rooms. Stairs, and corridors, and corners. And one big courtyard in the middle.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The whole thing is almost as big as three football fields. He looked at it, and he thought, this is it. This is the Labyrinth.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The cellar is wonderful. Long, dark rooms, full of clay jars. Some of them are as tall as you are. They were for oil, and wine, and grain. You will never need to go shopping.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the bathroom! There were clay pipes, and there were drains for the rain. And there was one small room that was probably a toilet. Three and a half thousand years ago. There are hotels today that are worse.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And this is the best room. The chair is still here. It is made of stone, and it stands against the wall.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "People like to call it the oldest throne in Europe. But who sat in it? A king? A queen? A priestess? Nobody left a name on it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The renovation",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Now, there is something that I have to tell you. There was some renovation. Do you see these beautiful red columns? Everybody takes a photo of them. They are about a hundred years old. And they are concrete.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The real ones were made of wood. They were strange, too. They were thin at the bottom, and wide at the top. But the wood was gone. So Evans made new ones. Then he made new walls. And then he made a new upstairs.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The paintings are the same. You know the blue dolphins? His artists had a few small pieces. They painted the rest. And this handsome prince, with the feathers? They made him from three pieces. And the three pieces do not fit together.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Imagine a puzzle with a thousand pieces. You find fifty. And then you take a pen, and you draw the rest.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Is that bad? Some people call it Disneyland. Other people say that without him, you would see a few low walls, and go home.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2025|twenty twenty-five}, the palace became a World Heritage Site. And the experts asked for one thing, very politely. Please show people which parts are really old.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Something in the walls",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "And there is one more problem with this house. It has a bull in it. He is in the walls. He is on the cups. He is on the roof.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Look at this one. The bull is running. One person holds the horns. One is flying over his back. And one is waiting, with open arms. Was it a sport? A show? A religion? Nobody knows. And nobody is really sure how they did it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now imagine a visitor from Greece, standing in front of that wall. Then he goes home, and he says to his friends, you will not believe what they do over there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "With young people, and a bull. It is only an idea. But you can see how a story starts.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there is a sign, cut into the stone, again and again. An axe, with two heads.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "One old writer says that in another language, it was called a labrys. Labrys. Labyrinth. The house of the double axe! Evans loved that. But many language experts do not.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They say that the oldest spelling of the word does not even start with an L. Wait. The oldest spelling? Yes. We have it. It is in the papers of this house.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The papers",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Every house has papers. This one has thousands. They are small pieces of clay, and for fifty years, nobody could read them. Then a schoolboy, fourteen years old, heard Evans give a talk.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "His name was Michael Ventris. In {1952|nineteen fifty-two}, he read them. And he built on the work of a woman called Alice Kober.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And they were in Greek. That was a shock. It means that in the end, the people who ran this palace were not the first owners. They were Greeks. The neighbours had moved in.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So what do you write, when you run a palace? Lists. Sheep. Wool. Oil. And on one small piece of clay, honey. One jar, for all the gods. And one jar, for the Lady of the Labyrinth.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There it is. In the papers of this house. Hundreds of years before Homer. But it does not say what the Labyrinth was. And it does not say where. It only tells us that somebody sent her honey.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there are older papers, from the first owners. We know many of the sounds. But we do not know the language. In {2024|twenty twenty-four}, experts showed us the longest text so far.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It was found here, in Knossos, on a piece of ivory. More than a hundred signs. It could be a prayer. It could be a list. Nobody can read it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The area",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "And what about the area? Is it near the sea? Yes. Is it near a volcano? Also yes. About a hundred kilometres to the north, there is an island called Santorini.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And one day, it blew up. It was one of the biggest explosions that people have ever lived through.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So that was the end of the palace. That is what many people think. And it is wrong. The palace was still here, for generations.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then came the fires. Palaces burned all over Crete. This one was hurt, but it stayed open. And around {1350|thirteen fifty} BCE, there was one last great fire.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2026|twenty twenty-six}, scientists told us about a normal house, just down the road. It burned at about the same time. And in the store room, there were more than sixteen thousand burned seeds.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Beans, and peas, and lentils. Each kind had its own place. The palace was falling. And somebody was keeping their lentils tidy.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "I should also tell you that there is a competitor. In {2024|twenty twenty-four}, workers were building a radar on a hill, for a new airport. And they found a huge round building, about four thousand years old. A ring, inside a ring, inside a ring.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "From the air, it looks more like a labyrinth than we do. Nobody knows what it was for. And right now, people are arguing about where to put the radar.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, do you want it? Before you sign, let us weigh it. A huge palace, just where the story puts the king? Established. A house that is full of bulls? Established, too. The word Labyrinth, in the papers of this house? Strong evidence.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So does the story remember a real place? A real palace, with real bulls, and ships on the sea? Plausible. But we cannot follow the thread all the way. There are hundreds of years in the middle, and nobody wrote anything down.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Was this building the Labyrinth? Open question. Some people think that it was a cave. And the monster in the basement? Ruled out. We have checked the basement. It is full of jars.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? Somebody who can read the oldest papers. Then the first owners could tell us what they called their own home.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is the end of the tour. And of course, it is not really for sale. But people have been moving into this house for three thousand years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A king moved in, and a monster, and a girl with a ball of thread. And Evans, with his concrete. And now, you. So, is this the house from the story? Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "A palace full of bulls",
+   "grade": "Established"
+  },
+  {
+   "claim": "The word, in its records",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "A myth with a memory",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "This palace, the Labyrinth",
+   "grade": "Open question"
+  },
+  {
+   "claim": "A living Minotaur",
+   "grade": "Ruled out"
+  }
+ ],
+ "comment_prompt": "One question before you sign: which room would you never go into alone?",
+ "description": "For sale: one palace in Crete. Hundreds of rooms, a very big cellar, clay pipes, one stone throne, and a rumour about the last owner. Come on a house viewing at Knossos, and decide for yourself: is this the Labyrinth from the story?\n\n{chapters}\n\nThe verdicts\nA huge palace where the myth puts King Minos: Established\nBulls at the heart of its art: Established\nThe word labyrinth in the palace's own records: Strong evidence\nA myth that remembers a real place: Plausible\nThe palace itself as the Labyrinth: Open question\nA living Minotaur: Ruled out\n\nWhat would change our minds: somebody who can read Linear A.\n\nSources\nBruins et al. 2025, doi:10.1371/journal.pone.0330702\nStroud et al. 2026, doi:10.1080/14614103.2026.2661432\nKanta, A., Nakassis, D., Palaima, T. G. & Perna, M. 2024, the inscribed ivory sceptre from the Anetaki plot, Knossos, Ariadne supp\nAngelakis et al. 2005, doi:10.1016/j.watres.2004.08.033\nUNESCO World Heritage Centre 2025, Minoan Palatial Centres, list no. 1733\nPapoura Hill, Kastelli\nEvans, A. J. 1921-1935, The Palace of Minos at Knossos, 4 vols in 6\nMacGillivray, J. A. 2000, Minotaur\nVentris et al. 1953, doi:10.2307/628239\nChadwick, J. 1958, The Decipherment of Linear B\nManning et al. 2006, doi:10.1126/science.1125682\nPearson et al. 2018, doi:10.1126/sciadv.aar8241\nBeekes, R. S. P. 2010, Etymological Dictionary of Greek\nPlutarch, Life of Theseus 15, 16 and 19\nPlutarch, Greek Questions 45\nThucydides, History of the Peloponnesian War 1.4, trans. R. Crawley\nOvid, Metamorphoses 8\nHomer, Iliad 18.590-592\nBritish School at Athens, Knossos Research Centre\nHeraklion Archaeological Museum",
+ "caption": "For sale: one palace in Crete. Hundreds of rooms, clay pipes, a stone throne, and a rumour about something in the basement. Come on the viewing. A myth that remembers a real place: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Knossos #Minotaur #Labyrinth #GreekMythology #Crete #WeighItYourself",
+ "sources": [
+  "Evans, A. J. 1921-1935, The Palace of Minos at Knossos, 4 vols in 6 (Macmillan, London); index volume 1936",
+  "MacGillivray, J. A. 2000, Minotaur: Sir Arthur Evans and the Archaeology of the Minoan Myth (Jonathan Cape, London; Hill and Wang, New York)",
+  "Ventris, M. & Chadwick, J. 1953, Evidence for Greek Dialect in the Mycenaean Archives, Journal of Hellenic Studies 73: 84-103, doi:10.2307/628239",
+  "Chadwick, J. 1958, The Decipherment of Linear B (Cambridge University Press)",
+  "Manning, S. W., Bronk Ramsey, C., Kutschera, W., Higham, T., Kromer, B., Steier, P. & Wild, E. M. 2006, Chronology for the Aegean Late Bronze Age 1700-1400 B.C., Science 312(5773): 565-569, doi:10.1126/science.1125682",
+  "Pearson, C. L., Brewer, P. W., Brown, D., Heaton, T. J., Hodgins, G. W. L., Jull, A. J. T., Lange, T. & Salzer, M. W. 2018, Annual radiocarbon record indicates 16th century BCE date for the Thera eruption, Science Advances 4(8): eaar8241, doi:10.1126/sciadv.aar8241",
+  "Beekes, R. S. P. 2010, Etymological Dictionary of Greek (Brill): labyrinthos a pre-Greek word, the link with labrys speculative",
+  "Plutarch, Life of Theseus 15, 16 and 19 (about 100 CE), trans. B. Perrin, Loeb Classical Library 1914 (the tribute every nine years; Philochorus's prison and the general Taurus)",
+  "Plutarch, Greek Questions 45 (the Lydians call the axe labrys)",
+  "Thucydides, History of the Peloponnesian War 1.4, trans. R. Crawley (Minos, the first known to have a navy, master of the Hellenic sea)",
+  "Ovid, Metamorphoses 8 (Daedalus could scarcely find the way out of his own labyrinth), trans. S. Garth, J. Dryden et al.",
+  "Homer, Iliad 18.590-592 (the dancing floor Daedalus made at Knossos for Ariadne); Odyssey 19.178-179 (Minos at Knossos)",
+  "British School at Athens, Knossos Research Centre: history of Knossos (Evans's estate passed to the School, 1926; to the Greek state, 1952-1955)",
+  "Heraklion Archaeological Museum: the Bull-Leaping Fresco (about 1450 BCE, 78 x 105 cm, from the upper floor of the palace's east wing) and the bull's-head rhyton",
+  "Bruins, H. J. & van der Plicht, J. 2025, The Minoan Thera eruption predates Pharaoh Ahmose, PLOS One 20(9): e0330702, doi:10.1371/journal.pone.0330702",
+  "Stroud, E. et al. 2026, charred crops from a burned house on Gypsades Hill, Knossos, Environmental Archaeology, doi:10.1080/14614103.2026.2661432",
+  "Kanta, A., Nakassis, D., Palaima, T. G. & Perna, M. 2024, the inscribed ivory sceptre from the Anetaki plot, Knossos, Ariadne supplement",
+  "Angelakis, A. N. et al. 2005, Urban wastewater and stormwater technologies in ancient Greece, Water Research 39: 210-220, doi:10.1016/j.watres.2004.08.033",
+  "UNESCO World Heritage Centre 2025, Minoan Palatial Centres, list no. 1733",
+  "Papoura Hill, Kastelli: preliminary excavation results, Heraklion Ephorate of Antiquities, October 2025; Greek press, November 2026"
+ ],
+ "facts": [
+  {
+   "fact": "The Bull-Leaping Fresco of Knossos dates to about 1450 BCE, measures about 78 x 105 cm, was set on an upper floor of the palace's east wing and shows three figures (two pale-skinned, one dark, by Minoan convention) around a charging bull; more than a century after its discovery the leap's technique has no accepted explanation, and the painter may have combined several moments in one image.",
+   "source": "Heraklion Archaeological Museum; Wikipedia 'Bull-Leaping Fresco' (Hood; Younger)"
+  },
+  {
+   "fact": "The fullest written versions of the Minotaur myth are late: Diodorus (1st century BCE), Ovid (8 CE), Plutarch (about 100 CE), Apollodorus (1st to 2nd century CE). Plutarch gives a tribute of seven youths and seven maidens every nine years; other versions say every year.",
+   "source": "Plutarch, Theseus 15; Diodorus 4.61; Wikipedia 'Minotaur'"
+  },
+  {
+   "fact": "Homer knows Minos at Knossos and a dancing floor Daedalus made at Knossos for Ariadne, but does not associate it with a labyrinth; Greek vase paintings of Theseus and the Minotaur are attested from about 575 to 550 BCE.",
+   "source": "Homer, Iliad 18.590-592; Wikipedia 'Minotaur' (list of depictions)"
+  },
+  {
+   "fact": "Plutarch reports Philochorus's version: the Labyrinth was a prison, and the youths were prizes in funeral games won by Minos's hated general Taurus (tauros = bull), whom Theseus defeated in wrestling.",
+   "source": "Plutarch, Theseus 16 and 19"
+  },
+  {
+   "fact": "Thucydides (writing in the late 400s BCE) calls Minos the first person known by tradition to have established a navy, master of what is now called the Hellenic sea.",
+   "source": "Thucydides 1.4, trans. Crawley"
+  },
+  {
+   "fact": "In one telling (Ovid), Daedalus himself could scarcely find his way out of the Labyrinth he had built.",
+   "source": "Ovid, Metamorphoses 8 (Garth, Dryden et al. translation)"
+  },
+  {
+   "fact": "The myth's fullest tellings come more than fourteen centuries after the palace's last great fire: the last major destruction of Knossos by fire is conventionally dated about 1350 BCE, Plutarch wrote about 100 CE (about 1,450 years later); for comparison, the fall of Rome (476 CE) lies 1,550 years before 2026.",
+   "source": "Wikipedia 'Knossos' (destruction about 1350 BCE, date debated); arithmetic"
+  },
+  {
+   "fact": "The first modern excavation at Knossos was by Minos Kalokairinos, a Cretan merchant and antiquarian from Heraklion, in 1878 and 1879; he exposed part of the west wing and storerooms with large storage jars (pithoi).",
+   "source": "Wikipedia 'Knossos'; German Wikipedia 'Palast von Knossos'"
+  },
+  {
+   "fact": "Arthur Evans, Keeper of the Ashmolean Museum in Oxford (1884 to 1908), came to Crete in 1894 after buying seal stones engraved with an unknown script; through the Cretan Exploration Fund he acquired the site and began digging in March 1900; within a few months he had uncovered much of what he called the Palace of Minos.",
+   "source": "Wikipedia 'Arthur Evans'; MacGillivray 2000"
+  },
+  {
+   "fact": "On 5 April 1900 the excavators found the first large cache of Linear B tablets; Knossos has yielded about 4,158 Linear B tablets (some 5,500 fragments).",
+   "source": "Wikipedia 'Linear B'"
+  },
+  {
+   "fact": "The palace complex covered about 20,000 square metres on several storeys around a central court of about 53 x 28 m; about 800 rooms are documented. 20,000 square metres is about 2.8 football pitches of 105 x 68 m.",
+   "source": "Wikipedia 'Knossos'; German Wikipedia 'Palast von Knossos'; arithmetic"
+  },
+  {
+   "fact": "The Throne Room holds a gypsum seat set against the wall, with benches and painted griffins; Evans had the room repainted by Emile Gillieron and his son, and critics hold that some of its best-known frescoes are almost complete inventions.",
+   "source": "Wikipedia 'Knossos'; Wikipedia 'Arthur Evans'"
+  },
+  {
+   "fact": "Evans first supported the ruins with imported timber and then turned to concrete; Piet de Jong, hired in 1922, designed and directed much of the reconstruction every year from 1922 to 1930, including the Queen's Megaron, the Throne Room and the dolphin fresco, which was built around a very small number of fragments. The reinforced-concrete reconstructions made the site legible to visitors but are criticised for going beyond what can be securely reconstructed and for 'cementing' individual interpretations.",
+   "source": "Wikipedia 'Piet de Jong (artist)'; Wikipedia 'Knossos'; German Wikipedia 'Palast von Knossos'"
+  },
+  {
+   "fact": "Minoan columns were of wood, wider at the top than at the base, and generally painted red; the red columns seen at Knossos today are concrete reconstructions.",
+   "source": "Wikipedia 'Minoan architecture'"
+  },
+  {
+   "fact": "Horns of consecration is Evans's term; such stone horns were set on roofs, tombs and shrines in Neopalatial Crete; the large horns on view at Knossos are restorations.",
+   "source": "Wikipedia 'Horns of Consecration'"
+  },
+  {
+   "fact": "Small double axes were common votive offerings in Minoan Crete; the double axe recurs on the palace walls of Knossos and was also found in other Cretan palaces.",
+   "source": "Wikipedia 'Labrys'; German Wikipedia 'Palast von Knossos'; Wikipedia 'Labyrinth'"
+  },
+  {
+   "fact": "Plutarch (Greek Questions 45) says the Lydians call the axe labrys; Maximilian Mayer proposed in 1892 that labyrinthos derives from labrys, and Evans read the labyrinth as the house of the double axe. Labyrinth is a pre-Greek word of uncertain meaning; the labrys link lost traction after the Linear B spelling da-pu2-ri-to-jo was found, and Beekes calls it speculative.",
+   "source": "Wikipedia 'Labyrinth' (Mayer 1892; Plutarch; Beekes 2010; Oxford Classical Dictionary)"
+  },
+  {
+   "fact": "Linear A was used from about 1800 to 1450 BCE; about 1,400 inscriptions survive; approximate sound values can be read from the matching Linear B signs, but the language is unknown and it remains undeciphered.",
+   "source": "Wikipedia 'Linear A'"
+  },
+  {
+   "fact": "Michael Ventris, aged 14, attended Evans's 1936 exhibition and lecture for the British School at Athens's 50th anniversary at Burlington House, London, and resolved to decipher Linear B; an architect, he built on Alice Kober's work on inflection and announced the decipherment on BBC radio on 1 July 1952, calling the language 'a difficult and archaic Greek , but Greek nevertheless'. He had earlier agreed with Evans that Linear B was not Greek (and long tested a link with Etruscan).",
+   "source": "Wikipedia 'Michael Ventris'; Wikipedia 'Linear B' (Pope 2008); Chadwick 1958"
+  },
+  {
+   "fact": "Ventris and Chadwick published the decipherment in the Journal of Hellenic Studies in 1953; the same year a Pylos tablet (PY Ta 641) with tripod pictograms read ti-ri-po-de confirmed it.",
+   "source": "Ventris & Chadwick 1953, doi:10.2307/628239; Wikipedia 'Michael Ventris'"
+  },
+  {
+   "fact": "After about 1450 BCE Knossos became an important Mycenaean (Greek-speaking) administrative centre.",
+   "source": "Wikipedia 'Knossos'; Wikipedia 'Minoan civilization'"
+  },
+  {
+   "fact": "The Knossos tablet KN Gg 702 records honey to all the gods and, in equal amount, honey to da-pu2-ri-to-jo po-ti-ni-ja, usually read 'the Mistress of the Labyrinth'.",
+   "source": "Ventris & Chadwick, Documents in Mycenaean Greek; Kerenyi 1976 (as cited in Wikipedia 'Ariadne'); Wikipedia 'Potnia'"
+  },
+  {
+   "fact": "Coins minted at Knossos from the fifth century BCE show labyrinth patterns; a Knossian didrachm shows the Labyrinth on one side and the Minotaur on the other.",
+   "source": "Wikipedia 'Minotaur'; Wikipedia 'Labyrinth' (labyrinth on coins as early as 430 BCE)"
+  },
+  {
+   "fact": "Fifteenth-century BCE paintings in Theban tombs in Egypt show Minoan-looking gift bearers called Keftiu; Minoan settlements or strong Minoan influence are known on Kythera, Rhodes (Ialysos), Karpathos and Thera (Akrotiri).",
+   "source": "Wikipedia 'Minoan civilization'"
+  },
+  {
+   "fact": "The Thera (Minoan) eruption, about 110 km north of Crete, was one of the largest volcanic events in human history (VEI 7, about 28 to 41 cubic kilometres of dense rock equivalent) and buried the town of Akrotiri. Spread over Greater London (1,572 square kilometres), 30 to 40 cubic kilometres would lie about 19 to 25 m deep.",
+   "source": "Wikipedia 'Minoan eruption'; Wikipedia 'Greater London'; arithmetic"
+  },
+  {
+   "fact": "Radiocarbon dating placed the eruption in the late 17th century BCE (Manning et al. 2006), archaeological dating in the mid 16th to early 15th century BCE; an annual tree-ring radiocarbon record (Pearson et al. 2018) shifted the calibrated range towards the 16th century BCE.",
+   "source": "Manning et al. 2006, doi:10.1126/science.1125682; Pearson et al. 2018, doi:10.1126/sciadv.aar8241"
+  },
+  {
+   "fact": "The Minoans recovered after the eruption (the following period is often seen as the high point of Minoan culture); Late Minoan IB ended about 1450 BCE with severe destructions across the island; Knossos was partly destroyed but continued.",
+   "source": "Wikipedia 'Minoan eruption'; Wikipedia 'Minoan civilization'; Wikipedia 'Knossos'"
+  },
+  {
+   "fact": "Settlement on the Kephala hill at Knossos began around 7000 BCE; the first palace was built about 1900 BCE; the second palace (about 1700 to 1450 BCE) was the height of Minoan Knossos.",
+   "source": "Wikipedia 'Knossos'"
+  },
+  {
+   "fact": "Some identify the Labyrinth not with the palace but with caves (Skotino) or the tunnels at Gortyn; the Linear B word may be related to a Linear A word du-pu2-re connected with Mount Dikte and Mount Ida, mountains associated with caverns; Evans's identification of the palace with the Labyrinth 'must be treated sceptically' (Howarth).",
+   "source": "Wikipedia 'Labyrinth' (Sarullo 2008; Aspesi 1996)"
+  },
+  {
+   "fact": "Elizabeth Tower (Big Ben) is 96 m tall.",
+   "source": "Wikipedia 'Big Ben'"
+  },
+  {
+   "fact": "A two-storey house on Gypsades Hill, a few hundred metres south of the palace, burned around the time of the palace's destruction or shortly after; 88 samples gave at least 16,465 charred seeds of five legumes (grass pea, bitter vetch, Celtic bean, winged vetchling, lentil), concentrated in separate areas of the store room.",
+   "source": "Environmental Archaeology 2026, 14614103.2026.2661432; Greek Reporter, 23 Nov 2026"
+  },
+  {
+   "fact": "Papoura Hill near Kastelli: a round building about 48 m across with seven or eight concentric stone rings, found in 2024 during radar works for the new Heraklion airport; main use in the Middle Bronze Age, tentatively 3000 to 1700 BCE; purpose unknown; on 25 Sep 2026 the Council of State rejected an appeal against the radar, and archaeologists' associations still object.",
+   "source": "Greek Reporter, 13 Oct 2025 and 7 Nov 2026"
+  },
+  {
+   "fact": "The inscribed ivory sceptre from the Anetaki plot at Knossos carries about 119 Linear A signs, the longest known text in the script; undeciphered.",
+   "source": "Kanta et al. 2024; Biblical Archaeology Society; Greek Reporter, 30 Mar 2026"
+  },
+  {
+   "fact": "The Prince of the Lilies was restored from three fragments that do not join.",
+   "source": "Heraklion Archaeological Museum, quoted by Greek Reporter, 23 Oct 2026"
+  },
+  {
+   "fact": "UNESCO inscribed the Minoan Palatial Centres in July 2025 and asks for better ways to tell ancient remains from the early 20th century reconstructions.",
+   "source": "whc.unesco.org/en/list/1733"
+  },
+  {
+   "fact": "Knossos had terracotta pipes, drains for rain water and a small room usually read as a toilet with a drain.",
+   "source": "Angelakis et al. 2005, Water Research 39"
+  }
+ ],
+ "names": [
+  {
+   "name": "Knossos",
+   "say": "KNOSS-oss (in LEX)"
+  },
+  {
+   "name": "Minos",
+   "say": "MY-noss"
+  },
+  {
+   "name": "Minotaur",
+   "say": "MY-nuh-tor"
+  },
+  {
+   "name": "Minoan",
+   "say": "mih-NOH-un (plural in LEX)"
+  },
+  {
+   "name": "Pasiphae",
+   "say": "puh-SIF-ih-ee"
+  },
+  {
+   "name": "Daedalus",
+   "say": "DED-uh-lus"
+  },
+  {
+   "name": "Theseus",
+   "say": "THEE-see-us"
+  },
+  {
+   "name": "Ariadne",
+   "say": "air-ee-AD-nee"
+  },
+  {
+   "name": "Plutarch",
+   "say": "PLOO-tark (in LEX)"
+  },
+  {
+   "name": "Taurus",
+   "say": "TOR-us"
+  },
+  {
+   "name": "Thucydides",
+   "say": "thoo-SID-ih-deez"
+  },
+  {
+   "name": "Minos Kalokairinos",
+   "say": "MY-noss kah-loh-keh-REE-noss (say Minos exactly as for the king, so the 'of all things, Minos' joke lands)"
+  },
+  {
+   "name": "Arthur Evans",
+   "say": "AR-thur EV-unz"
+  },
+  {
+   "name": "Ashmolean",
+   "say": "ash-MOH-lee-un"
+  },
+  {
+   "name": "labrys",
+   "say": "LAB-riss"
+  },
+  {
+   "name": "Lydians",
+   "say": "LID-ee-unz"
+  },
+  {
+   "name": "Anatolia",
+   "say": "an-uh-TOH-lee-uh"
+  },
+  {
+   "name": "Michael Ventris",
+   "say": "VEN-triss"
+  },
+  {
+   "name": "Alice Kober",
+   "say": "KOH-ber"
+  },
+  {
+   "name": "Mycenaeans",
+   "say": "my-sih-NEE-unz"
+  },
+  {
+   "name": "Kythera",
+   "say": "KITH-uh-ruh"
+  },
+  {
+   "name": "Keftiu",
+   "say": "KEF-tee-oo"
+  },
+  {
+   "name": "Thera",
+   "say": "THEER-uh (in LEX)"
+  },
+  {
+   "name": "Santorini",
+   "say": "san-tuh-REE-nee (in LEX)"
+  },
+  {
+   "name": "Akrotiri",
+   "say": "ah-kroh-TEER-ee (in LEX)"
+  }
+ ],
+ "say_as": {
+  "Knossos": "Nossos",
+  "Daedalus": "Dedda-lus",
+  "Theseus": "Thee-see-us",
+  "Ariadne": "Arry-adny",
+  "Minos": "My-noss",
+  "Taurus": "Tor-us",
+  "labrys": "lab-riss",
+  "Labrys": "Lab-riss"
+ },
+ "pictures": [
+  "knossos/bull",
+  "knossos/bull2",
+  "knossos/column",
+  "knossos/throne",
+  "knossos/bits",
+  "knossos/room"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Who told the story of the Minotaur first?"
+  },
+  {
+   "chapter": 2,
+   "question": "Did a Bronze Age palace have a toilet?"
+  },
+  {
+   "chapter": 3,
+   "question": "How much of Knossos is concrete?"
+  },
+  {
+   "chapter": 4,
+   "question": "Why are there bulls in every room?"
+  },
+  {
+   "chapter": 5,
+   "question": "Who sent honey to the Labyrinth?"
+  },
+  {
+   "chapter": 6,
+   "question": "Is this the real labyrinth?"
+  }
+ ],
+ "words": 1600
+}
