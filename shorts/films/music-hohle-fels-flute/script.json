@@ -3,9 +3,9 @@
  "code": "22.20",
  "series": "Press Play",
  "engine": "engine-quiz",
- "title": "The Oldest Flute We Can Hold",
+ "title": "Five Holes, 35,000 Years Old",
  "hook": "Five holes. What is it made of?",
- "claim": "Is the flute from Hohle Fels cave the oldest musical instrument we know?",
+ "claim": "Is the flute from Hohle Fels cave one of the oldest musical instruments we know?",
  "verdict": "Strong evidence",
  "narrator": "d",
  "mood": "warm",
@@ -14,10 +14,10 @@
    "say": "Five finger holes, cut with stone tools, at least {35,000|thirty-five thousand} years ago. This is a flute."
   },
   {
-   "say": "It came out of Hohle Fels, a cave in southern Germany, in {2008|two thousand and eight}. Nearly {22|twenty-two} centimetres survive, thin as a pencil."
+   "say": "It came out of Hohle Fels, a cave in southern Germany, in {2008|two thousand and eight}. In {12|twelve} pieces. Together, nearly {22|twenty-two} centimetres, thin as a pencil."
   },
   {
-   "say": "But what is it made of? A, a reed? B, the wing bone of a vulture? Or C, mammoth tusk?"
+   "say": "But what is it made of? Is it A, a reed? B, the wing bone of a vulture? Or C, mammoth tusk?"
   },
   {
    "say": "Three. Two. One."
@@ -26,44 +26,54 @@
    "say": "B. The wing bone of a griffon vulture. Thin, light, and already hollow."
   },
   {
-   "say": "If you said C, you were close. Beside it lay pieces of flutes carved from mammoth ivory. Far harder: a tusk is solid, and they had only stone tools."
+   "say": "If you said C, you were close. The same cave held scraps of flutes carved from mammoth ivory. Far harder: a tusk is solid."
   },
   {
    "say": "And {70|seventy} centimetres away lay a tiny carved figure of a woman. Art and music, in one corner of one cave."
   },
   {
-   "say": "So, the oldest instrument we can hold? Strong evidence. An older claim, from Slovenia, may be only a bone chewed by an animal."
+   "say": "So, one of the oldest instruments we know? Strong evidence. The very oldest? Not settled. Flutes from a cave nearby may be older still."
   },
   {
    "say": "Nobody knows the tune. But somebody sat in that cave, with a vulture's wing, and played. What was the first instrument you ever played?"
   }
  ],
- "caption": "A flute with five finger holes, cut with stone tools at least 35,000 years ago and found in a German cave in 2008. A reed, a vulture's wing bone or mammoth tusk: what is it made of? And what was the first instrument you ever played?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "caption": "A flute with five finger holes, cut with stone tools at least 35,000 years ago and found in pieces in a German cave. A reed, a vulture's wing bone or mammoth tusk: what is it made of? And what was the first instrument you ever played?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#Archaeology #IceAge #MusicHistory #Flute #WeighItYourself",
- "sources": "Conard, Malina & Münzel 2009, Nature (doi:10.1038/nature08169)",
+ "sources": "Conard, Malina & Münzel 2009, Nature (doi:10.1038/nature08169) · Higham et al. 2012, Journal of Human Evolution (doi:10.1016/j.jhevol.2012.03.003)",
  "checks": [
   {
    "claim": "A griffon vulture bone flute from Hohle Fels, 21.8 cm long, five holes; at least 35,000 years old, perhaps 40,000",
    "source": "https://www.scientificamerican.com/blog/news-blog/stone-age-jams-humans-playing-the-f-2009-06-24/",
-   "quote": "The most complete flute is made of griffon vulture bone / about 8.6 inches (21.8 cm) long and has five holes / at least 35,000 years ago / it might be about 40,000 years old"
+   "quote": "The most complete, five-holed flute / made of bone from griffon vultures / is about 8.6 inches (21.8 centimeters) long / at least 35,000 years / they might be 40,000 years old"
   },
   {
    "claim": "A naturally hollow wing bone, 8 mm wide; found in 2008 with fragments of mammoth ivory flutes, hard to make with stone tools",
    "source": "https://www.nationalgeographic.com/culture/article/bone-flute-is-oldest-instrument--study-says",
-   "quote": "naturally hollow wing bone of a griffon vulture / 0.3 inch (8 millimeters) wide / Found with fragments of mammoth-ivory flutes / using only stone tools would have been especially challenging"
+   "quote": "naturally hollow wing bone of a griffon vulture / just 0.3 inch (8 millimeters) wide / With five finger holes and a V-shaped mouthpiece / using only stone tools would have been especially challenging"
+  },
+  {
+   "claim": "Found in 12 pieces; two more pieces probably come from two ivory flutes in the same cave",
+   "source": "https://www.sciencenews.org/?p=4790",
+   "quote": "The bone flute was found in 12 pieces, about 8.5 inches long and one-third of an inch wide; the fifth hole is partial; two pieces probably came from two ivory flutes at Hohle Fels"
   },
   {
    "claim": "It lay 70 cm from a mammoth ivory figurine of a woman",
    "source": "https://www.scientificamerican.com/blog/news-blog/stone-age-jams-humans-playing-the-f-2009-06-24/",
-   "quote": "The bone flute was found 28 inches (70 cm) from a mammoth ivory Venus figurine"
+   "quote": "just 28 inches (70 centimeters) away from a Venus figurine carved from mammoth ivory"
   },
   {
-   "claim": "An older flute claim from Slovenia is in doubt: the holes may be an animal's work",
-   "source": "https://www.scientificamerican.com/blog/news-blog/stone-age-jams-humans-playing-the-f-2009-06-24/",
-   "quote": "Neandertal flute claims from 1990s Slovenia were later questioned, since the holes may have been made by a gnawing animal"
+   "claim": "Not settled as the oldest: flutes of bird bone and mammoth ivory from Geissenkloesterle, a cave nearby, come from layers that began 42,000 to 43,000 years ago",
+   "source": "https://www.sciencedaily.com/releases/2012/05/120527195720.htm",
+   "quote": "The instruments take the form of flutes made from the bird bones and mammoth ivory / began at the site between 42,000 and 43,000 years ago / So far these dates are the earliest for the Aurignacian"
   },
   {
-   "claim": "The paper itself",
+   "claim": "Geissenkloesterle is nearby: both caves are in the Ach Valley of the Swabian Jura; its flutes are of bird bone and mammoth ivory, dated 42,000 to 43,000 years",
+   "source": "https://en.wikipedia.org/wiki/Geissenkl%C3%B6sterle",
+   "quote": "two flutes carved from bird bone and mammoth ivory / with an age of 42,000 to 43,000 years"
+  },
+  {
+   "claim": "The papers themselves",
    "source": "https://pubmed.ncbi.nlm.nih.gov/19553935/",
    "quote": "New flutes document the earliest musical tradition in southwestern Germany"
   }
