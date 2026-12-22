@@ -1,7 +1,7 @@
 // node render.mjs <film dir> <pics dir> stills <out dir> [t,t,...]   |   node render.mjs <film dir> <pics dir> video <out.mp4> [pages]
 import { createRequire } from 'module'; import fs from 'fs'; import path from 'path'; import { spawn } from 'child_process'; import { pathToFileURL } from 'url';
 const { chromium } = createRequire(import.meta.url)(process.env.PW || 'playwright'); const [dir, pics, mode, out, extra] = process.argv.slice(2), FPS = 30;
-const sc = JSON.parse(fs.readFileSync(path.join(dir, 'script.json'))), tl = JSON.parse(fs.readFileSync(path.join(dir, 'timeline.json'))); tl.sources = sc.sources;
+const sc = JSON.parse(fs.readFileSync(path.join(dir, 'script.json'))), tl = JSON.parse(fs.readFileSync(path.join(dir, 'timeline.json'))); tl.sources = sc.sources; tl.script = sc;
 // script.json may name another look ("engine": a folder beside engine/ with its own page.html) and another frame ("size": [1920, 1080])
 const [W, H] = sc.size || [1080, 1920], ENG = (sc.engine || 'engine') + '/page.html';
 // credits: pics/credits.json, plus one credits.json in any topic folder (keys "topic/name")
