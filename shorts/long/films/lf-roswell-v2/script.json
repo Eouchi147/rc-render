@@ -1,0 +1,537 @@
+{
+ "id": "lf-roswell-v2",
+ "code": "23.70",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Do you believe them now?",
+ "title": "A Good Chance of Flying Saucers",
+ "yt_title": "A Good Chance of Flying Saucers (Roswell, 1947)",
+ "hook": "And now, the weather for Roswell.",
+ "claim": "Did an alien craft crash near Roswell in 1947?",
+ "verdict": "Ruled out",
+ "narrator": "d",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Good evening. Here is the weather for Roswell, New Mexico. It is July, {1947|nineteen forty-seven}. It will be hot and dry, with light wind from the south-west. And in the afternoon, there is a very good chance of flying saucers.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "By the evening, the saucers will go away. There will be a weather balloon. Then it will be quiet, for about thirty years. After that, we expect a big storm. And it will not stop. It is still raining today.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So, what really fell out of that sky? Tonight we have the full map. And please stay until the end, because the answer is in a weather report. I am not joking. It is about clouds.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Something on the ground",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "We start on a sheep farm, about {100|a hundred} kilometres north-west of Roswell. A man called Mac Brazel looks after the sheep.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In June, he is riding out to do his work, and he sees a mess on the ground. It is spread over about two hundred metres. He is busy. He leaves it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now, look at the big map. On {24 June|the twenty-fourth of June}, a pilot far away in the north-west says that he saw nine shiny things in the sky.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The newspapers call them flying saucers. And in two weeks, they are everywhere. It is like the flu. There is even a reward, if you can bring one in.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So Mac hears about the saucers, and he thinks, wait. I have some strange stuff at home. He goes to town to sell his wool. And he tells the sheriff, very quietly, that maybe he has one.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What was it? He told the newspaper himself. Rubber strips. Tinfoil. Strong paper. Sticks. And tape, with little flowers on it. All together, it weighed maybe five pounds. That is about two kilos. My cat is heavier.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But he also said this. I have found weather balloons before, two times. And this was not like them. Please remember that. It is a good point. Mac was not stupid.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The storm of one day",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Now we get the storm. The sheriff calls the army base. And this is not a normal base.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1947|nineteen forty-seven}, it has the only group in the world that is trained to drop the atomic bomb. They send a major, Jesse Marcel, to pick up the mess.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And on {8 July|the eighth of July}, this very careful, very secret base sends out the news. We have a flying disc! It goes around the world in a few hours. If you are ever sad about an email that you sent, think about that man.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "By the evening, it is all over. In Texas, a general shows the pieces to the cameras. The weather officer looks at them, and he says, it is a balloon, with a radar target.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is a kite of foil and sticks, so that the radar can see it. The next day, Mac says that he is sorry that he told anybody.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And look over here, in Ohio. A few days before, a farmer found a star of foil and sticks in his field. His daughter held it up for the newspaper. The weather people said, that is one of ours.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So in one state, it is a radar kite. And in the other, it is the biggest mystery in the world. That is the weather for you. It depends on where you stand.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Thirty dry years",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Now, a long dry period. For about thirty years, almost nobody talks about Roswell. Even people who love UFOs do not talk about it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then, in {1978|nineteen seventy-eight}, the wind changes. A UFO researcher finds Jesse Marcel, the major. And Marcel says, the weather balloon was a cover story.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The thing that I picked up did not come from Earth. He says, it was light like wood, it did not burn, and there were signs on it, in two colours.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1980|nineteen eighty}, there is a book. And now there are bodies. Then come more books. There is one crash, and then there are two.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There are a few aliens, and then there are eight. The place moves, by hundreds of kilometres. In my job, when the forecast changes every day, we say, we do not know.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But one thing is true. Marcel was right about the cover story. There was something to hide. And it was not in the sky. Well, it was. But it was ours.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The secret wind",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "In {1994|nineteen ninety-four}, a politician asked for the files, and the Air Force looked again. And they opened a secret from {1947|nineteen forty-seven}.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It was called Project Mogul. The question was simple. How do you know if the Russians test an atomic bomb, on the other side of the world?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "You listen. High up in the air, there is a layer where sound can travel very, very far. It is like a long pipe.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So they wanted to hang a microphone in it. And to hang a microphone in the sky, you need balloons. Not one. A lot.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So picture this. More than twenty rubber balloons, on one long line. Three to five radar kites. Little parachutes. A box. It was as tall as a building with forty floors.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "If that falls on your farm, you do not say, oh, a weather balloon. So Mac was right. It was not like the other two.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the tape with the flowers? This is my favourite part. After the war, there was not enough material. So the radar kites came from a company that made toys.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And they used the tape that they had. It was pink and purple, with little flowers and shapes. So maybe the secret signs from another world came from a toy box.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "A cloudy morning",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "So everything fits? Almost. The Air Force said that it was one special flight. Number four. It started on {4 June|the fourth of June}, from a base about {140|a hundred and forty} kilometres away. Ten days later, Mac found the mess.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But the people who do not agree have a very good card. It is the diary of the man in charge. For that same day, he wrote, no balloon flight, again, on account of clouds. You see? I told you. It is a weather report.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But read the next part. He also wrote that they did fly a microphone that day, up in a cluster of balloons. So, something went up.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Was it the big one, with the kites? Or a small one? The diary does not say. And nobody wrote down where it came down.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Later, one of the team took the old wind data, and he worked out the path. He said that it goes almost to the farm.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "His critics say, only if you start in the middle of the night. So, was it number four? I would say, maybe. Was it their material? The foil, the sticks, the rubber and the tape all say yes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Bodies in the forecast",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "And the bodies? In {1997|nineteen ninety-seven}, the Air Force said, those were test dummies. They dropped them from high balloons in New Mexico. There is one small problem.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They did that in the fifties. Not in {1947|nineteen forty-seven}. Their answer was that people mix up their memories. That happens. But I can see why nobody clapped.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then there was the film. In {1995|nineteen ninety-five}, millions of people watched doctors cut up an alien. It was made in a flat in London. The man behind it said that he only remade a real film. But he never showed anybody that real film.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And now, the newest front. On {23 October 2026|the twenty-third of October, twenty twenty-six}, the Pentagon put out more UFO files. And in there is a sworn paper. A craft like an egg. Small bodies under a cover. It was on the news everywhere. Finally!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But look at the date. The paper is from {2002|two thousand and two}. That is fifty-five years after the day. The text matches a paper by Walter Haut, the man who sent out that first news. And it has been in a book since {2007|two thousand and seven}.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A UFO writer said that he wrote it down for him. In {1993|nineteen ninety-three}, Haut had signed another paper, and there were no bodies in it. So it is in the files. But it is not new, and it is not from {1947|nineteen forty-seven}.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, here is the outlook. Did they hide something in {1947|nineteen forty-seven}? Established. Did the mess come from those secret balloons? Strong evidence. Was it exactly flight number four? Plausible.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "An alien craft on that farm? Ruled out. It was rubber, foil, sticks and tape. Bodies, in some other place? Awaiting discovery.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There are many stories, and some come from people who were there. But there is nothing that you can touch, and nothing that was written down that week.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? A paper from that week, that talks about a craft or bodies. The base's messages from that time were destroyed, and nobody knows who did it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is really bad, and people are right to be angry. Or one small piece of the strange metal, in a laboratory that does not care who is right.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "I think that is the real story. A government tells a small lie, to protect a secret. And almost eighty years later, many people do not even believe it about a balloon.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So, do you believe them now? Tell me. That was the weather. Take an umbrella. Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Something was hidden in 1947",
+   "grade": "Established"
+  },
+  {
+   "claim": "Debris from the secret balloons",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "It was exactly Flight 4",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "An alien craft on that farm",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "Bodies in some other place",
+   "grade": "Awaiting discovery"
+  }
+ ],
+ "comment_prompt": "Do you believe the balloon story now?",
+ "description": "Good evening, here is the weather for Roswell, July 1947. Hot and dry, with a very good chance of flying saucers. Then a balloon. Then thirty quiet years. Then a storm that never stopped. The answer is hidden in a real weather note, in the diary of the man who launched the secret balloons. And yes, we look at the paper that the Pentagon put out in October 2026.\n\n{chapters}\n\nThe verdicts\nSomething was hidden in 1947: Established\nDebris from the secret balloons: Strong evidence\nIt was exactly Flight 4: Plausible\nAn alien craft on that farm: Ruled out\nBodies in some other place: Awaiting discovery\n\nWhat would change our minds: a record from that week that describes a craft or bodies, or a piece of the material in an independent laboratory.\n\nSources\nUS Department of War, 23 October 2026, UAP file release with a sworn statement of 2002 on Roswell\nCrary, A. P., diary, 4 June 1947, in McAndrew 1995 and K. Randle, A Different Perspective, 2013 and 6 December 2025\nColumbus Sunday Dispatch, 6 July 1947, and Circleville Herald, 9 July 1947\nWikipedia, Walter Haut\nRoswell Daily Record, 8 July 1947\nFederal Bureau of Investigation, teletype from the Dallas office, 8 July 1947\nUS General Accounting Office 1995, Government Records\nSchiff, S. 1995, press release on the GAO report, 28 July 1995\nWeaver, R. L. 1994, Report of Air Force Research Regarding the 'Roswell Incident'\nMcAndrew, J. 1995, Report on Project Mogul\nMcAndrew, J. 1997, The Roswell Report\nAll-domain Anomaly Resolution Office\nSaler, B., Ziegler, C. A. & Moore, C. B. 1997, UFO Crash at Roswell\nThomas, D. 1995, The Roswell Incident and Project Mogul, Skeptical Inquirer 19\nPflock, K. T. 2001, Roswell\nPratt, B. 1980, Former intelligence officer reveals 'I picked up wreckage of UFO that exploded over U.S.', National Enquirer, 28 February 19\nBerlitz, C. & Moore, W. L. 1980, The Roswell Incident\nRandle, K. D. & Schmitt, D. R. 1991, UFO Crash at Roswell\nFriedman, S. T. & Berliner, D. 1992, Crash at Corona\nCarey, T. J. & Schmitt, D. R. 2007, Witness to Roswell\nEamonn Investigates\nLoftus 2005, doi:10.1101/lm.94705\nPublishers Weekly 1991, review of Randle & Schmitt, UFO Crash at Roswell\nBloecher, T. 1967, Report on the UFO Wave of 1947\nWikipedia, Walker Air Force Base\nThe Short 'roswell-mogul'",
+ "caption": "And now, the weather. Roswell, July 1947. Hot and dry, with a very good chance of flying saucers. The secret signs on the wreck? Maybe tape from a toy company. The best argument against the balloon? A diary that says: no flight, on account of clouds. And in October 2026, the Pentagon put out a paper about bodies. We looked at the date on it. Do you believe the balloon story now? Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Roswell #UFO #1947 #ProjectMogul #History #WeighItYourself",
+ "sources": [
+  "US Department of War, 23 October 2026, UAP file release with a sworn statement of 2002 on Roswell (text matches the statement signed by W. Haut on 26 December 2002)",
+  "Crary, A. P., diary, 4 June 1947, in McAndrew 1995 and K. Randle, A Different Perspective, 2013 and 6 December 2025 (the case against Flight 4)",
+  "Columbus Sunday Dispatch, 6 July 1947, and Circleville Herald, 9 July 1947 (radar targets on farms in Ohio)",
+  "Wikipedia, Walter Haut (who wrote the 2002 statement, and the statement of 1993)",
+  "Roswell Daily Record, 8 July 1947 ('RAAF Captures Flying Saucer On Ranch in Roswell Region') and 9 July 1947 ('Gen. Ramey Empties Roswell Saucer'; 'Harassed Rancher who Located Saucer Sorry He Told About It')",
+  "Federal Bureau of Investigation, teletype from the Dallas office, 8 July 1947 ('Flying disc, information concerning'), FBI Vault",
+  "US General Accounting Office 1995, Government Records: Results of a Search for Records Concerning the 1947 Crash Near Roswell, New Mexico, GAO/NSIAD-95-187 (28 July 1995)",
+  "Schiff, S. 1995, press release on the GAO report, 28 July 1995",
+  "Weaver, R. L. 1994, Report of Air Force Research Regarding the 'Roswell Incident' (Department of the Air Force, July 1994), with the statements of S. Cavitt and I. Newton",
+  "McAndrew, J. 1995, Report on Project Mogul: Synopsis of Balloon Research Findings, in Weaver & McAndrew 1995, The Roswell Report: Fact vs. Fiction in the New Mexico Desert (US Air Force)",
+  "McAndrew, J. 1997, The Roswell Report: Case Closed (Headquarters US Air Force)",
+  "All-domain Anomaly Resolution Office (AARO) 2024, Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena, Volume I (8 March 2024), pp. 21-22",
+  "Saler, B., Ziegler, C. A. & Moore, C. B. 1997, UFO Crash at Roswell: The Genesis of a Modern Myth (Smithsonian Institution Press)",
+  "Thomas, D. 1995, The Roswell Incident and Project Mogul, Skeptical Inquirer 19(4)",
+  "Pflock, K. T. 2001, Roswell: Inconvenient Facts and the Will to Believe (Prometheus Books)",
+  "Pratt, B. 1980, Former intelligence officer reveals 'I picked up wreckage of UFO that exploded over U.S.', National Enquirer, 28 February 1980 (interview with J. Marcel, December 1979)",
+  "Berlitz, C. & Moore, W. L. 1980, The Roswell Incident (Grosset & Dunlap)",
+  "Randle, K. D. & Schmitt, D. R. 1991, UFO Crash at Roswell (Avon); 1994, The Truth About the UFO Crash at Roswell (M. Evans)",
+  "Friedman, S. T. & Berliner, D. 1992, Crash at Corona (Paragon House)",
+  "Carey, T. J. & Schmitt, D. R. 2007, Witness to Roswell (New Page Books), with W. Haut's sealed statement signed in 2002; Haut, W. 1993, affidavit of 14 May 1993",
+  "Eamonn Investigates: Alien Autopsy, Sky One, 4 April 2006; Santilli, R. & Shoefield, G., interview, Dread Central, 30 September 2010; Rothman, L. 2016, The Alien Autopsy Hoax, TIME, 24 June 2016",
+  "Loftus, E. F. 2005, Planting misinformation in the human mind: a 30-year investigation of the malleability of memory, Learning & Memory 12(4): 361-366, doi:10.1101/lm.94705",
+  "Publishers Weekly 1991, review of Randle & Schmitt, UFO Crash at Roswell (Avon): 'accounts by 200 witnesses'",
+  "Bloecher, T. 1967, Report on the UFO Wave of 1947 (Kenneth Arnold's sighting of 24 June 1947 and the rewards offered), as summarised in Wikipedia, 1947 flying disc craze",
+  "Wikipedia, Walker Air Force Base (the 509th Bomb Group, the only unit trained for the atomic bomb mission in 1946 to 1947); Roswell incident (the later accounts and their crash sites)",
+  "The Short 'roswell-mogul' (13.04): films/f13.py and films/rewrite/roswell-mogul.json"
+ ],
+ "facts": [
+  {
+   "fact": "W. W. 'Mac' Brazel, foreman of the J. B. Foster ranch, found the debris on 14 June 1947 about 7 or 8 miles from the ranch house while 'in a hurry to get his round made'; on 4 July he, his wife and two children gathered it; 'the next day he first heard about the flying disks'; on Monday 7 July, in Roswell to sell wool, he 'whispered kinda confidential like' to Sheriff George Wilcox that he might have found one.",
+   "source": "Roswell Daily Record, 9 July 1947, 'Harassed Rancher who Located Saucer Sorry He Told About It'"
+  },
+  {
+   "fact": "Brazel's 1947 description: rubber strips, tinfoil, a rather tough paper and sticks, scattered over an area about 200 yards in diameter; bundled, about 18 to 20 inches long and 5 inches thick, weighing 'maybe five pounds'; Scotch tape and 'some tape with flowers printed upon it'; no sign of any metal that 'might have been used for an engine'; he had previously found two weather balloons and this 'did not in any way resemble either of these'; if he found anything else 'besides a bomb', they would 'have a hard time' getting him to talk about it.",
+   "source": "Roswell Daily Record, 9 July 1947"
+  },
+  {
+   "fact": "On 24 June 1947 the pilot Kenneth Arnold reported nine shiny objects near Mount Rainier, Washington; the press coined 'flying saucer'; $1,000 rewards for a disc were offered in three parts of the country during the wave of reports that peaked in early July.",
+   "source": "Bloecher 1967, Report on the UFO Wave of 1947, as summarised in Wikipedia, 1947 flying disc craze"
+  },
+  {
+   "fact": "In May 1946 Strategic Air Command was given the atomic bomb mission and 'only the 509th was trained and ready' for it; the 509th Bomb Group was based at Roswell Army Air Field (renamed Walker AFB on 13 January 1948).",
+   "source": "Wikipedia, Walker Air Force Base (USAF unit histories)"
+  },
+  {
+   "fact": "Major Jesse A. Marcel, the 509th's intelligence officer, and 'a man in plain clothes' (identified by the Air Force as Sheridan Cavitt of the Counter Intelligence Corps) went to the ranch and collected the debris; on 8 July the base's press release said the 509th's intelligence office had gained possession of a 'flying disc'.",
+   "source": "Roswell Daily Record, 8 and 9 July 1947; Weaver 1994"
+  },
+  {
+   "fact": "That evening at Eighth Air Force headquarters in Fort Worth, the weather officer Irving Newton identified the debris as 'a balloon and a RAWIN target'; in his 1994 statement he recalled Major Marcel picking up pieces of the target sticks and trying to convince him that notations on them 'were alien writing', the figures being 'lavender or pink in color'.",
+   "source": "Weaver 1994 (statement of I. Newton, 1994)"
+  },
+  {
+   "fact": "The FBI teletype of 8 July 1947 reported that the disc was 'hexagonal in shape' and hung by cable from a balloon about twenty feet in diameter, and that the object resembled 'a high altitude weather balloon with a radar reflector'.",
+   "source": "FBI teletype, Dallas, 8 July 1947 (FBI Vault); GAO 1995"
+  },
+  {
+   "fact": "The 509th Bomb Group and RAAF history for July 1947 says the public information office answered inquiries on the 'flying disc' and that 'The object turned out to be a radar tracking balloon'.",
+   "source": "GAO 1995, GAO/NSIAD-95-187"
+  },
+  {
+   "fact": "The Roswell retrieval 'remained relatively obscure for three decades'; in February 1978 Stanton Friedman interviewed Jesse Marcel, who said the weather balloon story was a cover; the National Enquirer ran Bob Pratt's interview with Marcel on 28 February 1980.",
+   "source": "Wikipedia, Roswell incident; Wikipedia, Jesse Marcel; Pratt 1980"
+  },
+  {
+   "fact": "In the 1979 interview Marcel described pieces that were 'weightless , just like you handle balsa wood', that did not burn under a lighter, with 'two-color markings , like Chinese writing', a debris field 'three-quarters of a mile long and a few hundred feet wide', and said the material 'came to earth but not from earth'.",
+   "source": "Pratt 1980 (interview of December 1979)"
+  },
+  {
+   "fact": "The Roswell Incident (Berlitz & Moore 1980) claimed over 90 witnesses (25 in the book) and added alien bodies found about 150 miles west of the debris site on the Plains of San Agustin; Crash at Corona (1992) raised the number of saucers to two and of aliens to eight; Randle & Schmitt (1994) dropped San Agustin and proposed a site 35 miles north of Roswell; the accounts contradict each other on the crash location and the number of bodies.",
+   "source": "Berlitz & Moore 1980; Friedman & Berliner 1992; Randle & Schmitt 1991, 1994; as summarised in Wikipedia, Roswell incident"
+  },
+  {
+   "fact": "Randle and Schmitt's 1991 book was 'pieced together from accounts by 200 witnesses', on top of the more than 90 claimed in 1980: by the 1990s the interviews ran into the hundreds.",
+   "source": "Publishers Weekly 1991 (review of Randle & Schmitt 1991); Wikipedia, Roswell incident"
+  },
+  {
+   "fact": "Memory for past events can be altered by information met afterwards (the misinformation effect), and people can come to believe in complex events that never happened; this underlies the film's 'memories drift' and the 1997 report's merged memories.",
+   "source": "Loftus 2005, Learning & Memory 12(4): 361-366, doi:10.1101/lm.94705"
+  },
+  {
+   "fact": "Walter Haut, who issued the 1947 press release, signed a statement in 2002 (published after his death in 2005, in Witness to Roswell, 2007) describing an egg-shaped craft about 12 to 15 feet long and bodies under a tarpaulin; his affidavit of 14 May 1993 reports what Colonel Blanchard told him and that he believed Blanchard saw the material, but does not say Haut saw the debris, a craft or bodies.",
+   "source": "Carey & Schmitt 2007; Wikipedia, Walter Haut; Haut's affidavit of 14 May 1993 (witnessed by Max Littell), as transcribed in the Roswell literature"
+  },
+  {
+   "fact": "In February 1994 the GAO, acting on the request of Congressman Steven Schiff (New Mexico), who was 'concerned that the Department of Defense may not have provided' all available information, began an audit; the Air Force searched its own records and reported in July 1994 that the most likely source of the debris was a Project Mogul balloon train.",
+   "source": "GAO 1995; Weaver 1994"
+  },
+  {
+   "fact": "Project Mogul sought 'long range, balloon-borne, low frequency acoustic detection' of Soviet nuclear explosions, using Maurice Ewing's idea of a sound channel in the upper atmosphere; New York University's balloon group launched from Alamogordo Army Air Field.",
+   "source": "Weaver 1994; McAndrew 1995; Wikipedia, Project Mogul"
+  },
+  {
+   "fact": "The Foster ranch train consisted of 'as many as 23 350-gram balloons spaced at 20 foot intervals' (about 6 m; 22 gaps make about 134 m), 'several radar targets (3 to 5)', ballast tubes, parchment parachutes, a black cutoff box and a sonobuoy; the targets resembled 'a box kite constructed of balsa wood and metallicized paper'; the toy company that made them, 'in a time of shortage', used its own tape with 'pink/purple flowers and geometric designs'.",
+   "source": "McAndrew 1995, Synopsis of Balloon Research Findings"
+  },
+  {
+   "fact": "Flight 4 was launched from Alamogordo on 4 June 1947 and 'was not recovered by the NYU group'; its launch is known from A. P. Crary's journal (a 'cluster of balloons' and a 'regular sonabuoy'); service flights 2, 3 and 4 are absent from NYU's formal reports; Brazel found the debris ten days later; C. B. Moore reconstructed its likely path from wind data.",
+   "source": "Weaver 1994; McAndrew 1995; Saler, Ziegler & Moore 1997; Thomas 1995"
+  },
+  {
+   "fact": "Distances (computed): Foster ranch debris site (about 33.95 N, 105.30 W) to Roswell Army Air Field about 100 km; to Alamogordo Army Air Field about 140 km; Plains of San Agustin about 240 km west of the ranch.",
+   "source": "computed (haversine) from coordinates; Thomas 1995 gives about 85 miles from Alamogordo"
+  },
+  {
+   "fact": "The GAO found 'only two government records originating in 1947' on Roswell (the 509th history and the FBI teletype), searched DOD, the National Security Council, the White House science office, the CIA, the FBI and the Department of Energy (six agencies), and found that RAAF administrative records (March 1945 to December 1949) and outgoing messages (October 1946 to December 1949) were destroyed; the disposition form does not say who destroyed the records, when, or 'under what authority'.",
+   "source": "GAO 1995, GAO/NSIAD-95-187"
+  },
+  {
+   "fact": "Schiff on the destroyed outgoing messages: they would have shown how officers in Roswell were 'explaining to their superiors exactly what happened'.",
+   "source": "Schiff 1995, press release of 28 July 1995"
+  },
+  {
+   "fact": "The 'alien autopsy' film was broadcast by Fox on 28 August 1995 and on television worldwide; in 2006 Ray Santilli acknowledged it was a re-creation filmed on a set in a flat in Camden, London, with dummies made by a sculptor, which he calls a restoration of genuine footage he says he saw and which had deteriorated ('It wasn't a hoax. It was a carefully constructed restoration'); that original has never been produced.",
+   "source": "Eamonn Investigates: Alien Autopsy (Sky One, 4 April 2006); TIME, 24 June 2016; Santilli interview, Dread Central, 30 September 2010 (his own words)"
+  },
+  {
+   "fact": "The 1997 Air Force report attributed the 'bodies' to anthropomorphic dummies (67 of them, carried on 43 high altitude balloon flights launched and recovered in New Mexico between June 1954 and February 1959), to a 1956 KC-97 accident in which 11 airmen died (26 June 1956, near Walker AFB) and to a 1959 manned balloon mishap (21 May 1959) in which Capt. Dan Fulgham's head was badly swollen; events of many years were 'consolidated' into a few days of July 1947.",
+   "source": "McAndrew 1997, The Roswell Report: Case Closed"
+  },
+  {
+   "fact": "AARO (2024): the Roswell incident was the July 1947 recovery of 'metallic and rubber debris from a crashed military balloon'; the materials 'were consistent with a balloon of the type used in the then-classified Project Mogul'; the alleged bodies were test dummies; hospital accounts most likely conflate the 1956 KC-97 accident and the 1959 balloon mishap.",
+   "source": "AARO 2024, Historical Record Report Vol. I, pp. 21-22"
+  },
+  {
+   "fact": "Karl T. Pflock (1943 to 2006), a former CIA intelligence officer and Deputy Assistant Secretary of Defense who continued to believe in alien spacecraft, concluded after about eight years of research that Roswell was Project Mogul, not a crashed saucer.",
+   "source": "Pflock 2001; Publishers Weekly review; Wikipedia, Karl T. Pflock"
+  },
+  {
+   "fact": "The Pentagon release of 23 October 2026 contains the 2002 statement; its text first appeared in a book in 2007.",
+   "source": "Press reports of 23 to 27 October 2026; Carey and Schmitt 2007"
+  },
+  {
+   "fact": "The UFO writer Donald Schmitt said he composed the 2002 text from what Haut had told them; Haut signed it on 26 December 2002 and died in December 2005.",
+   "source": "Wikipedia, Walter Haut"
+  },
+  {
+   "fact": "Diary for 4 June 1947: no balloon flight again on account of clouds; flew regular sonobuoy up in cluster of balloons.",
+   "source": "A. P. Crary, quoted by McAndrew 1995 and Randle 2013"
+  },
+  {
+   "fact": "Jean Campbell was photographed with a foil and stick target found on her father Sherman Campbell farm near Circleville, Ohio; the weather station at Port Columbus identified it as a radar device for measuring wind.",
+   "source": "Columbus Sunday Dispatch, 6 July 1947"
+  }
+ ],
+ "names": [
+  {
+   "name": "Roswell",
+   "say": "ROZ-well"
+  },
+  {
+   "name": "Mac Brazel",
+   "say": "MACK BRAY-zul (as in LF.05; some local speakers say BRAZZ-ul: please check)"
+  },
+  {
+   "name": "Jesse Marcel",
+   "say": "JESS-ee mar-SELL"
+  },
+  {
+   "name": "Mount Rainier",
+   "say": "mount ruh-NEER"
+  },
+  {
+   "name": "Stanton Friedman",
+   "say": "STAN-tun FREED-mun"
+  },
+  {
+   "name": "Walter Haut",
+   "say": "WALL-ter HOWT (rhymes with 'out'); some say HOT: please check"
+  },
+  {
+   "name": "Steven Schiff",
+   "say": "STEE-ven SHIFF"
+  },
+  {
+   "name": "Mogul",
+   "say": "MOH-gul"
+  },
+  {
+   "name": "Alamogordo",
+   "say": "al-uh-muh-GOR-doh"
+  },
+  {
+   "name": "Ray Santilli",
+   "say": "RAY san-TILL-ee"
+  },
+  {
+   "name": "Karl Pflock",
+   "say": "KARL FLOCK (the P is silent in English use; please check)"
+  },
+  {
+   "name": "Fort Worth",
+   "say": "fort WURTH"
+  },
+  {
+   "name": "kinda",
+   "say": "KIND-uh (quoted from the 1947 paper)"
+  },
+  {
+   "name": "dummies",
+   "say": "DUM-eez (in LEX)"
+  },
+  {
+   "name": "Pentagon",
+   "say": "PEN-tuh-gon (in LEX)"
+  }
+ ],
+ "say_as": {
+  "Brazel": "Brazzle",
+  "Mogul": "Moe-gull",
+  "Haut": "Howt",
+  "Marcel": "Mar-sell"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "What did Mac Brazel find?"
+  },
+  {
+   "chapter": 2,
+   "question": "Why did the army say flying disc?"
+  },
+  {
+   "chapter": 3,
+   "question": "Why did Roswell come back?"
+  },
+  {
+   "chapter": 4,
+   "question": "What was the secret?"
+  },
+  {
+   "chapter": 5,
+   "question": "Was it Flight 4?"
+  },
+  {
+   "chapter": 6,
+   "question": "What did the Pentagon release in 2026?"
+  }
+ ],
+ "words": 1567
+}
