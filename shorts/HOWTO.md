@@ -54,3 +54,9 @@ Keep the closing lockup at the last word's end + 0.55 s: the music's last chord 
 
 ## 8. After the owner approves
 Push `shorts/publish/<name>.json` {"films": [...], "approved": "date, by the owner"}: it copies the films to the release `films`. Then add their entries to studio/plan.json in residual-continuum. Never before the approval.
+
+## Merging another batch's branch
+A merge brings that branch's job files with it. Since 22 Dec 2026 the lanes shorts, assets, shorts-publish (here) and rc-voices
+(kinoforge) start nothing when the pushed commit is a merge. If your branch still has the older workflows, push the merge together
+with a later commit that adds no job file. A job that runs twice is not harmless: a second voice run replaces the takes a film was
+checked with. Before you publish a film, run `shorts/tools/final.py <id>` again on the file that is in the release.

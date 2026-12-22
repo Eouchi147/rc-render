@@ -808,9 +808,9 @@ def _iso_from(short_shot, drop=("label", "person"), **kw):
 
 
 def s24():
-    """Off Israel, Atlit Yam: seven standing stones around a spring, now ten metres down (the Short's model, redrawn wide)."""
+    """Off Palestine, Atlit Yam: seven standing stones around a spring, now ten metres down (the Short's model, redrawn wide)."""
     sid = "s24"
-    t_isr, t_st, t_spr, t_10 = T(sid, "off Israel"), T(sid, "seven standing"), T(sid, "around a spring"), T(sid, "ten metres")
+    t_isr, t_st, t_spr, t_10 = T(sid, "off Palestine"), T(sid, "seven standing"), T(sid, "around a spring"), T(sid, "ten metres")
     iso = _iso_from(f04.drowned_coasts()["shots"][2], x=889, y=560, s=10, az=-24, spin=0, el=.5, **{"in": .2})
     iso["items"] += [f04.water(-28, 28, -22, 22, 10.0, op=.22, over=6),
                      {"t": "line", "p": [[28, 0, 22], [28, 10, 22]], "c": "#cfe6ff", "w": 2},
