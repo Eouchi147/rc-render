@@ -1,0 +1,103 @@
+{
+ "id": "music-tut-trumpets",
+ "code": "22.100",
+ "series": "Press Play",
+ "engine": "engine-quiz",
+ "title": "The Pharaoh's Trumpet, Live on Air",
+ "hook": "In 1939 a soldier blew Tutankhamun's trumpet on live radio.",
+ "claim": "Were Tutankhamun's trumpets really played on the radio in 1939, and do they start wars?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "In {1939|nineteen thirty-nine}, a soldier blew a trumpet three thousand years old. On the radio."
+  },
+  {
+   "say": "It came from the tomb of Tutankhamun. There were two. One silver. One bronze, or maybe copper."
+  },
+  {
+   "say": "The {BBC|B B C} put them on the air. The audience? An estimated {150|one hundred and fifty} million."
+  },
+  {
+   "say": "James Tappern, an army bandsman, packed in a modern mouthpiece. And the presenter later claimed that, in rehearsal, the silver one shattered."
+  },
+  {
+   "say": "Then came the legend. Blow it, and what happens? A, a mummy wakes? B, the Nile floods? Or C, a war starts?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A war starts. And in September, one did. Spooky? Look back to March, a month before the broadcast. German troops were already in Prague."
+  },
+  {
+   "say": "In {2011|twenty eleven}, thieves took the bronze one from the Cairo museum. Weeks later, it came back."
+  },
+  {
+   "say": "Played on the radio? Established. Starts wars? That part is only a story."
+  },
+  {
+   "say": "Good story, though. Would you blow it?"
+  }
+ ],
+ "caption": "In 1939 a British army bandsman played Tutankhamun's trumpets live on the BBC. The presenter later claimed the silver one shattered in rehearsal. The legend says that whoever blows it starts a war. That part is only a story. Would you blow it?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Tutankhamun #AncientEgypt #Trumpet #BBC #WeighItYourself",
+ "sources": "BBC broadcast, Cairo, 16 April 1939 (James Tappern, 11th Royal Hussars) · Egyptian Museum, Cairo · Holocaust Encyclopedia, USHMM: German troops occupy Prague, 15 March 1939",
+ "checks": [
+  {
+   "claim": "Played on BBC radio, 16 April 1939",
+   "source": "https://en.wikipedia.org/wiki/Tutankhamun%27s_trumpets",
+   "quote": "BBC broadcast aired on 16 April 1939."
+  },
+  {
+   "claim": "James Tappern, a bandsman",
+   "source": "https://en.wikipedia.org/wiki/Tutankhamun%27s_trumpets",
+   "quote": "The trumpets were played by bandsman James Tappern of Prince Albert's Own 11th Royal Hussars regiment."
+  },
+  {
+   "claim": "An estimated 150 million listeners",
+   "source": "https://en.wikipedia.org/wiki/Tutankhamun%27s_trumpets",
+   "quote": "the trumpets were sounded before a live audience of an estimated 150 million listeners"
+  },
+  {
+   "claim": "A modern mouthpiece, packed to fit",
+   "source": "https://en.wikipedia.org/wiki/Tutankhamun%27s_trumpets",
+   "quote": "Tappern needed to add a modern mouthpiece (with packing to make it fit) before his performance."
+  },
+  {
+   "claim": "The silver one shattering is the presenter's later claim",
+   "source": "https://en.wikipedia.org/wiki/Tutankhamun%27s_trumpets",
+   "quote": "Rex Keating, who presented the 1939 broadcast, later claimed that during a rehearsal, the silver trumpet shattered,"
+  },
+  {
+   "claim": "Silver, and bronze or copper; about 57 and 50 cm",
+   "source": "https://en.wikipedia.org/wiki/Tutankhamun%27s_trumpets",
+   "quote": "The bronze trumpet may be made of copper; the metal has not yet been analysed. / The silver trumpet has a length of 22+1/2 in (57.2 cm), the bronze/copper trumpet is about 3 in (7.6 cm) shorter."
+  },
+  {
+   "claim": "The legend, as told by a museum curator",
+   "source": "https://en.wikipedia.org/wiki/Tutankhamun%27s_trumpets",
+   "quote": "whenever someone blows into it, a war occurs."
+  },
+  {
+   "claim": "Stolen in 2011 and back within weeks",
+   "source": "https://en.wikipedia.org/wiki/Tutankhamun%27s_trumpets",
+   "quote": "The bronze trumpet was among the items stolen from the Egyptian Museum in Cairo / It mysteriously returned to the museum some weeks later."
+  },
+  {
+   "claim": "German troops were in Prague a month before the broadcast (search extract: title of the page)",
+   "source": "https://encyclopedia.ushmm.org/content/fr/photo/german-troops-occupy-prague",
+   "quote": "German troops occupy Prague. Czechoslovakia, March 15, 1939."
+  },
+  {
+   "claim": "The Second World War began in September 1939 (search extract: address of the page)",
+   "source": "https://www.history.com/this-day-in-history/september-3/britain-and-france-declare-war-on-germany",
+   "quote": "september-3 / britain-and-france-declare-war-on-germany"
+  }
+ ],
+ "say_as": {
+  "Tappern": "Tap-ern"
+ },
+ "ask": "Would you blow it?"
+}
