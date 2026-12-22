@@ -34,6 +34,7 @@ Study at least two finished films before writing anything:
 - Spoken words must be plain letters: never ʿ, ʾ, macrons (ā ī ū) or dotted letters (ḥ ṣ ṭ) inside the narration, because the
   narrator spells them out letter by letter ("letter 2bf, A macron, d"). Write the name as it is said (Aad, Tayma, Hijr) unless
   `free/voices.py` LEX already has the scholarly form. Scholarly spellings are fine in on-screen labels.
+- Standing rule from the owner (22 Dec 2026): when naming the land around Jerusalem, say and show Palestine, not Israel, in narration, labels, captions, titles and posts. "Israel" stays only in official names, titles of cited works, quotations, for the state as an actor, and for the ancient people and kingdom.
 - Rules: no em dashes or en dashes in prose; British spelling; never "proves", "undeniable", "definitely"; dates
   hedged ("about", "around", BCE/CE); challengers fair; religions treated with respect, faith never rated (only stones,
   dates, layers, skies are weighed), never contradict the Quran; human remains with care and dignity.

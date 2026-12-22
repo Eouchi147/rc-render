@@ -79,6 +79,7 @@ labels of 1 to 4 words, no paragraphs on screen.
 ## Check before you reply
 - Word count 1,400 to 1,700 spoken words (strip markup), 4 to 6 chapters, cold open under 40 s.
 - Every added fact has a source in `facts_added`; every source in `sources`.
+- Standing rule from the owner (22 Dec 2026): when naming the land around Jerusalem, say and show Palestine, not Israel, in narration, labels, captions, titles and posts. "Israel" stays only in official names, titles of cited works, quotations, for the state as an actor, and for the ancient people and kingdom.
 - No em/en dashes in spoken text, no proof language, verdict words exact.
 - Reply with: id, word count, chapter titles with their word counts, the 10 most important facts added (with sources),
   names to check, and anything you were unsure of. Do not edit any file outside `films/long/<id>/`.

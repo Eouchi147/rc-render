@@ -205,7 +205,7 @@
      "role": "cost",
      "lines": [
       "[d:wonder][act:storytelling, spacious][tune:fall]And the seas ^were rising. [p:0.93][act:explaining, a sense of scale]At the coldest point of the Ice Age, so much water was locked in ice that the sea stood more than a hundred and twenty metres ^lower: about the height of a forty-storey ^tower. [act:tracing the map, wonder][tune:level]Britain was joined to ^Europe; Java to ^Borneo. [act:vivid, gathering pace][tune:fall]Then the melt took it all ^back, at times fourteen to eighteen metres in three hundred and fifty ^years.",
-      "[act:tender wonder][tune:fall]And people lived on those coasts: off Israel, a village with seven standing stones around a spring now lies ten metres ^down."
+      "[act:tender wonder][tune:fall]And people lived on those coasts: off Palestine, a village with seven standing stones around a spring now lies ten metres ^down."
      ],
      "shots": [
       {
@@ -228,7 +228,7 @@
       },
       {
        "id": "s24",
-       "say": "And people lived on those coasts: off Israel, a village with seven standing stones around a spring now lies ten metres down.",
+       "say": "And people lived on those coasts: off Palestine, a village with seven standing stones around a spring now lies ten metres down.",
        "draw": "Iso model: seven standing stones in a ring around a spring well, a diver for scale, the water surface 10 m above with a dimension '10 m'; label 'Atlit Yam, about 8,500 years old'.",
        "reuse": "drowned-coasts shot 2 (Atlit Yam village iso) via inset, s 0.8"
       }

@@ -251,7 +251,7 @@ def unpublished():
     s1 = mapshot(v, pins=[("Oxyrhynchus", 30.66, 28.54, {"c": GOLD}), ("Cairo", 31.24, 30.04, {})],
                  extra=[{"k": "label", "x": v.p(28, 26)[0], "y": v.p(28, 26)[1], "t": "Egypt", "st": "ital", "c": "#c9ad85"}, {"k": "scale", "x": 80, "y": 1240, "w": v.km(100), "t": "100 km"}])
     s2 = stat("500,000", "fragments", "of papyrus, roughly, dug at Oxyrhynchus from 1896 to 1907; about 5,476 texts published by 2019", "Parsons, in Press 2020")
-    s3 = stat("10,000+", "digs", "rescue and salvage excavations in Israel since 1948, many never properly published", "Israel Antiquities Authority")
+    s3 = stat("10,000+", "digs", "rescue and salvage excavations in Palestine since 1948, many never properly published", "Israel Antiquities Authority")
     s4 = {"base": "dark", "cam": [1, 500, 860], "els": grp("why finds stay in the box", AMBER, ["digging gets funded; writing up doesn't", "construction digs outpace the specialists", "excavators retire, and die", "storerooms fill up"])}
     tl, ax = timeline(1880, 2035, [(1900, "1900"), (1940, "1940"), (1980, "1980"), (2020, "2020")], "The backlog")
     tl["els"] += event(ax, 1896, "Oxyrhynchus dug", row=1, c=GOLD, i=.3) + event(ax, 1967, "Kenyon's Jerusalem dig ends", row=0, c=BONE, i=.6, sub="published about 50 years later") + \
