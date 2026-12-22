@@ -25,3 +25,5 @@ L9 · 22 Dec 2026 · Runs failed in several batches at the install step: a slow 
 L10 · 22 Dec 2026 · A raft never reached its island and a wheel came to rest in the wrong place, because "move" steps add up instead of naming a target. Rule: read shorts/engine-19/GUIDE.md section 11, and look at the last frame of every move with the real voice in.
 
 L11 · 22 Dec 2026 · A script said "This month, in December 2026", which would be false when posted later. Rule: no "this month", "this year" or "last week" in a voice; name the month and year.
+
+L12 · 22 Dec 2026 · 15 of the first 75 finished films had 2 to 5 seconds with only a title on screen: scenes waited for a word, and thin.mjs counts the title as a picture. Rule: run shorts/tools/empty.py on every finished film, and give each scene a drawing from its first frame (dim outlines, empty numbered cards, a question mark).
