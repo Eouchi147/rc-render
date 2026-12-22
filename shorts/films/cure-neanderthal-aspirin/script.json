@@ -1,0 +1,89 @@
+{
+ "id": "cure-neanderthal-aspirin",
+ "code": "22.58",
+ "series": "Would It Work?",
+ "engine": "engine-quiz",
+ "title": "Did a Neanderthal Take Aspirin?",
+ "hook": "He had toothache. Did he take something?",
+ "claim": "Did a Neanderthal with an abscess treat himself with poplar and mould?",
+ "verdict": "Mixed record",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "This Neanderthal had toothache. More than {40,000|forty thousand} years ago. Did he take something for it?"
+  },
+  {
+   "say": "He lived at El Sidrón cave, in Spain. An abscess had scarred his jaw. He also had a gut bug that causes diarrhoea. Not a good week."
+  },
+  {
+   "say": "In {2017|twenty seventeen}, scientists tested his tartar, the hard crust a dentist scrapes off. It had trapped DNA."
+  },
+  {
+   "say": "Exhibit A: poplar, a tree that holds salicylic acid, the natural painkiller behind aspirin. Exhibit B: Penicillium, the mould that gave us penicillin."
+  },
+  {
+   "say": "So, members of the jury. The case for medicine: he was ill. And the other Neanderthals they tested had no such mould."
+  },
+  {
+   "say": "The case against: the same study found a pine that grows only in East Asia. So some matches look wrong. And mould also grows on old food."
+  },
+  {
+   "say": "Would it work? Mixed record. The DNA is there. The doctor's note is not."
+  },
+  {
+   "say": "So, was it medicine, or a mouldy lunch? One seat is empty. You are the jury."
+  }
+ ],
+ "caption": "A Neanderthal with a tooth abscess had DNA from poplar, which holds a natural painkiller, and from Penicillium mould in his tartar. Self-medication, say the authors. Others doubt what such DNA can prove. Medicine, or a mouldy lunch? You are the jury.\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Neanderthal #Archaeology #HistoryOfMedicine #Science #WeighItYourself",
+ "sources": "Weyrich et al. 2017, Nature 544 (doi:10.1038/nature21674) · Dickson et al. 2017, Antiquity 91, Forest moss: no part of the European Neanderthal diet",
+ "checks": [
+  {
+   "claim": "The El Sidrón Neanderthal had a dental abscess visible on the jawbone, and an intestinal parasite that causes acute diarrhoea",
+   "source": "https://www.eurekalert.org/news-releases/519039",
+   "quote": "suffered from a dental abscess visible on the jawbone"
+  },
+  {
+   "claim": "Four Neanderthal samples from Spy (Belgium) and El Sidrón (Spain), about 42,000 to 50,000 years old",
+   "source": "https://www.eurekalert.org/news-releases/519039",
+   "quote": "about 42,000 to 50,000 years old (reader's paraphrase of the release)"
+  },
+  {
+   "claim": "Poplar DNA; poplar holds salicylic acid",
+   "source": "https://www.scientificamerican.com/article/neandertal-tooth-plaque-hints-at-meals-mdash-and-kisses/",
+   "quote": "DNA from poplar trees (parts of which contain salicyclic acid, historically used in aspirin)"
+  },
+  {
+   "claim": "Penicillium, the source of penicillin, on one individual's teeth",
+   "source": "https://www.scientificamerican.com/article/neandertal-tooth-plaque-hints-at-meals-mdash-and-kisses/",
+   "quote": "Penicillium mould (the source of penicillin) turned up on one individual's teeth."
+  },
+  {
+   "claim": "The mould was not in the other samples; the authors read it as self-medication",
+   "source": "https://www.eurekalert.org/news-releases/519039",
+   "quote": "not seen in the other specimens / seem to be self-medicating"
+  },
+  {
+   "claim": "The release itself speaks of mouldy plants",
+   "source": "https://www.eurekalert.org/news-releases/519039",
+   "quote": "moulded vegetation including Penicillium fungus"
+  },
+  {
+   "claim": "The same list holds a pine of East Asia, so species names from this method are in doubt",
+   "source": "https://www.cambridge.org/core/product/277868021F528D6011DC6A40FFE79C60/core-reader",
+   "quote": "Pinus koraiensis / is endemic to East Asia / hardly any of the taxa identified through metagenomics are plausible dietary candidates"
+  },
+  {
+   "claim": "An outside researcher, Hervé Bocherens (Tübingen), is not convinced by meals read from plaque DNA",
+   "source": "https://www.scientificamerican.com/article/neandertal-tooth-plaque-hints-at-meals-mdash-and-kisses/",
+   "quote": "At the moment I would not consider the conclusion robust"
+  }
+ ],
+ "say_as": {
+  "Sidrón": "See dron",
+  "salicylic": "sally sillic",
+  "Penicillium": "Penny sillium"
+ },
+ "ask": "Medicine, or a mouldy lunch?"
+}
