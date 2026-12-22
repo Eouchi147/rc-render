@@ -1,4 +1,4 @@
-"""Copied from KINOFORGE, social/busier-stories/lib/align.py (same owner); only TAIL differs, for this lockup.
+"""Copied from KINOFORGE, social/busier-stories/lib/align.py (same owner); TAIL (this lockup) and the quiet kept after the last word differ.
 Busier Stories: use a finished narration (any voice engine) instead of Kokoro.
 stories/<id>/narration.mp3 + script.json -> voice.wav (48 kHz) + timeline.json, the same files voice.py writes, so
 mix.py, finish.py and every story video work unchanged. Word times come from the audio itself: Parakeet TDT 0.6B
@@ -38,7 +38,7 @@ def pcm(path, rate, extra=()):
 a = pcm(src, SR)
 env = np.convolve(np.abs(a), np.ones(320) / 320, 'same'); loud = np.where(env > 0.012)[0]
 if not len(loud): raise SystemExit('the narration is silent')
-i0, i1 = max(0, loud[0] - 320), min(len(a), loud[-1] + 640)
+i0, i1 = max(0, loud[0] - 320), min(len(a), loud[-1] + 3200)   # 0.2 s: a soft last sound ("guess") was clipped at 0.04
 cut0, speech = i0 / SR, (i1 - i0) / SR
 duration = round(LEAD + speech + TAIL_PAUSE + TAIL, 3)
 chain = (f'atrim=start={cut0:.3f}:duration={speech:.3f},asetpts=PTS-STARTPTS,aresample=48000,highpass=f=75,'
