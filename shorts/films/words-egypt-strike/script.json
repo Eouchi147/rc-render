@@ -1,0 +1,78 @@
+{
+ "id": "words-egypt-strike",
+ "code": "22.81",
+ "series": "In Their Own Words",
+ "engine": "engine-quiz",
+ "title": "The First Strike on Record",
+ "hook": "We are hungry!",
+ "claim": "Did the men who built the royal tombs of Egypt go on strike?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "This is the first recorded strike in history. And we still have the workers' own words."
+  },
+  {
+   "say": "They cut and painted the tombs of the pharaohs. In year {29|twenty-nine} of Ramesses the Third, about {1157 BCE|eleven fifty-seven B C E}, their pay was late. And their pay was grain."
+  },
+  {
+   "say": "So they stopped work, and said why. We are hungry! For {18|eighteen} days have already passed in this month."
+  },
+  {
+   "say": "What did they do next? A, block the Nile? B, sit down behind a temple? Or C, hide the king's coffin?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. A sit-in. Two days later they marched to another temple, and stayed all night."
+  },
+  {
+   "say": "There, they gave officials the full list. There is neither clothing nor oil, neither fish nor vegetables."
+  },
+  {
+   "say": "It worked. That same day, last month's grain was paid. But the next pay ran late too. So they walked out again. And again."
+  },
+  {
+   "say": "The first recorded strike: Established. It is all on a papyrus, now in Turin."
+  },
+  {
+   "say": "Your turn. You get one placard. What does it say?"
+  }
+ ],
+ "caption": "About 1157 BCE, the men who built the pharaohs' tombs were not paid. They walked out, sat down behind a temple, and a papyrus kept their words: We are hungry! You get one placard today. What does it say?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientEgypt #History #Strike #Archaeology #WeighItYourself",
+ "sources": "Turin Strike Papyrus, Museo Egizio, Turin, Cat. 1880 · Jenny Cromwell, The First Recorded Strike in History, Papyrus Stories, 2022",
+ "checks": [
+  {
+   "claim": "The words of day 10, second month of peret, year 29",
+   "source": "https://papyrus-stories.com/2022/03/15/the-first-recorded-strike-in-history/",
+   "quote": "We are hungry! For 18 days have already passed in this month."
+  },
+  {
+   "claim": "The first sit-in was behind the temple of Thutmose III; on day 12 the crew went to the Ramesseum and spent the night at its entrance",
+   "source": "https://papyrus-stories.com/2022/03/15/the-first-recorded-strike-in-history/",
+   "quote": "Year 29, second month of peret, day 10 (page as read: behind the temple of Thutmosis III; day 12, the Ramesseum, the night at its entrance)"
+  },
+  {
+   "claim": "The list given at the Ramesseum",
+   "source": "https://papyrus-stories.com/2022/03/15/the-first-recorded-strike-in-history/",
+   "quote": "for there is neither clothing nor oil, neither fish nor vegetables."
+  },
+  {
+   "claim": "Grain was the pay, and it stayed short: a mayor gave emmer to tide them over",
+   "source": "https://papyrus-stories.com/2022/03/15/the-first-recorded-strike-in-history/",
+   "quote": "50 sacks of emmer for their sustenance until Pharaoh gives you rations."
+  },
+  {
+   "claim": "Paid that day, then late again: rations for the first month of peret came on the day of the Ramesseum protest; each payment was only a temporary measure and there were later strikes, the last entry at the temple of Merenptah in the first month of shemu",
+   "source": "https://papyrus-stories.com/2022/03/15/the-first-recorded-strike-in-history/",
+   "quote": "Year 29, first month of shemu, day 13."
+  }
+ ],
+ "say_as": {
+  "Ramesses": "Ram-uh-seez"
+ },
+ "ask": "You get one placard. What does it say?"
+}
