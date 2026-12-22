@@ -14,13 +14,13 @@
    "say": "This is one coin. It weighs almost {20|twenty} kilos. Please do not drop your change."
   },
   {
-   "say": "It comes from Sweden, {1644|sixteen forty-four}. Ten daler, in solid copper. The Swedish central bank calls it the largest coin in the world."
+   "say": "It comes from Sweden, {1644|sixteen forty-four}. Ten daler, in solid copper. A Swedish museum calls it the largest coin in the world."
   },
   {
-   "say": "Why so big? A coin had to be worth its own metal. Copper is worth less than silver, so you need far more of it."
+   "say": "Why so big? A coin had to be worth its own metal. Copper is worth less than silver, so you need far more."
   },
   {
-   "say": "And Sweden was digging up more copper than it could sell. So it made giant coins."
+   "say": "And Sweden was digging up more copper than it could sell. So it made giant coins, almost {27,000|twenty-seven thousand} like this one. Only eight are left."
   },
   {
    "say": "But try going shopping. What fixed it? A, a hole in the middle? B, a piece of paper? Or C, a wallet with wheels?"
@@ -38,13 +38,18 @@
    "say": "Did heavy coins bring in light money? Strong evidence. The central bank itself draws that line."
   },
   {
-   "say": "So, how are you paying today? Cash, card, or horse?"
+   "say": "How are you paying today? Cash, card, or horse?"
   }
  ],
- "caption": "In 1644 Sweden made a coin of solid copper that weighed almost 20 kilos. Money that heavy helped bring in something new: in 1661, the first real banknotes in Europe. What is the heaviest thing you ever paid with? Cash, card, or horse?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "caption": "In 1644 Sweden made a coin of solid copper that weighed 19.7 kilos. Money that heavy helped bring in something new: in 1661, the first real banknotes in Europe. What is the heaviest thing you ever paid with? Cash, card, or horse?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#Sweden #Money #History #PriceCheck #WeighItYourself",
- "sources": "Sveriges Riksbank, historical timeline: 1644, The world's largest coin; 1661, First banknotes in Europe",
+ "sources": "Economic Museum, Stockholm, The world's largest coin · Sveriges Riksbank, historical timeline: 1644, The world's largest coin; 1661, First banknotes in Europe",
  "checks": [
+  {
+   "claim": "19.7 kilos, the largest coin in the world; 26,774 were made at Avesta in 1644 and 1645, only eight remain",
+   "source": "https://pengar.ekonomiskamuseet.se/objects.php?showcase=d1cb7528-6fbb-4558-9599-1670cafabadc&e=no&l=en",
+   "quote": "It weighs 19.7 kilograms and is the largest coin in the world. / paraphrase: 26,774 were made at the Avesta mint between 1644 and 1645; only eight remain today"
+  },
   {
    "claim": "The largest plate weighed almost 20 kilos; the page is titled 1644, The world's largest coin",
    "source": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/the-worlds-largest-coin/",
