@@ -1,0 +1,46 @@
+{
+ "id": "copiale-cipher",
+ "code": "20.46",
+ "series": "Unread",
+ "format": "unread",
+ "engine": "engine-people",
+ "title": "The Copiale Cipher: Read This Blank Page",
+ "hook": "Read this blank page.",
+ "claim": "Has the Copiale cipher really been cracked?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "To join this secret society, you had to read a blank page. Then they plucked a hair from your eyebrow, and called it an operation."
+  },
+  {
+   "say": "We know, because somebody cracked this. {105|One hundred and five} pages, about {75,000|seventy-five thousand} signs, written in Germany in the {1700s|seventeen hundreds}."
+  },
+  {
+   "say": "In {2011|twenty eleven}, three researchers in America and Sweden treated it as a foreign language, with tools from machine translation."
+  },
+  {
+   "say": "First guess: the ordinary letters carry the message. Nonsense. Those letters were the trap. They are only spaces."
+  },
+  {
+   "say": "The strange signs did the talking. Slowly, they spoke German. Secret. Ceremony. The candidate."
+  },
+  {
+   "say": "The society called itself the Oculists, the eye people. Failed the blank page? They gave you spectacles. Still nothing? They washed your eyes. Then came the plucking."
+  },
+  {
+   "say": "Really cracked? Established. It reads as German. Though when it was solved, a few large signs still hid the names of people and groups."
+  },
+  {
+   "say": "To them, sight meant knowledge. So here is your test, candidate. This page is blank. Look closely. What do you read?"
+  }
+ ],
+ "ask": [
+  "What do",
+  "you read?"
+ ],
+ "caption": "A secret society of the 1700s asked new members to read a blank page, then plucked a hair from their eyebrow and called it an operation. We know because its coded book was cracked in 2011 with tools from machine translation. Here is your blank page: what do you read?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#CopialeCipher #SecretSociety #Codebreaking #History #WeighItYourself",
+ "sources": "Knight, Megyesi & Schaefer 2011, The Copiale Cipher, ACL Anthology W11-1202 · Uppsala University, Copiale project"
+}

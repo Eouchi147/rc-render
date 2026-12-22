@@ -1,0 +1,53 @@
+{
+ "id": "anastasia",
+ "code": "20.39",
+ "series": "The Lab Says",
+ "format": "lab",
+ "engine": "engine-people",
+ "title": "Anastasia: The Two Missing Children",
+ "hook": "Two children were missing.",
+ "claim": "Did all five Romanov children die in July 1918?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Two children were missing from the grave of Russia's last royal family. So had Anastasia lived?"
+  },
+  {
+   "say": "July {1918|nineteen eighteen}. The Tsar, his wife, their five children and four people who served them were killed in one night."
+  },
+  {
+   "say": "Two years later, a woman was pulled from a canal in Berlin. Many came to believe she was Anastasia. Courts argued for decades."
+  },
+  {
+   "say": "In {1991|nineteen ninety-one}, the grave was opened. Missing: Alexei, and one sister. Would you have kept hoping?"
+  },
+  {
+   "say": "First, the woman from Berlin. Her DNA did not match the family. It matched a relative of a Polish factory worker, Franziska Schanzkowska."
+  },
+  {
+   "say": "Then, in {2007|two thousand and seven}, seventy metres from the first grave, searchers found a second. A teenage girl, and a boy."
+  },
+  {
+   "say": "Their DNA fits this mother, this father, these sisters."
+  },
+  {
+   "say": "Did anyone escape? No. Established. Which grave held Anastasia, and which her sister Maria, DNA cannot say."
+  },
+  {
+   "say": "More than two hundred people have claimed to be one of those children. Why did so many want to believe them?"
+  }
+ ],
+ "ask": [
+  "Why did we want",
+  "to believe?"
+ ],
+ "caption": "For most of a century, people hoped one of the Romanov children had lived. In 2007 the last two were found, seventy metres from their family, and DNA confirmed who they were. Why do you think so many of us wanted to believe that Anastasia escaped?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Anastasia #Romanov #DNA #RussianHistory #WeighItYourself",
+ "sources": "Coble et al. 2009, PLoS ONE (doi:10.1371/journal.pone.0004838) · Stoneking et al. 1995, Nature Genetics (doi:10.1038/ng0195-9)",
+ "say_as": {
+  "Schanzkowska": "Shants-kofska",
+  "Alexei": "Alexay"
+ }
+}

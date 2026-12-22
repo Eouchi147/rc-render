@@ -1,0 +1,49 @@
+{
+ "id": "ninth-legion",
+ "code": "20.43",
+ "series": "Vanished",
+ "format": "vanished",
+ "engine": "engine-people",
+ "title": "The Lost Legion's Name Is on a Dutch Tile",
+ "hook": "Lost in Scotland? Check the tiles.",
+ "claim": "What happened to Rome's Ninth Legion?",
+ "verdict": "Open question",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "A Roman legion of about {5,000|five thousand} men drops out of history. Legend says Scotland swallowed it. So why is its stamp on a roof tile in the Netherlands?"
+  },
+  {
+   "say": "York, the year {108|one hundred and eight}. The Ninth Legion puts its name on a stone gateway. Its last dated trace in Britain."
+  },
+  {
+   "say": "A {1954|nineteen fifty-four} novel, The Eagle of the Ninth, made the massacre famous. No battlefield has ever been found."
+  },
+  {
+   "say": "In {1959|nineteen fifty-nine}, the tile turns up at Nijmegen, stamped by the Ninth. Later, a harness pendant nearby, with the same name."
+  },
+  {
+   "say": "So the legion moved? Perhaps only part of it. A tile tells you who was there, not how many."
+  },
+  {
+   "say": "Decades later, a column in Rome lists {33|thirty-three} legions. Look for the Ninth. It is gone."
+  },
+  {
+   "say": "How did it end? Open question. Some say a war in the East. A {2021|twenty twenty-one} study says Britain after all, around {122|one twenty-two}: beaten, then disbanded."
+  },
+  {
+   "say": "Three trails: Britain, the Rhine, the East. You have one spade, and one summer. Where do you dig?"
+  }
+ ],
+ "ask": [
+  "Where do",
+  "you dig?"
+ ],
+ "caption": "Rome's Ninth Legion is last dated in Britain in 108, on a gateway in York. Legend says Scotland swallowed it, but its stamp turned up on a roof tile in the Netherlands, and a 2021 study argues it was beaten in Britain after all. Where would you dig?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#NinthLegion #RomanBritain #Hadrian #Archaeology #WeighItYourself",
+ "sources": "Hodgson 2021, Britannia 52 (doi:10.1017/S0068113X21000015) · Campbell 2010, Ancient Warfare · Yorkshire Museum",
+ "say_as": {
+  "Nijmegen": "Nymaygen"
+ }
+}

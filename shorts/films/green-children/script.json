@@ -1,0 +1,49 @@
+{
+ "id": "green-children",
+ "code": "20.60",
+ "series": "You Decide",
+ "format": "you-decide",
+ "engine": "engine-people",
+ "title": "Two Green Children Beside a Wolf Pit",
+ "hook": "Found: two children. Colour: green.",
+ "claim": "Were two green-skinned children really found at Woolpit?",
+ "verdict": "Open question",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Two children stand beside a wolf pit. Nobody knows their language. And their skin is green."
+  },
+  {
+   "say": "Woolpit, in Suffolk, at harvest time, nearly {900|nine hundred} years ago. Two chroniclers tell the story."
+  },
+  {
+   "say": "For days the children refuse all food. Then somebody brings raw beans, and they eat."
+  },
+  {
+   "say": "The boy sickens and dies. The girl lives, learns English, and slowly loses her green. She says they came from Saint Martin's Land, where it is always twilight."
+  },
+  {
+   "say": "Reading one: a fairy tale. One version even has a cave, and bells that lead them into our world."
+  },
+  {
+   "say": "Reading two: lost Flemish children, turned greenish by an illness of diet. But would nobody in Suffolk recognise Flemish? And the battle in that theory came in {1173|eleven seventy-three}. The king in the story had been dead for {19|nineteen} years."
+  },
+  {
+   "say": "What can we check? That two men wrote it down: Established. That the children were green: Open question. No grave, no clothes, perhaps one witness behind both."
+  },
+  {
+   "say": "So it comes to you. Two lost, hungry children, or a very good story?"
+  }
+ ],
+ "ask": [
+  "Lost children,",
+  "or a good story?"
+ ],
+ "caption": "In twelfth century Suffolk, two chroniclers say, a boy and a girl with green skin turned up beside a wolf pit, speaking no known language and eating only raw beans. A fairy tale, or lost Flemish children with an illness of diet? Both readings have a hole in them. Lost children, or a good story?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#GreenChildren #Woolpit #Folklore #Suffolk #WeighItYourself",
+ "sources": "William of Newburgh, Historia rerum Anglicarum · Ralph of Coggeshall, Chronicon Anglicanum · Overall 2025, Preternature 14(1) · Clark 2024, The Green Children of Woolpit (University of Exeter Press) · Harris 1998 (the Flemish theory)",
+ "say_as": {
+  "Coggeshall": "Cog-shall"
+ }
+}

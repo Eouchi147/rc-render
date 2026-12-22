@@ -1,0 +1,49 @@
+{
+ "id": "napoleon-hair",
+ "code": "20.58",
+ "series": "Cold Case",
+ "format": "cold-case",
+ "engine": "engine-people",
+ "title": "The Poison Was in Everybody's Hair",
+ "hook": "Arsenic in Napoleon. And in Josephine.",
+ "claim": "Did stomach cancer, not arsenic, kill Napoleon?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "There was arsenic in Napoleon's hair. A lot of it. Murder? First, check his wife's."
+  },
+  {
+   "say": "Saint Helena, {1821|eighteen twenty-one}. The fallen emperor dies in exile, aged {51|fifty-one}."
+  },
+  {
+   "say": "In {1961|nineteen sixty-one}, a lab in Glasgow tests a pinch of hair cut just after his death. Arsenic, about {13|thirteen} times the normal level. A Swedish dentist says: poison."
+  },
+  {
+   "say": "Suspects? The jailers. The friends at his table. Who would you question first?"
+  },
+  {
+   "say": "In {2008|two thousand and eight}, Italian physicists put more hair in a nuclear reactor. Napoleon as a boy: arsenic. His son: arsenic. Josephine: arsenic. All about a hundred times more than people carry today."
+  },
+  {
+   "say": "Not a murder weapon. The air of the age. Green wallpaper dye may be one source."
+  },
+  {
+   "say": "And his doctors had described a stomach diseased almost from end to end."
+  },
+  {
+   "say": "Poisoned on purpose? The hair does not show it. Stomach cancer? Strong evidence, though no tissue was kept for a microscope."
+  },
+  {
+   "say": "The clue was real. It just pointed at everybody. Case closed, or not for you?"
+  }
+ ],
+ "ask": [
+  "Case closed,",
+  "or not?"
+ ],
+ "caption": "In 1961 a lab found arsenic in Napoleon's hair, and a murder story was born. In 2008 physicists tested hair from his childhood, his son and Josephine: all of it was full of arsenic too. The 1821 autopsy points to stomach cancer. Case closed, or not for you?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Napoleon #ColdCase #History #Forensics #WeighItYourself",
+ "sources": "Lugli et al. 2021, Virchows Archiv (doi:10.1007/s00428-021-03061-1) · Lugli et al. 2007, Nature Clinical Practice Gastroenterology & Hepatology (doi:10.1038/ncpgasthep0684) · Clemenza et al. 2008, Il Nuovo Saggiatore · Forshufvud et al. 1961, Nature"
+}

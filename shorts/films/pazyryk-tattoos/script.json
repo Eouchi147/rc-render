@@ -1,0 +1,50 @@
+{
+ "id": "pazyryk-tattoos",
+ "code": "20.57",
+ "series": "The Grave Speaks",
+ "format": "grave",
+ "engine": "engine-people",
+ "title": "Her Right Arm Is a Masterpiece",
+ "hook": "One arm brilliant. One arm practice?",
+ "claim": "Did two different artists tattoo the woman of Pazyryk?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Her right arm is a masterpiece. Her left arm looks like practice."
+  },
+  {
+   "say": "The Altai mountains, more than {2,000|two thousand} years ago. A woman of about {50|fifty} is buried beside a man and nine horses. Ice keeps her skin."
+  },
+  {
+   "say": "But it darkened, and her tattoos sank out of sight. In {2025|twenty twenty-five}, a team published what a camera sees in near infrared, light your eyes cannot catch."
+  },
+  {
+   "say": "Right arm: a tiger and a leopard, twisting around two horned animals. Every body bends with the arm. Fine lines, clever depth."
+  },
+  {
+   "say": "Left arm: a stag, drawn more simply. Both its front legs come out of the same side. Can you see it?"
+  },
+  {
+   "say": "All of it was poked in by hand. A tattooer on the team guessed four and a half hours for just the lower half of the right arm."
+  },
+  {
+   "say": "So who held the needle? Two artists? Plausible. One artist, with years of learning between the arms? The team says that fits too."
+  },
+  {
+   "say": "Somebody practised, and she wore it with the masterpiece. Two artists, or one who learned?"
+  }
+ ],
+ "ask": [
+  "Two artists, or",
+  "one who learned?"
+ ],
+ "caption": "More than 2,000 years ago in the Altai mountains, a woman was buried with tattoos that later vanished into her darkened skin. In 2025, near infrared images brought them back: a superb right arm, and a simpler left one. We drew the tattoos and left her in peace. Two artists, or one who learned?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Pazyryk #Tattoo #AncientArt #Archaeology #WeighItYourself",
+ "sources": "Caspari et al. 2025, Antiquity (doi:10.15184/aqy.2025.10150) · National Geographic, 2025 · Smithsonian Magazine, Aug 2025",
+ "say_as": {
+  "Pazyryk": "Pah-zih-rick",
+  "Altai": "Al-tie"
+ }
+}

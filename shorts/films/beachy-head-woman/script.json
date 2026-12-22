@@ -1,0 +1,49 @@
+{
+ "id": "beachy-head-woman",
+ "code": "20.53",
+ "series": "The Lab Says",
+ "format": "lab",
+ "engine": "engine-people",
+ "title": "Beachy Head Woman: Three Origins, One Life",
+ "hook": "Three answers. One woman.",
+ "claim": "Where did Beachy Head Woman come from?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This woman has come from three different places. She never moved. The evidence did."
+  },
+  {
+   "say": "In {2012|twenty twelve}, a box was found in Eastbourne Town Hall. Inside, a young woman from Roman Britain. The label said Beachy Head."
+  },
+  {
+   "say": "First answer. Experts studied her skull, and it seemed to fit African ancestry. She got a new face, and later a plaque."
+  },
+  {
+   "say": "Second answer. In {2017|twenty seventeen}, a little damaged DNA hinted at the Mediterranean, perhaps Cyprus. Too weak to publish."
+  },
+  {
+   "say": "Want to guess the third? In {2025|twenty twenty-five}, far better DNA. Her closest match: country people of Roman Britain."
+  },
+  {
+   "say": "The chemistry of her body fits the south coast of England. She probably had blue eyes and light hair."
+  },
+  {
+   "say": "A local woman? Strong evidence. The skull was the weak clue. People inside one group can differ as much as people from different groups."
+  },
+  {
+   "say": "Africans did live in Roman Britain. Other finds show that. She is simply not one of them."
+  },
+  {
+   "say": "One question, three answers, each time better evidence. Is that science failing, or working?"
+  }
+ ],
+ "ask": [
+  "Science failing,",
+  "or working?"
+ ],
+ "caption": "She was presented as an early Black Briton, then as perhaps from Cyprus. In 2025, much better DNA pointed to southern England. The woman never changed, the evidence did. Is that science failing, or science working?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#BeachyHeadWoman #RomanBritain #AncientDNA #HowScienceWorks #WeighItYourself",
+ "sources": "Walton et al. 2025, Journal of Archaeological Science (doi:10.1016/j.jas.2025.106445) · Natural History Museum, Dec 2025"
+}

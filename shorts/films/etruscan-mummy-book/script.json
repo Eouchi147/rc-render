@@ -1,0 +1,51 @@
+{
+ "id": "etruscan-mummy-book",
+ "code": "20.47",
+ "series": "Unread",
+ "format": "unread",
+ "engine": "engine-people",
+ "title": "The Mummy Wrapped in a Lost Book",
+ "hook": "A lost book, wrapped round her.",
+ "claim": "Can anyone read the Etruscan linen book of Zagreb?",
+ "verdict": "Mixed record",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "A woman in Egypt was wrapped for burial in strips of a book. You can read it aloud. Nobody can fully tell you what it says."
+  },
+  {
+   "say": "In the {1840s|eighteen forties}, a Croatian official, Mihajlo Barić, bought her for his collection. On the linen, there was writing."
+  },
+  {
+   "say": "One expert thought it was Egyptian. In {1892|eighteen ninety-two}, Jakob Krall saw the truth: Etruscan, from Italy."
+  },
+  {
+   "say": "It is the longest Etruscan text we have, about {1,300|thirteen hundred} readable words, and their only linen book known to survive."
+  },
+  {
+   "say": "Your turn. Say this one: vinum. You guessed it. Wine. Now this one: Nethuns. A god. Neptune. You are reading Etruscan."
+  },
+  {
+   "say": "But the language has no known parent, and no living child. What shows through is a calendar of rituals: dates, gods, offerings."
+  },
+  {
+   "say": "Can we read it? Mixed record. The sounds, yes. The full meaning, not yet. And how it reached Egypt, nobody knows."
+  },
+  {
+   "say": "The book is famous. She is not. A papyrus sold with her names another woman. Her own name is lost. What would you ask her?"
+  }
+ ],
+ "ask": [
+  "What would",
+  "you ask her?"
+ ],
+ "caption": "A woman in Egypt was wrapped for burial in strips of an Etruscan linen book, the longest Etruscan text we have. The letters can be read aloud, but much of the meaning is still lost, and so is her name. If you could ask her one thing, what would it be?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Etruscan #LiberLinteus #LostLanguages #Archaeology #WeighItYourself",
+ "sources": "Archaeological Museum in Zagreb · Uranić, Acta Antiqua Hungarica 46 · Belfiore 2010, Il Liber Linteus di Zagabria · Krall 1892",
+ "say_as": {
+  "Nethuns": "Nethoons",
+  "Barić": "Barich",
+  "Mihajlo": "Mihailo"
+ }
+}

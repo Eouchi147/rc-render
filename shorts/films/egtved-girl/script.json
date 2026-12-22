@@ -1,0 +1,49 @@
+{
+ "id": "egtved-girl",
+ "code": "20.55",
+ "series": "One Life",
+ "format": "one-life",
+ "engine": "engine-people",
+ "title": "The Skirt That Outlived Her Skeleton",
+ "hook": "Her bones vanished. Her skirt stayed.",
+ "claim": "Did the Egtved Girl come from the Black Forest?",
+ "verdict": "Mixed record",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Her bones are gone. Her hair, her nails and her little skirt are still here."
+  },
+  {
+   "say": "Denmark, about {3,400|three thousand four hundred} years ago. A girl of {16|sixteen} to {18|eighteen} is laid in a hollowed oak, on a cowhide. Someone leaves a yarrow flower. So it was summer."
+  },
+  {
+   "say": "In {2015|twenty fifteen}, scientists read her like a travel diary. Hair, tooth and nail hold strontium, a trace of the ground that fed you."
+  },
+  {
+   "say": "Their story: she grew up far away, perhaps in Germany's Black Forest, and kept travelling in her last two years."
+  },
+  {
+   "say": "Then, in {2019|twenty nineteen}, two geologists objected. Farm lime had skewed the map. On clean land, they said, her values turn up within {10|ten} kilometres of her grave."
+  },
+  {
+   "say": "Lime stays in the topsoil, came the answer. Her journey stands. A third voice says: a traveller, but from Scandinavia."
+  },
+  {
+   "say": "So, a girl from the Black Forest? Mixed record. The signal is real. Its meaning is still argued over."
+  },
+  {
+   "say": "One skirt, three possible lives. Which do you believe: the local girl, or the traveller?"
+  }
+ ],
+ "ask": [
+  "Local girl, or",
+  "traveller?"
+ ],
+ "caption": "Her bones dissolved in the oak coffin, but her hair, her nails and her corded skirt survived about 3,400 years. A 2015 study said the Egtved Girl came from far away, perhaps the Black Forest. A 2019 study said modern farm lime had skewed the map and she could be local. Local girl, or traveller?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#EgtvedGirl #BronzeAge #Denmark #Archaeology #WeighItYourself",
+ "sources": "Frei et al. 2015, Scientific Reports (doi:10.1038/srep10431) · Thomsen and Andreasen 2019, Science Advances (doi:10.1126/sciadv.aav8083) · Reply by R. Frei et al., Science of the Total Environment · National Museum of Denmark",
+ "say_as": {
+  "Egtved": "Ekt-ved"
+ }
+}

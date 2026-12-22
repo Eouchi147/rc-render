@@ -1,0 +1,52 @@
+{
+ "id": "ivory-lady",
+ "code": "20.54",
+ "series": "The Grave Speaks",
+ "format": "grave",
+ "engine": "engine-people",
+ "title": "One Tooth Unmade the Ivory Man",
+ "hook": "Richest grave. Wrong name.",
+ "claim": "Was the Ivory Man of Valencina a woman?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "The grandest grave of Copper Age Spain belonged to a man. Then somebody tested a tooth."
+  },
+  {
+   "say": "Valencina, near Seville, nearly five thousand years ago. One young person lies curled up, covered in red powder."
+  },
+  {
+   "say": "An elephant tusk frames the head. Beside the body, a flint dagger with an amber pommel."
+  },
+  {
+   "say": "In a layer above, ostrich eggshell. And a dagger of rock crystal with an ivory handle."
+  },
+  {
+   "say": "Archaeologists found it in {2008|two thousand and eight}. The bones looked male, so: the Ivory Man."
+  },
+  {
+   "say": "But tooth enamel keeps a protein that comes in an X version and a Y version. They tested two teeth. Guess. X, and no Y."
+  },
+  {
+   "say": "The Ivory Man was a woman? Strong evidence. What was she in life? Open question. The team sees a leader who earned her rank."
+  },
+  {
+   "say": "Nearby, the main room of a later tomb held twenty people. Fifteen were women, or probably women. Not one was identified as a man."
+  },
+  {
+   "say": "So give her a better title. You have seen the tusk, the crystal, the red powder. Queen, priestess or trader?"
+  }
+ ],
+ "ask": [
+  "Queen, priestess",
+  "or trader?"
+ ],
+ "caption": "The grandest known burial of Copper Age Iberia, near Seville, was called the Ivory Man for years. In 2023 a protein in the tooth enamel showed a woman. She lay with an elephant tusk, amber and flint, and above her a rock crystal dagger and ostrich eggshell. Queen, priestess or trader?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#IvoryLady #CopperAge #Seville #Archaeology #WeighItYourself",
+ "sources": "Cintas-Peña et al. 2023, Scientific Reports (doi:10.1038/s41598-023-36368-x) · García Sanjuán et al. 2013, European Journal of Archaeology",
+ "say_as": {
+  "Valencina": "Valen-theena"
+ }
+}

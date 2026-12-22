@@ -1,0 +1,55 @@
+{
+ "id": "cambyses-army",
+ "code": "20.42",
+ "series": "You Decide",
+ "format": "decide",
+ "engine": "engine-people",
+ "title": "The Lost Army: Sandstorm or Cover-Up?",
+ "hook": "50,000 men. Then nothing.",
+ "claim": "Was Cambyses' lost army beaten by a rebel?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Fifty thousand soldiers sit down to breakfast in the desert. Nobody ever sees them again."
+  },
+  {
+   "say": "That is how Herodotus tells it. Around {524|five twenty-four} BC, Cambyses of Persia holds Egypt. He sends an army west, to burn a famous oracle."
+  },
+  {
+   "say": "They reach an oasis. Then nothing. The oracle's people said a great south wind buried them in sand. Nobody else, Herodotus admits, knew."
+  },
+  {
+   "say": "In {2009|two thousand and nine}, two Italian brothers announced bones, weapons and jewellery. Egypt's antiquities chief called it unfounded."
+  },
+  {
+   "say": "Egyptologist Olaf Kaper says a sandstorm is highly unlikely to kill anyone. So what stops an army?"
+  },
+  {
+   "say": "At the Dakhla oasis, he read temple blocks carved for a rebel pharaoh, Petubastis. Perhaps the army was marching at him, and he won."
+  },
+  {
+   "say": "Later, King Darius crushed the revolt. The sandstorm, Kaper argues, hid the shame."
+  },
+  {
+   "say": "Beaten by a rebel? Plausible. But the blocks name a king, not a battle. And fifty thousand looks too many."
+  },
+  {
+   "say": "No battlefield. No bones. Two stories. You decide: storm, or cover-up?"
+  }
+ ],
+ "ask": [
+  "Sandstorm, or",
+  "cover-up?"
+ ],
+ "caption": "Herodotus says a sandstorm swallowed an army of fifty thousand in the Egyptian desert. Egyptologist Olaf Kaper thinks a rebel pharaoh beat them, and the storm was a cover story. Which do you believe, the storm or the cover-up?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#LostArmy #Herodotus #AncientEgypt #Persia #WeighItYourself",
+ "sources": "Kaper 2015, Petubastis IV in the Dakhla Oasis, in Political Memory in and after the Persian Empire · Herodotus, Histories 3.25 to 3.26 · Leiden University, June 2014",
+ "say_as": {
+  "Cambyses": "Kam-bye-seez",
+  "Petubastis": "Petoo-bastis",
+  "Kaper": "Kahper",
+  "Dakhla": "Dakla"
+ }
+}

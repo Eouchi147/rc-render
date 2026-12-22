@@ -1,0 +1,49 @@
+{
+ "id": "lindow-confession",
+ "code": "20.49",
+ "series": "Cold Case",
+ "format": "cold-case",
+ "engine": "engine-people",
+ "title": "He Confessed. The Skull Was Roman.",
+ "hook": "Not his wife's skull.",
+ "claim": "Was the skull from the Cheshire bog Malika de Fernandez?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "A skull made a man confess to killing his wife. It was not his wife's skull."
+  },
+  {
+   "say": "Cheshire, England, {1983|nineteen eighty-three}. Two peat workers see something round on a conveyor belt. They wash it. A human skull."
+  },
+  {
+   "say": "Close to that bog, a woman had vanished around {1961|nineteen sixty-one}. Malika de Fernandez, a portrait artist. Police had searched her husband's garden and found nothing."
+  },
+  {
+   "say": "Now they showed him the find, and he confessed. He had killed her, he said, and hidden her in the bog."
+  },
+  {
+   "say": "Then Oxford dated the skull. Take a guess. About {1,700|seventeen hundred} years old. Somebody from Roman Britain."
+  },
+  {
+   "say": "He tried to take it back. That December, a jury found him guilty of murder, eleven votes to one."
+  },
+  {
+   "say": "Was the skull Malika's? No. Established. Where is she? Open question. She has never been found."
+  },
+  {
+   "say": "The next summer, the same bog gave up Lindow Man, now in the British Museum."
+  },
+  {
+   "say": "He has a museum. She has no grave. You are on that jury, and the skull is not hers. Would you have convicted him?"
+  }
+ ],
+ "ask": [
+  "Would you have",
+  "convicted him?"
+ ],
+ "caption": "In 1983 a skull from a Cheshire peat bog led a man to confess to killing his wife, Malika de Fernandez, who had vanished about 1961. The skull turned out to be about 1,700 years old. A jury convicted him on his own words, and Malika has never been found. Would you have convicted him?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#ColdCase #LindowMan #BogBodies #TrueHistory #WeighItYourself",
+ "sources": "Gowlett et al. 1986, in Lindow Man: The Body in the Bog (British Museum Publications) · Science History Institute, Distillations, 2019"
+}

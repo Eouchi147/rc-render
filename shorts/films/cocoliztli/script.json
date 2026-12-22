@@ -1,0 +1,56 @@
+{
+ "id": "cocoliztli",
+ "code": "20.52",
+ "series": "The Lab Says",
+ "format": "lab",
+ "engine": "engine-people",
+ "title": "Mexico, 1545: A Suspect in the Teeth",
+ "hook": "Millions died. Of what?",
+ "claim": "Did Salmonella cause the epidemic of 1545 in Mexico?",
+ "verdict": "Plausible",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Nearly five hundred years ago, a sickness killed millions in Mexico. We still do not agree on what it was."
+  },
+  {
+   "say": "{1545|Fifteen forty-five}. High fever. Bleeding from the nose. In Nahuatl they called it cocoliztli: the pestilence."
+  },
+  {
+   "say": "One estimate says five to fifteen million died. Some researchers think that is too high. Nobody doubts the disaster."
+  },
+  {
+   "say": "At Teposcolula-Yucundaa, a Mixtec town in Oaxaca, hundreds were buried in the main square. Then the town itself moved away."
+  },
+  {
+   "say": "In {2018|twenty eighteen}, a lab searched their teeth for DNA. Ten of {24|twenty-four} people carried the same Salmonella, one that causes enteric fever."
+  },
+  {
+   "say": "Case closed? You be the judge. Carrying a germ is not the same as dying of it. And a DNA test can miss some viruses."
+  },
+  {
+   "say": "Others suspect a bleeding fever spread by rodents. Drought and forced labour had left people weak."
+  },
+  {
+   "say": "Was Salmonella there? Established. Was it the killer? Plausible."
+  },
+  {
+   "say": "These were families, not a riddle, and their descendants live in Mexico today. One killer, or several at once? What do you think?"
+  }
+ ],
+ "ask": [
+  "One killer,",
+  "or several?"
+ ],
+ "caption": "In 1545 an epidemic that people called cocoliztli swept Mexico and killed millions. In 2018 researchers found Salmonella Paratyphi C in the teeth of 10 of 24 people buried in one Mixtec town. It is a strong suspect, not a closed case. One killer, or several at once?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Mexico #AncientDNA #HistoryOfMedicine #Mixtec #WeighItYourself",
+ "sources": "Vågene et al. 2018, Nature Ecology & Evolution (doi:10.1038/s41559-017-0446-6) · Acuna-Soto et al. 2002, Emerging Infectious Diseases (doi:10.3201/eid0804.010175)",
+ "say_as": {
+  "Teposcolula-Yucundaa": "Teh-pos-ko-loo-la Yoo-koon-dah",
+  "Nahuatl": "Nah-wattle",
+  "cocoliztli": "koko-leest-lee",
+  "Mixtec": "Meess-tek",
+  "Oaxaca": "Wa-ha-ka"
+ }
+}

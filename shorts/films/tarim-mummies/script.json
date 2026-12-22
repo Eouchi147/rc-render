@@ -1,0 +1,50 @@
+{
+ "id": "tarim-mummies",
+ "code": "20.56",
+ "series": "In Their Genes",
+ "format": "genes",
+ "engine": "engine-people",
+ "title": "Buried in Boats, in a Desert, With Cheese",
+ "hook": "Desert boats. Cheese on their necks.",
+ "claim": "Were the Tarim mummies migrants from the far west?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "They were buried in boats, in a desert, with cheese on their necks."
+  },
+  {
+   "say": "The Tarim Basin, about {4,000|four thousand} years ago. Dry sand kept their faces, their felt and their woven wool."
+  },
+  {
+   "say": "Some looked western. So scholars wrote them a journey: herders from the Black Sea steppe, or farmers from Central Asia."
+  },
+  {
+   "say": "Before the genes speak, your guess: newcomers, or locals?"
+  },
+  {
+   "say": "In {2021|twenty twenty-one}, {13|thirteen} of the oldest mummies gave up their DNA. No trace of those migrants. Most of their ancestry came from an Ice Age people who had nearly vanished elsewhere."
+  },
+  {
+   "say": "Alone in their genes, but not at the table. Wheat came from the west, millet from the east. And in {2024|twenty twenty-four}, that cheese was tested: the oldest known, about {3,600|three thousand six hundred} years old."
+  },
+  {
+   "say": "So, migrants from the far west? The genes say no: a deep local people. Strong evidence. But that is thirteen people, and nobody knows their language."
+  },
+  {
+   "say": "They took their favourite food along for ever. What would you want around your neck?"
+  }
+ ],
+ "ask": [
+  "What food goes",
+  "with you?"
+ ],
+ "caption": "Boat-shaped coffins in a desert, woven wool, and cheese smeared on their necks. The Tarim mummies were long thought to be migrants from the west, until 13 genomes in 2021 pointed to a deep local people. In 2024 their cheese turned out to be the oldest known, about 3,600 years old. What food would you take with you for ever?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#TarimMummies #AncientDNA #BronzeAge #Cheese #WeighItYourself",
+ "sources": "Zhang et al. 2021, Nature (doi:10.1038/s41586-021-04052-7) · Liu et al. 2024, Cell (doi:10.1016/j.cell.2024.08.008) · Max Planck Society",
+ "say_as": {
+  "Tarim": "Tah-reem",
+  "kefir": "keh-feer"
+ }
+}

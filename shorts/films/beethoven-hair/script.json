@@ -1,0 +1,49 @@
+{
+ "id": "beethoven-hair",
+ "code": "20.37",
+ "series": "The Lab Says",
+ "format": "lab",
+ "engine": "engine-people",
+ "title": "Beethoven's Famous Hair Was a Woman's",
+ "hook": "This lock fooled the experts.",
+ "claim": "Did a failing liver, not lead, kill Beethoven?",
+ "verdict": "Plausible",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "The most famous lock of Beethoven's hair came from a woman. It had helped convince the world that lead poisoned him."
+  },
+  {
+   "say": "In {1802|eighteen oh two}, going deaf, he asked that his illness be made public after his death."
+  },
+  {
+   "say": "He died in {1827|eighteen twenty-seven}. In {2023|twenty twenty-three}, geneticists tested eight locks. How many were really his? Take a guess."
+  },
+  {
+   "say": "Five, almost certainly. The famous one, the Hiller lock, was not. Its lead tells us nothing about him."
+  },
+  {
+   "say": "His real hair showed hepatitis B, months before he died, and genes that raise the risk of liver disease. Add alcohol, and a liver is in trouble."
+  },
+  {
+   "say": "Then a twist. In {2024|twenty twenty-four}, two real locks showed high lead after all, {64|sixty-four} and {95|ninety-five} times normal. Not enough to kill him, say the authors."
+  },
+  {
+   "say": "So, his liver? Plausible. His deafness? No simple answer in his genes."
+  },
+  {
+   "say": "One more secret: his Y chromosome does not match five living Beethovens. Somewhere up that line, a father was not the father."
+  },
+  {
+   "say": "He never asked about that. Would you let your hair talk?"
+  }
+ ],
+ "ask": [
+  "Would you let",
+  "your hair talk?"
+ ],
+ "caption": "The most famous lock of Beethoven's hair came from a woman, so the lead in it says nothing about him. Five other locks are almost certainly his, and they point to hepatitis B, a liver at risk, and a family secret. Would you let your own hair talk?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Beethoven #AncientDNA #ClassicalMusic #History #WeighItYourself",
+ "sources": "Begg et al. 2023, Current Biology (doi:10.1016/j.cub.2023.02.041) · Rifai et al. 2024, Clinical Chemistry (doi:10.1093/clinchem/hvae054) · University of Cambridge"
+}
