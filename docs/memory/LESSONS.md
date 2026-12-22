@@ -23,4 +23,5 @@ L8 · 22 Dec 2026 · While applying the Palestine rule, a cited paper's real tit
 L9 · 22 Dec 2026 · Runs failed in several batches at the install step: a slow mirror, then `timeout sudo sh -c apt-get` stopped the shell and left apt-get holding the lock, so every retry failed. ubuntu-latest also moved to 26.04, which Playwright 1.56 does not know. Rule: install with shorts/tools/apt.sh, pin ubuntu-24.04, and end an install step with a check that the program is there.
 
 L10 · 22 Dec 2026 · Other batches merged this branch, its job files started again there, and the second runs replaced four finished drafts and four voice takes after they had been checked. Rule: a lane starts nothing on a merge commit, and the file in the release is checked again right before it is published.
-- 22 Dec 2026: three Lost Worlds texts said "this month", "this year" or "last year", which goes wrong in a film posted months later. Rule: a script or caption names the month and year, never a time relative to now.
+
+L11 · 22 Dec 2026 · Three Lost Worlds texts said "this month", "this year" or "last year", which goes wrong in a film posted months later. Rule: a script or caption names the month and year, never a time relative to now.
