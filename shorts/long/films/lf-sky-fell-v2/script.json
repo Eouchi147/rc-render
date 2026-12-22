@@ -1,0 +1,561 @@
+{
+ "id": "lf-sky-fell-v2",
+ "code": "23.62",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Who turned off the heating?",
+ "title": "Who Turned Off the Heating?",
+ "yt_title": "Who Turned Off the Heating? (12,900 Years Ago)",
+ "hook": "The heating went off for 1,200 years.",
+ "claim": "Did a comet bring back the cold of the Ice Age?",
+ "verdict": "Awaiting discovery",
+ "narrator": "f",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Hello. You called about the heating? Let me look at my notes. The address is planet Earth, the northern half. The problem is that it was getting warm, and then the heating went off. And it stayed off for twelve hundred years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And when was this? About twelve thousand nine hundred years ago. People have been fighting about this for a long time.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Some of them say that a comet did it. And six days before we wrote this film, there was a new report. So let me get my tools.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The logbook",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "First, I always ask for the logbook. And you have a very good one. It is in Greenland. Every year, snow falls, and it makes a thin layer. So the ice is a diary, and we can count the years, one by one.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Here is what it says. The Ice Age was ending. The big ice was melting, forests were moving north, and people were walking into new land.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And then, in the middle of Greenland, it got about nine degrees colder. Not in a thousand years. In less than one life.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Is it only Greenland? No. In a small, round lake in Germany, the mud has layers, too. And there, the wind changed from one year to the next.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "This cold time has a name. It is the Younger Dryas. A dryas is a small, white flower that likes the cold. People found its leaves in old mud, far to the south of where it lives now. So a flower told us first.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And about eleven thousand seven hundred years ago, the heating came on again. Also very fast. So somebody turned it off, and somebody turned it on. So who was in the house that day?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The noise upstairs",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "The first person I spoke to said, it came from upstairs. In {2007|two thousand and seven}, a team of scientists wrote that a comet broke into pieces over North America. There were fires. The ice broke. And the whole north went cold.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And they had clues. In many places in North America, there is a dark line in the ground. Under it, you find the tools of the Clovis people, and the bones of mammoths. Above it, you do not find them any more.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And at the bottom of that dark line, the team found small things. Little balls of melted rock. Soot from fires. And diamonds that are too small to see. They say that they found this layer on four continents.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then there was the ice. In {2013|twenty thirteen}, another team looked at Greenland, and they saw a jump in platinum.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is a metal that is rare on the ground, but some rocks from space have a lot of it. And it was very near the start of the cold.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in Syria, in an old village called Abu Hureyra, they found drops of glass. The team says that this glass needed more than two thousand two hundred degrees. That is a big noise from upstairs. So I went up to look.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "No hole in the roof",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "First question. Where is the hole? Nobody has found a crater of that age. There is one under the ice in Greenland, and people were excited. Then they dated it. It is fifty-eight million years old.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But let us be fair. In {1908|nineteen oh eight}, a rock from space blew up over Siberia. Eighty million trees fell down. And it left no big hole. So no hole does not mean no comet.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then other teams looked for the little balls. In {2009|two thousand and nine}, one team went to seven places, and they did not find the jump.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The comet team said, you did it the wrong way. Other people found the same small things in dark layers that are much older, and much younger.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And then, the dates. If it was one big bang, then it was one day. So every place must have the same date.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2014|twenty fourteen}, a team checked twenty-nine places. Only three of them had good dates at the right time. The comet team counted again, and they say that it does fit.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Have you seen the Carolina Bays? They are half a million strange, oval holes in the east of America. Some people say that the comet made them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But sand can tell you when it last saw the Sun. And these holes were made at many different times, over a hundred thousand years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the roof has no hole, and the neighbours are still shouting. In {2026|twenty twenty-six}, a journal took back two of the comet papers. The authors do not agree with that. And the same year, they wrote about new finds in Greenland, and in Sweden.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The boiler",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "But a good engineer does not only look at the roof. We go down to the boiler. And the boiler of the north is the Atlantic Ocean.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It works like this. Warm water comes from the south. In the north, it gives its heat to the air.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then it is cold, and salty, and heavy. So it goes down, and it goes back south, along the bottom. And that pulls more warm water in.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now, pour a lot of fresh water on top. Fresh water is light. It does not go down. It sits there, like a lid on a pot. The boiler slows down. And the north gets cold.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And was there a lot of fresh water? Oh, yes. The ice over Canada was melting, and next to it was a lake, bigger than all the Great Lakes together. Only ice was holding it back. And ice is a very bad wall.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But for years, nobody could find where the water went out. Then, in {2018|twenty eighteen}, a team looked at the mud at the bottom of the Arctic.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there it was. A flood, down the Mackenzie River, in the far north of Canada. It started when the cold started. And it went on for about seven hundred years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And that big leak can also tell us why the cold was so long. But a leak can start slowly. So did something kick the boiler?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The new report",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "This part is new. It came out on the sixteenth of December, {2026|twenty twenty-six}. A team took ice from Greenland, from exactly the time when the cold began. And they looked for everything. Ash. Sulfur. And that platinum.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "First, the platinum. It was the best clue for the comet. They looked at the same ice, at the same depth. They took off the dirty outside. And there was no jump. They think that the first piece of ice was probably not clean.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And one year before, another team had said that the platinum may have come from a volcano in Iceland. So one team said comet, one team said volcano, and now, one team says, what platinum? Somebody has to look again.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But they did find something. A very big volcano. Its sulfur went high up into the sky, and it hid the Sun.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The volcano was in the tropics, not in the north. The ash looks a bit like the ash of Mount Pelée, on the island of Martinique. But they are not sure.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And within about four years, Greenland was colder. That is close! But here is the problem. After about five years, it got better again. A volcano is a cold shower. It is not twelve hundred years of winter.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the team says it like this. Maybe the boiler was already weak, because of all that water. And then the volcano gave it a kick. Not one reason. Two.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The people in the house",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "And what about the people? Because there were people in this house. In America, the Clovis tools stop. And around that time, the mammoths and the big horses go. Was it the cold? Was it the hunters? Was it both? People are still arguing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In Syria, in that village with the glass, life was good before. They had wild wheat, and nuts, and gazelles. Then it got cold and dry, and the wild plants went away.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And one expert thinks that this is when they started to put seeds in the ground. If he is right, they were some of the first farmers in the world.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But other experts look at the same seeds, and they see people who ate many different things, because they were hungry. And the glass?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Another team says that you can also get glass drops when a house burns. The comet team says, not at that heat.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But when the heating came on again, people did something new. They stood up big stones at Gobekli Tepe. And about a thousand years later, there were real fields. So your bread comes from the world after this cold.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, here is your bill. The heating went off, very fast, for twelve hundred years. Established. It is in the ice, and in the mud. Why? A flood of fresh water, that slowed down the ocean. Strong evidence.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A volcano that gave it a kick? Plausible. But the report is brand new. A comet? Awaiting discovery. It is possible.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But there is no crater, and its best clue is in trouble. And the Carolina Bays, as holes from that comet? Ruled out. They have the wrong dates.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? A crater of the right age. Or the same layer, with the same date, in many places, found by people who do not know what they are looking for. Like when you taste a drink with your eyes closed.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And one more thing, before I go. That boiler is still running. It is the same ocean, and the ice in Greenland is melting again.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Scientists expect the boiler to slow down in this century. How much? That is a big argument, and they are measuring it right now.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So keep your logbook. And tell me. Who turned off the heating? Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "A cold of 1,200 years",
+   "grade": "Established"
+  },
+  {
+   "claim": "Fresh water slowed the ocean",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "A volcano gave it a kick",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "A comet did it",
+   "grade": "Awaiting discovery"
+  },
+  {
+   "claim": "The Carolina Bays are craters",
+   "grade": "Ruled out"
+  }
+ ],
+ "comment_prompt": "Comet, flood or volcano: who turned off the heating?",
+ "description": "The north was warming up after the Ice Age. Then the heating went off for 1,200 years. Who did it? We send a repair engineer to planet Earth: the logbook in the ice, the comet upstairs, the boiler in the Atlantic, and a volcano in a report from December 2026.\n\n{chapters}\n\nThe verdicts\nA sudden cold of 1,200 years: Established\nFresh water slowed the ocean: Strong evidence\nA volcano gave it a kick: Plausible\nA comet did it: Awaiting discovery\nThe Carolina Bays are its craters: Ruled out\n\nWhat would change our minds: a crater of the right age, or one layer with one date in many places, found in blind tests.\n\nSources\nRo et al. 2026, doi:10.1038/s41467-026-79916-5\nKennett et al. 2026, doi:10.14293/ACI.2026.0007\nMoore et al. 2026, doi:10.14293/S2199-1006.1.SOR.2026.0004.v1\nRasmussen et al. 2006, doi:10.1029/2005JD006079\nBuizert et al. 2014, doi:10.1126/science.1254961\nBrauer et al. 2008, doi:10.1038/ngeo263\nFirestone et al. 2007, doi:10.1073/pnas.0706977104\nPetaev et al. 2013, doi:10.1073/pnas.1303924110\nMoore et al. 2020, doi:10.1038/s41598-020-60867-w\nKenny et al. 2022, doi:10.1126/sciadv.abm2434\nSurovell et al. 2009, doi:10.1073/pnas.0907857106\nPigati et al. 2012, doi:10.1073/pnas.1200296109\nMeltzer et al. 2014, doi:10.1073/pnas.1401150111\nKennett et al. 2015, doi:10.1073/pnas.1507146112\nThy et al. 2015, doi:10.1016/j.jas.2014.11.027\nMoore et al. 2019, doi:10.1038/s41598-019-51552-8\nBroecker et al. 1989, doi:10.1038/341318a0\nKeigwin et al. 2018, doi:10.1038/s41561-018-0169-6\nGreen et al. 2025, doi:10.1371/journal.pone.0331811\nHolliday et al. 2023, doi:10.1016/j.earscirev.2023.104502\nPLOS 2026, doi:10.1371/journal.pone.0342620\nPLOS ONE Editors 2026, Retraction\nHillman et al. 2001, doi:10.1191/095968301678302823\nColledge 2010, doi:10.1179/146141010X12640787648504",
+ "caption": "The Ice Age was ending. Then the heating went off for 1,200 years. Was it a comet, a flood or a volcano? A report from 16 December 2026 looked at the same ice again, and the best clue for the comet was not there. Verdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#IceAge #YoungerDryas #Comet #Volcano #Climate #WeighItYourself",
+ "sources": [
+  "Rasmussen S. O. et al. 2006, Journal of Geophysical Research 111: D06102, doi:10.1029/2005JD006079",
+  "Buizert C. et al. 2014, Science 345: 1177-1180, doi:10.1126/science.1254961",
+  "Brauer A. et al. 2008, Nature Geoscience 1: 520-523, doi:10.1038/ngeo263",
+  "Firestone R. B. et al. 2007, PNAS 104(41): 16016-16021, doi:10.1073/pnas.0706977104",
+  "Petaev M. I. et al. 2013, PNAS 110(32): 12917-12920, doi:10.1073/pnas.1303924110",
+  "Moore A. M. T. et al. 2020, Scientific Reports 10: 4185, doi:10.1038/s41598-020-60867-w",
+  "Kenny G. G. et al. 2022, Science Advances 8(10): eabm2434, doi:10.1126/sciadv.abm2434",
+  "Surovell T. A. et al. 2009, PNAS 106(43): 18155-18158, doi:10.1073/pnas.0907857106",
+  "Pigati J. S. et al. 2012, PNAS 109(19): 7208-7212, doi:10.1073/pnas.1200296109",
+  "Meltzer D. J. et al. 2014, PNAS 111(21): E2162-E2171, doi:10.1073/pnas.1401150111",
+  "Kennett J. P. et al. 2015, PNAS 112(32): E4344-E4353, doi:10.1073/pnas.1507146112",
+  "Thy P., Willcox G., Barfield G. H., Fuller D. Q. 2015, Journal of Archaeological Science 54: 193-209, doi:10.1016/j.jas.2014.11.027",
+  "Moore C. R. et al. 2019, Scientific Reports 9: 15121, doi:10.1038/s41598-019-51552-8",
+  "Broecker W. S., Kennett J. P., Flower B. P., Teller J. T., Trumbore S., Bonani G., Wolfli W. 1989, Nature 341: 318, doi:10.1038/341318a0",
+  "Keigwin L. D. et al. 2018, Nature Geoscience 11: 599-604, doi:10.1038/s41561-018-0169-6",
+  "Green C. E. et al. 2025, PLOS ONE 20(9): e0331811, doi:10.1371/journal.pone.0331811",
+  "Holliday V. T. et al. 2023, Earth-Science Reviews 247: 104502, doi:10.1016/j.earscirev.2023.104502",
+  "PLOS ONE Editors 2026, Retraction: Shocked quartz at the Younger Dryas onset (12.8 ka) supports cosmic airbursts/impacts, PLOS ONE, doi:10.1371/journal.pone.0342620",
+  "PLOS ONE Editors 2026, Retraction: A 12,800-year-old layer with cometary dust, microspherules, and platinum anomaly recorded in multiple cores from Baffin Bay, PLOS ONE (11 February 2026)",
+  "Hillman G. et al. 2001, The Holocene 11(4): 383-393, doi:10.1191/095968301678302823",
+  "Colledge S., Conolly J. 2010, Environmental Archaeology 15(2): 124-138, doi:10.1179/146141010X12640787648504",
+  "Ro, S. et al. 2026, Large volcanic eruption at the onset of the Younger Dryas constrained by Greenland ice cores, Nature Communications 17: 12473, doi:10.1038/s41467-026-79916-5",
+  "Kennett, J. P. et al. 2026, Platinum-group elements, shocked quartz, and nanodiamonds in a Greenland ice-margin sequence, Airbursts and Cratering Impacts 4, doi:10.14293/ACI.2026.0007",
+  "Moore, C. R. et al. 2026, Laacher See Tephra and a discrete Younger Dryas Boundary layer in southernmost Sweden, ScienceOpen Research, doi:10.14293/S2199-1006.1.SOR.2026.0004.v1"
+ ],
+ "facts": [
+  {
+   "fact": "Greenland's annual-layer chronology (GICC05) dates the onset of the Younger Dryas to 12,896 years before AD 2000 (maximum counting error 138 years), its end to 11,703 (99 years) and the onset of the Bolling warm phase to 14,692 (186 years); layers are counted from seasonal signals, spring dust and summer chemistry. Said as 'about 12,900', 'about 11,700', 'about 14,700', 'twelve hundred years' and 'less than two thousand years later'.",
+   "source": "Rasmussen et al. 2006, JGR 111: D06102, doi:10.1029/2005JD006079 (Table 4 and section on annual layers)"
+  },
+  {
+   "fact": "Central Greenland (GISP2) warmed by about 14.4 +/- 1.9 C at the Bolling onset and cooled by about 9.2 +/- 0.9 C at the Younger Dryas onset (said: 'about fourteen degrees', 'about nine degrees colder').",
+   "source": "Buizert et al. 2014, Science 345: 1177, doi:10.1126/science.1254961"
+  },
+  {
+   "fact": "In the annually layered sediments of a German crater lake (Meerfelder Maar, Eifel) the Younger Dryas begins at 12,679 varve years BP, with an abrupt wind shift 'from one year to the next'. Derived: GICC05's 12,896 b2k equals 12,846 years BP, so the lake's onset is about 167 years later (said: 'more than a century and a half later').",
+   "source": "Brauer et al. 2008, Nature Geoscience 1: 520-523, doi:10.1038/ngeo263; Rasmussen et al. 2006"
+  },
+  {
+   "fact": "Firestone and 25 co-authors (2007) proposed that one or more extraterrestrial objects exploded over northern North America about 12,900 years ago, partially destabilising the Laurentide Ice Sheet (its meltwater disrupting Atlantic circulation) and triggering the cooling; a black layer at about 50 Clovis-age sites, with megafauna bones and Clovis tools below it but not within or above; a thin basal layer with magnetic grains with iridium, magnetic microspherules, charcoal, soot, carbon spherules, glass-like carbon with nanodiamonds and fullerenes; the layer reported in at least 15 Carolina Bays.",
+   "source": "Firestone et al. 2007, PNAS 104(41): 16016-16021, doi:10.1073/pnas.0706977104; black mat: Haynes 2008, PNAS, doi:10.1073/pnas.0800560105"
+  },
+  {
+   "fact": "Spherules reported at 18 sites across North America, Europe and the Middle East; an estimated 10 million tonnes over about 50 million km2. Derived: Earth's surface is about 510 million km2, so about a tenth.",
+   "source": "Wittke et al. 2013, PNAS 110(23): E2088-E2097, doi:10.1073/pnas.1301760110"
+  },
+  {
+   "fact": "In the GISP2 Greenland ice core, near the Younger Dryas onset, platinum rises at least 100-fold over about 14 years and drops back over about 7 years (found by Petaev's team, separate from the founding comet paper).",
+   "source": "Petaev et al. 2013, PNAS 110(32): 12917-12920, doi:10.1073/pnas.1303924110"
+  },
+  {
+   "fact": "Abu Hureyra (Syria, on the Euphrates) was excavated in 1972-73 before the Tabqa Dam flooded it under Lake Assad; in 2020 Moore and colleagues reported meltglass in its Younger Dryas boundary layer, splashed on building material and animal bones, with melting temperatures above 2,200 C; Kennett: 'such high temperatures would completely melt an automobile in less than a minute'.",
+   "source": "Moore et al. 2020, Scientific Reports 10: 4185, doi:10.1038/s41598-020-60867-w; UCSB news release, 6 March 2020; project case page younger-dryas-impact"
+  },
+  {
+   "fact": "Greenland's Hiawatha impact structure, once suggested as a candidate, is about 58 million years old; no crater dates to the Younger Dryas onset.",
+   "source": "Kenny et al. 2022, Science Advances 8(10): eabm2434, doi:10.1126/sciadv.abm2434; Holliday et al. 2014, doi:10.1002/jqs.2724; Holliday et al. 2023, doi:10.1016/j.earscirev.2023.104502"
+  },
+  {
+   "fact": "Surovell and colleagues (2009) sampled seven sites, two of them examined by Firestone et al., and could not reproduce the results (no magnetic microspherule peaks).",
+   "source": "Surovell et al. 2009, PNAS 106(43): 18155-18158, doi:10.1073/pnas.0907857106"
+  },
+  {
+   "fact": "LeCompte and colleagues (2012) replied that the 2009 study used flawed protocols and reported spherules at Blackwater Draw, Topper and a Maryland site; critics note several authors were linked to the original team (said only as 'Supporters replied that the testers had used the wrong methods').",
+   "source": "LeCompte et al. 2012, PNAS; NC State University news release, 17 September 2012"
+  },
+  {
+   "fact": "Daulton, Pinter and Scott (2010) found that the claimed nanodiamonds in carbon spherules were graphene and graphene/graphane-oxide aggregates, not diamond.",
+   "source": "Daulton et al. 2010, PNAS 107(37): 16043-16047, doi:10.1073/pnas.1003904107"
+  },
+  {
+   "fact": "Pinter et al. (2011): of the 12 original lines of evidence, seven had so far turned out to be non-reproducible.",
+   "source": "Pinter et al. 2011, Earth-Science Reviews 106: 247-264, doi:10.1016/j.earscirev.2011.02.005"
+  },
+  {
+   "fact": "Black mats ranging from about 6,000 to more than 40,000 years old in the south-western US and the Atacama Desert of northern Chile hold elevated 'impact markers', which arise from ordinary wetland processes.",
+   "source": "Pigati et al. 2012, PNAS 109(19): 7208-7212, doi:10.1073/pnas.1200296109"
+  },
+  {
+   "fact": "Of 29 sites claimed to hold the boundary layer, only 3 fall within the proponents' own time window for the Younger Dryas onset.",
+   "source": "Meltzer et al. 2014, PNAS 111(21): E2162-E2171, doi:10.1073/pnas.1401150111"
+  },
+  {
+   "fact": "A critical review found an age discrepancy of up to two centuries between sites linked to the proposed event, while noting that some evidence cannot fully be explained.",
+   "source": "van Hoesel et al. 2014, Quaternary Science Reviews 83: 95-114, doi:10.1016/j.quascirev.2013.10.033"
+  },
+  {
+   "fact": "Bayesian modelling of 354 dates from 23 sections in 12 countries on four continents puts the boundary layer at 12,835 to 12,735 cal BP (95%), a single century (said: 'more than three hundred and fifty dates', 'within a single century'); also the source for 'four continents' in the hook.",
+   "source": "Kennett et al. 2015, PNAS 112(32): E4344-E4353, doi:10.1073/pnas.1507146112"
+  },
+  {
+   "fact": "Similar glassy (scoria) droplets occur at four northern Syrian sites dated from about 13,000 to 10,000 years ago (a 3,000-year spread) and formed in burning buildings of mud brick and straw; Moore and colleagues reply that minerals in their glass required temperatures above 2,200 C.",
+   "source": "Thy et al. 2015, Journal of Archaeological Science 54: 193-209, doi:10.1016/j.jas.2014.11.027 (UC Davis news, 6 January 2015); Moore et al. 2020"
+  },
+  {
+   "fact": "In 1989 Broecker, Kennett and colleagues argued that the Younger Dryas began when Laurentide meltwater (Lake Agassiz) was diverted from the Mississippi to the St Lawrence; co-author James P. Kennett (UC Santa Barbara) later co-led the impact hypothesis.",
+   "source": "Broecker et al. 1989, Nature 341: 318, doi:10.1038/341318a0; Firestone et al. 2007; Kennett et al. 2015"
+  },
+  {
+   "fact": "Broecker and colleagues (2010): the Lake Agassiz flood scenario 'has fallen from favor due to lack of a clear geomorphic signature at the correct time and place'; the Younger Dryas looks like an integral part of the deglacial sequence.",
+   "source": "Broecker et al. 2010, Quaternary Science Reviews 29: 1078-1081, doi:10.1016/j.quascirev.2010.02.019"
+  },
+  {
+   "fact": "Beaufort Sea cores record a flood of meltwater, ice and sediment to the Arctic via the Mackenzie River, beginning about 12,940 +/- 150 years ago and lasting about 700 years, virtually the same as the Younger Dryas onset in Greenland ice (12,850 +/- 140).",
+   "source": "Keigwin et al. 2018, Nature Geoscience 11: 599-604, doi:10.1038/s41561-018-0169-6"
+  },
+  {
+   "fact": "Re-examined on updated chronologies, the Greenland platinum spike begins about 45 years after the Younger Dryas cooling began and lasts about 14 years, more consistent with an Icelandic fissure eruption than an instantaneous event.",
+   "source": "Green et al. 2025, PLOS ONE 20(9): e0331811, doi:10.1371/journal.pone.0331811 (45 years: J. Baldini's summary in The Conversation, republished by Space.com, 2025)"
+  },
+  {
+   "fact": "Holliday et al. 2023, 'Comprehensive refutation of the YDIH', has 13 authors, among them M. I. Petaev, first author of the 2013 platinum paper; Sweatman, Powell and West replied in the same journal in 2024 that differences of interpretation cannot falsify the hypothesis; Holliday and colleagues answered with a rebuttal.",
+   "source": "Holliday et al. 2023, Earth-Science Reviews 247: 104502, doi:10.1016/j.earscirev.2023.104502; Sweatman et al. 2024, doi:10.1016/j.earscirev.2024.104960; Holliday et al. 2024, doi:10.1016/j.earscirev.2024.104961"
+  },
+  {
+   "fact": "Retractions: Scientific Reports retracted the 2021 Tall el-Hammam airburst paper (corresponding author Allen West) in April 2025; PLOS ONE retracted two 2025 papers on 11 February 2026, on shocked quartz at the Younger Dryas onset and on a 12,800-year-old layer in Baffin Bay cores (corresponding author Christopher Moore), citing missing data and age-model problems; the authors disagreed ('strongly disagree', West; 'confident in the integrity of the data', Moore).",
+   "source": "PLOS ONE retraction, doi:10.1371/journal.pone.0342620; Scientific Reports Retraction Note, April 2025; Retraction Watch, 23 April 2025 and 4 March 2026"
+  },
+  {
+   "fact": "Carolina Bays: about 500,000 ovals; luminescence ages of rims from about 109,000 to 2,000 years; at White Pond, a bay where the comet team itself reports a 12,800-year platinum anomaly, lake mud began accumulating about 31,000 years ago (from the Short 'carolina-bays'; the team link from the case page).",
+   "source": "Brooks et al. 2010, doi:10.1179/sea.2010.29.1.010; Moore C. R. et al. 2016; Moore C. R. et al. 2019, Scientific Reports 9: 15121, doi:10.1038/s41598-019-51552-8; Lundine and Trembanis 2025, doi:10.1016/j.margeo.2024.107449"
+  },
+  {
+   "fact": "At Abu Hureyra the botanist Gordon Hillman argued that systematic cultivation of cereals began by at least 13,000 years ago, with rye among the first crops, as a cold, dry reversal equivalent to the Younger Dryas thinned the wild staples.",
+   "source": "Hillman et al. 2001, The Holocene 11(4): 383-393, doi:10.1191/095968301678302823"
+  },
+  {
+   "fact": "The Late Epipalaeolithic phases at Abu Hureyra (about 13,100 to 12,000 cal BP) span the Younger Dryas onset, a reversion to cold and dry conditions with woodland receding; the plant changes are more parsimoniously read as a broadening diet than as cultivation.",
+   "source": "Colledge and Conolly 2010, Environmental Archaeology 15(2): 124-138, doi:10.1179/146141010X12640787648504"
+  },
+  {
+   "fact": "In Moore's reading, a few villagers survived the airburst, rebuilt the village as rectangular above-ground houses, and took up farming (rye, then wheat and legumes).",
+   "source": "Moore A. M. T. 2021, ANE Today, 4 March 2021; Moore et al. 2020"
+  },
+  {
+   "fact": "Same GISP2 interval as Petaev et al. 2013: no platinum anomaly after removing three outer layers; the authors think the 2013 signal most likely came from contamination.",
+   "source": "Ro et al. 2026, Nature Communications"
+  },
+  {
+   "fact": "A large tropical eruption about 12,917 years before 2000; Greenland oxygen isotopes drop within about 4 years and recover within about 5; glass most like Mount Pelee, no firm attribution; volcanic forcing may have set the timing, not the sole driver.",
+   "source": "Ro et al. 2026, Nature Communications"
+  },
+  {
+   "fact": "The comet team reports further finds at Kangerlussuaq, Greenland, and Korslattamossen, Sweden.",
+   "source": "Kennett et al. 2026; Moore et al. 2026"
+  }
+ ],
+ "names": [
+  {
+   "name": "Younger Dryas",
+   "say": "YUNG-ger DRY-us (LEX has dryas)"
+  },
+  {
+   "name": "Clovis",
+   "say": "KLOH-viss (LEX has clovis)"
+  },
+  {
+   "name": "Richard Firestone",
+   "say": "RICH-erd FIRE-stone"
+  },
+  {
+   "name": "James Kennett",
+   "say": "JAYMZ KEN-it"
+  },
+  {
+   "name": "Abu Hureyra",
+   "say": "AH-boo hoo-RAY-ruh (LEX has abu; hureyra is new)"
+  },
+  {
+   "name": "Euphrates",
+   "say": "yoo-FRAY-teez"
+  },
+  {
+   "name": "Wallace Broecker",
+   "say": "WOL-iss BROH-ker"
+  },
+  {
+   "name": "Lake Agassiz",
+   "say": "AG-uh-see"
+  },
+  {
+   "name": "Saint Lawrence",
+   "say": "saynt LOR-ens"
+  },
+  {
+   "name": "Mackenzie River",
+   "say": "muh-KEN-zee"
+  },
+  {
+   "name": "Gobekli Tepe",
+   "say": "guh-BECK-lee TEP-eh (LEX has gobekli and tepe; written without the umlaut in the narration, Göbekli Tepe on screen)"
+  },
+  {
+   "name": "microspherules",
+   "say": "my-kroh-SFEER-oolz"
+  },
+  {
+   "name": "nanodiamonds",
+   "say": "NAN-oh-DYE-uh-mundz"
+  },
+  {
+   "name": "iridium",
+   "say": "ih-RID-ee-um"
+  },
+  {
+   "name": "graphene",
+   "say": "GRAF-een"
+  },
+  {
+   "name": "Chile",
+   "say": "CHIL-ee (RESPELL has chile)"
+  },
+  {
+   "name": "Siberia, Iceland, Greenland, Syria, Carolina Bays, White Pond, Mississippi",
+   "say": "as usual in English"
+  }
+ ],
+ "say_as": {
+  "Dryas": "Dry-us",
+  "Clovis": "Kloh-viss",
+  "Hureyra": "Hoo-ray-ra",
+  "Gobekli Tepe": "Go-beckly Teppay",
+  "Mackenzie": "Muh-kenzie",
+  "Pelée": "Puh-lay"
+ },
+ "pictures": [
+  "dryas/drill",
+  "dryas/ice",
+  "dryas/store"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "How can ice be a diary?"
+  },
+  {
+   "chapter": 2,
+   "question": "Did a comet freeze the north?"
+  },
+  {
+   "chapter": 3,
+   "question": "Where is the hole from the comet?"
+  },
+  {
+   "chapter": 4,
+   "question": "How does an ocean heat a continent?"
+  },
+  {
+   "chapter": 5,
+   "question": "What did the new ice report find?"
+  },
+  {
+   "chapter": 6,
+   "question": "What did people do when the cold came back?"
+  }
+ ],
+ "words": 1646
+}
