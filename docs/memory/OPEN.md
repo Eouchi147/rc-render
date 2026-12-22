@@ -9,3 +9,5 @@ Seeded on 17 Nov 2026.
 2. **At least 100 more shorts** (owner, 22 Dec 2026), made in four batches with shorts/HOWTO.md. Whose move: Claude.
 3. **Seven published films say Israel for the land** (rule of 22 Dec 2026: Palestine): drowned-coasts, sea-peoples, unpublished-finds, drowned-ledger, files-ledger, lf-atlantis and its clip lf-atlantis-c2. Remade: shorts/films/*-v2, and long.yml / clips.yml with release rc-shorts. Next: with the owner's yes, publish each under its old id in films and merge the captions in residual-continuum. Whose move: the owner.
 4. **Keep every new short between 3 and 90 seconds and under 300 MB** (Facebook Reels and Instagram limits). dc-bamberg is 435 MB and needs a smaller render. Whose move: Claude.
+
+5. **Batch 19, 100 ancient engineering shorts (19.01 to 19.100).** Branch claude/project-thread-u8mqlb. All scripts, pictures and voices are done and checked; jobs b19-1 to b19-8 render them into the draft release rc-shorts. Next: final.py and a look at every sheet of the last jobs, the review page, then the owner's yes per film before any of them goes to films. Whose move: Claude, then the owner.

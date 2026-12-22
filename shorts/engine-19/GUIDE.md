@@ -214,3 +214,22 @@ and the `@word` that is never said there. Its `thin:` list is the moments with a
 - Set `al` on a `callout` near an edge so the label runs into the frame, and `side: -1` on a `dim` whose label lands on a part.
 - `strata`, `blocks`, `spray` and `stars` reset the random seed. Call `seed(n)` before your own `rnd()`.
 - A word bound with `@` must be in that scene's beats. Bind to plain words, not to names the voice may say differently.
+
+## 11. Pieces added while making the 100 films (props.js) and what they taught us
+
+People and animals: `man(x, y, h, { p, robe, cloth, belt, skin, hair, hat, tool, noshade })` (feet at x, y; poses in `POSE`),
+`team` (a row pulling a rope), `ox`, `horse`, `beast` (lion or wolf), `hand`. Things: `amphora(x, y, height in px, c, d)`, `coin`,
+`scroll`, `galley`, `temple`, `hall`, `pyr`, `steps`, `palm`, `plinth`, `crank` (a wheel that drives a rod), `spark`, `puff`.
+Settings: `sky(top, bottom)`, `glow`, `peaks`, `dune`, `cloud`, `locator` (a round map with one place). Words in the picture:
+`label`, `tag(text, x, y, size, ground, ink, at)`, `callout(dotx, doty, labelx, labely, text, at)`, `line` (a time line).
+
+- `move` steps ADD UP: `move A 0 -100; move B 0 40` ends at -60, and `0 0` changes nothing. To bring a thing in from the side use `left @x .8 420` (from the right; a negative number comes from the left), from above `rise @x .4 -160`.
+- There is no `right`, `tilt` or `bounce` move. `fall` needs dx and dy, and the piece leaves the screen.
+- An `arrow` needs a time: `'+-0.4'`, never an empty string.
+- A number spelled in the script is several words: bind to one that is really said (`@hundred` in "a hundred and thirteen").
+- After `fadeo`, a second `fade` never brings a piece back: draw it twice.
+- `stamp` and `bars` are page elements: put them outside `svg()`.
+- A tag is about `letters x size x .46 + size x 1.1` wide. A label at size 90 that starts right of x 600 runs off the frame.
+- Titles end near y 540. Anything taller (a flame, a rope from the ceiling, a statue) crosses them: hang ropes from a beam at y 556.
+- Avoid "this month" and "this year" in the voice: a film may be posted months later. Say the month and the year.
+- `b19/look.sh <id>` builds the sheet and runs the checks; look again after the real voice is in, since the timing moves.

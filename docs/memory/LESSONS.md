@@ -21,3 +21,7 @@ L7 · 22 Dec 2026 · A film's last word ("guess") lost its soft ending to the tr
 L8 · 22 Dec 2026 · While applying the Palestine rule, a cited paper's real title (Galili et al. 1993) was reworded in the Atlantis source list. Rule: never reword a citation; keep the title exact, or name only the author, year and journal.
 
 L9 · 22 Dec 2026 · Runs failed in several batches at the install step: a slow mirror, then `timeout sudo sh -c apt-get` stopped the shell and left apt-get holding the lock, so every retry failed. ubuntu-latest also moved to 26.04, which Playwright 1.56 does not know. Rule: install with shorts/tools/apt.sh, pin ubuntu-24.04, and end an install step with a check that the program is there.
+
+L10 · 22 Dec 2026 · A raft never reached its island and a wheel came to rest in the wrong place, because "move" steps add up instead of naming a target. Rule: read shorts/engine-19/GUIDE.md section 11, and look at the last frame of every move with the real voice in.
+
+L11 · 22 Dec 2026 · A script said "This month, in December 2026", which would be false when posted later. Rule: no "this month", "this year" or "last week" in a voice; name the month and year.

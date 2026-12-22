@@ -22,6 +22,12 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 - narrators/: the three narrators the owner picked on 6 Dec 2026 (A, D, F, free OpenRouter models). The secret OPENROUTER_API_KEY is not in this repo, so takes come from KINOFORGE's voice lane (D8).
 - assets/ finds pictures on Commons (public domain, CC0, CC BY; no share-alike), research/ reads public view counts.
 
+## Batch 19, ancient engineering (added 22 Dec 2026)
+
+- 100 films in shorts/films/ with "engine": "engine-19", codes 19.01 to 19.100: How It Worked 31, Myth Check 21, Built to Last 17, What Is It? 17, Lost Recipe 14. About 55 to 70 seconds each, drawn in code, no photographs.
+- The kit and its manual: shorts/engine-19/GUIDE.md. Script sources: shorts/b19/w01.py to w07.py. Render jobs: shorts/jobs/b19-1.json to b19-8.json.
+- Not approved: drafts in rc-shorts only. A review page for any batch: shorts/tools/review.py.
+
 ## Not verified on 17 Nov
 
 - The runner queue and the latest runs.
