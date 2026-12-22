@@ -1,0 +1,104 @@
+{
+ "id": "music-seikilos",
+ "code": "22.99",
+ "series": "Press Play",
+ "engine": "engine-quiz",
+ "title": "The Song Under the Flower Pot",
+ "hook": "The oldest complete song held up a flower pot.",
+ "claim": "Is the Seikilos epitaph the oldest complete song we have, words and notes?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This stone is a song. The oldest complete one we have: words and music."
+  },
+  {
+   "say": "It turned up near Aydin, in Turkey: Greek, probably first or second century."
+  },
+  {
+   "say": "It is a tombstone, and it talks. I, the stone, am an image. Seikilos placed me here."
+  },
+  {
+   "say": "Then the lyrics. Above them, tiny letters: the notes."
+  },
+  {
+   "say": "In the {1880s|eighteen eighties}, an engineer gave it a garden job. A, a doorstep? B, a flower pot stand? Or C, a bird bath?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. A flower pot stand, for his wife. He had its foot sawn off, so it stood flat. A line of writing went too. Only a rubbing saved it."
+  },
+  {
+   "say": "The song survived. While you live, shine. Let nothing grieve you. Life is only for a little while. And time demands its due."
+  },
+  {
+   "say": "The oldest complete song? Strong evidence. Older tunes exist, but not one is whole. This one you can sing from start to finish."
+  },
+  {
+   "say": "The stone is in Copenhagen. People still sing it. Which song would you carve in stone?"
+  }
+ ],
+ "caption": "A Greek stone from near Aydin, Turkey, carries the oldest complete song we have: words, with the notes cut above them. In the 1880s it was sawn down to hold up a flower pot. Its first line says: while you live, shine. Which song would you carve in stone?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientGreece #MusicHistory #Archaeology #Turkey #WeighItYourself",
+ "sources": "Seikilos epitaph, National Museum of Denmark, Copenhagen · Ramsay 1883 (first publication of the inscription) · song as transcribed from its Greek vocal notation; English after the published translations",
+ "checks": [
+  {
+   "claim": "The oldest surviving complete musical composition, with its notation",
+   "source": "https://en.wikipedia.org/wiki/Seikilos_epitaph",
+   "quote": "preserves the oldest surviving complete musical composition, including musical notation."
+  },
+  {
+   "claim": "First or second century AD is the likely date, not a certain one",
+   "source": "https://en.wikipedia.org/wiki/Seikilos_epitaph",
+   "quote": "the first or second century AD is the most probable guess."
+  },
+  {
+   "claim": "Edward Purser, an engineer, had the base sawn flat for his wife's flower pots",
+   "source": "https://en.wikipedia.org/wiki/Seikilos_epitaph",
+   "quote": "wishing to use it as a pedestal for his wife's flowerpots"
+  },
+  {
+   "claim": "A line of text was lost and is known only from a rubbing",
+   "source": "https://en.wikipedia.org/wiki/Seikilos_epitaph",
+   "quote": "This destroyed a line of text on the monument, which is only documented via the earlier rubbing."
+  },
+  {
+   "claim": "The stone speaks",
+   "source": "https://en.wikipedia.org/wiki/Seikilos_epitaph",
+   "quote": "I, the stone, am an image and Seikilos places me here (to be) a long-lasting monument to immortal memory."
+  },
+  {
+   "claim": "Letters above the lyrics give the melody",
+   "source": "https://en.wikipedia.org/wiki/Seikilos_epitaph",
+   "quote": "The inscription above each line of the lyrics / consists of letters and signs indicating the melody of the song."
+  },
+  {
+   "claim": "In the National Museum of Denmark, Copenhagen",
+   "source": "https://en.wikipedia.org/wiki/Seikilos_epitaph",
+   "quote": "acquired by the Department of Antiquities of the National Museum of Denmark."
+  },
+  {
+   "claim": "It is still sung, and no other ancient song is whole (search extract: title of the page)",
+   "source": "https://www.thehistoryblog.com/archives/27678",
+   "quote": "Hear only complete surviving ancient song sung"
+  },
+  {
+   "claim": "Oldest song to survive whole (search extract: title of the page)",
+   "source": "https://greekreporter.com/2026/07/02/oldest-song-survive-ancient-greek/",
+   "quote": "The Oldest Song Surviving in Its Entirety Is Ancient Greek"
+  },
+  {
+   "claim": "The best older rival, the Hurrian hymn from Ugarit, is near complete, and nobody agrees how it goes",
+   "source": "https://www.history.com/articles/what-is-the-oldest-known-piece-of-music",
+   "quote": "near-complete set of musical notations / because of difficulties in translating its ancient tablets, there is no definitive version"
+  }
+ ],
+ "say_as": {
+  "Seikilos": "Say-kee-loss",
+  "Aydin": "Eye-din"
+ },
+ "ask": "Which song would you carve in stone?"
+}
