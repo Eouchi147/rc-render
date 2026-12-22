@@ -1,0 +1,67 @@
+{
+ "id": "wr-lion-man",
+ "code": "24.23",
+ "series": "What Remains",
+ "no": 23,
+ "title": "The Man With a Lion's Head",
+ "hook": "They filled the hole. He was still in it.",
+ "claim": "Did someone carve a figure half human, half lion about 40,000 years ago?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "Splinters of ivory, hundreds of them, in the dirt of a cave. Nobody has time to look closely."
+  },
+  {
+   "say": "Southern Germany, {25 August 1939|the twenty-fifth of August, nineteen thirty-nine}. In one week, Europe will be at war. A geologist, Otto Völzing, is digging in a cave."
+  },
+  {
+   "say": "The trenches are filled in with the same earth. The splinters go to a museum in Ulm, for thirty years."
+  },
+  {
+   "say": "Then Joachim Hahn, an archaeologist, starts fitting them together. Over two hundred pieces. Slowly, a body stands up, with almost no head."
+  },
+  {
+   "say": "More splinters turn up. In {1982|nineteen eighty-two}, Elisabeth Schmid adds a nose, and part of a mouth. It is not a human face. It is a lion's."
+  },
+  {
+   "say": "Still he is not whole. In {2008|two thousand eight}, diggers go back, and search the very earth that was shovelled in. The missing pieces are in it. Hundreds more."
+  },
+  {
+   "say": "The record? Established. He is about {40,000|forty thousand} years old, cut from mammoth ivory with stone tools. What he meant, nobody can say."
+  },
+  {
+   "say": "What remains? The Lion Man, {31|thirty-one} centimetres tall, in the museum in Ulm."
+  },
+  {
+   "say": "A modern copy took more than {370|three hundred and seventy} hours to carve. What would you give that long to?"
+  }
+ ],
+ "shots": [
+  "Close on a cave floor by lamplight: pale splinters of ivory scattered in dark earth",
+  "Wide: a wooded cliff with a cave mouth at dusk, one man digging, the date",
+  "The trench being filled by a man with a spade; then boxes on a dark museum shelf",
+  "A desk under one lamp, a man bent over it; the figure's body assembling from pieces",
+  "The lion's head joining the body, piece by piece, in the light",
+  "Back at the cave in daylight, two diggers in the old trench, splinters glinting in the earth",
+  "The verdict card",
+  "The real figure, photograph if one is free, otherwise the drawn figure in a spotlight",
+  "Hold on the figure, a hand's length of ivory, light passing over it"
+ ],
+ "remains": {
+  "what": "The Lion Man, carved mammoth ivory",
+  "where": "Museum Ulm, Ulm, Germany",
+  "date": "About 40,000 years old"
+ },
+ "caption": "A week before the war, a team in a German cave found splinters of ivory and ran out of time. It took 70 years to find out who they were. What would you spend 370 hours making?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #LionMan #IceAge #Archaeology #StoneAge #WeighItYourself",
+ "sources": "Lobell, Archaeology Magazine, Mar/Apr 2012 · Museum Ulm · The Art Newspaper, 1 Nov 2017",
+ "say_as": {
+  "Völzing": "Fultsing",
+  "Hohlenstein-Stadel": "Hole-en-shtine Shtah-del",
+  "Ulm": "Oolm",
+  "Joachim": "Yo-ahkim"
+ }
+}

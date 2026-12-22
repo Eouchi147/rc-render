@@ -13,3 +13,4 @@ Pages read (through a page reader, 22 Dec 2026): [R] Reuters in Dawn, 18 Septemb
 - The carving, from the bottom: water, "cultivated plants and domesticated animals", "nude men bearing offerings", and at the top the goddess Inanna or her priestess "at the entrance of her temple": The Morgan Library & Museum, online exhibition She Who Wrote, https://www.themorgan.org/exhibitions/online/she-who-wrote/uruk-vase. Page read. It dates the vase about 3300 to 2900 BC.
 - Date: layer of 3100 to 2900 BC; estimates run from 3500 to 2900 BC: [Wi]. The film says about five thousand years.
 - Restored and on display in the Iraq Museum's Sumerian Gallery (IM 19606): [Wi]. Museum's own page not found.
+- 22 Dec, second check: The Art Newspaper (1 July 2003) says two men, 12 June, back of their car, old breaks broken again. The red Toyota and the blanket: The Times, quoted in Hansard, 12 Feb 2015. About 14 pieces: The Guardian, 8 June 2007.

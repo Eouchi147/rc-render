@@ -15,3 +15,4 @@ STATUS: SECOND-HAND. The web-fetch budget ran out before any outside page on Luc
 Open and cut
 - The project page says that she went to Prague for an exhibition in 2025. Her return was not confirmed: check it before publishing.
 - Cut because not confirmed: the paperwork Johanson skipped, the short cut on the way back, who suggested the name.
+- 22 Dec, second check: discovery, several hundred fragments, 40 per cent, just under 3.18 million years, about 3.5 feet, the song: Institute of Human Origins, ASU (iho.asu.edu/node/15), read. Back in Ethiopia after the Prague loan: APA News, 'Renowned hominid fossils return home to Ethiopia'.

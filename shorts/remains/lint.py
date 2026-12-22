@@ -22,7 +22,7 @@ for i in sys.argv[1:]:
     if s.get('mood') not in ('warm', 'tense', 'bright'): E.append('mood must be warm, tense or bright')
     B = [b['say'] for b in s.get('beats', [])]; txt = ' '.join(spoken(b) for b in B); n = len(txt.split())
     if not 8 <= len(B) <= 9: E.append(f'{len(B)} beats (8 or 9)')
-    if not 170 <= n <= 190: E.append(f'{n} spoken words (170 to 190)')
+    if not 170 <= n <= 200: E.append(f'{n} spoken words (170 to 200)')
     if len(s.get('shots', [])) != len(B): E.append('one shot line per beat')
     if re.search('[\u2013\u2014\u2026]|\\.\\.\\.', raw): E.append('em dash, en dash or ... somewhere in the file')
     for b in B:

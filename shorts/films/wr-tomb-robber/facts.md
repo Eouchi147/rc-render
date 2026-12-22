@@ -12,3 +12,4 @@ Pages read (through a page reader, 22 Dec 2026): [P] Polis 2020 (University of L
 - Suspects beaten during questioning: [Wi], from the papyrus. This is why the verdict is not Established.
 - Lower half: [P] and [Mo], bought by J. Pierpont Morgan in 1912 (the lead and [Wi] differ on the year, so no year is given). Upper half found in February 1935 by Jean Capart in a wooden Osiris statuette in Brussels, after cloth was seen under its feet: [P].
 - Not said: that the roll was cut in modern times. Not confirmed on a page.
+- 22 Dec, second check: the "eight men" was cut. Twenty deben, over 1.8 kg, given to Khaemopet: Polis 2020, Papyrus Leopold II (orbi.uliege.be 2268/248652), read.

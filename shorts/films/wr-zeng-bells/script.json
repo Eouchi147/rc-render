@@ -1,0 +1,69 @@
+{
+ "id": "wr-zeng-bells",
+ "code": "24.34",
+ "series": "What Remains",
+ "no": 34,
+ "title": "Two Notes in Every Bell",
+ "hook": "The water went down. The bells were still hanging.",
+ "claim": "Were the bells of Marquis Yi of Zeng found still hanging after about 2,400 years, and can they still be played?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "The water in the pit goes down. Something stands in the mud. Bronze bells, still hanging."
+  },
+  {
+   "say": "Suizhou, China, {1978|nineteen seventy-eight}. The air force has been building barracks on a hill. A bulldozer turns the soil, and a squad leader, Wang Jiagui, does not like the look of it."
+  },
+  {
+   "say": "This earth has been moved before. There are stones where none should be. He reports it."
+  },
+  {
+   "say": "Under the hill is a tomb {13|thirteen} metres deep. It belongs to Marquis Yi, ruler of a small state called Zeng. Robbers got here first. Then the water came in."
+  },
+  {
+   "say": "Two months in, they reach the bells. {65|Sixty-five} of them. The biggest stands as tall as a twelve-year-old."
+  },
+  {
+   "say": "Strike one in the middle, and it sings. Strike it to the side, and it sings a different note. Every bell holds two."
+  },
+  {
+   "say": "On {1 August 1978|the first of August, nineteen seventy-eight}, in a local hall, they are played again. After {2,400|twenty-four hundred} years, they still work."
+  },
+  {
+   "say": "The record? Established. The bells carry their own music theory, in thousands of written characters. But nobody knows the tunes he heard."
+  },
+  {
+   "say": "What remains? All sixty-five, in a museum in Wuhan. He took his music into the dark. It waited."
+  }
+ ],
+ "shots": [
+  "Dark flooded pit, water level dropping, the rack of bells emerging as a silhouette with a glint on the bronze",
+  "Wide: a low hill at dawn, soldiers with spades, a half built barracks; the place and year",
+  "Close: a man kneels and lifts a stone out of disturbed earth",
+  "The hill cut open: a deep square chamber below, water in it, one lamp",
+  "The full rack of bells in three tiers, a small figure beside it for scale",
+  "One bell large in the light; a mallet strikes the middle, then the side; two rings of sound in two colours",
+  "A dim hall, the rack on a stage, players in front, an audience in silhouette",
+  "The verdict card",
+  "The real bells, photograph if one is free, otherwise the drawn rack in a spotlight"
+ ],
+ "remains": {
+  "what": "The 65 bronze bells of Marquis Yi of Zeng",
+  "where": "Hubei Provincial Museum, Wuhan, China",
+  "date": "About 433 BC"
+ },
+ "caption": "A squad leader noticed the soil looked wrong. Under the hill, an orchestra had been waiting for 2,400 years, and every bell held a secret. Which sound from today would you leave for the year 4400?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Bianzhong #AncientChina #Music #Archaeology #WeighItYourself",
+ "sources": "Xinhua, in People's Daily Online, 25 Apr 2025 · The Paper, 2018 (Hubei Provincial Museum) · von Falkenhausen, Suspended Music (1993)",
+ "say_as": {
+  "Suizhou": "Sway-joe",
+  "Wang Jiagui": "Wahng Jyah-gway",
+  "Zeng": "Dzung",
+  "Yi": "Ee",
+  "Hubei": "Hoo-bay",
+  "Wuhan": "Woo-hahn"
+ }
+}

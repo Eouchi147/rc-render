@@ -1,0 +1,66 @@
+{
+ "id": "wr-cosquer",
+ "code": "24.27",
+ "series": "What Remains",
+ "no": 27,
+ "title": "The Cave Under the Sea",
+ "hook": "His lamp came up inside the cliff.",
+ "claim": "Did Ice Age people paint a cave whose only entrance is now under the sea?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "A lamp breaks the surface of black water. There is air here. A room, inside the cliff, that is on no map."
+  },
+  {
+   "say": "Near Marseille, France, {1985|nineteen eighty-five}. Henri Cosquer is a professional diver. {37|Thirty-seven} metres down, he has found a hole in the rock, and followed it."
+  },
+  {
+   "say": "The tunnel is longer than a football pitch, narrow, and full of water. Then it climbs, and the water ends."
+  },
+  {
+   "say": "He keeps going back. In July {1991|nineteen ninety-one}, his light finds paint. Hands. Horses. Seals."
+  },
+  {
+   "say": "That September, three other divers swim into the tunnel, and do not come out alive. Two days later, Cosquer reports his cave."
+  },
+  {
+   "say": "But who paints a cave under the sea? Nobody. In the Ice Age, the sea was over {100|a hundred} metres lower. This was a dry cave, kilometres inland."
+  },
+  {
+   "say": "Then the ice melted, and the water climbed. About four fifths of the cave has drowned. The sea is still rising."
+  },
+  {
+   "say": "The record? Established. The oldest hands are more than {30,000|thirty thousand} years old. How much the water took, nobody knows."
+  },
+  {
+   "say": "What remains? The hands and horses above the waterline, closed to the public. Marseille has built a copy. The copy will stay dry."
+  }
+ ],
+ "shots": [
+  "Black water, a diver's lamp rising and breaking the surface into a cave of stalactites",
+  "White limestone cliffs and a calm blue bay from the sea, a small boat; under the surface a diver and a dark hole",
+  "Inside the tunnel: a diver level in a narrow passage, silt in the beam, the passage rising",
+  "Cave wall in lamplight: hand stencils, horses, a seal appear as the light moves",
+  "The cliff at dusk, an empty boat on still water; plain and quiet",
+  "The sea level drops away: the same cliff above a wide plain with small figures walking",
+  "The water climbs back up over the plain and into the cave, stopping below the painted wall",
+  "The verdict card",
+  "The real cove above the cave, photograph"
+ ],
+ "remains": {
+  "what": "The painted walls above the waterline",
+  "where": "Cosquer Cave, Calanque de la Triperie, near Marseille, France",
+  "date": "More than 30,000 to 19,000 years old"
+ },
+ "caption": "A diver followed a hole in the rock and came up in a room with horses on the walls. The only way in is under the sea. How did the painters get there?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #CosquerCave #CaveArt #IceAge #Diving #WeighItYourself",
+ "sources": "Ministère de la Culture, DRAC PACA, La grotte Cosquer · CNRS News, The mysteries of the Cosquer cave · Parc national des Calanques",
+ "say_as": {
+  "Cosquer": "Kos-care",
+  "Henri": "On-ree",
+  "Marseille": "Mar-say"
+ }
+}
