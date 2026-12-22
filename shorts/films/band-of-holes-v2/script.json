@@ -1,0 +1,48 @@
+{
+ "id": "band-of-holes-v2",
+ "code": "23.23",
+ "series": "Second Look",
+ "title": "A Spreadsheet Dug Into a Mountain",
+ "hook": "Five thousand holes. In neat rows.",
+ "claim": "Were the holes of Monte Sierpe a market and a way to keep accounts?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "bright",
+ "remake_of": "band-of-holes",
+ "format": "guess the use, then the reveal",
+ "say_as": {
+  "Inca": "Inka"
+ },
+ "beats": [
+  {
+   "say": "Somebody dug about {5,200|five thousand two hundred} holes in a mountain. In neat rows."
+  },
+  {
+   "say": "They run over a ridge in Peru for a kilometre and a half. Each is wide enough to sit in. For ninety years, nobody could say why."
+  },
+  {
+   "say": "Take a guess. Graves? Defences? Traps for fog? Each idea had its fans. None of them fits well."
+  },
+  {
+   "say": "In {2025|twenty twenty-five}, a team flew a drone over all of it. The holes fall into at least sixty blocks, and the counts repeat. Rows of seven. Rows of eight."
+  },
+  {
+   "say": "Then they tested dust from inside. Pollen of maize, and of the reeds used to weave baskets."
+  },
+  {
+   "say": "Their idea: a market. You bring your goods, you fill your holes, and everyone can see what is on offer. That was around the {1300s|thirteen hundreds}."
+  },
+  {
+   "say": "Later, the Inca may have used it to count what people owed."
+  },
+  {
+   "say": "A giant spreadsheet? Plausible. It rests on one date, and soil from nineteen holes."
+  },
+  {
+   "say": "More than five thousand are still unchecked. What would you put in yours?"
+  }
+ ],
+ "caption": "About 5,200 holes march over a ridge in Peru, and for ninety years nobody knew why. A drone found repeating rows, and the dust inside held maize. The best guess today is a giant market you could read like a table. What would you put in your hole?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Peru #BandOfHoles #Inca #Archaeology #WeighItYourself",
+ "sources": "Bongers et al. 2025, Antiquity (doi:10.15184/aqy.2025.10237) · Archaeology Magazine, March/April 2026"
+}

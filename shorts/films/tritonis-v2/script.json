@@ -1,0 +1,46 @@
+{
+ "id": "tritonis-v2",
+ "code": "23.17",
+ "series": "Second Look",
+ "title": "The Sea They Tried to Pour Into the Sahara",
+ "hook": "France had a plan to flood the desert.",
+ "claim": "Was Lake Tritonis of Greek myth the Chott el Djerid?",
+ "verdict": "Mixed record",
+ "narrator": "a",
+ "mood": "bright",
+ "remake_of": "tritonis",
+ "format": "the plan (a map that floods, then empties)",
+ "say_as": {
+  "Chott el Djerid": "Shott el Jereed",
+  "Tritonis": "Try-toh-niss"
+ },
+ "beats": [
+  {
+   "say": "In the {1870s|eighteen seventies}, French engineers planned to pour a sea into the Sahara."
+  },
+  {
+   "say": "A canal from the Mediterranean would drown the salt flats of Tunisia and Algeria. Ships would sail to the desert."
+  },
+  {
+   "say": "Why there? Low ground, and a legend. Herodotus wrote of a great lake here, Tritonis, where Jason's ship, the Argo, ran aground."
+  },
+  {
+   "say": "The best match today is the Chott el Djerid: about seven thousand square kilometres of salt. You can drive across it."
+  },
+  {
+   "say": "Then the surveyors measured. Most of it lies above the sea, and water does not climb. The plan sank. Jules Verne made it a novel."
+  },
+  {
+   "say": "So was the lake ever real? The last time the Sahara was green, it ended about five thousand years ago. Herodotus wrote about two and a half thousand years later."
+  },
+  {
+   "say": "Lake Tritonis, right here? Mixed record. Lakes did come and go. A great one in his own day has not been shown."
+  },
+  {
+   "say": "In winter, a thin sheet of water still comes back. Can a story remember a lake?"
+  }
+ ],
+ "caption": "In the 1870s France planned a canal to turn 7,000 square kilometres of Saharan salt into a sea, right where Greek myth had put a great lake. The surveyors ruined it with one measurement. Can a myth remember a lake for thousands of years?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Sahara #GreekMythology #Tunisia #JulesVerne #WeighItYourself",
+ "sources": "Herodotus, Histories 4.178 to 4.180 · Richards & Vita-Finzi 1982, Nature 295 (doi:10.1038/295054a0) · Chung et al. 2026, Communications Earth & Environment (doi:10.1038/s43247-026-03236-1) · Verne 1905, L'Invasion de la mer"
+}

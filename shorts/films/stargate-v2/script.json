@@ -1,0 +1,45 @@
+{
+ "id": "stargate-v2",
+ "code": "23.21",
+ "series": "Second Look",
+ "title": "America's Psychic Spies: The File",
+ "hook": "Twenty-three years. Twenty million dollars. Psychic spies.",
+ "claim": "Did government remote viewing produce reliable intelligence?",
+ "verdict": "Ruled out",
+ "narrator": "f",
+ "mood": "tense",
+ "remake_of": "stargate-psychic, lf-stargate",
+ "format": "declassified (a file that un-redacts itself)",
+ "beats": [
+  {
+   "say": "For {23|twenty-three} years, America paid people to spy with their minds. The file is open."
+  },
+  {
+   "say": "From {1972|nineteen seventy-two} to {1995|nineteen ninety-five}. About twenty million dollars. Code names: Gondola Wish. Grill Flame. Center Lane. Sun Streak. Star Gate."
+  },
+  {
+   "say": "The method: remote viewing. You get a few numbers on a map. You close your eyes. You draw what is there."
+  },
+  {
+   "say": "And sometimes it was eerie. In {1974|nineteen seventy-four}, one man drew a giant crane at a secret Soviet base. It was there. Much of what else he saw was not."
+  },
+  {
+   "say": "That is the trap. We remember the hits. Science has to count the misses."
+  },
+  {
+   "say": "So in {1995|nineteen ninety-five}, the CIA ordered a review. On the lab tests, its two experts split. One saw a real effect. The other said it was too early."
+  },
+  {
+   "say": "On the spying, the review was blunt. Vague. Ambiguous. It had never guided an operation."
+  },
+  {
+   "say": "Reliable psychic intelligence? Ruled out. An effect in the lab? Still argued."
+  },
+  {
+   "say": "At the end, three people were left in the unit. Did they see it coming?"
+  }
+ ],
+ "caption": "For 23 years and about 20 million dollars, the US government paid people to spy with their minds. One of them drew a giant crane at a secret Soviet base, and it was there. Then somebody counted the misses. Would you have closed the programme?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#StarGate #CIA #Declassified #ColdWar #WeighItYourself",
+ "sources": "American Institutes for Research 1995, An Evaluation of Remote Viewing (CIA Reading Room) · Targ & Puthoff 1974, Nature (doi:10.1038/251602a0) · Marks & Kammann 1978, Nature (doi:10.1038/274680a0)"
+}

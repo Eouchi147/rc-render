@@ -1,0 +1,45 @@
+{
+ "id": "stone-vases-v2",
+ "code": "23.11",
+ "series": "Second Look",
+ "title": "The Vase That Was Too Perfect",
+ "hook": "Too perfect for human hands?",
+ "claim": "Do Egypt's earliest stone vases show the precision of a lost machine?",
+ "verdict": "Awaiting discovery",
+ "narrator": "a",
+ "mood": "bright",
+ "remake_of": "stone-vases",
+ "format": "the fair test",
+ "beats": [
+  {
+   "say": "This kind of jar broke the internet. It looks too perfect for human hands."
+  },
+  {
+   "say": "It is carved from hard stone, in a style more than five thousand years old. Under a scanner, a few came out round to less than the width of a hair."
+  },
+  {
+   "say": "So people asked: did early Egypt have a lost machine?"
+  },
+  {
+   "say": "And there are plenty. Under one pyramid alone lay more than forty thousand."
+  },
+  {
+   "say": "But the perfect ones shared a secret. They came from private collections. No tomb. No layer. No date. Some could be modern."
+  },
+  {
+   "say": "So in {2025|twenty twenty-five} came a fairer test. Nineteen jars from a museum, against new ones made by hand, and new ones made by machine."
+  },
+  {
+   "say": "On the outside, the museum jars matched the handmade ones. The machine-made stood apart."
+  },
+  {
+   "say": "And Egyptian art shows a tool: a weighted drill, turned by hand, with a stone bit. One jar may have taken eight hundred hours."
+  },
+  {
+   "say": "A lost machine? Awaiting discovery. Now scan a perfect jar straight from the ground. What would you bet on?"
+  }
+ ],
+ "caption": "Some Egyptian-style stone jars are round to less than the width of a hair, and the internet asked for a lost machine. Then a 2025 study scanned 19 jars with a museum history. Handmade or machine-made: which side do you think they landed on?\n\nVerdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientEgypt #StoneVases #Archaeology #Engineering #WeighItYourself",
+ "sources": "Fomitchev-Zamilov 2025, npj Heritage Science 13 (doi:10.1038/s40494-025-02196-7) · Stocks 2003, Experiments in Egyptian Archaeology · Lacau & Lauer 1959, La Pyramide à degrés IV"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "takarkori-v2",
+ "code": "23.05",
+ "series": "Second Look",
+ "title": "The Family the Sahara Hid",
+ "hook": "A branch of the family nobody knew.",
+ "claim": "Did a long-isolated human lineage live in the green Sahara?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "warm",
+ "remake_of": "takarkori",
+ "format": "the missing branch (a family tree that grows)",
+ "say_as": {
+  "Takarkori": "Tah-kar-koh-ree"
+ },
+ "beats": [
+  {
+   "say": "Two women from the Sahara belong to a human family line nobody knew existed."
+  },
+  {
+   "say": "They died about {7,000|seven thousand} years ago, and were laid to rest at Takarkori, a rock shelter in today's Libya. Outside, there were lakes, grass and cattle."
+  },
+  {
+   "say": "Then the rains failed. The dry air kept their bodies, and a little of their DNA."
+  },
+  {
+   "say": "In {2025|twenty twenty-five}, it was read. DNA picks up tiny typos over the generations. Compare two families, and you can tell how long they have been apart."
+  },
+  {
+   "say": "The answer: about fifty thousand years. As others spread out of Africa, this family stayed in the north, and kept to itself."
+  },
+  {
+   "say": "Their closest known relatives? Hunters and gatherers from a cave in Morocco, about eight thousand years before them."
+  },
+  {
+   "say": "And the cattle? The idea of herding seems to have passed from neighbour to neighbour, not with a wave of newcomers."
+  },
+  {
+   "say": "A lost lineage in the green Sahara? Strong evidence. But it rests on two women."
+  },
+  {
+   "say": "The rest of their family may still be under the sand. Who else did the desert keep?"
+  }
+ ],
+ "caption": "Two women buried in the Libyan Sahara about 7,000 years ago carried the DNA of a family line nobody knew. It had been apart for around 50,000 years. The desert around them was green then, with lakes and cattle. Who else is still under the sand?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Sahara #AncientDNA #Archaeology #Libya #WeighItYourself",
+ "sources": "Salem et al. 2025, Nature 641 (doi:10.1038/s41586-025-08793-7) · Max Planck Institute for Evolutionary Anthropology, 2 April 2025"
+}

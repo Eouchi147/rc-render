@@ -1,0 +1,48 @@
+{
+ "id": "power-plant-v2",
+ "code": "23.15",
+ "series": "Second Look",
+ "title": "The Great Pyramid Vibrates",
+ "hook": "It vibrates. Scientists measured it.",
+ "claim": "Was the Great Pyramid built as a power plant?",
+ "verdict": "Ruled out",
+ "narrator": "d",
+ "mood": "bright",
+ "remake_of": "power-plant",
+ "format": "fingerprints of a machine (three checks and a twist)",
+ "say_as": {
+  "Khufu's": "Koo-foo's"
+ },
+ "beats": [
+  {
+   "say": "The Great Pyramid vibrates. In {2026|twenty twenty-six}, scientists measured it."
+  },
+  {
+   "say": "About twice a second, far too softly to feel. So is it a machine?"
+  },
+  {
+   "say": "In {1998|nineteen ninety-eight}, engineer Christopher Dunn said yes: a power plant. Humming granite. Chemicals in the shafts. A machine leaves fingerprints. Let's look."
+  },
+  {
+   "say": "One. Salt on the walls of the Queen's Chamber. Tested: ordinary rock salt, most likely from the limestone itself."
+  },
+  {
+   "say": "Two. The granite. Squeeze a quartz crystal, and it does give a tiny charge. But in granite, the crystals point every way, and mostly cancel out."
+  },
+  {
+   "say": "Three. The rooms above the King's Chamber, sealed until {1837|eighteen thirty-seven}. Inside, work gangs had painted Khufu's name. More than twelve times."
+  },
+  {
+   "say": "A power plant? Ruled out."
+  },
+  {
+   "say": "But that vibration matters. The ground beneath moves to a slower beat. So when an earthquake comes, the two do not build each other up. That may be one reason it still stands."
+  },
+  {
+   "say": "Did the builders know? Or did they get lucky?"
+  }
+ ],
+ "caption": "The Great Pyramid sways about twice a second, and in 2026 scientists measured it at 37 spots. That is no engine, but it may be one reason the pyramid has outlived so many earthquakes. Did the builders know, or did they get lucky?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#GreatPyramid #AncientEgypt #Engineering #Earthquake #WeighItYourself",
+ "sources": "ElGabry et al. 2026, Scientific Reports 16 (doi:10.1038/s41598-026-49962-6) · Sessa et al. 2026, Scientific Reports (doi:10.1038/s41598-026-48805-8) · Tuck et al. 1977, Tectonophysics (doi:10.1016/0040-1951(77)90148-2) · Dunn 1998, The Giza Power Plant"
+}

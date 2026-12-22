@@ -1,0 +1,50 @@
+{
+ "id": "under-giza-v2",
+ "code": "23.13",
+ "series": "Second Look",
+ "title": "The Island Under Giza",
+ "hook": "A coffin. An island. Thirty metres down.",
+ "claim": "Was the Osiris Shaft cut long before the pharaohs?",
+ "verdict": "Awaiting discovery",
+ "narrator": "a",
+ "mood": "tense",
+ "remake_of": "osiris-shaft, lf-under-giza",
+ "format": "going down (three levels, one scroll)",
+ "say_as": {
+  "Khafre's": "Kaf-ray's",
+  "Abydos": "Uh-bye-doss",
+  "Hawass": "Ha-wahss"
+ },
+ "beats": [
+  {
+   "say": "Thirty metres under Giza, a stone coffin sits on an island."
+  },
+  {
+   "say": "The way in is a shaft, between the Sphinx and Khafre's pyramid. It drops through solid rock, in three levels."
+  },
+  {
+   "say": "On the second: stone coffins, bones and amulets, from around {600|six hundred} BCE."
+  },
+  {
+   "say": "On the third: water. In {1999|nineteen ninety-nine}, a team pumped it out. There was the island, with four pillars around it, and a great granite sarcophagus, its lid pushed aside."
+  },
+  {
+   "say": "Zahi Hawass, who led the dig, dated that room by its objects, to about three and a half thousand years ago."
+  },
+  {
+   "say": "But objects tell you who used a shaft, not who cut it. Could it be far older than the pharaohs?"
+  },
+  {
+   "say": "Every find so far is Egyptian. And the island has a twin at Abydos, a granite hall ringed by water, from around {1290|twelve ninety} BCE."
+  },
+  {
+   "say": "Older than the pharaohs? Awaiting discovery. Nothing down there has been carbon dated."
+  },
+  {
+   "say": "One scrap of charcoal, sealed in when it was cut, could change that. Would you climb down?"
+  }
+ ],
+ "caption": "Three levels below the road to Khafre's pyramid, a granite coffin rests on an island ringed by groundwater, about 30 metres down. It was pumped dry in 1999, and nobody has carbon dated it since. Would you climb down?\n\nVerdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Giza #OsirisShaft #AncientEgypt #Archaeology #WeighItYourself",
+ "sources": "Hawass 2007, The Discovery of the Osiris Shaft at Giza, in The Archaeology and Art of Ancient Egypt I (Digital Giza, Harvard) · Egypt's Osireion at Abydos, reign of Seti I"
+}
