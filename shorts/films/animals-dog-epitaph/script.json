@@ -1,0 +1,84 @@
+{
+ "id": "animals-dog-epitaph",
+ "code": "22.94",
+ "series": "Animals",
+ "engine": "engine-quiz",
+ "title": "Who Speaks from This Roman Grave?",
+ "hook": "I was never chained up, it says.",
+ "claim": "Did Romans mourn their dogs?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "A Roman gravestone speaks. I was born in Gaul, it says. I was never chained up, and never beaten."
+  },
+  {
+   "say": "I would lie on a soft lap. And when I was tired, I had a cushion, laid out for me."
+  },
+  {
+   "say": "So who is speaking? Is it A, a freed slave? B, a dancer? Or C, a dog?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A dog, called Margarita. It means Pearl, and her coat was as white as snow."
+  },
+  {
+   "say": "She was trained to run without fear in the woods, and to hunt in the hills. And she never barked more than necessary."
+  },
+  {
+   "say": "She died giving birth. Someone gave her marble, and a poem, so she could tell us herself."
+  },
+  {
+   "say": "She was not the only one. In Italy, someone buried Patricus. The stone says: I have carried you here, our puppy, wet with tears."
+  },
+  {
+   "say": "Did Romans mourn their dogs? Established. They carved it in stone."
+  },
+  {
+   "say": "Margarita is in the British Museum now. If your dog could leave one line, what would it say?"
+  }
+ ],
+ "caption": "A Roman gravestone speaks in the first person: born in Gaul, never chained, always welcome on a lap. It belongs to Margarita, a white hunting dog. If your dog could leave one line in stone, what would it say?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#DogsOfHistory #AncientRome #Dogs #BritishMuseum #WeighItYourself",
+ "sources": "CIL VI 29896, British Museum, Epitaph for Margarita (translation: E. Hauser) · Epitaph for Patricus, Engelsberg Ideas",
+ "checks": [
+  {
+   "claim": "Margarita was born in Gaul, was never chained or beaten, lay on her owners' laps and had her own cushion",
+   "source": "https://emilyshauser.weebly.com/hocw100/hocw69-epitaph-for-margarita-gaul-modern-france-1st-2nd-centuries-ce",
+   "quote": "I was born in France. / I was never chained up / or beaten / and instead I'd lie on my master and mistress' soft lap / and I knew, when I was tired, to go to bed on the cushion laid out for me"
+  },
+  {
+   "claim": "Her name means Pearl and her coat was white as snow",
+   "source": "https://emilyshauser.weebly.com/hocw100/hocw69-epitaph-for-margarita-gaul-modern-france-1st-2nd-centuries-ce",
+   "quote": "My name comes from a sea-pearl, to match my appearance. / my fur snow-white / Margarita ('Pearl')"
+  },
+  {
+   "claim": "She was trained to run in the woods and hunt in the hills, and did not bark more than necessary",
+   "source": "https://emilyshauser.weebly.com/hocw100/hocw69-epitaph-for-margarita-gaul-modern-france-1st-2nd-centuries-ce",
+   "quote": "I was trained to run without fear in the woods and to hunt in the hills. / I didn't bark more than necessary"
+  },
+  {
+   "claim": "She died giving birth, and lies under a small marble; 1st to 2nd century CE; British Museum",
+   "source": "https://emilyshauser.weebly.com/hocw100/hocw69-epitaph-for-margarita-gaul-modern-france-1st-2nd-centuries-ce",
+   "quote": "but now I've succumbed to death trying to give birth and the earth has covered me under this little marble."
+  },
+  {
+   "claim": "The epitaph was for a beloved dog from Gaul that died, probably while giving birth",
+   "source": "https://www.eagle-network.eu/virtual-exhibition/inscriptions/4.3Margarita.html",
+   "quote": "epitaph for a beloved dog that died, probably while giving birth; trained for hunting, later a house pet that rarely barked (reader's summary)"
+  },
+  {
+   "claim": "Patricus, first century AD, Italy",
+   "source": "https://engelsbergideas.com/notebook/the-ancients-loved-dogs-too/",
+   "quote": "I have carried you here, our puppy, wet with tears / what a pet, what a darling pet we've lost."
+  }
+ ],
+ "say_as": {
+  "Patricus": "Pa-tree-kuss",
+  "Gaul": "Gawl"
+ },
+ "ask": "What one line would your dog leave in stone?"
+}
