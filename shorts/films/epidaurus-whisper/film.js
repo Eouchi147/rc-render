@@ -2,7 +2,7 @@ function FILM() {
   const p = PAL.terracotta, ink = p.ink, cream = '#F9EEDD', st = '#D9C6A2', sd = '#B59C72', gold = '#F2B24A', hot = '#C2432C', teal = '#1F7A80', nite = '#241C38';
   const ROWS = 15, R0 = 150, DR = 24;
   // the theatre from above: orchestra at (x, y), rows of seats fanning up. o: lit (how many rows light up), at, c, base, line
-  const fan = (x, y, k, o = {}) => { const a0 = Math.PI * 1.04, a1 = -Math.PI * .04, arc = r => `M${R1(r * Math.cos(a0))},${R1(-r * Math.sin(a0))}A${r},${r} 0 0 1 ${R1(r * Math.cos(a1))},${R1(-r * Math.sin(a1))}`;
+  const fan = (x, y, k, o = {}) => { const a0 = Math.PI * 1.04, a1 = -Math.PI * .04, arc = r => `M${R1(r * Math.cos(a0))},${R1(-r * Math.sin(a0))}A${r},${r} 0 1 1 ${R1(r * Math.cos(a1))},${R1(-r * Math.sin(a1))}`;
     let s = ''; for (let i = 0; i < ROWS; i++) s += P(arc(R0 + i * DR), i % 2 ? (o.base || st) : (o.line || sd), DR - 4, '', 'stroke-linecap="butt"').replace('stroke-linecap="round"', '');
     if (o.lit) for (let i = 0; i < o.lit; i++) s += P(arc(R0 + i * DR), o.c || gold, DR - 4, `fade ${tp(o.at, i * (o.each ?? .05))} .15`).replace('stroke-linecap="round"', '');
     for (let i = 1; i < 8; i++) { const a = a0 + (a1 - a0) * i / 8; s += P(`M${R1((R0 - 14) * Math.cos(a))},${R1(-(R0 - 14) * Math.sin(a))}L${R1((R0 + ROWS * DR - 8) * Math.cos(a))},${R1(-(R0 + ROWS * DR - 8) * Math.sin(a))}`, o.gap || '#8A7048', 7, ''); }
