@@ -1,0 +1,544 @@
+{
+ "id": "lf-orion-v2",
+ "code": "23.55",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "A map, or a wish?",
+ "title": "The Three Coin Test",
+ "yt_title": "Get Three Coins. Did Egypt Copy the Stars?",
+ "hook": "Go and get three coins.",
+ "claim": "Are the pyramids of Giza a map of Orion's Belt?",
+ "verdict": "Open question",
+ "narrator": "d",
+ "mood": "warm",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Go and get three coins. Two big ones, and a small one. We will wait.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now put the big ones on the table, one below the other, a little to the left. Put the small one next in the row. And now push it to the side, just a bit.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Well done. You have just made a map of the pyramids of Giza. And you have also made a map of three stars, in Orion's Belt. Same coins.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Is that luck? Or did somebody build the sky on the ground? There is only one fair way to find out. We play a match. The map against luck. Five rounds. Leave your coins on the table, and keep the score.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Round one: the shape",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "First, meet the man who started it. Robert Bauval worked in construction. And the pyramids of Giza bothered him. Two of them stand on one clean line. The third one does not.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "If you lay out buildings for a living, that hurts. Why would the best builders on Earth miss their own line?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then, one night, he was camping in the desert in Arabia. A friend showed him Orion's Belt. Look, the friend said. Two stars in a line. And the third one steps aside.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He published the idea in {1989|nineteen eighty-nine}. Then came a famous book, and millions of people looked up at the same three stars.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So, how good is the match? In {2026|twenty twenty-six}, a researcher tested it. He took {162|a hundred and sixty-two} bright stars, and made every group of three that you can make. That is almost seven hundred thousand groups. He compared every one of them with Giza.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Orion's Belt came in at number {1,717|one thousand seven hundred and seventeen}. That is very good. It beats more than ninety-nine percent of the sky. It also means that more than seventeen hundred other groups fit better.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But those other groups are not famous. This one is. So the first point goes to the map. One, nil.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Round two: the small coin",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Now pick up the small coin. That is the pyramid of Menkaure. It is sixty-five metres tall. The other two are more than twice as high.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in the belt, one star is dimmer than the other two. It is called Mintaka. And it is the one that steps aside. The right star, in the right place. That is a lovely detail.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But be careful. How much dimmer is it? Its light is about two thirds as strong as the others. Most people have to look twice.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The pyramid is a different story. It holds about one tenth of the stone of the Great Pyramid. So if this is a portrait of the star, the artist was in a very bad mood.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It was not a cheap pyramid, though. The lower part was covered in red granite, and that came by boat, from eight hundred kilometres away. Small was not an accident. Small was a choice.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Right place, wrong size. Half a point for the map, and half a point for luck. One and a half, to a half.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Round three: the compass",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "This is the awkward round. Turn your table into a map. The top is north. At Giza, the small pyramid is at the bottom. In the south.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now look at the sky, when Orion is at its highest. The small star is at the top. In the north. To make them fit, you have to turn one of them upside down.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "An astronomer called Ed Krupp noticed something. In the famous book, the maps were printed with south at the top. And he was not happy. You have to turn Egypt upside down, he said.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But hold on. The Egyptians did face south. That is where the Nile comes from. In their language, the word for west was also the word for right. So what looks upside down to us could look perfectly normal to them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And here is one more for the map. The Nile runs past the pyramids, on the east side. And the Milky Way runs past Orion, on the east side too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The referee looks at both sides, and gives half a point each. The map has two. Luck has one.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Round four: the clock",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Now the biggest claim of all. The Earth wobbles, very slowly, like a spinning top. One wobble takes about twenty-six thousand years. So in every age, the belt leans a different way.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "When the pyramids were built, around {2500 BCE|twenty-five hundred BCE}, the lean was wrong. It was more than thirty degrees out. So Bauval turned the sky back, and back, until it looked right. He stopped at {10,450 BCE|ten thousand four hundred and fifty BCE}.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the plan, he said, is a picture of the sky from that time. That is eight thousand years before the first pyramid. If it is true, we have to rewrite everything.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So astronomers checked it. In that year, the belt does fit better. But it still does not fit. The lean is wrong by about ten degrees.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Is that a lot? Think of a clock. Ten degrees is a minute hand that is almost two minutes late. You might not care.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But these builders did care. The sides of the Great Pyramid point to true north, and they miss by one fifteenth of a degree. People who can do that do not miss by ten.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Point to luck. Two, two. We are level.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Round five: the builders",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Last round. If somebody drew this plan in the Ice Age, who looked after it? You need to keep a drawing safe for eight thousand years. We cannot even find our keys.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And here is what we do have. Three kings. Khufu. His son, Khafre. And his grandson, Menkaure. We have the bakeries where their workers got their bread. We have the diary of a man called Merer, who brought stones for Khufu, by boat.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "We have tiny bits of charcoal, from the mortar between the blocks. It can be carbon dated. All of it points to about four and a half thousand years ago. Nothing at Giza has been dated to the time of the old sky.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there is one more king. This is our favourite part. After Khufu, another son took the throne first. His name was Djedefre. And he built his pyramid on a different hill, eight kilometres away.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So if there was a master plan, with three pyramids in a row at Giza, somebody forgot to tell the next king.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Point to luck. And that is the final whistle. Luck wins, three, two.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Extra time: the wish",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "But do not put your coins away. Because the best part of this story is not about the map at all.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The Egyptians loved Orion. They called him Sah. And they linked him to Osiris, the king of the dead.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "About two hundred years after the Great Pyramid, they started to carve spells on the walls inside the pyramids. The spells say where the king is going. He will be a great star, they say. The companion of Orion.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in the Great Pyramid, two thin shafts go up through the stone, from the king's room. In {1964|nineteen sixty-four}, two researchers did the sums. One shaft points to the place where Orion's Belt used to pass. The other points to the stars in the north that never set.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A road for the king, to the sky? Plausible. Other experts say that it is just an easy angle to build. Exactly forty-five degrees.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But here is a strange thing. You could never look through these shafts. They have a bend in them. So they were not made for looking. Maybe they were made for leaving.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So maybe the pyramids are not a picture of Orion. Maybe they are a ladder.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So let us weigh it. Three pyramids, built by three kings, about four and a half thousand years ago? Established. Shafts that point to the stars? Plausible.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A plan that copies Orion's Belt? Open question. The likeness is real, and it is better than chance. But no Egyptian text says so. And a map of the sky from the Ice Age? Awaiting discovery.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? One line of Egyptian writing that says: these three are those three. Or one sign of a plan at Giza that is older than Khufu.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And did you keep your own score? Maybe you gave more points to the map. That is fine. Tell us which round you would change, and why.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now take your three coins, and wait for a clear night. Between November and April, look for three bright stars in a row. The kings of Egypt looked up at the same three stars, and hoped to go there. So what do you see? A map, or a wish? Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Three pyramids, three kings",
+   "grade": "Established"
+  },
+  {
+   "claim": "Shafts aimed at the stars",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "A plan that copies the belt",
+   "grade": "Open question"
+  },
+  {
+   "claim": "A map of 10,500 BCE",
+   "grade": "Awaiting discovery"
+  }
+ ],
+ "comment_prompt": "Our score: luck 3, the map 2. What is yours, and which round would you change?",
+ "description": "Get three coins. Two big, one small. In thirty seconds you can lay out the pyramids of Giza, and Orion's Belt. Is that luck, or a map? We play it as a match, in five rounds, and you keep the score.\n\n{chapters}\n\nThe verdicts\nThree pyramids built by three kings, about 4,500 years ago: Established\nShafts aimed at the stars: Plausible\nA plan that copies Orion's Belt: Open question\nA map of the sky of 10,500 BCE: Awaiting discovery\n\nWhat would change our minds: one Egyptian text that links the three pyramids to the three stars, or one sign of a plan at Giza older than Khufu.\n\nSources\nBauval, R. 1989, A master-plan for the three pyramids of Giza based on the configuration of the thre\nBauval, R. & Gilbert, A. 1994, The Orion Mystery: Unlocking the Secrets of the Pyramids (Heinemann\nMalek, J. 1994, Orion and the Giza pyramids (review of The Orion Mystery), Discussions in Egyptology\nHancock, G. & Bauval, R. 1996, Keeper of Genesis (Heinemann; in the USA The Message of the Sphinx, C\nKrupp, E. C. 1997, Pyramid marketing schemes, Sky & Telescope 93(2), February 1997: 66-67\nLegon, J. A. R. 1995, The Orion correlation and air-shaft theories, Discussions in Egyptology 33: 45\nFairall, A. 1999, doi:10.1093/astrog/40.3.3.4\nAllan, E. 2026, doi:10.3724/SP.J.1440-2807.2026.02.06\nVondrak et al. 2011, doi:10.1051/0004-6361/201117274\nBadawy, A. 1964, The stellar destiny of Pharaoh and the so-called air-shafts of Cheops' pyramid, Mit\nTrimble, V. 1964, Astronomical investigation concerning the so-called air-shafts of Cheops' pyramid\nBonani et al. 2001, doi:10.1017/S0033822200038558\nAERA (Ancient Egypt Research Associates), How old are the pyramids? (the 1984 and 1995 radiocarbon p\nTallet et al. 2014, doi:10.5615/neareastarch.77.1.0004\nTallet, P. 2017, Les papyrus de la mer Rouge I: le journal de Merer (Institut francais d'archeologie\nAERA, The Lost City of the Pyramids (Heit el-Ghurab): galleries, bakeries, sealings with the names o\nLehner, M. & Hawass, Z. 2017, Giza and the Pyramids (Thames & Hudson)\nFaulkner, R. O. 1969, The Ancient Egyptian Pyramid Texts (Oxford, Clarendon Press): Utterances 442 a\nKessler, D. 1977, Himmelsrichtungen, in Helck, W. & Otto, E. (eds), Lexikon der Agyptologie 2 (Harra\nShaw, I. (ed.) 2000, The Oxford History of Ancient Egypt (Oxford University Press): reign dates of K\nBauval, R., interviewed by M. Sleiman, A civilised theory, Arabian Business (his own account of the\nDash, G. 2017, Occam's egyptian razor: the equinox and the alignment of the pyramids, Journal of Anc\nValloggia, M. 2011, Abou Rawash I: le complexe funeraire royal de Redjedef (IFAO) (the pyramid of Dj",
+ "caption": "Get three coins. Two big, one small. Now you can test the most famous star map in the world on your own table: are the pyramids of Giza a copy of Orion's Belt? Five rounds. Our score: luck 3, map 2. A copied plan: Open question. What is your score? Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#OrionsBelt #Pyramids #Giza #AncientEgypt #Stargazing #WeighItYourself",
+ "sources": [
+  "Bauval, R. 1989, A master-plan for the three pyramids of Giza based on the configuration of the three stars of the belt of Orion, Discussions in Egyptology 13: 7-18",
+  "Bauval, R. & Gilbert, A. 1994, The Orion Mystery: Unlocking the Secrets of the Pyramids (Heinemann; Crown in the USA)",
+  "Malek, J. 1994, Orion and the Giza pyramids (review of The Orion Mystery), Discussions in Egyptology 30: 101-114",
+  "Hancock, G. & Bauval, R. 1996, Keeper of Genesis (Heinemann; in the USA The Message of the Sphinx, Crown)",
+  "Krupp, E. C. 1997, Pyramid marketing schemes, Sky & Telescope 93(2), February 1997: 66-67",
+  "Legon, J. A. R. 1995, The Orion correlation and air-shaft theories, Discussions in Egyptology 33: 45-56",
+  "Fairall, A. 1999, Precession and the layout of the ancient Egyptian pyramids, Astronomy & Geophysics 40(3): 3.4, doi:10.1093/astrog/40.3.3.4",
+  "Allan, E. 2026, A comprehensive statistical evaluation of the Orion-Giza correlation, Journal of Astronomical History and Heritage 29(2): 367-378, doi:10.3724/SP.J.1440-2807.2026.02.06",
+  "Vondrak, J., Capitaine, N. & Wallace, P. 2011, New precession expressions, valid for long time intervals, Astronomy & Astrophysics 534: A22, doi:10.1051/0004-6361/201117274",
+  "Badawy, A. 1964, The stellar destiny of Pharaoh and the so-called air-shafts of Cheops' pyramid, Mitteilungen des Instituts fur Orientforschung 10: 189-206",
+  "Trimble, V. 1964, Astronomical investigation concerning the so-called air-shafts of Cheops' pyramid, Mitteilungen des Instituts fur Orientforschung 10: 183-187",
+  "Bonani, G., Haas, H., Hawass, Z., Lehner, M., Nakhla, S., Nolan, J., Wenke, R. & Wolfli, W. 2001, Radiocarbon dates of Old and Middle Kingdom monuments in Egypt, Radiocarbon 43(3): 1297-1320, doi:10.1017/S0033822200038558",
+  "AERA (Ancient Egypt Research Associates), How old are the pyramids? (the 1984 and 1995 radiocarbon projects, old wood)",
+  "Tallet, P. & Marouard, G. 2014, The harbor of Khufu on the Red Sea coast at Wadi al-Jarf, Egypt, Near Eastern Archaeology 77(1): 4-14, doi:10.5615/neareastarch.77.1.0004",
+  "Tallet, P. 2017, Les papyrus de la mer Rouge I: le journal de Merer (Institut francais d'archeologie orientale, MIFAO 136)",
+  "AERA, The Lost City of the Pyramids (Heit el-Ghurab): galleries, bakeries, sealings with the names of Khafre and Menkaure",
+  "Lehner, M. & Hawass, Z. 2017, Giza and the Pyramids (Thames & Hudson)",
+  "Faulkner, R. O. 1969, The Ancient Egyptian Pyramid Texts (Oxford, Clarendon Press): Utterances 442 and 466 (paragraphs 820-822 and 882)",
+  "Kessler, D. 1977, Himmelsrichtungen, in Helck, W. & Otto, E. (eds), Lexikon der Agyptologie 2 (Harrassowitz)",
+  "Shaw, I. (ed.) 2000, The Oxford History of Ancient Egypt (Oxford University Press): reign dates of Khufu, Khafre, Menkaure and Unas",
+  "Bauval, R., interviewed by M. Sleiman, A civilised theory, Arabian Business (his own account of the camping trip outside Riyadh)",
+  "Dash, G. 2017, Occam's egyptian razor: the equinox and the alignment of the pyramids, Journal of Ancient Egyptian Architecture 2 (Great Pyramid within about four arcminutes of true north)",
+  "Valloggia, M. 2011, Abou Rawash I: le complexe funeraire royal de Redjedef (IFAO) (the pyramid of Djedefre, son and successor of Khufu)"
+ ],
+ "facts": [
+  {
+   "fact": "Bauval's own account: working in construction, used to setting out buildings, he found it strange that the two big pyramids lie on the diagonal and the small one is offset; on a camping trip in the desert outside Riyadh a navigator friend who used the stars showed him Orion's belt, and he saw the plan of the pyramids.",
+   "source": "Bauval, interview 'A civilised theory', Arabian Business (M. Sleiman); The Orion Mystery 1994, prologue (his engineering work in Sudan and Saudi Arabia)"
+  },
+  {
+   "fact": "Bauval published the correlation in 1989: Delta Orionis (Mintaka) much less bright than the other two belt stars (2.20 against 1.70 and 1.79), Menkaure's pyramid much smaller (65 m against 146 m and 143 m); the uppermost star offset slightly to the east of the diagonal, as Menkaure's pyramid is offset slightly to the east; both triads lie immediately west of their 'Niles' (the Milky Way, the Nile).",
+   "source": "Bauval 1989, Discussions in Egyptology 13: 7-18"
+  },
+  {
+   "fact": "The Orion Mystery (1994, with Adrian Gilbert) argued that the relationship of the Giza pyramids and the Nile reflects that of Orion's belt and the Milky Way in 10,450 BC, which they identified with the Egyptian 'First Time'; an Oxford Egyptologist's review concluded the correlation cannot be dismissed out of hand but is 'not proven'.",
+   "source": "Malek 1994, Discussions in Egyptology 30: 101-114"
+  },
+  {
+   "fact": "Keeper of Genesis (Hancock and Bauval, 1996) presents Giza as a 'sky-ground image' of Orion's belt in 10,500 BC, the 'First Time' of Osiris-Orion.",
+   "source": "Hancock & Bauval 1996 (list of figures and publisher's description)"
+  },
+  {
+   "fact": "Krupp noted that to match pyramids and stars 'you have to turn Egypt upside down': the book's maps put south at the top; he also argued that if the shafts aim north and south, north means north.",
+   "source": "Krupp 1997, Sky & Telescope 93(2): 66-67"
+  },
+  {
+   "fact": "Egyptians oriented themselves facing south (upstream): the word for west also means right, the word for east left.",
+   "source": "Kessler 1977, Lexikon der Agyptologie 2 ('Himmelsrichtungen')"
+  },
+  {
+   "fact": "Fairall found the belt's angle (to the horizon at culmination) about 47 to 50 degrees around 10,500 BC, against the 38-degree angle of the pyramids' line: about ten degrees out.",
+   "source": "Fairall 1999, Astronomy & Geophysics 40(3): 3.4, doi:10.1093/astrog/40.3.3.4 (figures as summarised in the literature)"
+  },
+  {
+   "fact": "For the epoch of about 2500 BC, the alignment of the belt stars referred to the meridian diverged by more than 30 degrees from the alignment on the ground.",
+   "source": "Legon 1995, Discussions in Egyptology 33: 45-56"
+  },
+  {
+   "fact": "Computed for this film with the IAU long-term precession model (ERFA ltp, Vondrak et al. 2011) and Hipparcos proper motions: Alnitak crosses the meridian at Giza at about 58 degrees today and about 9 to 10 degrees at its lowest, around 10,700 BCE (Bauval: 10,450 BC); around 10,500 BCE the belt's line lies about 50 degrees from the meridian against the pyramids' 38 (about 12 degrees out; around 2500 BCE about 35 out); a 45-degree southern shaft meets Alnitak about 2500 BCE, the Queen's Chamber southern shaft (about 39.5 degrees) Sirius about 2400 BCE, the northern shafts Thuban and Kochab about 2350 BCE; over 12,000 years the belt stars move against each other by under an arcminute (the belt is about 2.7 degrees long).",
+   "source": "Vondrak, Capitaine & Wallace 2011, doi:10.1051/0004-6361/201117274; van Leeuwen 2007, doi:10.1051/0004-6361:20078357 (calculation)"
+  },
+  {
+   "fact": "In 2026 a statistical test compared the Giza layout with all 695,520 trios of 162 bright naked-eye stars (shape compared after removing position, rotation and scale): Orion's Belt ranked 1,717th (p about 0.0025), the first named asterism in the ranking; the study found the layout cannot serve as a dating tool.",
+   "source": "Allan 2026, Journal of Astronomical History and Heritage 29(2): 367-378, doi:10.3724/SP.J.1440-2807.2026.02.06 (title and journal confirmed in Crossref; figures from the author's announcement)"
+  },
+  {
+   "fact": "In 1964 Badawy argued the King's Chamber southern shaft was aimed at Orion's belt and the northern at the circumpolar stars, and Trimble computed the alignments (about 2600 to 2700 BC with the angles then known, about 44.5 degrees for the southern shaft).",
+   "source": "Badawy 1964; Trimble 1964, MIO 10; Krupp 1997"
+  },
+  {
+   "fact": "Gantenbrink measured the King's Chamber southern shaft at 45 degrees 0 minutes and the northern at 32 degrees 36 minutes.",
+   "source": "Legon 1995 (citing Gantenbrink's survey)"
+  },
+  {
+   "fact": "Bauval and Gilbert assigned the four shafts to Orion (King's Chamber south), Sirius (Queen's Chamber south), Alpha Draconis or Thuban (King's Chamber north) and Kochab in Ursa Minor (Queen's Chamber north), all at about 2450 BC.",
+   "source": "Bauval & Gilbert 1994, Discussions in Egyptology 28: 5-13"
+  },
+  {
+   "fact": "Legon argued that the shaft angles come from geometry: 45 degrees is a square's diagonal (one in one), and the northern shaft's angle is a simple builder's ratio.",
+   "source": "Legon 1995"
+  },
+  {
+   "fact": "The Queen's Chamber shafts are closed at both ends (their mouths were hidden behind the chamber walls until 1872), so they could not serve as sight lines.",
+   "source": "Lehner & Hawass 2017; the Under Giza long film (LF.01)"
+  },
+  {
+   "fact": "Between 1984 and 1995 more than 450 organic samples (charcoal, ash, reed, wood) were collected from Old and Middle Kingdom monuments and 429 processed; the 1984 dates averaged 374 years older than the historical dates, the 1995 dates 100 to 200 years older; reused old wood is the likely reason (radiocarbon dates when a tree died, not when it was burned).",
+   "source": "Bonani et al. 2001, Radiocarbon 43(3): 1297-1320, doi:10.1017/S0033822200038558; AERA, How old are the pyramids?"
+  },
+  {
+   "fact": "The Wadi al-Jarf papyri, found in 2013, are the oldest inscribed papyri ever discovered in Egypt; they date to year 27 of Khufu (the year after the 13th cattle count); the logbook of the inspector Merer records the transport of limestone blocks from the Tura quarries on the Nile and canals to the Horizon of Khufu, the Great Pyramid.",
+   "source": "Tallet & Marouard 2014, Near Eastern Archaeology 77(1): 4-14, doi:10.5615/neareastarch.77.1.0004; Tallet 2017"
+  },
+  {
+   "fact": "The Lost City (Heit el-Ghurab), excavated since December 1988 about 400 m south of the Sphinx beyond the Wall of the Crow, held galleries, bakeries, storerooms and houses; clay sealings with the royal names of Khafre and Menkaure date it; the workers' cemetery nearby holds titles like overseer of the side of the pyramid.",
+   "source": "AERA, The Lost City of the Pyramids; the Short 'builders-town'"
+  },
+  {
+   "fact": "Khufu (about 2589 to 2566 BCE), his son Khafre (about 2558 to 2532 BCE) and Khafre's son Menkaure (about 2532 to 2503 BCE) built the three pyramids one after another; Unas reigned about 2375 to 2345 BCE.",
+   "source": "Shaw (ed.) 2000, The Oxford History of Ancient Egypt; Lehner & Hawass 2017"
+  },
+  {
+   "fact": "The Pyramid Texts first appear in the pyramid of Unas at Saqqara; Unas's texts name Orion and the Imperishable Stars (the circumpolar stars); in later spells the king is 'this great star, the companion of Orion' and Osiris 'has come as Orion' (Sah, linked with Osiris).",
+   "source": "Faulkner 1969 (Utterances 442 and 466, paragraphs 820-822 and 882, as quoted in Bauval 1989); Piankoff 1968, The Pyramid of Unas (Utterances 215 to 219)"
+  },
+  {
+   "fact": "No Egyptian text equates the pyramids of the Fourth Dynasty with particular stars of Orion.",
+   "source": "Legon 1995; Malek 1994"
+  },
+  {
+   "fact": "Arithmetic for the pictures: 2,500 BCE is about four and a half thousand years ago; Unas (about 2350 BCE) is about two centuries after Khufu (about 2570 BCE); the pyramids' heights when new 146.6, 143.5 and 65.5 m.",
+   "source": "Arithmetic on the cited figures; heights after Lehner & Hawass 2017"
+  },
+  {
+   "fact": "Light ratio: Mintaka 2.20 to 2.25 against 1.70 and 1.77 magnitudes is about 0.62 to 0.65 of the light. Volume ratio: Menkaure about 235,000 cubic metres against Khufu about 2.6 million, about 9 percent.",
+   "source": "arithmetic from Bauval 1989 and Lehner & Hawass 2017"
+  },
+  {
+   "fact": "Djedefre, son and successor of Khufu, reigned before Khafre and built his pyramid at Abu Rawash, about 8 km from Giza.",
+   "source": "Valloggia 2011; Lehner & Hawass 2017"
+  },
+  {
+   "fact": "The Great Pyramid is aligned to the cardinal points to within about four arcminutes, about one fifteenth of a degree.",
+   "source": "Dash 2017; Live Science 2018"
+  },
+  {
+   "fact": "Score of the film: round 1 map 1; round 2 half each; round 3 half each; round 4 luck 1; round 5 luck 1. Map 2, luck 3.",
+   "source": "this film"
+  }
+ ],
+ "names": [
+  {
+   "name": "Robert Bauval",
+   "say": "BOH-vahl (bauval in LEX)"
+  },
+  {
+   "name": "Adrian Gilbert",
+   "say": "plain English"
+  },
+  {
+   "name": "Riyadh",
+   "say": "ree-YAHD"
+  },
+  {
+   "name": "Mintaka",
+   "say": "min-TAH-kuh"
+  },
+  {
+   "name": "Graham Hancock",
+   "say": "HAN-kok (hancock in LEX)"
+  },
+  {
+   "name": "Ed Krupp",
+   "say": "KRUP"
+  },
+  {
+   "name": "Anthony Fairall",
+   "say": "FAIR-ul"
+  },
+  {
+   "name": "Alexander Badawy",
+   "say": "bah-DAH-wee"
+  },
+  {
+   "name": "Virginia Trimble",
+   "say": "TRIM-bul"
+  },
+  {
+   "name": "Thuban",
+   "say": "THOO-ban"
+  },
+  {
+   "name": "Rudolf Gantenbrink",
+   "say": "GAHN-ten-brink (in LEX)"
+  },
+  {
+   "name": "Sirius",
+   "say": "SEER-ee-us"
+  },
+  {
+   "name": "Pierre Tallet",
+   "say": "tah-LAY (in LEX)"
+  },
+  {
+   "name": "Merer",
+   "say": "MEH-rer (in LEX)"
+  },
+  {
+   "name": "Tura",
+   "say": "TOO-rah (in LEX)"
+  },
+  {
+   "name": "Unas",
+   "say": "OO-nahs"
+  },
+  {
+   "name": "Sah",
+   "say": "SAH"
+  },
+  {
+   "name": "Osiris",
+   "say": "oh-SY-ris"
+  },
+  {
+   "name": "Sopdet",
+   "say": "SOP-det"
+  },
+  {
+   "name": "Isis",
+   "say": "EYE-sis"
+  },
+  {
+   "name": "Khufu, Khafre, Menkaure",
+   "say": "KOO-foo, KAF-ray, men-KOW-ray (in LEX)"
+  },
+  {
+   "name": "Giza",
+   "say": "GEE-zuh"
+  }
+ ],
+ "say_as": {
+  "Bauval": "Boh-vahl",
+  "Mintaka": "Min-tah-kah",
+  "Menkaure": "Men-kow-ray",
+  "Djedefre": "Jed-eff-ray",
+  "Khafre": "Kaff-ray",
+  "Merer": "Merrer"
+ },
+ "pictures": [
+  "Orion belt photograph",
+  "Giza from the desert",
+  "Orion rising"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "How good is the match between Giza and Orion?"
+  },
+  {
+   "chapter": 2,
+   "question": "Is the small pyramid the dim star?"
+  },
+  {
+   "chapter": 3,
+   "question": "Do you have to turn Egypt upside down?"
+  },
+  {
+   "chapter": 4,
+   "question": "What is wrong with 10,500 BCE?"
+  },
+  {
+   "chapter": 5,
+   "question": "Which king did not get the plan?"
+  },
+  {
+   "chapter": 6,
+   "question": "Where do the shafts of the Great Pyramid point?"
+  }
+ ],
+ "words": 1451
+}

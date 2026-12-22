@@ -1,0 +1,507 @@
+{
+ "id": "lf-rapa-nui-v2",
+ "code": "23.56",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Which story will you tell?",
+ "title": "The Case of the Last Tree",
+ "yt_title": "They Said This Island Killed Itself. The Victim Disagrees",
+ "hook": "This is a murder story.",
+ "claim": "Did the people of Easter Island destroy themselves?",
+ "verdict": "Ruled out",
+ "narrator": "a",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "This is a murder story. It happened on a small island, in the middle of the biggest ocean on Earth. And the victim was not one person. It was a whole people.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "You may know how it goes. They carved giant statues. They cut down every tree to move them. Then came hunger, and war, and the end. They destroyed themselves.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is a very famous case. There is only one problem with it. The victim is still alive.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So let us open the file again. The dead trees. The moving statues. The missing people. Who did what?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The scene",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "The world calls it Easter Island. The people who live there call it Rapa Nui. It is only twenty-four kilometres long. The nearest neighbours are almost two thousand kilometres away. If you run out of milk here, you have a problem.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The first families came around the year {1200|twelve hundred}. They sailed from the islands of Polynesia, in big canoes. They brought plants, and chickens. And some small passengers that nobody had invited. Remember them. They will be back.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then they began to carve. They made about a thousand statues, called moai. A normal one is four metres tall, and weighs about twelve tonnes. The biggest one that they ever put up weighs eighty-two.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Almost all of them came out of one hill, an old volcano. In {2025|twenty twenty-five}, a team turned that hill into a {3D|three D} model, from eleven thousand photographs. They found thirty separate workshops. So there was no big boss with a whip. It looks more like thirty families, and each one had its own style.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "You probably know them as giant heads. But dig, and there is a body under there. Soil came down the hill, and buried them up to the shoulders. So that is the first body in our case. And it is fine.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Suspect one: the statues",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Suspect number one. The statues themselves. The old theory says that you need a lot of wood to move them. Sledges, and rollers, and rails. So the statues ate the forest.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But did anybody ask the islanders? Yes. For more than a hundred years, visitors wrote down the same answer. How did the statues get here? They walked. And the visitors smiled, and wrote: nobody knows.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then archaeologists looked at the ones that fell beside the road. They are different. They lean forward, and the bottom is round at the front. They look badly made. Unless you want to rock them, from side to side. Like you move a fridge.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So in {2012|twenty twelve}, a team built a copy, more than four tonnes. They took eighteen people, and three ropes. Left. Right. Left. Right. It walked a hundred metres, in forty minutes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Nobody has tried it with eighty tonnes. And some experts still prefer a sledge. But to walk a statue, you need rope, and friends. You do not need a forest. Strong evidence. The statues are free to go.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Suspect two: the passenger",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "But the trees did die. That part is true. Once, there were millions of palm trees here. A few hundred years after the first canoes, almost all of them were gone.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So here is suspect number two. Small. Brown. Four legs. The rats came on the canoes, and they found an island full of nuts, and no cats. One study says that there could have been eleven million of them, in less than fifty years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And they left evidence. Almost every old palm nut that we find has tooth marks on it. A nut that is eaten is a tree that never happens.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But look at the ground. It is full of burned soil, and burned roots. That was not the rats. Suspect number three is us. People burned the forest, to make room for gardens.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So who killed the trees? They did it together. Established. The experts only argue about who did more.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But then comes the question that the old story forgot. Did the people die too? Well, they were farmers. They covered their fields with broken stones, to hold the water, and to stop the wind. The forest died. The gardens grew.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The missing crowd",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "So what about the great crash? The old story says that fifteen thousand people lived here, or more. Then most of them died, around the year {1680|sixteen eighty}. Before anyone from Europe had seen the island.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2024|twenty twenty-four}, a team counted the stone gardens, from space. They found far fewer than people had thought. There was food for about three thousand people. Some experts say that this is too low. But it is close to the number that the first visitors saw.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So maybe nobody was missing. Maybe the big crowd was never there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then came the DNA. The same year, scientists read the genes of fifteen islanders, who died long ago. When most of a people dies at once, it leaves a scar in the genes of the rest. They looked for the scar. It is not there. The number of people went up, slowly, for hundreds of years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And they found something else. About one tenth of that DNA is Native American. And it got there before Columbus. So somebody crossed three and a half thousand kilometres of open sea. And somebody met somebody. Strong evidence.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the great crash, before the Europeans came? Ruled out.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The real crime",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "But there was a crash. We have the dates. It starts on Easter Sunday, {1722|seventeen twenty-two}. Three Dutch ships arrive. That is where the name Easter Island comes from. On the first day on land, they shoot ten people, or more.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "More ships follow. The statues are still up in {1722|seventeen twenty-two}. By the {1860s|eighteen sixties}, there is not one left standing on its platform.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then, in December {1862|eighteen sixty-two}, the slave ships come, from Peru. They take more than fourteen hundred people. That is about one in three.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Most of them are dead within two years. About a dozen get home. And they bring smallpox with them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1877|eighteen seventy-seven}, somebody counts the people of Rapa Nui. There are one hundred and eleven.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the ones who are left? For most of the next hundred years, their island is rented out, to raise sheep. The people have to stay in one village. They are not free to walk on their own land until the {1960s|nineteen sixties}.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So that is our crime. It was not the trees. It was not the statues. And it was not suicide. It was done to them. Established.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The survivor",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "One hundred and eleven people. And they held on. They kept their language. They kept the names, and the stories. The one about the statues that walked, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They even kept a mystery. Small wooden boards, covered in tiny signs. Birds, and fish, and people. It is called rongorongo. There are fewer than thirty left in the world, and nobody can read them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2024|twenty twenty-four}, one of those boards was tested. The wood is from about {1500|fifteen hundred}. That is two hundred years before the first ship. If the signs are as old as the wood, then these islanders invented writing, all by themselves. That has happened only a few times in history. Open question.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Remember the fifteen people with the DNA? They are in a museum in Paris. The scientists went to the island, and talked to the community about the work. Many people there want them to come home. This case is not only about the past.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And today? There are more than six thousand Rapa Nui. Many of the statues are standing again. And since {2017|twenty seventeen}, the islanders run the park where they stand. If you visit, they are the ones who let you in.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So let us close the file. The forest died, by fire and by rats? Established. The statues walked? Strong evidence.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A great crash before the Europeans? Ruled out. A terrible crash after them? Established.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "To be fair, life was not easy. Some fields on the dry side of the island were left behind, even before the ships came. There was hunger, and there were fights. But a hard life is not the end of a people.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? Graves, from one bad time, before {1722|seventeen twenty-two}. Many of them, all over the island. So far, nobody has found that.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So why is the murder story so famous? Because it is useful. Look after your planet, it says, or you will end like them. That is a good warning. But it is the wrong island.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Here is another way to tell it. A tiny island. No trees. Not much rain. And nobody to call for help. And they are still there, eight hundred years later. Which story will you tell? Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Forest killed by fire and rats",
+   "grade": "Established"
+  },
+  {
+   "claim": "The statues walked",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "A great crash before 1722",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "A crash after 1722",
+   "grade": "Established"
+  },
+  {
+   "claim": "Writing invented on the island",
+   "grade": "Open question"
+  }
+ ],
+ "comment_prompt": "Did you learn at school that Easter Island destroyed itself? Where did you hear it?",
+ "description": "A famous murder story: the people of Easter Island cut down every tree to move their statues, and destroyed themselves. There is one problem. The victim is still alive. We open the case again.\n\n{chapters}\n\nThe verdicts\nThe forest killed by fire and rats: Established\nThe statues walked: Strong evidence\nContact with the Americas before Columbus: Strong evidence\nA great crash before the Europeans: Ruled out\nA crash after them, by slave raids and smallpox: Established\nWriting invented on the island: Open question\n\nWhat would change our minds: many graves from one bad time before 1722.\n\nSources\nMoreno-Mayar et al. 2024, doi:10.1038/s41586-024-07881-4\nDavis et al. 2024, doi:10.1126/sciadv.ado1459\nScience News, 21 June 2024, A new study challenges the idea that Rapa Nui islanders caused an 'ecoci\nFerrara et al. 2024, doi:10.1038/s41598-024-53063-7\nLipo et al. 2025, doi:10.1016/j.jas.2025.106383\nLipo et al. 2013, doi:10.1016/j.jas.2012.09.029\nHunt et al. 2025, doi:10.1016/j.jas.2025.106388\nMieth et al. 2010, doi:10.1016/j.jas.2009.10.006\nHunt, T. L. 2007, doi:10.1016/j.jas.2006.10.003\nHunt et al. 2006, doi:10.1126/science.1121879\nDiNapoli et al. 2020, doi:10.1016/j.jas.2020.105094\nDiNapoli et al. 2021, doi:10.1038/s41467-021-24252-z\nStevenson et al. 2015, doi:10.1073/pnas.1420712112\nPuleston et al. 2017, doi:10.3389/fevo.2017.00069\nFlenley et al. 1984, doi:10.1038/307047a0\nDiamond, J. 2005, Collapse: How Societies Choose to Fail or Succeed (Viking), chapter 2, Twilight at\nVan Tilburg, J. A. 1994, Easter Island: Archaeology, Ecology and Culture (British Museum Press); the\nPBS NOVA 1998, Secrets of Lost Empires: Easter Island (Van Tilburg's sledge experiment: a nearly 10-\nFischer, S. R. 2005, Island at the End of the World: The Turbulent History of Easter Island (Reaktio\nMaude, H. E. 1981, Slavers in Paradise: The Peruvian Labour Trade in Polynesia, 1862-1864 (Australia\nMetraux, A. 1940, Ethnology of Easter Island (Bernice P. Bishop Museum Bulletin 160); Thomson, W. J.\nRoutledge, K. 1919, The Mystery of Easter Island (Sifton, Praed); Heyerdahl, T. & Ferdon, E. N. (eds\nLipo, C. P. et al. 2025, the Rano Raraku quarry in 3D, PLOS One 20(11): e0336251 (30 work areas, man\nRapa Nui National Park: run by the Ma'u Henua community of the island since 2017",
+ "caption": "A famous murder story: Easter Island cut down its last tree and destroyed itself. One problem. The victim is still alive. Rats, fire, walking statues, DNA, and the real crime of 1862. A great crash before the Europeans came: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#RapaNui #EasterIsland #Moai #Archaeology #HistoryMystery #WeighItYourself",
+ "sources": [
+  "Moreno-Mayar, J. V., Sousa da Mota, B., Higham, T. et al. (incl. Malaspinas, A.-S.) 2024, Ancient Rapanui genomes reveal resilience and pre-European contact with the Americas, Nature 633: 389-397, doi:10.1038/s41586-024-07881-4; University of Copenhagen press release, 11 September 2024",
+  "Davis, D. S., DiNapoli, R. J., Pakarati, G., Hunt, T. L. & Lipo, C. P. 2024, Island-wide characterization of agricultural production challenges the demographic collapse hypothesis for Rapa Nui (Easter Island), Science Advances 10: eado1459, doi:10.1126/sciadv.ado1459",
+  "Science News, 21 June 2024, A new study challenges the idea that Rapa Nui islanders caused an 'ecocide' (critiques by C. Stevenson, S. Sherwood and J. A. Van Tilburg)",
+  "Ferrara, S., Tassoni, L., Kromer, B. et al. 2024, The invention of writing on Rapa Nui (Easter Island). New radiocarbon dates on the Rongorongo script, Scientific Reports 14: 2794, doi:10.1038/s41598-024-53063-7",
+  "Lipo, C. P. & Hunt, T. L. 2025, The walking moai hypothesis: archaeological evidence, experimental validation, and response to critics, Journal of Archaeological Science 183: 106383, doi:10.1016/j.jas.2025.106383",
+  "Lipo, C. P., Hunt, T. L. & Rapu Haoa, S. 2013, The 'walking' megalithic statues (moai) of Easter Island, Journal of Archaeological Science 40(6): 2859-2866, doi:10.1016/j.jas.2012.09.029",
+  "Hunt, T. L. & Lipo, C. P. 2025, Reassessing the role of Polynesian rats (Rattus exulans) in Rapa Nui (Easter Island) deforestation: faunal evidence and ecological modeling, Journal of Archaeological Science 184: 106388, doi:10.1016/j.jas.2025.106388",
+  "Mieth, A. & Bork, H.-R. 2010, Humans, climate or introduced rats: which is to blame for the woodland destruction on prehistoric Rapa Nui (Easter Island)?, Journal of Archaeological Science 37(2): 417-426, doi:10.1016/j.jas.2009.10.006",
+  "Hunt, T. L. 2007, Rethinking Easter Island's ecological catastrophe, Journal of Archaeological Science 34(3): 485-502, doi:10.1016/j.jas.2006.10.003",
+  "Hunt, T. L. & Lipo, C. P. 2006, Late colonization of Easter Island, Science 311(5767): 1603-1606, doi:10.1126/science.1121879",
+  "DiNapoli, R. J., Rieth, T. M., Lipo, C. P. & Hunt, T. L. 2020, A model-based approach to the tempo of 'collapse': the case of Rapa Nui (Easter Island), Journal of Archaeological Science 116: 105094, doi:10.1016/j.jas.2020.105094",
+  "DiNapoli, R. J., Crema, E. R., Lipo, C. P., Rieth, T. M. & Hunt, T. L. 2021, Approximate Bayesian Computation of radiocarbon and paleoenvironmental record shows population resilience on Rapa Nui (Easter Island), Nature Communications 12: 3939, doi:10.1038/s41467-021-24252-z",
+  "Stevenson, C. M., Puleston, C. O., Vitousek, P. M., Chadwick, O. A., Haoa, S. & Ladefoged, T. N. 2015, Variation in Rapa Nui (Easter Island) land use indicates production and population peaks prior to European contact, PNAS 112(4): 1025-1030, doi:10.1073/pnas.1420712112",
+  "Puleston, C. O., Ladefoged, T. N., Haoa, S., Chadwick, O. A., Vitousek, P. M. & Stevenson, C. M. 2017, Rain, sun, soil, and sweat: a consideration of population limits on Rapa Nui (Easter Island) before European contact, Frontiers in Ecology and Evolution 5: 69, doi:10.3389/fevo.2017.00069",
+  "Flenley, J. R. & King, S. M. 1984, Late Quaternary pollen records from Easter Island, Nature 307: 47-50, doi:10.1038/307047a0",
+  "Diamond, J. 2005, Collapse: How Societies Choose to Fail or Succeed (Viking), chapter 2, Twilight at Easter",
+  "Van Tilburg, J. A. 1994, Easter Island: Archaeology, Ecology and Culture (British Museum Press); the statue inventory as summarised by PBS NOVA (887 moai, Paro 9.8 m and about 82 t)",
+  "PBS NOVA 1998, Secrets of Lost Empires: Easter Island (Van Tilburg's sledge experiment: a nearly 10-ton replica, 60 Rapa Nui pullers, almost 100 m on the first day); Easter Island Statue Project, Transport (on upright methods)",
+  "Fischer, S. R. 2005, Island at the End of the World: The Turbulent History of Easter Island (Reaktion Books)",
+  "Maude, H. E. 1981, Slavers in Paradise: The Peruvian Labour Trade in Polynesia, 1862-1864 (Australian National University Press)",
+  "Metraux, A. 1940, Ethnology of Easter Island (Bernice P. Bishop Museum Bulletin 160); Thomson, W. J. 1891, Te Pito te Henua, or Easter Island (Report of the US National Museum for 1889) (traditions that the statues walked, as cited by Lipo, Hunt & Rapu Haoa 2013)",
+  "Routledge, K. 1919, The Mystery of Easter Island (Sifton, Praed); Heyerdahl, T. & Ferdon, E. N. (eds.) 1961, Archaeology of Easter Island (Reports of the Norwegian Archaeological Expedition, vol. 1) (the buried bodies of the Rano Raraku statues)",
+  "Lipo, C. P. et al. 2025, the Rano Raraku quarry in 3D, PLOS One 20(11): e0336251 (30 work areas, many small groups)",
+  "Rapa Nui National Park: run by the Ma'u Henua community of the island since 2017"
+ ],
+ "facts": [
+  {
+   "fact": "About 150 statues stand upright on the inner and outer slopes of Rano Raraku, buried to their shoulders or to varying depths by sediment washed down from above; excavations (Routledge 1914-15, Heyerdahl 1955) exposed their bodies.",
+   "source": "Routledge 1919; Heyerdahl & Ferdon 1961 (as summarised by UCSB Geography, 'Easter Island heads have great bodies')"
+  },
+  {
+   "fact": "Rapa Nui covers about 164 km2, lies about 3,500 km from South America and nearly 2,000 km from the nearest inhabited island; it is about 24 km from end to end.",
+   "source": "DiNapoli et al. 2019, PLOS ONE (164 km2; 3,500 km; 2,000 km); Davis et al. 2024 (163.6 km2)"
+  },
+  {
+   "fact": "More than 1,000 moai were carved; Lipo & Hunt analysed 962; Van Tilburg's inventory counted 887 (397 still at Rano Raraku, 288 on platforms, 92 in transit). The tallest ever erected, Paro, is about 9.8 m and about 82 t; average 4 m and 12.5 t.",
+   "source": "Lipo & Hunt 2025, JAS 183: 106383; Van Tilburg 1994 (via PBS NOVA)"
+  },
+  {
+   "fact": "Polynesians settled Rapa Nui around 1200 CE, later than the 400 to 800 CE once assumed (radiocarbon dates from Anakena).",
+   "source": "Hunt & Lipo 2006, Science 311: 1603-1606; DiNapoli et al. 2020"
+  },
+  {
+   "fact": "Rapanui tradition remembers the first ariki (high chief), Hotu Matu'a, landing at Anakena.",
+   "source": "Metraux 1940; Routledge 1919"
+  },
+  {
+   "fact": "Pollen in crater lake sediments shows a wooded island with palms and trees before people, and forest decline over the last thousand years.",
+   "source": "Flenley & King 1984, Nature 307: 47-50"
+  },
+  {
+   "fact": "The palm was a now-extinct species related to the Chilean wine palm (Jubaea); it was described from nuts in 1984.",
+   "source": "Dransfield et al. 1984, Nature 312: 750-752; Mieth & Bork 2010"
+  },
+  {
+   "fact": "About 70 percent of the island was covered by dense palm woodland; soil profiles indicate more than 16 million palms; nearly all were removed by the 16th century; burned stumps and burned soil layers with charred palm nuts show slash-and-burn between 1250 and 1500 CE; Mieth & Bork conclude people, not rats, were the dominant destroyers (they found regrowth in one area after a first clearing).",
+   "source": "Mieth & Bork 2010, JAS 37: 417-426"
+  },
+  {
+   "fact": "Rats (Rattus exulans) came with the Polynesian settlers; the vast majority of palm nuts recovered on Rapa Nui show rat gnawing; a model shows introduced rats could reach 11.2 million within 47 years, with 95 percent seed predation, enough to stop palm regeneration; the authors see rats and human clearing acting together.",
+   "source": "Hunt 2007, JAS 34: 485-502; Hunt & Lipo 2025, JAS 184: 106388"
+  },
+  {
+   "fact": "In 1998 a nearly 10-ton concrete moai replica on a wooden sledge with rails was pulled by 60 Rapa Nui people almost 100 m on the first day (Van Tilburg, filmed by NOVA); Van Tilburg doubts that upright methods suit Rapa Nui's terrain.",
+   "source": "PBS NOVA 1998 dispatches; Easter Island Statue Project, Transport"
+  },
+  {
+   "fact": "Rapanui oral traditions say the statues 'walked' from the quarry (recorded by Thomson 1889 and Metraux 1940).",
+   "source": "Lipo, Hunt & Rapu Haoa 2013; Lipo & Hunt 2025"
+  },
+  {
+   "fact": "Road moai have wide, D-shaped bases and lean forward, and lack eye sockets; roads are about 4.5 m wide with concave cross-sections; 51.6 percent of the 62 road moai lie within 2 km of Rano Raraku, an exponential fall-off expected from transport failures; in 2012 a precisely scaled 4.35 t replica was walked 100 m in 40 minutes by 18 people with three ropes.",
+   "source": "Lipo & Hunt 2025, JAS 183: 106383; Lipo, Hunt & Rapu Haoa 2013; University of Arizona news, October 2025"
+  },
+  {
+   "fact": "Some archaeologists (Richards, Hamilton and colleagues) argue the roadside statues were erected along the roads on purpose, as ceremonial avenues towards the quarry, rather than abandoned in transit.",
+   "source": "Richards 2010; Richards et al. 2011; World Archaeology magazine 42 (2010)"
+  },
+  {
+   "fact": "Diamond's Collapse (2005) called Easter Island the clearest example of a society that destroyed itself by overexploiting its resources, with a peak of perhaps 15,000 people or more and a collapse around 1680.",
+   "source": "Diamond 2005 (as summarised by Columbia Magazine 2024 and others)"
+  },
+  {
+   "fact": "Bayesian modelling of radiocarbon dates shows platform (ahu) construction began soon after settlement, increased between the early 14th and mid-15th centuries, and continued at a steady rate beyond European contact in 1722.",
+   "source": "DiNapoli et al. 2020, JAS 116: 105094"
+  },
+  {
+   "fact": "Approximate Bayesian Computation of summed radiocarbon dates shows the population was resilient to environmental and climatic change and grew until European contact.",
+   "source": "DiNapoli et al. 2021, Nature Communications 12: 3939"
+  },
+  {
+   "fact": "Rock gardens (lithic mulch) mapped island-wide from WorldView-3 short-wave infrared imagery with machine learning cover 0.76 km2 (about 0.5 percent of the island), against earlier estimates of 4.9 to 21.1 km2; average carrying capacity about 2,000, about 3,000 with marine and other foods, never more than about 4,000 from the gardens alone; this matches 18th-century European reports.",
+   "source": "Davis et al. 2024, Science Advances 10: eado1459"
+  },
+  {
+   "fact": "Critics say the 2024 map underestimates rock gardens (missing surveyed upland gardens) and overlooks other cultivation practices.",
+   "source": "Science News, 21 June 2024 (C. Stevenson; S. Sherwood and J. A. Van Tilburg)"
+  },
+  {
+   "fact": "A 2017 model of agricultural limits allowed average sustainable populations of about 3,500 (low nitrogen) to 17,500 (high nitrogen), and more than 25,000 under some assumptions; its authors frame pre-contact Rapa Nui in terms of constraint rather than collapse.",
+   "source": "Puleston et al. 2017, Frontiers in Ecology and Evolution 5: 69; Puleston et al. 2018 response, Frontiers in Ecology and Evolution"
+  },
+  {
+   "fact": "Obsidian hydration dating shows land use in the dry northwest declining after about 1650 and in the interior after about 1705, before European contact, in response to regional rainfall and soil limits.",
+   "source": "Stevenson et al. 2015, PNAS 112: 1025-1030"
+  },
+  {
+   "fact": "Fifteen Rapanui individuals held in the Musee de l'Homme collections in Paris (Pinart 1877 and Metraux 1935), radiocarbon dated to 1670-1950 CE, were whole-genome sequenced; they are Polynesian and closest to present-day Rapanui; simulations reject a severe bottleneck in the 1600s; the population grew steadily from the 13th century to European contact; ancient and present-day Rapanui carry about 10 percent Native American ancestry, admixed about 1250-1430 CE; the team met Rapanui community representatives and the results support repatriation.",
+   "source": "Moreno-Mayar et al. 2024, Nature 633: 389-397; University of Copenhagen press release, 11 September 2024"
+  },
+  {
+   "fact": "An earlier ancient DNA study of five Rapanui individuals found no Native American ancestry before European contact.",
+   "source": "Fehren-Schmitz et al. 2017, Current Biology 27: 3209-3215"
+  },
+  {
+   "fact": "Jacob Roggeveen's Dutch ships arrived on Easter Sunday, 5 April 1722, naming the island; ten or twelve islanders were shot dead at the landing; Dutch (1722) and Spanish (1770) visitors saw only standing statues, Cook's crew in 1774 saw many toppled, and by 1838 the only standing moai were at Rano Raraku and Orongo; none stood on platforms by the 1860s.",
+   "source": "Fischer 2005, p. 64 and passim"
+  },
+  {
+   "fact": "Peruvian slave raids from December 1862 took more than 1,400 Rapanui (about a third of the population, some estimates half); most died in Peru within two years; a dozen or so survivors returned with smallpox, which caused an epidemic; with departures in the 1870s the population fell to about 110 (111 in 1877).",
+   "source": "Maude 1981; Fischer 2005, pp. 86-91; Moreno-Mayar et al. 2024 (about 110)"
+  },
+  {
+   "fact": "Until the 1960s the Rapanui were confined to Hanga Roa while the rest of the island was leased as a sheep ranch (Williamson-Balfour to 1953, then the Chilean Navy until 1966).",
+   "source": "Fischer 2005"
+  },
+  {
+   "fact": "Rongorongo was first noticed by outsiders in 1864 (the missionary Eugene Eyraud); fewer than 30 inscribed wooden objects survive (26 inscriptions in Barthel's corpus); it is undeciphered and written in reverse boustrophedon (left to right, each line turned 180 degrees).",
+   "source": "Ferrara et al. 2024; Lastilla et al. 2022, DSH 37: 497-516; Fischer 1997"
+  },
+  {
+   "fact": "In 1770, during the Spanish visit, islanders were observed writing and practising with a quill; contact as a stimulus for the script cannot be excluded.",
+   "source": "Ferrara et al. 2024"
+  },
+  {
+   "fact": "Four tablets held by the Congregation of the Sacred Hearts in Rome, collected in 1869 for Bishop Tepano Jaussen, were radiocarbon dated: three date to the 19th century; Tablet D (Echancree, 'notched') is of Podocarpus latifolia, native to southern Africa, dated 1493-1509 cal AD (68.3 percent), before European contact; the wood may have arrived as driftwood or from European vessels and gives only a date after which it was carved.",
+   "source": "Ferrara et al. 2024, Scientific Reports 14: 2794"
+  },
+  {
+   "fact": "Writing was invented independently in Mesopotamia, Egypt, China and Mesoamerica; if Tablet D was inscribed before contact, rongorongo could be one of the few independent inventions of writing.",
+   "source": "Ferrara et al. 2024"
+  },
+  {
+   "fact": "The 2025 3D model of Rano Raraku, from more than 11,000 photographs, shows 30 separate work areas, which fits many family groups working on their own.",
+   "source": "Lipo et al. 2025, PLOS One"
+  },
+  {
+   "fact": "6,659 people are counted as Rapa Nui (2024 figure); the island had 7,750 inhabitants in the 2017 census. The park has been run by the Ma'u Henua community since 2017.",
+   "source": "Wikipedia, Rapa Nui people; Rapa Nui National Park"
+  },
+  {
+   "fact": "The number 1680 is the date given for the collapse in the older account (Diamond 2005).",
+   "source": "Diamond 2005"
+  }
+ ],
+ "names": [
+  {
+   "name": "Rapa Nui",
+   "say": "RAH-pah NOO-ee"
+  },
+  {
+   "name": "Rapanui",
+   "say": "rah-pah-NOO-ee"
+  },
+  {
+   "name": "moai",
+   "say": "MOH-eye"
+  },
+  {
+   "name": "Rano Raraku",
+   "say": "RAH-noh rah-RAH-koo"
+  },
+  {
+   "name": "Anakena",
+   "say": "ah-nah-KEH-nah"
+  },
+  {
+   "name": "Hotu Matua",
+   "say": "HOH-too mah-TOO-ah"
+  },
+  {
+   "name": "Paro",
+   "say": "PAH-roh"
+  },
+  {
+   "name": "rongorongo",
+   "say": "RONG-oh-RONG-oh (in LEX)"
+  },
+  {
+   "name": "Polynesian",
+   "say": "pol-ih-NEE-zhun"
+  },
+  {
+   "name": "Mesoamerica",
+   "say": "meh-zoh-uh-MEH-rih-kuh"
+  }
+ ],
+ "say_as": {
+  "moai": "moe-eye",
+  "rongorongo": "rongo rongo",
+  "Rapa Nui": "Rahpa Noo-ee"
+ },
+ "pictures": [
+  "Rano Raraku statues",
+  "Ahu Tongariki",
+  "Hodges painting 1775",
+  "Old photograph of a moai with a rider"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "What is under the heads of Easter Island?"
+  },
+  {
+   "chapter": 2,
+   "question": "Did the statues really walk?"
+  },
+  {
+   "chapter": 3,
+   "question": "Who killed the trees of Easter Island?"
+  },
+  {
+   "chapter": 4,
+   "question": "What does the DNA say about the crash?"
+  },
+  {
+   "chapter": 5,
+   "question": "What happened to Rapa Nui in 1862?"
+  },
+  {
+   "chapter": 6,
+   "question": "Did Rapa Nui invent its own writing?"
+  }
+ ],
+ "words": 1451
+}
