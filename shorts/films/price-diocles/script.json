@@ -1,0 +1,73 @@
+{
+ "id": "price-diocles",
+ "code": "22.85",
+ "series": "Price Check",
+ "engine": "engine-quiz",
+ "title": "The Roman Who Earned 15 Billion Dollars?",
+ "hook": "Richest athlete ever? Check the sum.",
+ "claim": "Did the charioteer Diocles really earn the equivalent of 15 billion dollars?",
+ "verdict": "Mixed record",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Fifteen billion dollars. That is what this Roman is said to have earned, driving a chariot."
+  },
+  {
+   "say": "{Diocles|Dye oh kleez} raced for {24|twenty-four} years. {4,257|four thousand, two hundred and fifty-seven} races. {1,462|one thousand, four hundred and sixty-two} wins."
+  },
+  {
+   "say": "His prize money was carved on a stone in Rome. {35,863,120|Thirty-five million, eight hundred and sixty-three thousand, one hundred and twenty} sesterces."
+  },
+  {
+   "say": "So how do you turn that into dollars? A, buy grain with it? B, melt it into gold? Or C, hire an army?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. In {2010|twenty ten}, the classicist Peter Struck worked out it would pay Rome's soldiers for a fifth of a year. Then he priced America's forces for as long."
+  },
+  {
+   "say": "But it would also buy Rome a year of grain. At today's prices, that is tens of millions. Not billions."
+  },
+  {
+   "say": "And nobody knows how much of it he kept."
+  },
+  {
+   "say": "Best paid athlete ever? Mixed record. The prize money was carved in stone. The billions were not."
+  },
+  {
+   "say": "So, would you rather be paid in bread, or in soldiers?"
+  }
+ ],
+ "caption": "A stone in Rome gives the charioteer Diocles 35,863,120 sesterces in prize money. Turn it into soldiers' pay and he is worth 15 billion dollars. Turn it into grain and it is tens of millions. Same prize money! Would you rather be paid in bread, or in soldiers?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientRome #Diocles #Sport #MoneyHistory #WeighItYourself",
+ "sources": "CIL VI 10048 (Rome, 146) · Struck 2010, Greatest of All Time, Lapham's Quarterly · Rome's grain: Erdkamp, Rickman · wheat price: IMF via FRED, November 2026",
+ "checks": [
+  {
+   "claim": "35,863,120 sesterces in prize money on an inscription of 146; the sum equals a year of grain for Rome, or a fifth of a year's pay for Rome's ordinary soldiers; America's forces for as long: about 15 billion dollars",
+   "source": "https://www.laphamsquarterly.org/roundtable/greatest-all-time",
+   "quote": "the staggering sum of 35,863,120 sesterces in prize money / enough to provide grain for the entire city of Rome for one year / to pay all the ordinary soldiers of the Roman Army at the height of its imperial reach for a fifth of a year / would cash out to about $15 billion / champion of all charioteers / recorded in a monumental inscription erected in Rome by his fellow charioteers and admirers in 146"
+  },
+  {
+   "claim": "24 years, 4,257 races, 1,462 wins; the prizes were shared by the team or its sponsors, so his own part is unknown",
+   "source": "https://en.wikipedia.org/wiki/Gaius_Appuleius_Diocles",
+   "quote": "Struck, Peter T. (2 August 2010) / in his 24 years of racing, he won 1,462 of his 4,257 four-horse races / distributed among the winning team or their sponsors / even if Diocles' personal winnings had been only a tenth part of the prize money"
+  },
+  {
+   "claim": "Rome needed about 150,000 to 272,000 tonnes of grain a year (Erdkamp, Rickman)",
+   "source": "https://en.wikipedia.org/wiki/Cura_annonae",
+   "quote": "paraphrased by the reader: Rickman 40 million modii, about 272,000 tonnes; Erdkamp at least 150,000 tonnes, at 200 kg a person"
+  },
+  {
+   "claim": "Our own sum: wheat at 196 dollars a tonne in November 2026, times 150,000 to 272,000 tonnes, is 29 to 53 million dollars",
+   "source": "https://fred.stlouisfed.org/data/PWHEAMTUSDM",
+   "quote": "U.S. Dollars per Metric Ton / 2026-11-01 / 196.35"
+  }
+ ],
+ "say_as": {
+  "sesterces": "sess ter seez"
+ },
+ "ask": "Would you rather be paid in bread, or in soldiers?"
+}
