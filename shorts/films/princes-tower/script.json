@@ -1,0 +1,46 @@
+{
+ "id": "princes-tower",
+ "code": "20.31",
+ "series": "Cold Case",
+ "format": "cold-case",
+ "engine": "engine-people",
+ "title": "The Princes in the Tower: A Chain Turns Up",
+ "hook": "Two boys. One tower.",
+ "claim": "Were the Princes in the Tower murdered in 1483?",
+ "verdict": "Open question",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Two boys went into the Tower of London in {1483|fourteen eighty-three}. One was the King of England. That summer, they vanished from view."
+  },
+  {
+   "say": "Edward the Fifth was twelve. His brother Richard was nine. Their uncle took the crown, as Richard the Third."
+  },
+  {
+   "say": "The famous version is Thomas More's: smothered in their beds, by men sent by James Tyrell. But More wrote about thirty years later, under the Tudors."
+  },
+  {
+   "say": "In {1674|sixteen seventy-four}, workmen found children's bones under a staircase in the Tower. They rest in Westminster Abbey. Their DNA has never been tested."
+  },
+  {
+   "say": "Now, a new clue. A will from {1516|fifteen sixteen} hands down a chain that had belonged to young King Edward. The family? Tyrell's in-laws."
+  },
+  {
+   "say": "And a counter-clue. In {2023|twenty twenty-three}, Philippa Langley's team published papers from European archives that, they argue, show the boys survived. Many historians are not convinced."
+  },
+  {
+   "say": "Murdered in the Tower? Open question. One test on those bones could change that."
+  },
+  {
+   "say": "Until then, you are the jury. Wicked uncle, or great escape?"
+  }
+ ],
+ "ask": [
+  "Wicked uncle, or",
+  "great escape?"
+ ],
+ "caption": "In 1483 a twelve-year-old king and his nine-year-old brother vanished from view inside the Tower of London. A chain in a will of 1516 points one way, papers published in 2023 point the other, and the bones in Westminster Abbey have never had a DNA test. What is your verdict on Richard III?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#PrincesInTheTower #RichardIII #Tudors #ColdCase #WeighItYourself",
+ "sources": "Thornton 2024, History (Historical Association): Sir William Capell and a Royal Chain · The National Archives, PROB 11/19 · Langley 2023, The Princes in the Tower · Westminster Abbey"
+}

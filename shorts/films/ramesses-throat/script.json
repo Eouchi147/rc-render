@@ -1,0 +1,53 @@
+{
+ "id": "ramesses-throat",
+ "code": "20.02",
+ "series": "Cold Case",
+ "format": "cold-case",
+ "engine": "engine-people",
+ "title": "The Pharaoh's Throat Was Cut",
+ "hook": "A collar hid the wound.",
+ "claim": "Was Ramesses III murdered in the harem conspiracy?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "For three thousand years, a collar of linen around this king's neck hid how he died."
+  },
+  {
+   "say": "Ramesses the Third ruled Egypt until {1155|eleven fifty-five} BCE. A court record, now in Turin, tells of a palace plot. A lesser queen, Tiye, wanted her son Pentawere on the throne."
+  },
+  {
+   "say": "The plotters were caught. Pentawere was found guilty, and took his own life. But did they get to the king?"
+  },
+  {
+   "say": "In {2012|twenty twelve}, CT scans showed what lay under the collar."
+  },
+  {
+   "say": "A wound about seven centimetres wide, cut down to the bone. The windpipe and the great blood vessels: severed. It could have killed him instantly."
+  },
+  {
+   "say": "In the wound, the embalmers left a small amulet, the Eye of Horus. A charm for healing, in a cut throat."
+  },
+  {
+   "say": "An unknown young man, wrapped in goatskin, has DNA that fits a son of this king. Pentawere? Plausible."
+  },
+  {
+   "say": "Was Ramesses the Third murdered? Strong evidence. Who held the knife? Open question."
+  },
+  {
+   "say": "The twist: they killed the king, and another son took the throne. So did the plot succeed, or fail?"
+  }
+ ],
+ "ask": [
+  "Did the plot",
+  "succeed or fail?"
+ ],
+ "caption": "A linen collar hid it for 3,000 years: the throat of Ramesses III was cut to the bone, and the embalmers left a healing amulet in the wound. An ancient court record names the plotters, a queen and her son. They killed the king and still lost the throne. So did the plot succeed or fail?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#RamessesIII #AncientEgypt #ColdCase #Mummies #WeighItYourself",
+ "sources": "Hawass et al. 2012, BMJ (doi:10.1136/bmj.e8268) · Judicial Papyrus of Turin, Museo Egizio",
+ "say_as": {
+  "Pentawere": "Penta-ware",
+  "Tiye": "Tee"
+ }
+}

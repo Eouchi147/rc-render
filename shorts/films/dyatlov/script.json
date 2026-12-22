@@ -1,0 +1,46 @@
+{
+ "id": "dyatlov",
+ "code": "20.09",
+ "series": "Cold Case",
+ "format": "cold-case",
+ "engine": "engine-people",
+ "title": "Dyatlov Pass: Solved by a Cartoon's Snow?",
+ "hook": "They cut their way out.",
+ "claim": "Did a slab avalanche kill the nine hikers at Dyatlov Pass?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Nine experienced hikers slashed their way out of their own tent, and walked into a freezing night, half dressed."
+  },
+  {
+   "say": "The Ural Mountains, {1959|nineteen fifty-nine}. Searchers find the tent, cut open from inside. A mile downhill, the first bodies."
+  },
+  {
+   "say": "Six died of cold. Three had crushed chests or a broken skull, like a car crash, with hardly a mark outside."
+  },
+  {
+   "say": "The Soviet file blamed a compelling natural force. People filled the gap: a weapons test, a yeti, aliens. Your guess?"
+  },
+  {
+   "say": "In {2021|twenty twenty-one}, two scientists in Switzerland offered something plainer. The hikers cut a ledge in the slope for their tent. Wind piled snow above. Hours later, a slab let go."
+  },
+  {
+   "say": "They tested it with snow code written for the film Frozen, and car crash data. A slab the size of a car, landing on sleeping hikers, could break ribs and skulls."
+  },
+  {
+   "say": "A year later, an expedition filmed two fresh slab avalanches nearby."
+  },
+  {
+   "say": "Dyatlov Pass: an avalanche? Plausible. But searchers reported no debris, and the authors never claimed to close the case. Would you?"
+  }
+ ],
+ "ask": [
+  "Avalanche, or",
+  "not yet solved?"
+ ],
+ "caption": "In 1959 nine hikers cut their way out of their tent in the Ural Mountains and died in the snow, three of them with injuries like a car crash. A 2021 study, using snow code written for the film Frozen, says a small slab avalanche could explain it. Does that close the case for you?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#DyatlovPass #ColdCase #UnsolvedMysteries #Avalanche #WeighItYourself",
+ "sources": "Gaume & Puzrin 2021, Communications Earth & Environment (doi:10.1038/s43247-020-00081-8) · Puzrin & Gaume 2022, Communications Earth & Environment (doi:10.1038/s43247-022-00393-x) · EPFL news, 2021 and 2022"
+}

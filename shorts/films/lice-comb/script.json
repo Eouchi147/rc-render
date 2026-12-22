@@ -1,0 +1,52 @@
+{
+ "id": "lice-comb",
+ "code": "20.16",
+ "series": "Unread",
+ "format": "unread",
+ "engine": "engine-people",
+ "title": "The Alphabet's First Sentence Is About Lice",
+ "hook": "The alphabet's first sentence: lice.",
+ "claim": "Is the oldest known sentence in an alphabet a wish against lice?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "The oldest full sentence we have in an alphabet is not a prayer or a king's boast. It is about head lice."
+  },
+  {
+   "say": "It is scratched on an ivory comb, about three and a half centimetres wide."
+  },
+  {
+   "say": "It comes from Lachish, a Canaanite city in Palestine. For years after it was dug up, nobody noticed the writing."
+  },
+  {
+   "say": "Then a researcher looked closer and saw {17|seventeen} tiny letters, one to three millimetres wide."
+  },
+  {
+   "say": "Seven words, in the earliest alphabet: May this tusk root out the lice of the hair and the beard."
+  },
+  {
+   "say": "And on one tooth, the team found what is left of a louse."
+  },
+  {
+   "say": "The ivory is elephant tusk, a luxury import, probably from Egypt. So even the rich had lice."
+  },
+  {
+   "say": "A sentence about lice, in the first alphabet? Strong evidence. The oldest of all? Plausible. Two letters are damaged, and the date, about {1700|seventeen hundred} BCE, rests on the letter shapes."
+  },
+  {
+   "say": "Someone had one of history's great inventions, and used it on a comb. What would you have written first?"
+  }
+ ],
+ "ask": [
+  "Your first",
+  "sentence?"
+ ],
+ "caption": "Seventeen tiny letters on an ivory comb from Lachish, a Canaanite city in Palestine. They read: May this tusk root out the lice of the hair and the beard. It is the oldest full sentence we know in the first alphabet, and a louse was still stuck to the comb. What would you have written first?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Alphabet #Canaanite #Archaeology #AncientHistory #WeighItYourself",
+ "sources": "Vainstub et al. 2022, Jerusalem Journal of Archaeology 2 (doi:10.52486/01.00002.4)",
+ "say_as": {
+  "Lachish": "Lakish"
+ }
+}

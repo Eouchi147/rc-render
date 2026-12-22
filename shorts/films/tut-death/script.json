@@ -1,0 +1,49 @@
+{
+ "id": "tut-death",
+ "code": "20.01",
+ "series": "Cold Case",
+ "format": "cold-case",
+ "engine": "engine-people",
+ "title": "Who Killed Tutankhamun? Maybe Nobody.",
+ "hook": "The murder that wasn't.",
+ "claim": "Did a broken leg and malaria kill Tutankhamun, and not a murderer?",
+ "verdict": "Plausible",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "For decades, people said Tutankhamun was murdered. The best evidence was one chip of bone."
+  },
+  {
+   "say": "He died around {1324|thirteen twenty-four} BCE, aged about {19|nineteen}. In {1968|nineteen sixty-eight}, an X-ray showed loose bone inside his skull. A blow to the head, people said."
+  },
+  {
+   "say": "So who is your suspect? Hold that thought."
+  },
+  {
+   "say": "In {2005|two thousand and five}, a CT scanner looked again. No sign of a blow to the head. But his left thigh bone was broken."
+  },
+  {
+   "say": "Then, in {2010|twenty ten}, came the DNA. He had carried malaria, the deadliest kind. A bone in his left foot was dying. And his parents were brother and sister."
+  },
+  {
+   "say": "The team's case: a frail young king, walking with a cane, breaks his leg. Then malaria finishes it."
+  },
+  {
+   "say": "Not everyone agrees. Other doctors read the same bones as sickle cell disease."
+  },
+  {
+   "say": "Murdered by a blow to the head? The scans say no. A broken leg and malaria? Plausible."
+  },
+  {
+   "say": "The most famous face in Egypt, and the likeliest killer is a mosquito. Or do you still suspect somebody?"
+  }
+ ],
+ "ask": [
+  "Mosquito,",
+  "or murder?"
+ ],
+ "caption": "For decades one chip of bone made Tutankhamun a murder victim. Then the scans found no blow to the head, a broken thigh bone, and DNA from the deadliest kind of malaria. Other doctors read the same bones differently. What do you think killed him?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Tutankhamun #AncientEgypt #ColdCase #Archaeology #WeighItYourself",
+ "sources": "Hawass et al. 2010, JAMA (doi:10.1001/jama.2010.121) · Timmann & Meyer 2010, JAMA (letter) · NPR, 9 Mar 2005, on the 2005 CT scan"
+}

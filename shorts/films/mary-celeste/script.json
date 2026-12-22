@@ -1,0 +1,49 @@
+{
+ "id": "mary-celeste",
+ "code": "20.08",
+ "series": "Vanished",
+ "format": "vanished",
+ "engine": "engine-people",
+ "title": "Mary Celeste: A Sound Ship, Nobody Aboard",
+ "hook": "Sound ship. Nobody aboard.",
+ "claim": "Why did everyone leave the Mary Celeste?",
+ "verdict": "Plausible",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "A ship is found sailing herself across the Atlantic. Nobody on board. And almost nothing wrong with her."
+  },
+  {
+   "say": "The Mary Celeste left New York in November {1872|eighteen seventy-two}. Ten aboard: Captain Briggs, his wife, their daughter of two, seven crew."
+  },
+  {
+   "say": "Four weeks later she was found adrift, east of the Azores. The cargo was there: {1,701|seventeen hundred and one} barrels of alcohol."
+  },
+  {
+   "say": "Missing: her only boat, the navigation instruments, and everyone. The last log entry was nine days old."
+  },
+  {
+   "say": "The warm breakfast on the table? Not in the record. Fiction added it, after Arthur Conan Doyle made her famous."
+  },
+  {
+   "say": "Why leave a sound ship? Clue one: nine barrels were empty. In {2006|two thousand and six}, a chemist's test showed such fumes can flash, and leave no burns."
+  },
+  {
+   "say": "Clue two: one pump was in pieces, with water in the hold. Sinking, perhaps."
+  },
+  {
+   "say": "They fled a danger that never came? Plausible. Which danger? Open question."
+  },
+  {
+   "say": "A captain with his family aboard chose a small boat over a sound ship. Fumes, or flooding: which would move you?"
+  }
+ ],
+ "ask": [
+  "Fumes, or",
+  "flooding?"
+ ],
+ "caption": "In 1872 the Mary Celeste was found adrift east of the Azores with her cargo and six months of food aboard, and not one of the ten people who sailed in her. The warm breakfast is fiction. The empty barrels and the dismantled pump are not. Fumes or flooding: which would have put you in the boat?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#MaryCeleste #GhostShip #Unsolved #MaritimeHistory #WeighItYourself",
+ "sources": "Gibraltar Vice Admiralty Court, salvage hearing 1872 to 1873 · Royal Museums Greenwich, The mystery of the Mary Celeste · UCL News, May 2006 (Andrea Sella) · Smithsonian Magazine, Nov 2007"
+}

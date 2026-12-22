@@ -1,0 +1,49 @@
+{
+ "id": "peking-man",
+ "code": "20.12",
+ "series": "Vanished",
+ "format": "vanished",
+ "engine": "engine-people",
+ "title": "Peking Man May Be Under a Car Park",
+ "hook": "Two crates. Never seen again.",
+ "claim": "Where are the Peking Man fossils that vanished in 1941?",
+ "verdict": "Awaiting discovery",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Some of the most important fossils ever found were packed into two crates in {1941|nineteen forty-one}. Nobody has seen them since."
+  },
+  {
+   "say": "They came from a cave near Beijing. Bones of about {40|forty} early humans, Homo erectus. The world called them Peking Man."
+  },
+  {
+   "say": "With war closing in, scientists packed them for America. US Marines would carry them to the coast, and onto a ship."
+  },
+  {
+   "say": "Then came Pearl Harbor. The ship ran aground and never arrived. The last sure sighting: the crates leaving the college gates in Beijing."
+  },
+  {
+   "say": "In {2010|twenty ten}, a former Marine's son wrote to a scientist. In {1947|nineteen forty-seven}, his father, digging a foxhole at the Marine camp on the coast, hit a box of bones. They filled the hole in."
+  },
+  {
+   "say": "Researchers traced the spot. Today the likeliest place lies under a car park, in the port of Qinhuangdao."
+  },
+  {
+   "say": "Where is Peking Man? Awaiting discovery. The team itself says the box was most likely destroyed by building work."
+  },
+  {
+   "say": "A slim hope, under {15|fifteen} centimetres of asphalt. Would you dig up the car park?"
+  }
+ ],
+ "ask": [
+  "Would you dig",
+  "up the car park?"
+ ],
+ "caption": "In 1941 the Peking Man fossils, remains of about 40 early humans, were packed into two crates for America. They vanished as the Pacific war began. A Marine later remembered digging up a box of bones at a camp on the coast, and that spot is now under a car park. Should someone dig?\n\nVerdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#PekingMan #HumanEvolution #LostFossils #UnsolvedMysteries #WeighItYourself",
+ "sources": "Berger, Liu & Wu 2012, South African Journal of Science 108(3/4) (doi:10.4102/sajs.v108i3/4.1122) · Smithsonian Magazine, 2012",
+ "say_as": {
+  "Qinhuangdao": "Chin-hwong-dow"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": "kaspar-hauser",
+ "code": "20.30",
+ "series": "The Lab Says",
+ "format": "lab",
+ "engine": "engine-people",
+ "title": "Kaspar Hauser: The Lost Prince Who Wasn't",
+ "hook": "A boy from nowhere.",
+ "claim": "Does DNA rule out Kaspar Hauser as the stolen prince of Baden?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "In {1828|eighteen twenty-eight}, a teenage boy appeared in Nuremberg. He could barely speak. He carried two letters, and one wish: to be a cavalryman, like his father."
+  },
+  {
+   "say": "He said he had grown up alone, in a dark cell, on bread and water. His name: Kaspar Hauser."
+  },
+  {
+   "say": "Europe fell for the riddle. Then came the rumour. He was the prince of Baden, swapped in the cradle in {1812|eighteen twelve} for a dying baby."
+  },
+  {
+   "say": "Five years on, he came home with a stab wound, and died. A prince, silenced?"
+  },
+  {
+   "say": "Make your guess now. In {1996|nineteen ninety-six}, blood from his clothes said no. A later test, on hair, disagreed."
+  },
+  {
+   "say": "So in {2024|twenty twenty-four}, a team led from Innsbruck read several locks of his hair with newer methods. All carried the same maternal line, called W. The house of Baden carries another."
+  },
+  {
+   "say": "Not the prince? Strong evidence. Who was he, then? Open question."
+  },
+  {
+   "say": "The lab took away the legend, and left the boy. Victim, or brilliant liar: which was he?"
+  }
+ ],
+ "ask": [
+  "Victim,",
+  "or liar?"
+ ],
+ "caption": "In 1828 a boy who could barely speak walked into Nuremberg, and rumour made him the stolen prince of Baden. In 2024 a new DNA study compared his hair with the royal line: they do not match. So who was Kaspar Hauser?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#KasparHauser #History #DNA #Mystery #WeighItYourself",
+ "sources": "Parson et al. 2024, iScience (doi:10.1016/j.isci.2024.110539) · Medical University of Innsbruck, 6 Aug 2024",
+ "say_as": {
+  "Baden": "Bahden"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": "linear-a",
+ "code": "20.13",
+ "series": "Unread",
+ "format": "unread",
+ "engine": "engine-people",
+ "title": "Linear A: Read Aloud, Never Understood",
+ "hook": "Read aloud. Never understood.",
+ "claim": "Can anyone read Linear A, the script of Minoan Crete?",
+ "verdict": "Open question",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "There is a script we can read out loud. And nobody alive understands a word of it."
+  },
+  {
+   "say": "It comes from Crete. Clerks scratched it into clay, from about {1800|eighteen hundred} to {1450|fourteen fifty} BCE. Arthur Evans named it Linear A."
+  },
+  {
+   "say": "Later, Greeks borrowed its signs to write Greek. That is Linear B. Michael Ventris cracked it in {1952|nineteen fifty-two}."
+  },
+  {
+   "say": "Carry those sounds back, and you can pronounce the older tablets, roughly. You get noises. Not meaning."
+  },
+  {
+   "say": "Some things we get. The numbers. The signs for wine, figs and grain. And one word, ku-ro, at the end of a list, before the sum. Total."
+  },
+  {
+   "say": "Most of it is bookkeeping. About {1,400|fourteen hundred} inscriptions, only about {7,400|seven thousand four hundred} signs in all. And nothing in two languages. No Rosetta Stone."
+  },
+  {
+   "say": "So can anyone read Linear A? Open question. We have sounds. We have sums. The language is missing."
+  },
+  {
+   "say": "A whole civilisation, and we can only read its receipts. If the key turned up tomorrow, what would you hope they wrote? Poems, prayers, or more receipts?"
+  }
+ ],
+ "ask": [
+  "Poems, prayers",
+  "or receipts?"
+ ],
+ "caption": "We can sound out Linear A, the script of Minoan Crete, because Linear B borrowed its signs. But the language behind it is unknown, so the tablets are sounds without meaning, apart from numbers, a few goods and one word for a total. If the key turned up tomorrow, what would you hope they wrote?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#LinearA #Minoans #Crete #AncientWriting #WeighItYourself",
+ "sources": "Salgarella 2020, Aegean Linear Script(s), Cambridge University Press · Salgarella & Castellan 2021, SigLA: The Signs of Linear A (doi:10.36824/2020-graf-salg)",
+ "say_as": {
+  "ku-ro": "koo-ro"
+ }
+}

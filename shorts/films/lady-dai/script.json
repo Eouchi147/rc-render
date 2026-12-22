@@ -1,0 +1,53 @@
+{
+ "id": "lady-dai",
+ "code": "20.24",
+ "series": "One Life",
+ "format": "life",
+ "engine": "engine-people",
+ "title": "The Body That Stayed Soft for 2,100 Years",
+ "hook": "Her joints still bent.",
+ "claim": "Do we know how Lady Dai lived and died?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "She died more than {2,100|two thousand one hundred} years ago. When they found her, her skin was soft. Her elbows and knees still bent."
+  },
+  {
+   "say": "Her name was Xin Zhui: Lady Dai, a marquis's wife in Han China. In {1972|nineteen seventy-two}, archaeologists in Changsha opened her tomb."
+  },
+  {
+   "say": "Four coffins, nested like boxes, under charcoal and white clay. Inside, a woman wrapped in twenty layers of clothing."
+  },
+  {
+   "say": "Doctors did what you do with a recent death. An autopsy."
+  },
+  {
+   "say": "They found type A blood. Gallstones. Arteries clogged like a modern patient's. She was about fifty."
+  },
+  {
+   "say": "Then the stomach: {138|a hundred and thirty-eight} melon seeds. She ate melon, and within hours her heart gave out."
+  },
+  {
+   "say": "What kept her like this? Take a guess. Nobody is sure. Probably everything: clay, charcoal, almost no air, and an acidic liquid in the coffin."
+  },
+  {
+   "say": "So, how did Lady Dai live and die? Established. A rich table, a bad heart, a last slice of melon."
+  },
+  {
+   "say": "Most ancient people leave us bones. She left a medical file. What would your last meal say about you?"
+  }
+ ],
+ "ask": [
+  "What would your",
+  "last meal say?"
+ ],
+ "caption": "Lady Dai died in Han China more than 2,100 years ago, and her body was so well kept that doctors could do an autopsy: clogged arteries, gallstones, and 138 melon seeds from her last meal. What would your last meal tell the future about you?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#LadyDai #AncientChina #Mummies #Archaeology #WeighItYourself",
+ "sources": "Cheng 2012, Methodist DeBakey Cardiovascular Journal (doi:10.14797/mdcj-8-2-47) · The Mawangdui Ancient Cadaver, Biopreservation and Biobanking 2019 (doi:10.1089/bio.2019.0001) · Bonn-Muller 2009, Archaeology · Hunan Museum",
+ "say_as": {
+  "Xin Zhui": "Shin Jway",
+  "Dai": "Dye"
+ }
+}

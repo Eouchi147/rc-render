@@ -1,0 +1,49 @@
+{
+ "id": "black-death-origin",
+ "code": "20.18",
+ "series": "In Their Genes",
+ "format": "genes",
+ "engine": "engine-people",
+ "title": "The Graveyard Where the Black Death Began",
+ "hook": "Two bad years. One graveyard.",
+ "claim": "Did the Black Death begin in the mountains of Kyrgyzstan?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "The Black Death killed up to half of Europe. For almost seven centuries, nobody knew where it began. The answer sat in a graveyard."
+  },
+  {
+   "say": "Kyrgyzstan, near Lake Issyk-Kul. From {1885|eighteen eighty-five}, Russian archaeologists dug up two medieval cemeteries and copied the gravestones."
+  },
+  {
+   "say": "{467|Four hundred and sixty-seven} stones carry a date. {118|A hundred and eighteen} come from just two years: {1338|thirteen thirty-eight} and {1339|thirteen thirty-nine}."
+  },
+  {
+   "say": "Ten stones name the cause. One word, in Syriac: pestilence."
+  },
+  {
+   "say": "That is almost a decade before the plague reached Europe. What would you do with that clue? In {2022|twenty twenty-two}, a team took teeth from seven skeletons."
+  },
+  {
+   "say": "Three held plague DNA. On the plague's family tree, this strain sits at the root, just before it split into four branches and spread."
+  },
+  {
+   "say": "So did the Black Death begin here? Strong evidence. Probably not in this exact village, the team says. Somewhere in these mountains, where marmots carry its closest relatives."
+  },
+  {
+   "say": "The clue waited over a century for a DNA test. So what else is sitting in a museum drawer?"
+  }
+ ],
+ "ask": [
+  "What else is",
+  "in a drawer?"
+ ],
+ "caption": "Of 467 dated gravestones from two medieval cemeteries in Kyrgyzstan, 118 come from just two years, 1338 and 1339, and ten name the cause: pestilence. In 2022, DNA from the teeth put that strain at the root of the Black Death's family tree. What other answers are sitting in a museum drawer?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#BlackDeath #Plague #AncientDNA #History #WeighItYourself",
+ "sources": "Spyrou et al. 2022, Nature (doi:10.1038/s41586-022-04800-3) · Slavin 2022, The Conversation",
+ "say_as": {
+  "Issyk-Kul": "Issik Kool"
+ }
+}

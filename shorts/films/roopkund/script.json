@@ -1,0 +1,49 @@
+{
+ "id": "roopkund",
+ "code": "20.32",
+ "series": "You Decide",
+ "format": "decide",
+ "engine": "engine-people",
+ "title": "Skeleton Lake's Mediterranean Strangers",
+ "hook": "Hundreds of skeletons. Two different millennia.",
+ "claim": "Who were the people who died at Roopkund, the Skeleton Lake?",
+ "verdict": "Open question",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "High in the Himalaya, a small lake is ringed with human bones. Hundreds of people. And their DNA says they did not die together."
+  },
+  {
+   "say": "Roopkund sits above {5,000|five thousand} metres, in India. The old story: a royal pilgrimage, struck down by an angry goddess."
+  },
+  {
+   "say": "A few do have unhealed fractures, the kind a violent hailstorm could cause."
+  },
+  {
+   "say": "In {2019|twenty nineteen}, a team read the DNA of {38|thirty-eight} of them. Three groups."
+  },
+  {
+   "say": "{23|Twenty-three} were South Asians, who died around the year {800|eight hundred}. That fits the pilgrim story, though perhaps not one single storm."
+  },
+  {
+   "say": "But {14|fourteen} others carried ancestry from the eastern Mediterranean, closest to people in Greece and Crete today. They died around {1800|eighteen hundred}. A thousand years later."
+  },
+  {
+   "say": "One more had roots in Southeast Asia. No close relatives. No DNA from deadly bacteria."
+  },
+  {
+   "say": "So what brings men and women from the Mediterranean to a frozen lake in the Himalaya? The study's own word: mystery. Open question."
+  },
+  {
+   "say": "You decide. Pilgrims who joined the climb? Or explorers nobody wrote down? Give us your theory."
+  }
+ ],
+ "ask": [
+  "Pilgrims, or",
+  "explorers?"
+ ],
+ "caption": "Roopkund, a lake above 5,000 metres in the Indian Himalaya, is ringed with hundreds of skeletons. DNA from 38 of them shows South Asians from around 800 CE, and a group with eastern Mediterranean ancestry who died about a thousand years later. What do you think they were doing there?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Roopkund #SkeletonLake #AncientDNA #Himalaya #WeighItYourself",
+ "sources": "Harney et al. 2019, Nature Communications (doi:10.1038/s41467-019-11357-9) · Max Planck Institute for the Science of Human History, 2019"
+}

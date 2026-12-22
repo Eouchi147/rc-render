@@ -1,0 +1,46 @@
+{
+ "id": "birka-warrior",
+ "code": "20.23",
+ "series": "The Grave Speaks",
+ "format": "grave",
+ "engine": "engine-people",
+ "title": "The Viking Warrior Was a Woman",
+ "hook": "The warrior was a woman.",
+ "claim": "Was the famous warrior grave at Birka a woman's?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "A sword. An axe. Two shields. {25|Twenty-five} arrows made to pierce armour. And two horses. Whose grave is this?"
+  },
+  {
+   "say": "Birka, Sweden. The grave was opened in {1878|eighteen seventy-eight}, and for over a century it was the textbook Viking warrior. Everyone assumed a man."
+  },
+  {
+   "say": "Some of the bones looked female. That was waved away."
+  },
+  {
+   "say": "So in {2017|twenty seventeen}, a Swedish team read the DNA. Two X chromosomes. No Y."
+  },
+  {
+   "say": "And in her lap lay a full set of gaming pieces. To the team, that means tactics. An officer."
+  },
+  {
+   "say": "Critics pushed back. Mixed-up bones? The team checked: right skeleton, buried alone. Do weapons in a grave make a fighter? That is harder."
+  },
+  {
+   "say": "So, was the warrior of Birka a woman? Established. Did she ever fight? Plausible. The dead do not choose what goes into their graves."
+  },
+  {
+   "say": "But notice. For {139|a hundred and thirty-nine} years, hardly anyone doubted this was a warrior. The doubts began when she turned out to be a woman. Fair, or a double standard? You tell us."
+  }
+ ],
+ "ask": [
+  "Fair doubt, or a",
+  "double standard?"
+ ],
+ "caption": "For over a century, grave Bj 581 at Birka in Sweden was the textbook Viking warrior: sword, axe, armour-piercing arrows, two horses. In 2017 the DNA said the warrior was a woman. Then the doubts started. Fair question, or a double standard?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Vikings #Birka #AncientDNA #Archaeology #WeighItYourself",
+ "sources": "Hedenstierna-Jonson et al. 2017, American Journal of Physical Anthropology (doi:10.1002/ajpa.23308) · Price et al. 2019, Antiquity (doi:10.15184/aqy.2018.258) · Uppsala University, 8 Sep 2017"
+}

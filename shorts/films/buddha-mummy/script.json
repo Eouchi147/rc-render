@@ -1,0 +1,51 @@
+{
+ "id": "buddha-mummy",
+ "code": "20.36",
+ "series": "The Grave Speaks",
+ "format": "grave",
+ "engine": "engine-people",
+ "title": "There Is a Monk Inside This Statue",
+ "hook": "Someone is inside.",
+ "claim": "Is there a mummified monk inside the Buddha statue?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "In {2014|twenty fourteen}, a golden Buddha statue went through a hospital scanner. On the screen sat a skeleton."
+  },
+  {
+   "say": "The statue is about a thousand years old, from China. A Dutch museum had borrowed it for a show about mummies."
+  },
+  {
+   "say": "Inside, a monk. Mummified, gilded over, and seated for nine centuries. Researchers think he is a master called Liuquan, who died around {1100|eleven hundred}."
+  },
+  {
+   "say": "A camera on a tube went in. Where his organs had been lay scraps of paper, printed with Chinese characters."
+  },
+  {
+   "say": "Then the story turned. Villagers in Yangchun, in China, saw the pictures. They say he is Zhanggong Zushi, their patriarch, stolen from the temple in {1995|nineteen ninety-five}."
+  },
+  {
+   "say": "A Chinese court ordered the Dutch collector to return him, in {2020|twenty twenty} and again in {2022|twenty twenty-two}. At last report, he had not come home."
+  },
+  {
+   "say": "A monk inside the statue? Established. Who he was, and who he belongs with: still argued."
+  },
+  {
+   "say": "To a scanner, he is a mummy. To a village, he is family. What is he to you?"
+  }
+ ],
+ "ask": [
+  "Museum piece,",
+  "or family?"
+ ],
+ "caption": "A CT scan in the Netherlands in 2014 showed a mummified monk seated inside a thousand-year-old Buddha statue from China. Villagers in Yangchun say he is their patriarch Zhanggong Zushi, stolen in 1995, and Chinese courts have ordered his return. Where should he be?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Buddha #Mummy #China #Repatriation #WeighItYourself",
+ "sources": "Drents Museum and Meander Medical Centre, CT scan of Sept 2014 · History.com, 24 Feb 2015 · Sanming Intermediate People's Court, 4 Dec 2020 · Fujian High People's Court, 19 Jul 2022 (China Justice Observer; Xinhua)",
+ "say_as": {
+  "Liuquan": "Lyo-chwen",
+  "Yangchun": "Yahng-chwun",
+  "Zhanggong Zushi": "Jahng-gong Zoo-shih"
+ }
+}

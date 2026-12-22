@@ -1,0 +1,46 @@
+{
+ "id": "earhart",
+ "code": "20.10",
+ "series": "Vanished",
+ "format": "vanished",
+ "engine": "engine-people",
+ "title": "Earhart's 'Plane' Turned Out to Be Trees",
+ "hook": "They found trees.",
+ "claim": "What happened to Amelia Earhart?",
+ "verdict": "Open question",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "In October {2026|twenty twenty-six}, a team sailed five days across the Pacific, hoping to find Amelia Earhart's plane. They found trees."
+  },
+  {
+   "say": "{1937|Nineteen thirty-seven}. Earhart and her navigator, Fred Noonan, are flying around the world. They aim for tiny Howland Island, and never land."
+  },
+  {
+   "say": "Idea one: they ran out of fuel and sank. In {2024|twenty twenty-four}, sonar showed a plane shape on the sea floor. It was a rock."
+  },
+  {
+   "say": "Idea two: they landed on the reef of Nikumaroro, a remote island, and died as castaways."
+  },
+  {
+   "say": "Bones were found there in {1940|nineteen forty}. A doctor measured them, then they were lost. In {2018|twenty eighteen}, an anthropologist ran the old numbers again. They fit Earhart better than {99|ninety-nine} per cent of the people he compared."
+  },
+  {
+   "say": "Then a satellite picture showed a shape in the lagoon. The team went to look. Trees, washed onto a sandbar."
+  },
+  {
+   "say": "So where is she? Open question. Almost ninety years on, the last two planes were a rock and some trees."
+  },
+  {
+   "say": "Sea floor, or island? Pick your side. The search teams already have."
+  }
+ ],
+ "ask": [
+  "Sea floor,",
+  "or island?"
+ ],
+ "caption": "In October 2026 a team sailed to Nikumaroro to check a shape in the lagoon that might have been Amelia Earhart's plane. It was trees. A sonar 'plane' in 2024 was a rock. Did she sink near Howland Island, or die a castaway? What is your theory?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AmeliaEarhart #Aviation #UnsolvedMysteries #History #WeighItYourself",
+ "sources": "Purdue University, 18 Oct 2026 · Jantz 2018, Forensic Anthropology 1(2) · NPR, 25 Nov 2024"
+}

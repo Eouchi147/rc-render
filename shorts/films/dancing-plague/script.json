@@ -1,0 +1,46 @@
+{
+ "id": "dancing-plague",
+ "code": "20.26",
+ "series": "You Decide",
+ "format": "decide",
+ "engine": "engine-people",
+ "title": "The Summer a City Could Not Stop Dancing",
+ "hook": "One woman. Then four hundred.",
+ "claim": "What made hundreds of people dance for weeks in Strasbourg in 1518?",
+ "verdict": "Plausible",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "In July {1518|fifteen eighteen}, a woman stepped into a street in Strasbourg and began to dance. No music. She did not stop for days."
+  },
+  {
+   "say": "Her name was Frau Troffea. Within days, more than thirty people had joined in. Within a month, one chronicle says {400|four hundred}."
+  },
+  {
+   "say": "The doctors blamed overheated blood. Their cure? More dancing. The city opened guild halls, put up stages, and paid musicians."
+  },
+  {
+   "say": "It got worse. So the council banned the music, and carted the worst cases to a shrine of Saint Vitus."
+  },
+  {
+   "say": "Now you decide. Theory one: poison. Ergot, a mould on rye, brings spasms and visions. But it starves the limbs of blood. Days of dancing? Unlikely."
+  },
+  {
+   "say": "Theory two: fear. After famine and sickness, people believed Saint Vitus could curse you to dance. Historian John Waller calls it a mass trance."
+  },
+  {
+   "say": "A trance spread by stress? Plausible. The deaths? Later writers say up to fifteen a day. The city's own records mention none."
+  },
+  {
+   "say": "By September it was over. So, was it something they ate, or something they believed?"
+  }
+ ],
+ "ask": [
+  "Poison,",
+  "or belief?"
+ ],
+ "caption": "In July 1518 a woman began to dance in a Strasbourg street and could not stop. Within a month one chronicle counts 400 dancers, and the city's cure, more music, made it worse. Bad bread or a shared trance: which do you believe?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#DancingPlague #Strasbourg #History #Mystery #WeighItYourself",
+ "sources": "Waller 2009, The Lancet (doi:10.1016/S0140-6736(09)60386-X) · Waller 2008, A Time to Dance, a Time to Die · Pennant-Rea, The Public Domain Review"
+}

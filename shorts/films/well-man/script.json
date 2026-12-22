@@ -1,0 +1,52 @@
+{
+ "id": "well-man",
+ "code": "20.28",
+ "series": "The Legend Was Right",
+ "format": "legend",
+ "engine": "engine-people",
+ "title": "The Saga's Dead Man Was Really in the Well",
+ "hook": "One line in a saga.",
+ "claim": "Is the skeleton from the castle well the dead man of Sverris saga?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "A saga, {800|eight hundred} years old, says raiders threw a dead man into a castle well and piled stones on top. So archaeologists looked."
+  },
+  {
+   "say": "Norway, {1197|eleven ninety-seven}. King Sverre is away in Bergen. His enemies, the Baglers, storm his castle at Trondheim."
+  },
+  {
+   "say": "The saga gives the dead man one sentence. No name. No reason."
+  },
+  {
+   "say": "In {1938|nineteen thirty-eight}, diggers reached the bottom of that well. Under the boulders lay a skeleton."
+  },
+  {
+   "say": "Radiocarbon puts his death between {1153|eleven fifty-three} and {1277|twelve seventy-seven}. The raid fits. He was thirty to forty years old."
+  },
+  {
+   "say": "Now guess where he was from. In {2024|twenty twenty-four}, a tooth gave up his DNA: probably blue eyes, fair hair, and roots in Norway's far south."
+  },
+  {
+   "say": "The raiders had come up from the south too. They may have thrown one of their own dead down the well."
+  },
+  {
+   "say": "Is he the saga's dead man? Strong evidence. The date, the well and the stones all fit. Certain? The team says no."
+  },
+  {
+   "say": "One sentence, checked after eight centuries. Which old story would you test next?"
+  }
+ ],
+ "ask": [
+  "Which old story",
+  "would you test?"
+ ],
+ "caption": "Sverris saga says that in 1197 raiders threw a dead man into a castle well at Trondheim and piled stones on top. A skeleton lay under the boulders in that very well, and in 2024 his genome was read: a man of 30 to 40, probably blue-eyed and fair, with roots in Norway's far south. Which old story would you test next?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#NorseSaga #Norway #AncientDNA #MedievalHistory #WeighItYourself",
+ "sources": "Ellegaard et al. 2024, iScience (doi:10.1016/j.isci.2024.111076) · Sverris saga",
+ "say_as": {
+  "Sverre": "Sverra"
+ }
+}

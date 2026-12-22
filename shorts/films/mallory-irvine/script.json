@@ -1,0 +1,46 @@
+{
+ "id": "mallory-irvine",
+ "code": "20.11",
+ "series": "Vanished",
+ "format": "vanished",
+ "engine": "engine-people",
+ "title": "The Photo Missing From Mallory's Pocket",
+ "hook": "A photograph that wasn't there.",
+ "claim": "Did Mallory and Irvine reach the summit of Everest in 1924?",
+ "verdict": "Open question",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "The best clue that two men climbed Everest in {1924|nineteen twenty-four} is something that was not in a dead man's pocket."
+  },
+  {
+   "say": "That June, George Mallory and Sandy Irvine go for the summit. A teammate sees two tiny figures high on the ridge. Then the clouds close."
+  },
+  {
+   "say": "{75|Seventy-five} years later, climbers found Mallory. A broken leg. Rope marks at his waist. Snow goggles in his pocket: perhaps he fell after dark."
+  },
+  {
+   "say": "One thing was missing. He carried a photograph of his wife, to leave on the summit. It was not on him."
+  },
+  {
+   "say": "In {2024|twenty twenty-four}, a film crew on the glacier below saw a boot melting out of the ice. In the sock, a stitched name: Irvine."
+  },
+  {
+   "say": "What could settle it is still missing: the small Kodak camera Irvine probably carried."
+  },
+  {
+   "say": "Did they reach the top, {29|twenty-nine} years before Hillary and Tenzing? Open question. A missing photo is a hint, not a summit."
+  },
+  {
+   "say": "Somewhere in that ice may lie film a century old. Before anyone finds it, what do you say: did they make it?"
+  }
+ ],
+ "ask": [
+  "Did they",
+  "make it?"
+ ],
+ "caption": "George Mallory and Sandy Irvine vanished near the top of Everest in 1924. Mallory was found in 1999 without the photograph he meant to leave on the summit. In 2024 Irvine's boot melted out of a glacier. Their camera is still missing. Do you think they made it?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Everest #Mallory #Mountaineering #UnsolvedMysteries #WeighItYourself",
+ "sources": "National Geographic, 11 Oct 2024 · Mallory and Irvine Research Expedition 1999 · NPR, 12 Oct 2024"
+}

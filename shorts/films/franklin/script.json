@@ -1,0 +1,46 @@
+{
+ "id": "franklin",
+ "code": "20.07",
+ "series": "Vanished",
+ "format": "vanished",
+ "engine": "engine-people",
+ "title": "Franklin's Lost Ships: The Inuit Were Right",
+ "hook": "129 men. No survivors.",
+ "claim": "What happened to the Franklin expedition, and was the Inuit account true?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "{129|A hundred and twenty-nine} men sailed into the Arctic, and none came home. The people who knew what happened were not believed."
+  },
+  {
+   "say": "{1845|Eighteen forty-five}. Sir John Franklin sails with two ships, Erebus and Terror, to find the Northwest Passage. The ice closes in."
+  },
+  {
+   "say": "A note under a pile of stones tells more. Franklin is dead. The ships are abandoned. {105|A hundred and five} men are walking south."
+  },
+  {
+   "say": "A few years later, Inuit told searchers what they had seen. Starving men, hauling a boat. Then bodies, cut up for food."
+  },
+  {
+   "say": "Victorian Britain would not hear it. Not their sailors."
+  },
+  {
+   "say": "Then came the evidence. Bones with cut marks. And both ships, found in {2014|twenty fourteen} and {2016|twenty sixteen}, guided by Inuit knowledge."
+  },
+  {
+   "say": "In {2024|twenty twenty-four}, DNA gave one jawbone a name: James Fitzjames, captain of Erebus. It carries the marks of a knife. Rank saved nobody."
+  },
+  {
+   "say": "Was the Inuit account true? Strong evidence. It took about {170|a hundred and seventy} years, and a laboratory, to believe them. You tell us: whose word are we ignoring today?"
+  }
+ ],
+ "ask": [
+  "Whose word do",
+  "we ignore now?"
+ ],
+ "caption": "129 men vanished in the Arctic after 1845. Inuit witnesses said the survivors starved and ate their dead, and Victorian Britain would not hear it. In 2024, DNA named a captain among the bones with cut marks. Why do you think nobody listened?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#FranklinExpedition #Arctic #History #Archaeology #WeighItYourself",
+ "sources": "Stenton, Fratpietro & Park 2024, Journal of Archaeological Science: Reports · Keenleyside et al. 1997, Arctic · University of Waterloo, 24 Sep 2024 · Royal Museums Greenwich"
+}

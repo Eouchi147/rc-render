@@ -1,0 +1,52 @@
+{
+ "id": "scythian-skin",
+ "code": "20.25",
+ "series": "The Legend Was Right",
+ "format": "legend",
+ "engine": "engine-people",
+ "title": "Herodotus Was Right About the Scythians",
+ "hook": "The Father of Lies was right.",
+ "claim": "Did Scythian warriors make quiver covers from human skin?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "About {2,400|twenty-four hundred} years ago, a Greek writer made a claim so grim that readers filed it under tall tales."
+  },
+  {
+   "say": "Herodotus. Some call him the father of history. Others, the father of lies."
+  },
+  {
+   "say": "He wrote that the Scythians, horse archers of the steppe, took skin from the right hands of dead enemies, and made covers for their quivers."
+  },
+  {
+   "say": "Exaggeration? You might think so. For centuries, nobody could check."
+  },
+  {
+   "say": "Then a team took {45|forty-five} scraps of leather from Scythian graves in southern Ukraine, and read the proteins inside. Proteins tell a sheep from a goat. Or from a person."
+  },
+  {
+   "say": "Most of it was ordinary: sheep, goat, cattle, horse. But two samples, both from quivers, were human skin."
+  },
+  {
+   "say": "The team's reading: the human skin sat at the top of the quiver, above ordinary animal hide."
+  },
+  {
+   "say": "So, was Herodotus right? Strong evidence. Two samples, and no way to know whose skin it was."
+  },
+  {
+   "say": "On this one, the lab took his side. Which other old story would you send to the lab?"
+  }
+ ],
+ "ask": [
+  "Which legend",
+  "would you test?"
+ ],
+ "caption": "Herodotus wrote that Scythian warriors covered their quivers with the skin of their enemies. In 2023 a team tested 45 pieces of Scythian leather from Ukraine by their proteins: two, both from quivers, were human. Which old story would you send to the lab next?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Herodotus #Scythians #AncientHistory #Archaeology #WeighItYourself",
+ "sources": "Brandt et al. 2023, PLOS ONE (doi:10.1371/journal.pone.0294129) · Herodotus, Histories 4.64",
+ "say_as": {
+  "Scythian": "Sithian"
+ }
+}

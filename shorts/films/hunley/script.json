@@ -1,0 +1,49 @@
+{
+ "id": "hunley",
+ "code": "20.04",
+ "series": "Cold Case",
+ "format": "cold-case",
+ "engine": "engine-people",
+ "title": "The Hunley: Killed by Its Own Torpedo?",
+ "hook": "Eight men. Nobody tried to escape.",
+ "claim": "Did the blast of its own torpedo kill the crew of the Hunley?",
+ "verdict": "Plausible",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Eight men sank an enemy warship. When their submarine was raised, {136|a hundred and thirty-six} years later, they were still at their posts."
+  },
+  {
+   "say": "Charleston, {1864|eighteen sixty-four}. The Hunley, cranked by hand, pushes a keg of gunpowder against the USS Housatonic. The first submarine ever to sink a warship. Then it vanishes."
+  },
+  {
+   "say": "Inside: a puzzle. No broken bones. The pumps never set to work. Nobody at the hatches."
+  },
+  {
+   "say": "Before the lab answers: what stops eight men so fast that not one of them moves?"
+  },
+  {
+   "say": "In {2017|twenty seventeen}, engineer Rachel Lance blamed their own weapon: {135|a hundred and thirty-five} pounds of black powder, on a pole just {16|sixteen} feet long."
+  },
+  {
+   "say": "She blasted a scale model, and found the shock would pass through the hull, into their lungs. Survival chance, each: under {16|sixteen} per cent."
+  },
+  {
+   "say": "The Navy ran its own numbers, and called that unlikely. An examiner found no sign of trauma in the men's brains."
+  },
+  {
+   "say": "Killed by their own torpedo? Plausible, and still argued over. What do you think stopped them?"
+  }
+ ],
+ "ask": [
+  "Blast, or",
+  "something else?"
+ ],
+ "caption": "In 1864 the Hunley became the first submarine to sink a warship, then vanished with its eight men, who were found at their posts with no sign of a struggle. One study blames the blast of their own torpedo, and the Navy disagrees. What do you think stopped them?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Hunley #CivilWar #ColdCase #Submarine #WeighItYourself",
+ "sources": "Lance et al. 2017, PLOS ONE (doi:10.1371/journal.pone.0182244) · Naval History and Heritage Command 2017, Black Powder Blast Effects on Hunley · Archaeology Magazine, 31 Aug 2017",
+ "say_as": {
+  "Housatonic": "Hoosatonic"
+ }
+}

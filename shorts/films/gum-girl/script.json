@@ -1,0 +1,46 @@
+{
+ "id": "gum-girl",
+ "code": "20.20",
+ "series": "In Their Genes",
+ "format": "genes",
+ "engine": "engine-people",
+ "title": "Her Whole Genome, From a Piece of Gum",
+ "hook": "No bones. Just her gum.",
+ "claim": "Can one piece of chewed birch pitch tell us who chewed it?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "We know her skin, her hair, her eyes, and her dinner. We have never found one bone of her."
+  },
+  {
+   "say": "Denmark, {5,700|five thousand seven hundred} years ago. Somebody chewed a lump of birch pitch, a black tar made from bark, and spat it out."
+  },
+  {
+   "say": "It was Stone Age glue, chewed to keep it soft, and perhaps as medicine."
+  },
+  {
+   "say": "In {2019|twenty nineteen}, a Copenhagen team read the DNA inside: a complete human genome. The first ancient one that did not come from a body."
+  },
+  {
+   "say": "Before I tell you, picture a Stone Age Dane. Ready? Female. Dark skin, dark brown hair, blue eyes. They call her Lola."
+  },
+  {
+   "say": "The pitch also kept a recent meal, duck and hazelnuts, and bacteria from her mouth. Her people were hunter-gatherers, just as farming reached Denmark."
+  },
+  {
+   "say": "So can gum hold a whole person? Strong evidence. Her looks are a prediction from her genes, not a photograph. Her age, nobody knows."
+  },
+  {
+   "say": "No grave. No name of her own. Just something she chewed and threw away. What will your rubbish say about you?"
+  }
+ ],
+ "ask": [
+  "What will your",
+  "rubbish say?"
+ ],
+ "caption": "About 5,700 years ago in Denmark, somebody chewed a lump of birch tar and spat it out. In 2019 it gave up a complete human genome: a girl or woman with dark skin, dark brown hair and blue eyes, a meal of duck and hazelnuts, and the bacteria from her mouth. Not one bone of hers has been found. What will your rubbish say about you?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientDNA #StoneAge #Denmark #Archaeology #WeighItYourself",
+ "sources": "Jensen et al. 2019, Nature Communications (doi:10.1038/s41467-019-13549-9) · National Geographic, Dec 2019"
+}
