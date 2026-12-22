@@ -1,0 +1,77 @@
+{
+ "id": "cure-bald-eyesalve",
+ "code": "22.04",
+ "series": "Would It Work?",
+ "engine": "engine-quiz",
+ "title": "The 1,000-Year-Old Recipe That Kills Germs",
+ "hook": "Garlic, onion, wine, cow bile.",
+ "claim": "Does the thousand-year-old eye remedy in Bald's Leechbook kill bacteria?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Garlic. Onion. Wine. And the bile of a cow. A thousand years ago in England, this was eye medicine."
+  },
+  {
+   "say": "The recipe is in Bald's Leechbook, a healer's handbook. Pound the garlic and onion. Add wine and bile. Leave it nine nights in a brass pot. Then, with a feather, dab it on the eye."
+  },
+  {
+   "say": "In {2015|twenty fifteen}, scientists made it, and tried it on staph, the germ behind most styes. Did it A, do nothing? B, slow the germs? Or C, kill them?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. It killed them. Fresh, the mix left about one germ in a hundred alive. After nine days: one in ten thousand, or fewer."
+  },
+  {
+   "say": "It takes the whole recipe. No ingredient did it alone. Leave out the garlic, or the wine, and it stopped working."
+  },
+  {
+   "say": "So, does it kill germs? Strong evidence, in the lab. But nobody has shown that it cures people, and it may irritate the eye. Do not try it."
+  },
+  {
+   "say": "Someone wrote this down before anyone had seen a germ. What else is waiting in an old book?"
+  }
+ ],
+ "caption": "A 10th-century English recipe for a sore eye: garlic, onion, wine and cow bile, nine nights in a brass pot. In the lab it kills staph, and only the full recipe works. Not a proven treatment, so do not try it at home. Which old remedy should be tested next?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Medicine #MiddleAges #Science #History #WeighItYourself",
+ "sources": "Harrison et al. 2015, mBio 6 (doi:10.1128/mBio.01129-15) · Furner-Pardoe et al. 2020, Scientific Reports 10 (doi:10.1038/s41598-020-69273-8) · Anonye et al. 2020 (doi:10.1038/s41598-020-74242-2)",
+ "checks": [
+  {
+   "claim": "The recipe: equal garlic and cropleac pounded together, wine and oxgall, nine nights in a brass vessel, on the eye at night with a feather; Bald's Leechbook, British Library Royal 12 D xvii, 10th century",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4542191",
+   "quote": "The manuscript was written in the 10th century / the best medicine / The 'wen' is most likely a sty: an infection of an eyelash follicle"
+  },
+  {
+   "claim": "Against Staphylococcus aureus biofilm in a model wound: about a 2-log drop when fresh (1 in 100 left), 4 to 5 logs after nine days (1 in 10,000 to 1 in 100,000 left)",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4542191",
+   "quote": "a 4- to 5-log drop if used after 9 days"
+  },
+  {
+   "claim": "No ingredient worked alone; without garlic or without wine the effect was gone",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4542191",
+   "quote": "Dropping either garlic or wine from ES-O or ES-L completely removed the bactericidal activity"
+  },
+  {
+   "claim": "Repeated in 2020: several other bacteria killed too, and the whole recipe is needed; no data on curing people",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7387442",
+   "quote": "Anti-biofilm efficacy of a medieval treatment for bacterial infection requires the combination of multiple ingredients"
+  },
+  {
+   "claim": "It may irritate the eye",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7562736",
+   "quote": "may act as an irritant if applied to the eyes"
+  },
+  {
+   "claim": "In people only a 48-hour skin safety test has been done, on healthy volunteers",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9667429",
+   "quote": "We cannot, therefore, generalise findings to other populations with significant comorbidity"
+  }
+ ],
+ "say_as": {
+  "Leechbook": "Leech book"
+ },
+ "ask": "Which old remedy should be tested next?"
+}
