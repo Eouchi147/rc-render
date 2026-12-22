@@ -11,10 +11,10 @@
  "mood": "warm",
  "beats": [
   {
-   "say": "In {1890|eighteen ninety}, a steamer reached Liverpool with a strange cargo: about {180,000|a hundred and eighty thousand} mummified cats."
+   "say": "In {1890|eighteen ninety}, a strange cargo reached Liverpool: about {180,000|a hundred and eighty thousand} mummified cats."
   },
   {
-   "say": "They came from Beni Hasan in Egypt, where a farm worker fell into a pit and found a cave completely filled with cats. Each was an offering to a lioness goddess, left some two thousand years ago."
+   "say": "They came from Beni Hasan in Egypt, where a farm worker fell into a pit and found a cave completely filled with cats. Each was an offering to a lioness goddess, left more than two thousand years ago."
   },
   {
    "say": "So what did Victorian Liverpool do with them? A, build a museum. B, spread them on fields. Or C, grind them into medicine?"
@@ -37,7 +37,7 @@
  ],
  "caption": "In 1890 about 180,000 mummified cats from Beni Hasan in Egypt, 19.5 tons of them, were auctioned in Liverpool for under four pounds a ton. Most became fertiliser. A few are still in the city's museum. A prayer or plant food: who decides what the past is worth?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#AncientEgypt #Cats #Mummies #History #WeighItYourself",
- "sources": "National Museums Liverpool, World Museum (mummified cats given in 1890) · Te Aroha News, 9 April 1890 (Papers Past)",
+ "sources": "National Museums Liverpool, World Museum (mummified cats given in 1890) · Te Aroha News, 9 April 1890 (Papers Past) · Smithsonian Magazine, 17 November 2026",
  "checks": [
   {
    "claim": "An estimated 180,000 mummified cats, 19.5 tons, auctioned in Liverpool on 10 February 1890, mainly as fertiliser; a few given to the museum; from Istabl Antar near Beni Hasan, with a temple to the lioness goddess Pakhet",
@@ -58,6 +58,11 @@
    "claim": "Found by accident in 1889 near Beni Hasan; auctioned at Liverpool in February 1890; some of the cats are in the World Museum",
    "source": "https://en.wikipedia.org/wiki/Ure_mummified_cat%27s_head",
    "quote": "found by accident in 1889 at Speos Artemidos, near Beni Hasan / In February 1890, the cats arrived at Liverpool Docks and were auctioned / Some are on display at the World Museum"
+  },
+  {
+   "claim": "The cats were offerings; radiocarbon puts most of the dated skulls between 380 and 40 BCE",
+   "source": "https://www.smithsonianmag.com/smart-news/how-did-ancient-egypts-sacred-cats-live-more-than-100-unwrapped-mummies-reveal-poor-living-conditions-infections-and-violence-before-death-180989888/",
+   "quote": "between 380 B.C.E. and 40 B.C.E. / Eventually, devotees began mummifying felines as sacred offerings / Skull fractures were the most common cause of death"
   }
  ],
  "ask": "Who gets to decide what the past is worth?"
