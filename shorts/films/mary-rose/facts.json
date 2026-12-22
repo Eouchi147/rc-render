@@ -1,0 +1,92 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "Sank 19 July 1545 during the Battle of the Solent, between the Isle of Wight and Portsmouth",
+   "source": "Mary Rose Trust, Why did the Mary Rose sink?",
+   "url": "https://maryrose.org/why-did-the-mary-rose-sink/",
+   "quote": "between the Isle of Wight and Portsmouth"
+  },
+  {
+   "claim": "Lost on 19 July 1545 (timeline entry)",
+   "source": "Mary Rose Trust, Timeline",
+   "url": "https://maryrose.org/discover/history/timeline/",
+   "quote": "The Mary Rose is lost during the Battle of the Solent"
+  },
+  {
+   "claim": "Henry VIII watched from Southsea Castle",
+   "source": "Mary Rose Trust, The life of the Mary Rose",
+   "url": "https://maryrose.org/discover/history/life-of-the-mary-rose/",
+   "quote": "Henry watched from Southsea Castle as the battle progressed."
+  },
+  {
+   "claim": "Henry's favourite; 34 years in service",
+   "source": "Mary Rose Trust, The life of the Mary Rose",
+   "url": "https://maryrose.org/discover/history/life-of-the-mary-rose/",
+   "quote": "was one of his favourite ships for 34 years, until it sank in 1545"
+  },
+  {
+   "claim": "A French cavalry officer claimed French guns sank her; a granite cannonball was found, but that stone also occurs in the English West Country",
+   "source": "Mary Rose Trust, Why did the Mary Rose sink?",
+   "url": "https://maryrose.org/why-did-the-mary-rose-sink/",
+   "quote": "(fetched summary) A French cavalry officer claimed French guns sank her. A granite cannonball was found in a shot locker, but the stone also occurs in the English West Country."
+  },
+  {
+   "claim": "She carried many guns for her size but studies put her within the safe limit",
+   "source": "Mary Rose Trust, Why did the Mary Rose sink?",
+   "url": "https://maryrose.org/why-did-the-mary-rose-sink/",
+   "quote": "was still within the safe limit"
+  },
+  {
+   "claim": "The eyewitness account: fired her guns, was turning, a gust hit, water entered through the open lower gunports",
+   "source": "Mary Rose Trust, Why did the Mary Rose sink?",
+   "url": "https://maryrose.org/why-did-the-mary-rose-sink/",
+   "quote": "(fetched summary) The only confirmed eyewitness said she had fired her starboard guns, was turning, and water entered through open lower gunports when a gust hit her sails."
+  },
+  {
+   "claim": "The Imperial ambassador's report from a survivor: the lowest row of gunports had not been closed",
+   "source": "Mary Rose Trust, The life of the Mary Rose",
+   "url": "https://maryrose.org/discover/history/life-of-the-mary-rose/",
+   "quote": "their not having closed the lowest row of gunports on one side of the ship"
+  },
+  {
+   "claim": "About 500 aboard, 25 to 30 survivors (the ambassador Van der Delft's letter)",
+   "source": "Mary Rose Trust, The life of the Mary Rose",
+   "url": "https://maryrose.org/discover/history/life-of-the-mary-rose/",
+   "quote": "all hands on board, to the number of about 500, were drowned ... five and twenty or thirty"
+  },
+  {
+   "claim": "No evidence that the gunports were cut too low",
+   "source": "Mary Rose Trust, Why did the Mary Rose sink?",
+   "url": "https://maryrose.org/why-did-the-mary-rose-sink/",
+   "quote": "no evidence"
+  },
+  {
+   "claim": "The admiral (Sir George Carew, his first naval command) reportedly said he had men he could not rule; the claim comes from his cousin",
+   "source": "Mary Rose Trust, Why did the Mary Rose sink?",
+   "url": "https://maryrose.org/why-did-the-mary-rose-sink/",
+   "quote": "(fetched summary) The admiral reportedly said he had 'the sort of men' he 'could not rule', but that claim comes from his cousin."
+  },
+  {
+   "claim": "First timbers found 1971; raised 11 October 1982",
+   "source": "Mary Rose Trust, Timeline",
+   "url": "https://maryrose.org/discover/history/timeline/",
+   "quote": "First timbers of the Mary Rose discovered ... The Mary Rose was raised on 11-Oct-1982."
+  },
+  {
+   "claim": "About 19,000 artefacts recovered",
+   "source": "Royal Museums Greenwich, Mary Rose",
+   "url": "https://www.rmg.co.uk/stories/maritime-history/mary-rose",
+   "quote": "as many as 19,000 artefacts have since been recovered"
+  }
+ ],
+ "unsure": [
+  "geo (50.766, -1.103) is the lead-in position of the wreck site in the Solent from memory; I could not open a page for it because the shared web-fetch budget ran out. It is right for a map at Solent scale; check before any close-up.",
+  "Royal Museums Greenwich says 'around 700' drowned; the Mary Rose Trust quotes the 1545 ambassador's letter (about 500 aboard, 25 to 30 saved). The script follows the Trust and says 'some 500'.",
+  "The Trust lists the theories without ranking them. The verdict 'Strong evidence' is for the mechanism reported by the one survivor account (open lowest gunports during a turn in a gust); why they were open is left unknown in the script.",
+  "The famous anti-boarding netting that trapped the crew is left out: the pages I opened did not carry it.",
+  "Three rows are marked '(fetched summary)': the text is the page content as returned by the fetch tool, not a word-for-word copy; re-read the page if a verbatim quote is needed.",
+  "The Trust's wording of the Carew line is 'the sort of men he could not rule'; the well-known 'knaves I cannot rule' wording is not used because I did not see it on the page."
+ ],
+ "overlap": "none. No Mary Rose film in the catalogue; the Vasa film (18.08) is the same format with a different cause."
+}

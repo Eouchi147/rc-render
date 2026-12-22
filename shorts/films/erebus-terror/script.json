@@ -1,0 +1,94 @@
+{
+ "id": "erebus-terror",
+ "code": "18.17",
+ "series": "Lost and Found",
+ "format": "LF",
+ "engine": "engine-lw",
+ "title": "The Inuit Said Where the Ships Were",
+ "hook": "The Inuit already knew.",
+ "claim": "Did Inuit knowledge lead searchers to Franklin's lost ships?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "For almost {170|a hundred and seventy} years, the world hunted two lost ships. The people who lived there already knew where they were."
+  },
+  {
+   "say": "{1845|Eighteen forty-five}. Sir John Franklin sails for the Northwest Passage with two ships, Erebus and Terror, and {129|a hundred and twenty-nine} men. Not one comes home."
+  },
+  {
+   "say": "The ships froze fast in the Arctic ice. In {1848|eighteen forty-eight} the crews walked away."
+  },
+  {
+   "say": "Inuit saw it, and passed the story down. One ship sank. The other drifted far south, into shallow water."
+  },
+  {
+   "say": "In Gjoa Haven, the historian Louie Kamookak spent decades gathering those memories. In {2014|twenty fourteen}, Parks Canada searched the south. Sonar found Erebus, {11|eleven} metres down."
+  },
+  {
+   "say": "Two years later, crewman Sammy Kogvik recalled a mast he once saw sticking out of the ice. His ship changed course. Terror lay under that very bay."
+  },
+  {
+   "say": "So did Inuit knowledge find Franklin's ships? Established. Parks Canada itself calls it essential to both discoveries."
+  },
+  {
+   "say": "A century and a half of searching. The answer had been spoken aloud all along. Whose knowledge are we still not listening to?"
+  }
+ ],
+ "shots": [
+  "Thumbnail: pack ice seen from above, two tiny dark ship silhouettes locked in the white. Hook huge: 'The Inuit already knew.' Small line '1845 to 2014'. Series badge 'Lost and Found'.",
+  "Map of the North Atlantic and Arctic Canada: a route line from England to the Arctic archipelago. Two ship silhouettes labelled 'Erebus' and 'Terror'. Year 1845 counts in. Number 129 with the word 'men'.",
+  "Map zooms to King William Island (about 69 N, 97.5 W). The two ships held in ice off its north-west coast. A dotted trail of footprints runs south down the island's west side. Year 1848, label 'ships abandoned'.",
+  "Same map, calm and respectful, no figures of people: one ship symbol sinks near the island (label 'one sank'), the other drifts on a dashed line south to a shallow bay (label 'one drifted south'). Line: 'kept in Inuit memory'.",
+  "Pin at Gjoa Haven (68.63 N, 95.88 W), label 'Louie Kamookak, historian'. Then the southern search area lights up in Wilmot and Crampton Bay (68.25 N, 98.87 W); a sonar sweep draws the outline of a hull on the sea floor. '2014', 'HMS Erebus', small depth gauge '11 m'.",
+  "A search ship symbol turns off its course into Terror Bay on the south-west coast of King William Island (about 68.9 N, 98.9 W). A single mast shape stands out of the ice. '2016', 'HMS Terror', depth '21 to 24 m', label 'Sammy Kogvik'.",
+  "Verdict ladder: Established. Question: 'Did Inuit knowledge find Franklin's ships?' Sub lines: 'Parks Canada: essential' / 'to both discoveries.'",
+  "The two wreck pins glow on the dark map with their years, 2014 and 2016. Closing question card: 'Whose knowledge are we' / 'still not listening to?'"
+ ],
+ "geo": {
+  "lat": 68.246,
+  "lon": -98.873,
+  "label": "Wrecks of Erebus and Terror",
+  "region": "Nunavut, Canada"
+ },
+ "data": {
+  "year_sailed": 1845,
+  "men": 129,
+  "year_abandoned": 1848,
+  "erebus": {
+   "found": "2 September 2014",
+   "depth_m": 11,
+   "where": "Wilmot and Crampton Bay",
+   "lat": 68.246,
+   "lon": -98.873
+  },
+  "terror": {
+   "found": "September 2016",
+   "depth_m": "21 to 24",
+   "where": "Terror Bay, south-west King William Island",
+   "lat": 68.9,
+   "lon": -98.9,
+   "note": "map position approximate"
+  },
+  "gjoa_haven": {
+   "lat": 68.63,
+   "lon": -95.88
+  },
+  "king_william_island": {
+   "lat": 69.0,
+   "lon": -97.5
+  },
+  "people": [
+   "Louie Kamookak (Inuit oral historian, Gjoa Haven)",
+   "Sammy Kogvik (Gjoa Haven, crew of the Arctic Research Foundation ship Martin Bergmann)"
+  ]
+ },
+ "caption": "For almost 170 years, expeditions searched the Arctic for Franklin's two lost ships. Inuit had said where they went down all along. Erebus was found in 2014 and Terror in 2016, both where Inuit knowledge pointed. Whose knowledge are we still not listening to?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#FranklinExpedition #Inuit #Shipwreck #Arctic #WeighItYourself",
+ "sources": "Parks Canada, Wrecks of HMS Erebus and HMS Terror National Historic Site · Government of Canada news release, 26 Sep 2016 · Canadian Geographic, Remembering Louie Kamookak",
+ "say_as": {
+  "Gjoa Haven": "Joe Haven",
+  "Kamookak": "Kah-moo-kak"
+ }
+}

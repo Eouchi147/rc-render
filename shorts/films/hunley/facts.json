@@ -1,0 +1,60 @@
+{
+ "checked": "2026-12-22",
+ "verified": false,
+ "facts": [
+  {
+   "claim": "a 2017 study argued that the blast killed the crew (beat 6)",
+   "source": "Lance et al. 2017, PLOS ONE (title as listed by Duke's repository; paper not opened)",
+   "url": "https://dukespace.lib.duke.edu/items/913de379-2e2d-453a-b5d8-9e03f9ae86d1",
+   "quote": "Air blast injuries killed the crew of the submarine H.L. Hunley"
+  }
+ ],
+ "unverified": [
+  {
+   "claim": "17 February 1864, off Charleston: the Hunley sank the USS Housatonic, the first submarine to sink an enemy warship; crew of eight; hand-cranked; the Housatonic sank within about five minutes; the Hunley did not return",
+   "basis": "memory",
+   "check_at": "https://www.history.navy.mil (NHHC, H. L. Hunley) and https://www.hunley.org"
+  },
+  {
+   "claim": "raised in 2000 (8 August 2000); the crew's remains were found at their stations with no sign of an attempt to escape",
+   "basis": "memory",
+   "check_at": "https://www.hunley.org"
+  },
+  {
+   "claim": "a hole in the forward conning tower; the bilge pumps were not set to pump water out",
+   "basis": "memory of Friends of the Hunley statements",
+   "check_at": "https://www.hunley.org"
+  },
+  {
+   "claim": "the torpedo was on a spar of 16 feet (4.9 m), still attached when it went off",
+   "basis": "memory",
+   "check_at": "https://today.duke.edu/2017/08/confederate-submarine-crew-killed-their-own-weapon"
+  },
+  {
+   "claim": "the 2017 study used a scale model and concluded the blast wave passed through the hull and killed the crew at once",
+   "basis": "memory of Lance et al. 2017",
+   "check_at": "https://today.duke.edu/2017/08/confederate-submarine-crew-killed-their-own-weapon"
+  },
+  {
+   "claim": "the Friends of the Hunley answered that the US Navy had studied the blast idea in depth and discounted it",
+   "basis": "memory of their August 2017 statement",
+   "check_at": "https://www.hunley.org and https://www.popsci.com/hunley-confederate-submarine-mystery/"
+  },
+  {
+   "claim": "the DOI 10.1371/journal.pone.0182244",
+   "basis": "memory; must be checked to resolve",
+   "check_at": "https://doi.org/10.1371/journal.pone.0182244"
+  },
+  {
+   "claim": "geo: about 32.72, -79.78 (the wreck lay about four miles off Sullivan's Island)",
+   "basis": "memory, approximate",
+   "check_at": "NHHC"
+  }
+ ],
+ "unsure": [
+  "'suffocation is slow, and nobody moved' is the usual argument against it, not a measured fact; some researchers hold that failing oxygen can make people pass out quietly.",
+  "A war grave: the drawing should show the crew as plain seated silhouettes, nothing more.",
+  "Verdict could also be Mixed record; I chose Open question because no cause is accepted by both sides."
+ ],
+ "overlap": "none"
+}

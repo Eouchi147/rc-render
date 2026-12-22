@@ -1,0 +1,51 @@
+{
+ "id": "lion-city",
+ "code": "18.33",
+ "series": "Lost and Found",
+ "format": "LF",
+ "engine": "engine-lw",
+ "title": "China Drowned This City on Purpose. It Is Still There.",
+ "hook": "They drowned a city. On purpose.",
+ "claim": "Is a whole walled city still standing at the bottom of a Chinese lake?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {"say": "In {1959|nineteen fifty-nine}, China drowned a whole city. On purpose. And it is still standing."},
+  {"say": "This is Qiandao Lake, in eastern China. Under it lies Shi Cheng, the Lion City, named after Five Lion Mountain beside it."},
+  {"say": "Its walls go back to the {1500s|fifteen hundreds}. It had five gates, not the usual four. And across its streets stood {265|two hundred and sixty-five} stone archways."},
+  {"say": "Then the country needed power. A dam closed, the valley filled, and about {300,000|three hundred thousand} people had to leave their homes."},
+  {"say": "For decades, almost nobody looked. Then in {2001|two thousand and one}, an expedition of divers went down, about {40|forty} metres into the dark. The city was still there."},
+  {"say": "The water that drowned it also kept it. Homes, temples and paved roads survive, out of reach of wind and rain."},
+  {"say": "So is a whole walled city really standing at the bottom of a lake? Established. But only trained deep divers are allowed down."},
+  {"say": "Somewhere under that quiet water, a stone gate still opens onto an empty street. Would you dive down and walk through it?"}
+ ],
+ "shots": [
+  "Calm lake surface at dusk with small wooded islands. The water line sits high in frame; below it, faint and blue, the outline of a walled town with roofs and a gate tower. Year '1959' large. Hook text: 'They drowned a city. On purpose.'",
+  "Locator map of eastern China with a pin on Qiandao Lake, Zhejiang province (inland, south-west of Hangzhou and Shanghai). Then a cut-away: lake with islands on top, a mountain with five humps on the shore labelled 'Five Lion Mountain', and the town under water labelled 'Shi Cheng, the Lion City'.",
+  "Plan view of the walled town drawn as a clean diagram: an irregular ring wall with FIVE gates marked and numbered 1 to 5 (small note: 'most towns had four'). Label on the wall '16th century'. Then a street elevation with a row of stone memorial archways and a counter running up to 265. Small tag: 'stonework dated 1777'.",
+  "A dam in section closing a river valley; a turbine icon and a lightning bolt for power. Water rises step by step over the town until the roofs go under and hilltops become islands. Counter of people leaving, drawn as a line of small walking figures with bundles: 'about 300,000 people relocated'.",
+  "Year '2001'. A dive boat on the surface, two divers with torches descending a depth scale: 10 m, 20 m, 30 m, 40 m. A comparison bar beside the scale: a 13-storey building standing on the lake bed would just reach the surface. Torch beams pick out a wall and an arch.",
+  "Underwater street scene in deep blue and green: a carved stone archway, a tiled roof line, a paved lane, drifting particles in a torch beam. Crossed-out icons for wind, rain and sun above the water line. Label: 'homes, temples and paved roads survive'.",
+  "Verdict ladder: Established. Question line: 'A whole walled city, standing under a lake?' Small note: 'diving is restricted to experienced deep and night divers'.",
+  "Last image: a stone gate under water, doors open, an empty paved street running away into blue haze, a single shaft of light from above. Question card: 'Would you dive down and walk through it?'"
+ ],
+ "geo": {"lat": 29.6, "lon": 119.0, "label": "Qiandao Lake", "region": "Zhejiang, China"},
+ "data": {
+  "name": "Shi Cheng (Lion City)",
+  "year_flooded": 1959,
+  "depth_m": 40,
+  "depth_ft": 131,
+  "relocated_people": 300000,
+  "gates": 5,
+  "archways": 265,
+  "archway_stonework_year": 1777,
+  "walls_century": 16,
+  "year_rediscovered": 2001,
+  "striking_image": "a stone gate standing open under 40 m of lake water"
+ },
+ "caption": "In 1959 China flooded a valley for power, and a walled city with five gates and 265 stone archways went under. About 300,000 people had to leave. In 2001 divers went down 40 metres and found it still standing. Would you dive it?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#LionCity #UnderwaterCity #China #LostCity #WeighItYourself",
+ "sources": "Wikipedia, Shicheng (Zhejiang) and the works it cites · Shanghai Daily, Ancient city at rest underneath lake",
+ "say_as": {"Shi Cheng": "Shur Chung", "Qiandao": "Chyen-dow"}
+}

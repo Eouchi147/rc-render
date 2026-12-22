@@ -1,0 +1,84 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "Found by farmers digging a well (statement one, beats 2 and 8)",
+   "source": "National Geographic magazine, June 2012, 'Terra-Cotta Warriors in Color'",
+   "url": "https://www.nationalgeographic.com/magazine/article/terra-cotta-warriors",
+   "quote": "farmers from her village of Xiyang first unearthed pottery and a sculpted head while digging a well for their orchard"
+  },
+  {
+   "claim": "The discovery was in March 1974 (29 March 1974), Lintong, outside Xi'an",
+   "source": "Wikipedia, Terracotta Army (cross-check; History.com gives the same date)",
+   "url": "https://en.wikipedia.org/wiki/Terracotta_Army",
+   "quote": "The Terracotta Army was discovered on 29 March 1974 by a group of farmers"
+  },
+  {
+   "claim": "The soldiers were once painted in bright colours: red, green, purple, yellow",
+   "source": "National Geographic magazine, June 2012",
+   "url": "https://www.nationalgeographic.com/magazine/article/terra-cotta-warriors",
+   "quote": "a supernatural display swathed in a riot of bold colors: red and green, purple and yellow"
+  },
+  {
+   "claim": "Pink faces",
+   "source": "National Geographic magazine, June 2012",
+   "url": "https://www.nationalgeographic.com/magazine/article/terra-cotta-warriors",
+   "quote": "pink faces, and black or brown eyes"
+  },
+  {
+   "claim": "Once dug up the colours can flake off in 4 minutes (the lacquer curls after 15 seconds)",
+   "source": "National Geographic magazine, June 2012",
+   "url": "https://www.nationalgeographic.com/magazine/article/terra-cotta-warriors",
+   "quote": "the lacquer underneath the paint begins to curl after 15 seconds and flake off in just four minutes"
+  },
+  {
+   "claim": "The chrome coating was a widely held belief, an anti-corrosion technology 2,000 years ahead of its time (statement three, the lie)",
+   "source": "Martinón-Torres et al. 2019, Scientific Reports 9:5289",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449376",
+   "quote": "a widely held belief that over 2,000 years ago the Chinese Qin developed an advanced chromate conversion coating technology"
+  },
+  {
+   "claim": "A 2019 study tested 464 weapon parts; chromium on only 37 of them (8%)",
+   "source": "Martinón-Torres et al. 2019, Scientific Reports 9:5289",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449376",
+   "quote": "Surface portable XRF analyses of 464 weapon parts identified chromium ≥0.1% in 37 (8%) of them."
+  },
+  {
+   "claim": "The chromium sat mostly on grips and fittings",
+   "source": "Martinón-Torres et al. 2019, Scientific Reports 9:5289",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449376",
+   "quote": "this element was frequently detected in pommels and other fittings of swords and lances"
+  },
+  {
+   "claim": "The chromium leaked from the lacquer",
+   "source": "Martinón-Torres et al. 2019, Scientific Reports 9:5289",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449376",
+   "quote": "we demonstrate that chromium on the metals is contamination from nearby lacquer after burial"
+  },
+  {
+   "claim": "The soil probably kept the blades bright",
+   "source": "Martinón-Torres et al. 2019, Scientific Reports 9:5289",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6449376",
+   "quote": "The good metal preservation probably results from the moderately alkaline pH and very small particle size"
+  },
+  {
+   "claim": "The study's authors say the chrome theory should be dropped; lacquer was the source",
+   "source": "UCL news, April 2019",
+   "url": "https://www.ucl.ac.uk/news/2019/apr/scientists-shed-light-preservation-mystery-terracotta-army-weapons",
+   "quote": "the lacquer is the unintended source of the chromium on the bronzes"
+  },
+  {
+   "claim": "geo: the pits are at about 34.385 N, 109.273 E",
+   "source": "Wikipedia, Terracotta Army",
+   "url": "https://en.wikipedia.org/wiki/Terracotta_Army",
+   "quote": "34°23′06″N 109°16′23″E"
+  }
+ ],
+ "unsure": [
+  "Left out 'no two faces are alike': a 2014 UCL study of the ears of 30 warriors supports individual modelling, but the claim for all the figures is not established.",
+  "Left out that the chrome coating technique was 'patented in the early 20th century' (UCL news says so, but I did not capture the exact sentence); the script says only '2,000 years ahead of its time', from the paper's abstract.",
+  "'For decades it was a widely held belief' rests on the paper's own wording ('a widely held belief'); the paper traces it to Chinese reports from the 1970s and 80s, which I did not open.",
+  "'The soil probably kept the blades bright': the paper says 'probably' and adds bronze composition (tin) as a contributing factor; the script keeps 'probably'."
+ ],
+ "overlap": "emperor-mercury (17.10) is about the unopened tomb and its mercury; this film is about the army pits, the paint and the weapons, and does not mention the tomb."
+}

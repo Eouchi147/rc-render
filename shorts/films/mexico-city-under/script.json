@@ -1,0 +1,98 @@
+{
+ "id": "mexico-city-under",
+ "code": "18.09",
+ "series": "What's Under",
+ "format": "DD",
+ "engine": "engine-lw",
+ "title": "What's Under Mexico City? Seven Temples, Stacked",
+ "hook": "They dug two metres. A goddess.",
+ "claim": "Is the Aztec capital Tenochtitlan still under the centre of Mexico City?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "In {1978|nineteen seventy-eight}, electricity workers in Mexico City dug about {2|two} metres down. And hit a goddess."
+  },
+  {
+   "say": "This is the heart of Mexico City. The Spanish built it on the ruins of the Aztec capital, Tenochtitlan."
+  },
+  {
+   "say": "The stone is a carved disc, more than {3|three} metres across: the goddess Coyolxauhqui. It lay at the foot of the Great Temple, torn down in {1521|fifteen twenty-one}."
+  },
+  {
+   "say": "{3.5|Three and a half} metres down, under a house nearby: a tower of human skulls. More than {600|six hundred} so far."
+  },
+  {
+   "say": "And the Great Temple is really seven temples, each built over the last, like nesting dolls."
+  },
+  {
+   "say": "The first, begun after {1325|thirteen twenty-five}, has never been dug. It sits below the water table of the old lake."
+  },
+  {
+   "say": "To free it, the city pulled down {13|thirteen} buildings. Even the metro hit a shrine. A round temple to the wind god stands inside a station."
+  },
+  {
+   "say": "So is the Aztec capital still under Mexico City? Established. And the finds keep coming."
+  },
+  {
+   "say": "Every day, one city walks across the roof of another. What is under your street?"
+  }
+ ],
+ "shots": [
+  "Street cross-section, night shift 1978: two workers with spades in a trench under a street lamp; depth ruler at left reading 0 to 2 m; at the bottom of the trench the round edge of a carved stone disc just showing. Hook text huge: 'They dug two metres. A goddess.' Year '1978'.",
+  "Street level today, depth 0 m: skyline of the historic centre in flat shapes (cathedral with two bell towers, a flagpole on the big square, cars). Label 'Mexico City, built in the 1500s' above ground; a dotted line under the pavement and the label 'Tenochtitlan, Aztec capital' below it. The whole film digs straight down from this picture.",
+  "Layer 1, about 2 m down: the Coyolxauhqui stone seen from above, a round disc 3.25 m across with a person 1.7 m tall beside it for scale; label 'Coyolxauhqui stone, 3.25 m, found 21 Feb 1978'. Then the stone sits at the foot of a stepped pyramid side (the Great Temple, Templo Mayor); date '1521' with the temple top crumbling away.",
+  "Layer 2, 3.5 m down, under an old house (No. 24, Republica de Guatemala street): a curved wall of a round tower in section, drawn as rows of small pale ovals (abstract, no faces, no gore). Depth ruler marks 3.5 m. Count up 0 to 603 with the label 'skulls counted so far'. Small tag: 'built 1486 to 1502, found 2015'.",
+  "The Great Temple in cross-section: seven stepped pyramids nested one inside another like Russian dolls, each outline drawn in turn from the smallest inside to the largest outside, numbered 1 to 7. Label 'seven temples, one over the other'. Twin shrines on top of the outer one.",
+  "Zoom to the innermost, smallest pyramid (number 1), label 'after 1325'. A blue waterline rises across the lower part of the section with the label 'water table of the old lake'; the first temple stays under it, dashed and unexcavated, with a question mark. Optional small inset: an island city in a lake ('Tenochtitlan stood on an island in Lake Texcoco').",
+  "Count 0 to 13 with thirteen little building blocks along a street being lifted away one by one to open the dig ('13 buildings removed, 1978 to 1982'). Then a metro station in section: platform, a train, commuters as simple silhouettes, and in a sunken open court a small round stepped temple. Label 'Shrine of Ehecatl, wind god, about 1400, inside Pino Suarez station'.",
+  "Verdict ladder: Established. Question line: 'Is the Aztec capital still under Mexico City?' Sub line: 'Five temples identified so far. Still digging.'",
+  "Full section from sky to lake: today's city on top with people walking, beneath it the nested temples, the skull tower and the stone disc, at the very bottom the old lake. The closing question card: 'What is under your street?'"
+ ],
+ "geo": {
+  "lat": 19.435,
+  "lon": -99.1314,
+  "label": "Mexico City",
+  "region": "Mexico"
+ },
+ "data": {
+  "layers": [
+   {
+    "depth_m": 0,
+    "date": "today; city built in the 1500s",
+    "label": "Mexico City: square, cathedral, traffic"
+   },
+   {
+    "depth_m": 2,
+    "date": "found 21 Feb 1978",
+    "label": "Coyolxauhqui stone, 3.25 m across (found 'just over two metres down')"
+   },
+   {
+    "depth_m": 3.5,
+    "date": "built 1486 to 1502, found 2015",
+    "label": "Huei Tzompantli, tower of skulls: 603 counted"
+   },
+   {
+    "depth_m": null,
+    "date": "after 1325",
+    "label": "First of seven temples: below the water table, never excavated (no depth published: draw it lowest, under a blue waterline, with no number)"
+   }
+  ],
+  "temples_nested": 7,
+  "temple_destroyed": 1521,
+  "first_temple_after": 1325,
+  "stone_diameter_m": 3.25,
+  "skulls_counted": 603,
+  "buildings_demolished": 13,
+  "metro_shrine": "round temple to Ehecatl, about 1400 AD, Pino Suarez station",
+  "striking_image": "seven pyramids nested inside each other under a modern street"
+ },
+ "caption": "In 1978, electricity workers in Mexico City dug about two metres down and hit an Aztec goddess. Under the square and the cathedral lie seven temples built one over another, and a tower of more than 600 skulls. What is under your street?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#MexicoCity #Aztec #Tenochtitlan #Archaeology #WeighItYourself",
+ "sources": "INAH, Templo Mayor and Huei Tzompantli · UNESCO World Heritage List, no. 412 · Archaeology magazine, 13 Dec 2020",
+ "say_as": {
+  "Coyolxauhqui": "Koy-ol-shau-kee",
+  "Tenochtitlan": "Teh-notch-teet-lahn"
+ }
+}

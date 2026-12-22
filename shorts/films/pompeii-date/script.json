@@ -1,0 +1,78 @@
+{
+ "id": "pompeii-date",
+ "code": "18.02",
+ "series": "Lost and Found",
+ "format": "LF",
+ "engine": "engine-lw",
+ "title": "Pompeii: Was the Famous Date Wrong?",
+ "hook": "August 24? Check the wall.",
+ "claim": "Was Pompeii buried in October of 79 CE, and not on 24 August?",
+ "verdict": "Mixed record",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Every textbook says Pompeii died on the {24th|twenty-fourth} of August. One line of charcoal says: maybe not."
+  },
+  {
+   "say": "Pompeii, {79|seventy-nine} CE. The August date comes from one witness, Pliny the Younger, writing nearly thirty years later."
+  },
+  {
+   "say": "But the ruins argue with him. Chestnuts. Pomegranates. Braziers for heating. Heavy wool clothing. That sounds like autumn."
+  },
+  {
+   "say": "His original letter is lost. We have copies made by medieval scribes, and they do not all agree."
+  },
+  {
+   "say": "Then, in {2018|twenty eighteen}, diggers found a note on a wall, in charcoal, with a date. The {17th|seventeenth} of October. And charcoal should not last."
+  },
+  {
+   "say": "So the park tested it. In {2023|twenty twenty-three}, they wrote a charcoal note on the same wall. Ten months later, it had hardly changed. The old note could be a year older."
+  },
+  {
+   "say": "So, was the famous date wrong? Mixed record. The fruit says autumn. The letter says August. And Pompeii's own archaeologists say they cannot rule August out."
+  },
+  {
+   "say": "A city stopped in one day, and we still cannot agree which day. August or October: which would you bet on?"
+  }
+ ],
+ "shots": [
+  "HOOK, the most striking image of the film: a rough plaster wall with the charcoal note 'XVI K NOV' in shaky hand lettering, Vesuvius with its plume behind. Huge text '24 AUGUST', then a charcoal question mark struck over it on 'maybe not'. Hook text: 'August 24? Check the wall.' Series badge.",
+  "Map: Bay of Naples, pin at Pompeii (40.75 N, 14.49 E), Vesuvius marked just to the north west. Label 'Pompeii, 79 CE'. Then a scroll labelled 'Pliny the Younger, letter to Tacitus' and the words 'one witness'; on 'thirty years later' a small label 'written about 30 years after'.",
+  "Four things appear one by one as each is said: chestnuts, pomegranates, a bronze brazier with coals, a heavy wool cloak. On 'autumn' a big word 'AUTUMN?' in the hot colour.",
+  "On 'lost' the scroll fades to a dotted outline. Then a row of hand-copied manuscript pages, each copied from the one before (arrows). Most carry 'nonum kal. Septembres' with the gloss '= 24 August'; one has a blank gap where the month should be. Label 'copies of copies'.",
+  "The year 2018 counts up. A house wall with scaffolding and a bucket (the house was being renovated), label 'House with the Garden'. The charcoal note 'XVI K NOV' is written stroke by stroke on 'charcoal'; under it the gloss '16 days before the Kalends of November'; '17 OCTOBER' large on 'seventeenth'. On 'should not last' a small crumbling smudge of charcoal dust.",
+  "The same wall. A second, fresh note is written under the old one: 'XVI K NOV 2023 ARCHEOLOGIA SPERIMENTALE'. A calendar strip runs from October 2023 to August 2024 and a counter shows '10 months'; the note stays just as dark. On 'a year older' the old note gets the label '17 October 78?'.",
+  "Verdict ladder: Mixed record. Question line: 'Was the famous date wrong?'. Sub lines: 'The fruit says autumn.' 'The letter says August.'",
+  "Vesuvius over the town at dusk. Two calendar leaves side by side: '24 AUG' and '24 OCT'. Closing question card: 'August or October: your bet?'"
+ ],
+ "geo": {
+  "lat": 40.75,
+  "lon": 14.49,
+  "label": "Pompeii",
+  "region": "Bay of Naples, Italy"
+ },
+ "data": {
+  "textbook_date": "24 August 79 CE",
+  "graffito_text": "XVI K NOV",
+  "graffito_means": "16 days before the Kalends of November = 17 October",
+  "graffito_found": 2018,
+  "house": "House with the Garden (Casa del Giardino), Regio V",
+  "autumn_date_proposed_in_2018": "24 October 79 CE",
+  "autumn_evidence": [
+   "chestnuts",
+   "pomegranates",
+   "braziers",
+   "heavy wool clothing"
+  ],
+  "test_note_written": "17 October 2023",
+  "test_note_text": "XVI K NOV 2023 ARCHEOLOGIA SPERIMENTALE",
+  "test_note_checked": "24 August 2024",
+  "test_months": 10,
+  "park_paper": "12 December 2024",
+  "manuscript_reading": "nonum kal. Septembres = 24 August"
+ },
+ "caption": "Every textbook says Pompeii was buried on 24 August, 79 CE. A charcoal note on one wall, dated 17 October, says maybe not. Then Pompeii's own archaeologists tested how long charcoal really lasts. August or October: which would you bet on?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Pompeii #Vesuvius #AncientRome #Archaeology #WeighItYourself",
+ "sources": "Parco Archeologico di Pompei, Regio V excavations 2018 · Zuchtriegel et al. 2024, E-Journal degli Scavi di Pompei 27 · Pliny the Younger, Letters 6.16"
+}

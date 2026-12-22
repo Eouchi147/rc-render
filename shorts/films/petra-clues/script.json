@@ -1,0 +1,51 @@
+{
+ "id": "petra-clues",
+ "code": "18.21",
+ "series": "Three Clues",
+ "format": "TC",
+ "engine": "engine-lw",
+ "title": "Three Clues: The City Carved Into a Cliff",
+ "hook": "Name this lost city.",
+ "claim": "Was the building called the Treasury really a tomb?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {"say": "Name this lost city. Three clues. Most people need all of them."},
+  {"say": "Clue one. Its builders were desert traders. In dry country, they caught the rain in hidden channels and cisterns."},
+  {"say": "Clue two. You walk in through a crack in the rock, more than a kilometre long. Europe forgot it for centuries, until a Swiss traveller got in, in disguise, in {1812|eighteen twelve}."},
+  {"say": "Clue three. Half of it was never built. It was carved, straight into rose-red cliffs. And in a film, Indiana Jones found the Holy Grail behind its most famous doorway."},
+  {"say": "Got it? Three. Two. One. Petra, in Jordan."},
+  {"say": "That doorway is called the Treasury. People once shot at the stone urn on top, hoping gold would pour out."},
+  {"say": "But in {2024|twenty twenty-four}, radar found a hidden room beneath it. Inside lay {12|twelve} skeletons, about {2,000|two thousand} years old."},
+  {"say": "So was the Treasury really a tomb? Strong evidence. Whose tomb? No name has been found."},
+  {"say": "Be honest: how many clues did you need?"}
+ ],
+ "shots": [
+  "Quiz board: three empty clue slots numbered 1, 2, 3 and a tall blacked-out silhouette of a rock-cut building front with a big question mark on it (do not show enough detail to give it away). Hook text huge: 'Name this lost city.' Small line: 'Three clues. Answer at the end.'",
+  "Clue card 1: a camel caravan in silhouette on a ridge (desert traders). Beside it a cut-away of rock: raindrops fall, run along a channel cut in the cliff and fill an underground cistern. Labels: 'desert traders', 'rain caught in channels and cisterns'. Do not write Nabataean (it gives the answer away to experts only, so it is allowed small if needed).",
+  "Clue card 2: a narrow gorge seen in section, two towering rock walls with a tiny walking person between them and a dimension line 'over 1 km' (the real length is about 1.2 km). Then the year '1812' and a robed traveller silhouette with a staff: label 'a Swiss traveller, in disguise'.",
+  "Clue card 3: a columned building front emerging out of a rose-red cliff with chisel marks around it; label 'carved, not built'. A film clapperboard and a fedora hat silhouette: label 'a famous film, 1989: the hiding place of the Holy Grail'.",
+  "Countdown ring on the words three, two, one. Then the name PETRA fills the screen in rose-red, with a locator map: a pin in southern Jordan, between the Dead Sea (north) and the Red Sea's Gulf of Aqaba (south). Label 'Petra, Jordan'.",
+  "The Treasury (Al-Khazneh) front in flat shapes, about 39 m high with a person for scale: two storeys of columns, a round little temple shape on the upper level crowned by a stone urn. Small pock marks appear on the urn one by one; label 'shot at for the gold inside (there was none)'.",
+  "Section through the forecourt in front of the Treasury: a small radar cart on the paving sends arcs down into the ground; they outline a hidden chamber under one side of the entrance. Year '2024'. Count 0 to 12 beside twelve small lying figures drawn as plain capsules (no detail). Label '12 skeletons, about 2,000 years old'. Small tag: 'two more tombs were found on the other side in 2003'.",
+  "Verdict ladder: Strong evidence. Question line: 'Was the Treasury really a tomb?' Sub line: 'Whose? No name has been found.'",
+  "Closing question card: 'How many clues did you need? 1, 2 or 3' with the three clue cards shrunk in a row and the Treasury front behind."
+ ],
+ "geo": {"lat": 30.3285, "lon": 35.4444, "label": "Petra", "region": "Jordan"},
+ "data": {
+  "clues": ["Desert traders who caught the rain in hidden channels and cisterns", "Entered through a crack in the rock over a kilometre long; found again for Europe by a Swiss traveller in disguise in 1812", "Half carved into rose-red cliffs; its doorway hid the Holy Grail in an Indiana Jones film"],
+  "answer": "Petra",
+  "country": "Jordan",
+  "treasury_height_m": 39,
+  "gorge_length_km": 1.2,
+  "rediscovered": 1812,
+  "tomb_found": 2024,
+  "skeletons": 12,
+  "tomb_age_years": 2000,
+  "striking_image": "the Treasury front in a rose-red cliff with a hidden chamber glowing under its doorstep"
+ },
+ "caption": "Desert traders built it. A Swiss traveller in disguise found it again. Indiana Jones made its doorway famous, and in 2024 radar found a hidden room under that doorway. Name the city before the countdown ends. How many clues did you need?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#LostCity #HistoryQuiz #Archaeology #AncientWorld #WeighItYourself",
+ "sources": "UNESCO World Heritage List, no. 326 · American Center of Research and University of St Andrews, October 2024 · NPR, 15 Oct 2024"
+}

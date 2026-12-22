@@ -1,0 +1,52 @@
+{
+ "id": "turunuelo",
+ "code": "18.37",
+ "series": "Lost and Found",
+ "format": "LF",
+ "engine": "engine-lw",
+ "title": "They Feasted, Burned the Building and Buried It",
+ "hook": "They buried it themselves.",
+ "claim": "Did the people of Casas del Turuñuelo destroy and bury their own building on purpose?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {"say": "They held a feast. They killed their horses. Then they set fire to their own building, and buried it."},
+  {"say": "This is Casas del Turuñuelo, near Guareña in western Spain. It was built by the Tartessian culture, and its story ends late in the {5th|fifth} century BCE."},
+  {"say": "In its courtyard lay the bones of {52|fifty-two} animals. {41|Forty-one} were horses, donkeys, or crosses of the two. With them: cattle, pigs, and one dog."},
+  {"say": "They died in three rounds. The last ones were butchered. So there was probably a meal."},
+  {"say": "Then came the fire. And after the fire, earth from the river, piled over everything, until the building was a hill about {6|six} metres high."},
+  {"say": "That hill kept it safe. In {2023|twenty twenty-three}, the diggers met faces. Five carved reliefs. Two are women, wearing large earrings. One fragment still has part of a helmet."},
+  {"say": "So, did they end it on purpose? Strong evidence. Why they did it, nobody knows."},
+  {"say": "A people closed their own great building, and sealed it like a letter. What would make you do that?"}
+ ],
+ "shots": [
+  "A large mud-brick building on fire at dusk, seen from its courtyard: a wide stair, flames in the doorways, a line of horse silhouettes in the foreground; hook text 'They buried it themselves.' huge; series badge Lost and Found. The thumbnail.",
+  "Map of the Iberian peninsula: pin at Guareña (about 38.9 N, 6.1 W), label 'Casas del Turuñuelo'; a date rail with 'late 5th century BCE' marked; small label 'Tartessian culture'.",
+  "Top view of a courtyard: a counter runs to 52; animal outlines laid out on the floor: 41 horse shapes (horses, donkeys and crosses), 6 cattle, 4 pigs, 1 dog, each group labelled with its number. The most striking image of the film.",
+  "Three stacked bands numbered 1, 2, 3 (the three rounds): bands 1 and 2 show whole skeleton outlines, band 3 shows cut bones and a cooking pot; label 'a meal?'.",
+  "The building in section: flames die down, then brown earth rises in layers over it until it is a rounded hill; a height bracket '6 m'; a river line beside it labelled 'earth from the river'.",
+  "2023: the hill cut open like a cake with the building inside; two carved stone faces of women with big ring earrings, side by side; a third fragment with the rim of a helmet; label '5 reliefs, 5th century BCE'.",
+  "Verdict ladder: question 'Did they destroy it on purpose?', answer Strong evidence; sub line 'Why they did it: nobody knows.'",
+  "The hill at night, closed and quiet, one of the carved faces glowing faintly inside it; closing question card: 'What would make you do that?'"
+ ],
+ "geo": {"lat": 38.9, "lon": -6.1, "label": "Casas del Turuñuelo", "region": "Guareña, Badajoz, Spain"},
+ "data": {
+  "place": "Casas del Turuñuelo, Guareña (Badajoz), Spain",
+  "culture": "Tartessian",
+  "date": "end of the 5th century BCE",
+  "animals_total": 52,
+  "animals": [{"kind": "horses, donkeys and their hybrids", "n": 41}, {"kind": "cattle", "n": 6}, {"kind": "pigs", "n": 4}, {"kind": "dog", "n": 1}],
+  "phases": 3,
+  "mound_height_m": 6,
+  "reliefs_2023": 5,
+  "reliefs_complete": 2,
+  "announced": "18 April 2023, IAM-CSIC",
+  "lost": "burned, then buried under river sediment",
+  "found_by": "excavation of the mound by the Archaeology Institute of Mérida (IAM-CSIC), team led by Esther Rodríguez González and Sebastián Celestino Pérez"
+ },
+ "caption": "They held a feast, killed their horses, set fire to their own building and buried it under a hill. In Spain, the Tartessian site of Casas del Turuñuelo kept 52 animals in its courtyard and, since 2023, five carved faces. What would make a people do that?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Tartessos #Archaeology #Spain #IronAge #WeighItYourself",
+ "sources": "Iborra Eres et al. 2023, PLOS ONE (doi:10.1371/journal.pone.0293654) · IAM-CSIC announcement, 18 Apr 2023 · University of Barcelona news, 2023",
+ "say_as": {"Turuñuelo": "Too-roo-nyweh-lo", "Guareña": "Gwah-reh-nya"}
+}

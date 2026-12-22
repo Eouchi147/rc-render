@@ -1,0 +1,70 @@
+{
+ "id": "baiae",
+ "code": "18.31",
+ "series": "Lost and Found",
+ "format": "LF",
+ "engine": "engine-lw",
+ "title": "Rome's Party Town Is Under the Sea",
+ "hook": "Rome's party town sank.",
+ "claim": "Did a volcano sink Baiae, the resort of Rome's rich?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Rome's most scandalous town is still there. You need a snorkel to see it."
+  },
+  {
+   "say": "Baiae, on the Bay of Naples. Two thousand years ago, the richest Romans came here to misbehave. Caesar had a villa. So did Nero."
+  },
+  {
+   "say": "Hot springs. Oyster beds. Parties on boats. The philosopher Seneca called it a harbour of vice, and says he left after one day."
+  },
+  {
+   "say": "Then the ground let it down. Baiae sits inside a volcanic crater, and the land there rises and sinks. Slowly, the shore went under."
+  },
+  {
+   "say": "Last century, pilots saw outlines in the shallows. Divers followed, and found streets, mosaic floors and statues, a few metres down."
+  },
+  {
+   "say": "Today it is an underwater park. The statues on the seabed are copies. The originals stand in a castle museum on the hill above."
+  },
+  {
+   "say": "So, did a volcano sink Rome's playground? Established. The land dropped, the sea came in, and the ground is still moving today."
+  },
+  {
+   "say": "The mosaics are still on the floor, with fish swimming over them. Would you dive down to walk through a Roman party town?"
+  }
+ ],
+ "shots": [
+  "HOOK: split level view, the film's signature image: above the waterline a calm bay and a snorkeller's mask and tube; below it a Roman mosaic floor and a toppled column on the seabed with small fish. Hook text 'Rome's party town sank.' Badge 'Lost and Found'.",
+  "Locator map: Bay of Naples, pin at Baiae (40.817 N, 14.070 E), label 'Baiae', smaller labels 'Naples' and 'Vesuvius' for bearings, span about 1.2 degrees. Then two name tags rise: 'Julius Caesar' and 'Nero', each with a small villa on the shore.",
+  "Three quick tiles, one per phrase: steam rising from a bath ('hot springs'), an oyster shell ('oyster beds'), a pleasure boat with lanterns ('parties on boats'). Then the quote in serif italic: 'a harbour of vice', credit line 'Seneca, Letters, 51'.",
+  "Cross-section: a crater bowl under the coast with magma glow far below; the shoreline block with villas moves slowly DOWN while the sea level line stays, until the villas are under water. Label 'the land sinks and rises: bradyseism' and 'Campi Flegrei'.",
+  "A small aircraft over shallow water with pale rectangular outlines visible below the surface; then a diver (M.diver) over a street with mosaic squares. Labels: 'streets', 'mosaic floors', 'statues'. Depth mark 'about 5 m'.",
+  "Two matching statue silhouettes: one on the seabed labelled 'copy', one on a plinth inside a castle outline on a hill labelled 'original: Castle of Baia museum'. Title 'Underwater Archaeological Park of Baiae'.",
+  "Verdict ladder. Question: 'Did a volcano sink it?' Answer: Established. Sub lines: 'The land dropped.' and 'It is still moving.'",
+  "Under water: a geometric black and white mosaic floor seen at an angle, a school of small fish crossing, light rays from above. Closing question card: 'Would you dive it?'"
+ ],
+ "geo": {
+  "lat": 40.817,
+  "lon": 14.07,
+  "label": "Baiae",
+  "region": "Bay of Naples, Italy"
+ },
+ "data": {
+  "place": "Baiae (Baia), Gulf of Pozzuoli, Bay of Naples",
+  "cause": "bradyseism in the Campi Flegrei caldera: the ground slowly sinks and rises",
+  "depth_m": "about 4 to 6",
+  "famous_owners": [
+   "Julius Caesar",
+   "Nero"
+  ],
+  "quote": "a harbour of vice (Seneca, Letters 51)",
+  "park": "Underwater Archaeological Park of Baiae",
+  "museum": "Archaeological Museum of the Campi Flegrei, Castle of Baia"
+ },
+ "caption": "Rome's most scandalous resort is still there, a few metres under the Bay of Naples. Caesar and Nero had villas at Baiae before the volcanic ground beneath it sank, and today divers swim over its mosaic floors. Would you dive down to walk through a Roman party town?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Baiae #AncientRome #Underwater #Italy #WeighItYourself",
+ "sources": "Parco Archeologico dei Campi Flegrei · Seneca, Letters to Lucilius 51"
+}

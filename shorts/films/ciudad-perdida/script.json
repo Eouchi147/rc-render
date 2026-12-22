@@ -1,0 +1,75 @@
+{
+ "id": "ciudad-perdida",
+ "code": "18.35",
+ "series": "Lost and Found",
+ "format": "LF",
+ "engine": "engine-lw",
+ "title": "The Lost City That Was Never Lost",
+ "hook": "1,200 steps. Then a city.",
+ "claim": "Was Colombia's Ciudad Perdida ever really lost?",
+ "verdict": "Mixed record",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "{1,200|Twelve hundred} stone steps climb out of a river in Colombia. At the top is a city older than Machu Picchu."
+  },
+  {
+   "say": "It stands in the Sierra Nevada de Santa Marta. The Tairona people founded it around the year {800|eight hundred}, some six centuries before the Incas built theirs."
+  },
+  {
+   "say": "There are no palaces. Instead, {169|a hundred and sixty-nine} terraces cut into the mountain, round plazas, and stone paths between them. A few thousand people lived here."
+  },
+  {
+   "say": "After the Spanish came, the city emptied, and the forest closed over it."
+  },
+  {
+   "say": "Then, in {1972|nineteen seventy-two}, treasure hunters found the steps and followed them up. Gold figures and pots began to appear on the black market. That is how archaeologists learned the city existed. They reached it in {1976|nineteen seventy-six}."
+  },
+  {
+   "say": "But ask the Kogi, the Wiwa and the Arhuaco, who descend from its builders. They say they always knew. They visited, and kept quiet. Their name for it is Teyuna."
+  },
+  {
+   "say": "So was the Lost City ever lost? Mixed record. Lost to maps and museums, yes. To its own people, it seems not."
+  },
+  {
+   "say": "You still cannot drive there. It is days on foot, and then the steps. Would you make the climb?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail: a steep stone stairway climbing from a river at the bottom of the frame into jungle and cloud, a tiny walker on it. Huge '1,200 steps.' then 'Then a city.' Count 0 to 1,200 beside the stair. Series badge 'Lost and Found'.",
+  "Locator map: zoom from South America to Colombia's Caribbean coast; pin in the Sierra Nevada de Santa Marta; label 'Ciudad Perdida'. Timeline bar: 'about 800' for the city, 'about 1450' for Machu Picchu, the gap marked 'some 600 years'.",
+  "The city in section: round stone terraces stepping up a ridge like stacked green discs, ring-shaped plazas, paths between. Count up '169 terraces'. Small label 'a few thousand people'.",
+  "The same terraces as the forest grows over them: trees and vines wipe in from the edges until only green is left.",
+  "1972: figures with torches and machetes on the stair (silhouettes). Small gold figure and a pot slide onto a dark table: 'black market'. Then '1976: archaeologists arrive'.",
+  "Three names appear one by one over the mountain: 'Kogi', 'Wiwa', 'Arhuaco'. A round thatched house on a terrace. The label 'Ciudad Perdida' is crossed out gently and replaced by 'Teyuna'.",
+  "Verdict ladder: Mixed record. Question: 'Was the Lost City ever lost?' Sub lines: 'To maps and museums: yes.' 'To its own people: it seems not.'",
+  "Closing card: the stair again, seen from the bottom, the top hidden in cloud; text 'Would you make the climb?'"
+ ],
+ "geo": {
+  "lat": 11.038,
+  "lon": -73.925,
+  "label": "Ciudad Perdida (Teyuna)",
+  "region": "Sierra Nevada de Santa Marta, Colombia"
+ },
+ "data": {
+  "steps": 1200,
+  "terraces": 169,
+  "founded": "about 800 CE",
+  "machu_picchu_built": "about 1450",
+  "year_looters": 1972,
+  "year_archaeologists": 1976,
+  "people": "a few thousand (often given as 2,000 to 8,000)",
+  "descendants": [
+   "Kogi",
+   "Wiwa",
+   "Arhuaco"
+  ],
+  "own_name": "Teyuna",
+  "builders": "Tairona"
+ },
+ "caption": "1,200 stone steps lead to a city older than Machu Picchu. Treasure hunters found it in 1972 and archaeologists in 1976. The Kogi, Wiwa and Arhuaco, who descend from its builders, say they always knew where it was. Would you make the climb?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#CiudadPerdida #Colombia #LostCity #Archaeology #WeighItYourself",
+ "sources": "Instituto Colombiano de Antropología e Historia (ICANH), Parque Arqueológico Teyuna-Ciudad Perdida · National Geographic History, Nov/Dec 2019",
+ "fact_check": "pending: written from the writer's memory plus search-result headlines; the pages could not be opened (WebFetch budget for the session ran out). Every row under 'unverified' in facts.json must be opened before this film is voiced."
+}

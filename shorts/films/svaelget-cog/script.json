@@ -1,0 +1,99 @@
+{
+ "id": "svaelget-cog",
+ "code": "18.10",
+ "series": "Just In",
+ "format": "JI",
+ "engine": "engine-lw",
+ "title": "The Largest Cog Ever Found Was Under a Shipping Lane",
+ "hook": "The biggest cog ever found.",
+ "claim": "Is the wreck Svælget 2, off Copenhagen, the largest medieval cog ever found?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "The largest ship of its kind ever found lay under a shipping lane off Copenhagen. It is about {600|six hundred} years old."
+  },
+  {
+   "say": "Denmark's Viking Ship Museum revealed it in December {2025|twenty twenty-five}. Divers surveying for a new city district found it {13|thirteen} metres down."
+  },
+  {
+   "say": "It is a cog, the cargo carrier of the Middle Ages. About {28|twenty-eight} metres long, built to carry some {300|three hundred} tons."
+  },
+  {
+   "say": "Tree rings date it to around {1410|fourteen ten}. Oak planks from what is now Poland. Ribs from the Netherlands, where it was built."
+  },
+  {
+   "say": "Sand kept one side whole. And it kept a first: the remains of a stern castle, a timber platform known until now only from old drawings."
+  },
+  {
+   "say": "Now the caution. This is a museum statement, not yet a published study. No cargo was found. No cause for the sinking is given."
+  },
+  {
+   "say": "What would settle it? The full measurements, in print. So, the largest cog ever found? Strong evidence."
+  },
+  {
+   "say": "There was no ballast, so the museum thinks it sailed full. Salt? Cloth? What do you think it was carrying?"
+  }
+ ],
+ "shots": [
+  "HERO, works as a thumbnail: a cog in side view (one mast, one square sail, a raised timber platform at the stern) lying tilted in pale sand under green water; on the surface above it the dark silhouette of a modern cargo ship passes. Hook text huge: 'The biggest cog ever found.' Badge: Just In. Small label: 'about 600 years old'.",
+  "Dateline bar: '22 DEC 2025 · Viking Ship Museum, Roskilde'. Locator map of the Sound (Øresund) with a pin in the channel between the islands of Amager and Saltholm; labels 'Copenhagen', 'Øresund', 'Denmark' on the left shore, 'Sweden' on the right shore. Depth marker dropping from the surface to the wreck: count 0 to 13 m. Small line: 'found during seabed surveys for Lynetteholm, a new city district'.",
+  "The cog drawn to scale in side view with dimension lines: '28 m' along the hull, '6 m' high; a small plan view or bracket for '9 m wide'. A person silhouette (1.7 m) beside it for scale. On-screen name: 'Svælget 2'. Count up to '300 tons' as the hold fills with stacked barrels and bales.",
+  "A cut oak trunk with tree rings; a marker runs across the rings and the year counts up to 1410 (use the year counter). Then a small map of the North Sea and Baltic coasts: one arrow from Pomerania labelled 'planks: oak from Pomerania (today Poland)', one from the Netherlands labelled 'ribs: the Netherlands', both meeting at a shipyard mark in the Netherlands labelled 'built here, about 1410'.",
+  "Cross-section of the seabed: the starboard half of the hull buried and intact under sand, label 'starboard side: keel to gunwale'. The stern castle platform lights up in the hot colour, label 'stern castle: first one ever found'. Beside it a small frame styled as a medieval drawing of a cog with castles, label 'until now: drawings only'. Optional small detail at the stern: a brick hearth, label 'galley: about 200 bricks, 15 tiles'.",
+  "Claimed against checked, two columns. CLAIMED: 'largest cog ever found', 'built about 1410', 'carried about 300 tons'. CHECKED: 'measured by the excavators' (tick), 'tree-ring dated' (tick), 'published study: not yet' (open circle), 'cargo: no trace' (open circle), 'why it sank: not stated' (open circle). Tag: 'museum statement, not yet peer reviewed'.",
+  "Verdict ladder: Strong evidence. Question line: 'The largest cog ever found?' Sub line: 'Measured and tree-ring dated. Full study still to come.'",
+  "The hull seen from above or in section with an EMPTY hold, drawn large; label 'no ballast, no cargo'. Barrels and bales drift up and away out of the open hold. Words appear one by one over the hold: 'Salt?' 'Cloth?' then the closing question card: 'What was it carrying?'"
+ ],
+ "geo": {
+  "lat": 55.64,
+  "lon": 12.71,
+  "label": "Øresund",
+  "region": "off Copenhagen, Denmark"
+ },
+ "data": {
+  "announced": "2025-12-22",
+  "by": "Viking Ship Museum, Roskilde; excavation leader Otto Uldum, maritime archaeologist",
+  "published": "press release only",
+  "name": "Svælget 2",
+  "length_m": 28,
+  "width_m": 9,
+  "height_m": 6,
+  "depth_m": 13,
+  "capacity_tons": 300,
+  "built": "about 1410, by tree rings",
+  "timber": {
+   "planks": "Pomeranian oak (modern-day Poland)",
+   "frames": "the Netherlands",
+   "built_in": "the Netherlands"
+  },
+  "galley": {
+   "bricks": 200,
+   "tiles": 15
+  },
+  "claimed": [
+   "largest cog ever found",
+   "built about 1410",
+   "cargo capacity about 300 tons"
+  ],
+  "checked": [
+   "measured by the excavators",
+   "tree-ring dated",
+   "no published study yet",
+   "no trace of cargo",
+   "no cause of sinking given"
+  ],
+  "map_labels": [
+   "Copenhagen",
+   "Amager",
+   "Saltholm",
+   "Øresund",
+   "Denmark",
+   "Sweden"
+  ]
+ },
+ "caption": "The largest cog ever found lay 13 metres under a shipping lane off Copenhagen. Denmark's Viking Ship Museum says the 28-metre cargo ship, named Svælget 2, was built around 1410 and still has part of its stern castle, known until now only from drawings. Its hold was empty. What do you think it was carrying?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Shipwreck #MiddleAges #Denmark #Archaeology #WeighItYourself",
+ "sources": "Viking Ship Museum, Roskilde, news release of 22 Dec 2025 · Smithsonian Magazine, Jan 2026 · Live Science, 20 Jan 2026"
+}

@@ -1,0 +1,22 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {"claim": "The wreck lies at 3,008 m", "source": "Endurance22 press release, 9 March 2022", "url": "https://endurance22.org/endurance-is-found", "quote": "at a depth of 3008 metres"},
+  {"claim": "About four miles south of the position Worsley recorded", "source": "Endurance22 press release", "url": "https://endurance22.org/endurance-is-found", "quote": "approximately four miles south of the position originally recorded by Captain Worsley"},
+  {"claim": "Crushed by ice and sank in the Weddell Sea in 1915", "source": "Endurance22 press release", "url": "https://endurance22.org/endurance-is-found", "quote": "crushed by the ice and sank in the Weddell Sea in 1915"},
+  {"claim": "The name can be read across the stern", "source": "Endurance22 press release, Mensun Bound", "url": "https://endurance22.org/endurance-is-found", "quote": "You can even see \"Endurance\" arced across the stern, directly below the taffrail."},
+  {"claim": "Protected under the Antarctic Treaty; nothing may be touched", "source": "Endurance22 press release", "url": "https://endurance22.org/endurance-is-found", "quote": "protected as a Historic Site and Monument under the Antarctic Treaty ... will not be touched or disturbed in any way"},
+  {"claim": "Search from S.A. Agulhas II with Saab Sabertooth underwater vehicles", "source": "Endurance22 press release", "url": "https://endurance22.org/endurance-is-found", "quote": "The team worked from the South African polar research and logistics vessel, S.A. Agulhas II ... using Saab's Sabertooth hybrid underwater search vehicles"},
+  {"claim": "Found on 5 March 2022 (107 years after 1915)", "source": "Scientific American, March 2022", "url": "https://www.scientificamerican.com/article/legendary-shipwreck-of-shackletons-endurance-is-discovered-in-antarctic-waters/", "quote": "Paraphrase returned by the fetch tool, not exact wording: the wreck was located on Saturday, March 5, the 100th anniversary of Shackleton's 1922 funeral."},
+  {"claim": "28 men in all, and all survived", "source": "Scientific American, March 2022", "url": "https://www.scientificamerican.com/article/legendary-shipwreck-of-shackletons-endurance-is-discovered-in-antarctic-waters/", "quote": "Paraphrase returned by the fetch tool: Shackleton and 27 other crew members, 28 people in total. All 28 survived."},
+  {"claim": "Upright, in good condition; the ship's wheel is in place", "source": "Scientific American, March 2022; Endurance22 press release (Bound: 'This is by far the finest wooden shipwreck I have ever seen.')", "url": "https://www.scientificamerican.com/article/legendary-shipwreck-of-shackletons-endurance-is-discovered-in-antarctic-waters/", "quote": "Paraphrase returned by the fetch tool: the wreck is upright and in good condition. The ship's wheel appears in a photo."},
+  {"claim": "3,008 m is about 9 Eiffel Towers (330 m each: 9.1)", "source": "Eiffel Tower official site, key figures", "url": "https://www.toureiffel.paris/en/the-monument/key-figures", "quote": "Main figures: current height 1,083 feet"}
+ ],
+ "unsure": [
+  "geo (68.74 S, 52.33 W) is from the lead's memory of the published wreck position and was NOT opened on a page (fetch budget ran out). Good enough for a pin in the Weddell Sea; check before printing coordinates on screen.",
+  "The exact day of sinking (21 November 1915 from memory) is not in the script: only the year, which the press release confirms.",
+  "How Worsley fixed the position (sextant and chronometer) is left out: not on a page I opened.",
+  "Three rows are the fetch tool's paraphrase of Scientific American, marked as such, not word-for-word quotes."
+ ],
+ "overlap": "none: no Endurance or Shackleton film in the catalogue."
+}

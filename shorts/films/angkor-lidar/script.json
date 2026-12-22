@@ -1,0 +1,48 @@
+{
+ "id": "angkor-lidar",
+ "code": "18.19",
+ "series": "Lost and Found",
+ "format": "LF",
+ "engine": "engine-lw",
+ "title": "Angkor Wat Was Never Alone in the Jungle",
+ "hook": "Where did the city go?",
+ "claim": "Was Angkor one of the biggest cities of its age, hidden under the forest?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {"say": "Angkor Wat is not a temple in a jungle. It is the last building standing in a city."},
+  {"say": "Cambodia, about eight hundred years ago. Around these temples lived perhaps {700,000|seven hundred thousand} to {900,000|nine hundred thousand} people."},
+  {"say": "They lived in wooden houses, on low earth mounds, beside ponds. Stone was for the gods."},
+  {"say": "So when the city emptied, the wood rotted. The forest moved in. Only the temples stayed, and they looked alone."},
+  {"say": "In {2012|twenty twelve}, a team led by Damian Evans flew a helicopter over the trees, firing a laser at the ground. Some pulses slip between the leaves."},
+  {"say": "Strip the forest from the data, and there it is. Street grids. Thousands of mounds and ponds. And on a mountain nearby, a whole earlier capital, Mahendraparvata."},
+  {"say": "So was Angkor one of the biggest cities of its age? Strong evidence. The map is solid. The head count is a model, not a census."},
+  {"say": "A whole city, hidden under trees for centuries. Where would you point the laser next?"}
+ ],
+ "shots": [
+  "HOOK: the five-tower outline of Angkor Wat alone in a band of jungle, hook text 'Where did the city go?', badge 'Lost and Found'. On 'in a city' a faint street grid spreads out from the temple under the trees. This grid-under-forest image is the film's signature.",
+  "Locator map: pin at Angkor (13.41 N, 103.87 E), label 'Angkor, Cambodia', span about 12 degrees. Count up to 700,000, then '900,000', unit line 'people at its peak, 13th century (a model estimate)'.",
+  "Cross-section of ordinary life: a wooden house on posts on a low earth mound, a pond beside it, a rice field; to one side a stone temple tower (M.khmerTower). Labels on the things: 'wood: homes, even palaces' and 'stone: temples only'.",
+  "The same cross-section empties: the house fades and falls away, trees grow over the mound and the pond, the stone tower stays. Label: 'what was left to see'.",
+  "A helicopter above the canopy firing thin laser lines down: most stop on leaves, a few reach the ground between them. Year counts to 2012. Labels: 'Damian Evans, Khmer Archaeology LiDAR Consortium' and '370 sq km scanned'.",
+  "THE REVEAL: the canopy wipes away to bare-earth relief: the moat rectangle of Angkor Wat with a street grid around it, then thousands of small mounds and ponds as dots and tiny rectangles. Then a second view at '@mountain': a plateau (Phnom Kulen) with a grid of roads, label 'Mahendraparvata, an earlier capital, about 802 CE'.",
+  "Verdict ladder. Question: 'One of the biggest cities of its age?' Answer: Strong evidence. Sub lines: 'The map: solid.' and 'The head count: a model.'",
+  "From above: forest with the faint glowing grid beneath it. Closing question card: 'Where would you point the laser next?'"
+ ],
+ "geo": {"lat": 13.4125, "lon": 103.867, "label": "Angkor", "region": "Cambodia"},
+ "data": {
+  "peak_population": "700,000 to 900,000",
+  "peak_century": "13th",
+  "lidar_year": 2012,
+  "lidar_area_km2": 370,
+  "found_by": "Damian Evans and the Khmer Archaeology LiDAR Consortium",
+  "second_survey": "2015, about 1,900 sq km (Cambodian Archaeological Lidar Initiative)",
+  "earlier_capital": "Mahendraparvata on Phnom Kulen, about 802 CE",
+  "homes": "wood on earth mounds beside ponds; stone and brick for temples"
+ },
+ "caption": "Angkor Wat was never alone in the jungle. Around it stood a city of perhaps 700,000 to 900,000 people, built of wood that rotted away. In 2012 a laser fired from a helicopter looked through the trees and found its streets. Where would you point the laser next?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Angkor #Cambodia #Lidar #LostCity #WeighItYourself",
+ "sources": "Evans et al. 2013, PNAS (doi:10.1073/pnas.1306539110) · Klassen et al. 2021, Science Advances (doi:10.1126/sciadv.abf8441) · Chevance et al. 2019, Antiquity (doi:10.15184/aqy.2019.133)",
+ "say_as": {"Mahendraparvata": "Mah-hen-drah-par-vah-tah"}
+}

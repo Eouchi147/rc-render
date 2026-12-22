@@ -1,0 +1,98 @@
+{
+ "id": "istanbul-yenikapi",
+ "code": "18.18",
+ "series": "What's Under",
+ "format": "DD",
+ "engine": "engine-lw",
+ "title": "They Dug a Metro and Hit 37 Ships",
+ "hook": "They dug a metro. 37 ships.",
+ "claim": "Were people living on the site of Istanbul 8,500 years ago?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Istanbul wanted a metro station. It got {37|thirty-seven} shipwrecks. Under the ships, something far older."
+  },
+  {
+   "say": "This is Yenikapı. In {2004|two thousand and four}, builders came to dig a rail and metro hub. Archaeologists went first."
+  },
+  {
+   "say": "First layer: the Ottoman city. A hundred metres of stone road from the {1600s|sixteen hundreds}."
+  },
+  {
+   "say": "Below it, the mud of a lost harbour: the Harbour of Theodosius, port of Byzantine Constantinople, unused for about a thousand years."
+  },
+  {
+   "say": "In that mud lay {37|thirty-seven} ships, from the {5th|fifth} century to the {11th|eleventh}. It is called the largest collection of medieval shipwrecks in the world."
+  },
+  {
+   "say": "Then the dig went deeper. Graves. The floors of huts. And hundreds of human footprints, about {8,500|eight and a half thousand} years old."
+  },
+  {
+   "say": "The rescue dig took nine years. The ships are still in conservation. Their museum is planned, not built."
+  },
+  {
+   "say": "So, were people living here {8,500|eight and a half thousand} years ago? Established. The city's known story grew by thousands of years."
+  },
+  {
+   "say": "A station, standing on a harbour, standing on a village. What is under your street?"
+  }
+ ],
+ "shots": [
+  "Hook. Street level at the top of the frame: a modern station entrance and a metro train in a tunnel mouth. Huge text 'They dug a metro. 37 ships.' Series badge \"What's Under\". The number 37 counts up. Below the street line, the ground is dark and unopened, with a faint ship outline and, deeper, a faint footprint: a promise of the layers to come.",
+  "Map: pin on Istanbul, label 'Yenikapı, Istanbul', the Sea of Marmara to the south, then cut to the section: street level, label 'Yenikapı, 2004'. A digger arm stops; a small figure with a trowel goes down first. Depth ruler starts at the left (no metre figures: depths were not confirmed, mark the ruler in layers and dates only).",
+  "The camera pans down one layer. Band 1 'Ottoman city': a stone-paved road in section, label 'stone road, 1600s', a measure line '100 m documented'. A few blue-and-white pot sherds as small flat shapes.",
+  "Pan down. Band 2: grey-brown harbour mud with ripple lines, an old quay wall at one side. Label 'Harbour of Theodosius', sub-label 'port of Byzantine Constantinople', and a tag 'out of use about 1,000 years'.",
+  "In the mud band, ship hulls appear one after another as timber outlines (plan and side views, different sizes) until the band is crowded; a counter runs 1 to 37. Labels: '37 ships', '5th to 11th century'. Small line: 'called the largest collection of medieval shipwrecks in the world'.",
+  "Pan down to the lowest band, darker and older. Three things appear in turn on their words: grave outlines ('graves'), round hut floor plans ('hut floors'), then a trail of bare human footprints walking across the frame ('hundreds of footprints'). Big figure '8,500 years' (count to 8,500).",
+  "Pull back to show the whole section at once, all four bands stacked with their dates: 'today', '1600s', '5th to 11th century', '8,500 years ago'. Side note cards: 'rescue dig 2004 to 2013 (9 years)', 'ships: still in conservation', 'museum: planned, not built'.",
+  "Verdict ladder at 'Established'. Question line: 'People here 8,500 years ago?'. Sub lines: 'Graves, hut floors, footprints.' and 'The city's known history, pushed back 8,500 years.'",
+  "Last image: the three-level stack reduced to icons, top to bottom: station, ship, footprint. The question card: 'What is under your street?'"
+ ],
+ "geo": {
+  "lat": 41.005,
+  "lon": 28.951,
+  "label": "Yenikapı, Istanbul",
+  "region": "Türkiye, north shore of the Sea of Marmara"
+ },
+ "data": {
+  "layers": [
+   {
+    "depth_m": 0,
+    "date": "today",
+    "label": "Yenikapı rail and metro hub"
+   },
+   {
+    "depth_m": null,
+    "date": "17th century",
+    "label": "Ottoman stone-paved road, 100 m documented; blue-and-white ceramics of the 16th and 17th centuries"
+   },
+   {
+    "depth_m": null,
+    "date": "5th to 10th century (in use)",
+    "label": "Harbour of Theodosius, with 37 shipwrecks of the 5th to 11th century"
+   },
+   {
+    "depth_m": null,
+    "date": "about 8,500 years ago",
+    "label": "Neolithic settlement: graves, hut (dwelling) foundations, hundreds of human footprints"
+   }
+  ],
+  "depth_note": "No depth in metres could be confirmed in this session: draw the order and the dates, not metres.",
+  "ships": 37,
+  "ships_dates": "5th century to late 10th or early 11th century",
+  "dig_years": "2004 to 2013",
+  "dig_led_by": "Istanbul Archaeological Museums",
+  "neolithic_age_years": 8500,
+  "footprints": "hundreds",
+  "museum": "planned (an underwater archaeology museum at Haydarpaşa station was announced in 2026); not built"
+ },
+ "caption": "Istanbul set out to build a rail and metro hub and hit 37 Byzantine shipwrecks in the mud of a lost harbour. Under the ships: graves, hut floors and hundreds of human footprints about 8,500 years old. What is under your street?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Istanbul #Shipwreck #Byzantine #Archaeology #WeighItYourself",
+ "sources": "Istanbul Archaeological Museums, Yenikapı rescue excavations 2004 to 2013 · Hürriyet Daily News, 25 Jan 2026 · Türkiye Today, 5 Feb 2026 · Arkeonews, 19 Jun 2023",
+ "say_as": {
+  "Yenikapı": "Yeh-nee-kah-puh",
+  "Theodosius": "Thee-oh-DOH-shus"
+ }
+}

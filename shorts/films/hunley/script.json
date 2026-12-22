@@ -1,0 +1,73 @@
+{
+ "id": "hunley",
+ "code": "18.47",
+ "series": "What Sank It?",
+ "format": "WS",
+ "engine": "engine-lw",
+ "title": "What Killed the First Submarine Crew to Sink a Ship?",
+ "hook": "Eight men. Nobody tried to escape.",
+ "claim": "What killed the crew of the submarine H. L. Hunley in 1864?",
+ "verdict": "Open question",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Eight men sank an enemy warship from under the water. No crew in history had done it before. None of them came home."
+  },
+  {
+   "say": "February {1864|eighteen sixty-four}, off Charleston, in the American Civil War. The Confederate submarine Hunley, turned by a hand crank, drives a torpedo into the USS Housatonic. The warship sinks in minutes. The Hunley vanishes."
+  },
+  {
+   "say": "She was raised in the year {2000|two thousand}. Inside, every man was still at his station. Nobody had tried to get out."
+  },
+  {
+   "say": "Suspect one: the air. Eight men in a sealed iron tube. But suffocation is slow, and nobody moved."
+  },
+  {
+   "say": "Suspect two: a lucky shot. A hole in the forward tower could have let the sea in. But the pumps were never used."
+  },
+  {
+   "say": "Suspect three: their own weapon. The torpedo sat on a pole less than {5|five} metres ahead. In {2017|twenty seventeen}, researchers tested a scale model and argued the blast wave killed them at once, straight through the hull."
+  },
+  {
+   "say": "Case closed? No. The team conserving the Hunley says the Navy studied that idea and rejected it. Open question."
+  },
+  {
+   "say": "Three suspects, and no proof. Who would you blame?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail: the Hunley in side view, a slim dark iron tube with two small towers and a long spar pointing forward, hanging in dark water. Huge text 'Eight men.' then 'Nobody tried to escape.' Series badge 'What Sank It?'.",
+  "Night sea off Charleston, 17 February 1864. Locator map pin: Charleston, South Carolina. The Hunley low in the water approaches a three-masted steam warship, 'USS Housatonic'; the spar touches the hull, a flash; the warship settles. Cutaway of the sub: eight seated figures on one bench turning a long crank.",
+  "2000: a crane lifts the sub in a cradle out of the water. Then the cutaway again: eight simple seated silhouettes, each in his place along the crank. Label 'every man at his station'.",
+  "Detective board, card 1 'THE AIR': the sealed tube with a shrinking air gauge. Then a mark against it: 'slow, and nobody moved'.",
+  "Card 2 'A LUCKY SHOT': the forward tower with a small hole, water coming in. Mark against it: 'pumps never used'.",
+  "Card 3 'THEIR OWN WEAPON': side diagram with the spar measured 'under 5 m' from the bow to the torpedo; a pressure wave drawn as rings passing through the hull. Small '2017 study, scale model'.",
+  "Card 3 gets a 'DISPUTED' stamp, not 'GUILTY'. Verdict ladder: Open question. Question: 'What killed the crew?' Sub lines: 'A 2017 study says the blast.' 'The conservators say the Navy ruled it out.'",
+  "Closing card: the three suspect cards in a row, numbered; text 'Who would you blame?'"
+ ],
+ "geo": {
+  "lat": 32.72,
+  "lon": -79.78,
+  "label": "off Charleston",
+  "region": "South Carolina, USA"
+ },
+ "data": {
+  "suspects": [
+   "The air",
+   "A lucky shot",
+   "Their own weapon"
+  ],
+  "guilty": "none proven",
+  "date": "17 February 1864",
+  "crew": 8,
+  "year_raised": 2000,
+  "spar_m": "under 5 (16 feet, 4.9 m)",
+  "study_year": 2017,
+  "target": "USS Housatonic"
+ },
+ "caption": "Eight men, the first submarine crew ever to sink an enemy ship, and none came home. When the Hunley was raised in 2000 every man was still at his station. The air, a lucky shot, or their own torpedo: who would you blame?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Hunley #Submarine #CivilWar #Shipwreck #WeighItYourself",
+ "sources": "Lance et al. 2017, PLOS ONE (doi:10.1371/journal.pone.0182244) · Friends of the Hunley · Naval History and Heritage Command",
+ "fact_check": "pending: written from the writer's memory plus search-result headlines; the pages could not be opened (WebFetch budget for the session ran out). Every row under 'unverified' in facts.json must be opened before this film is voiced."
+}

@@ -1,0 +1,54 @@
+{
+ "id": "black-sarcophagus",
+ "code": "18.26",
+ "series": "Your Call",
+ "format": "FK",
+ "engine": "engine-lw",
+ "title": "Would You Have Opened the Black Sarcophagus?",
+ "hook": "Sealed 2,000 years. Open it?",
+ "claim": "Did the sealed black sarcophagus found in Alexandria in 2018 hold Alexander the Great, or a curse?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {"say": "A sealed black coffin. Thirty tonnes. Shut for about two thousand years. Would you have opened it?"},
+  {"say": "Alexandria, Egypt, July {2018|twenty eighteen}. Archaeologists checking a building site found it almost five metres under the street. Black granite, nearly three metres long, sealed with mortar."},
+  {"say": "Side one: open it. That is the job. And people were whispering a name. Alexander the Great, whose tomb has never been found."},
+  {"say": "Side two: leave it shut. The internet joked about a curse. Mostly joked."},
+  {"say": "On the {19th|nineteenth} of July, the antiquities ministry opened it. Three skeletons, lying in red water. One had an arrow wound. Perhaps they were soldiers."},
+  {"say": "Then came side three. A petition asked to let people drink the red liquid. It was sewage."},
+  {"say": "So, was it Alexander, or a curse? Established: neither. Three people from about two thousand years ago. And the world went on."},
+  {"say": "Your call. One: open it. Two: keep it sealed forever. Three: pass the glass. Which would you have picked?"}
+ ],
+ "shots": [
+  "HOOK, the thumbnail: the great black sarcophagus in a pit under a city street, one small human figure beside it for scale (it is 1.8 m tall, as tall as the person). A pale line of mortar runs round the lid. Huge text 'SEALED 2,000 YEARS', then 'OPEN IT?'. Series badge.",
+  "Map: pin at Alexandria on Egypt's Mediterranean coast, label 'Alexandria, July 2018'. Then a cross-section: street and buildings on top, a shaft going down, the box at the bottom with a depth bracket 'almost 5 m'. Labels on the box: 'black granite', '2.7 m long', '30 tonnes', 'mortar seal'.",
+  "Vote panel 1: a huge numeral '1' and 'OPEN IT'. Beside it a plain classical portrait bust in silhouette with a question mark, label 'Alexander the Great: tomb never found'.",
+  "Vote panel 2: a huge numeral '2' and 'KEEP IT SEALED'. Around the box a drift of plain speech bubbles, a few holding the single word 'curse?'. No names, no logos.",
+  "The lid swings up on lifting straps. Date '19 July 2018' counts in. Inside, seen from above: three simple skeleton outlines lying side by side in dark red water. A small arrow mark on one skull with the label 'arrow wound'. Label 'soldiers?'.",
+  "Vote panel 3: a huge numeral '3' and 'DRINK IT?'. A glass of red liquid on a petition sheet with rows of signature scribbles. On 'It was sewage' a rubber stamp hits: 'SEWAGE WATER'.",
+  "Verdict ladder: Established. Question line: 'Alexander? A curse?'. Sub lines: 'Neither.' 'Three people, about 2,000 years old.'",
+  "The three numbered panels return side by side: '1 OPEN IT', '2 KEEP IT SEALED', '3 PASS THE GLASS'. Closing question card: 'Your call: 1, 2 or 3?'"
+ ],
+ "geo": {"lat": 31.22, "lon": 29.94, "label": "Alexandria", "region": "Egypt"},
+ "data": {
+  "sides": [
+   {"n": 1, "name": "Open it", "case": "It is what archaeologists do, and it might be someone famous: Alexander the Great's tomb has never been found."},
+   {"n": 2, "name": "Keep it sealed", "case": "It has been shut for about 2,000 years; the internet joked that opening it would unleash a curse."},
+   {"n": 3, "name": "Pass the glass", "case": "After the opening, an online petition asked to let people drink the red liquid. It was sewage water."}
+  ],
+  "found": "July 2018, Sidi Gaber district, Alexandria, during a survey before construction",
+  "opened": "19 July 2018",
+  "length_m": 2.7,
+  "width_m": 1.5,
+  "height_m": 1.8,
+  "weight_tonnes": 30,
+  "depth_m": 4.6,
+  "material": "black granite",
+  "age": "Ptolemaic period, about 2,000 years old",
+  "contents": "three adult skeletons in red sewage water; one with an arrow wound"
+ },
+ "caption": "A sealed black granite coffin of 30 tonnes, found under a street in Alexandria in 2018. Some whispered Alexander the Great. Others joked about a curse. Then Egypt opened it. What would you have done: 1 open it, 2 keep it sealed, or 3 pass the glass?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Egypt #Alexandria #Sarcophagus #Archaeology #WeighItYourself",
+ "sources": "National Geographic, 17 Jul 2018 · Live Science, Jul 2018 (both reporting Egypt's Ministry of Antiquities)"
+}

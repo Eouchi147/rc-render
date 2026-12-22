@@ -1,0 +1,93 @@
+{
+ "id": "uluburun",
+ "code": "18.42",
+ "series": "Wreck Dive",
+ "format": "WD",
+ "engine": "engine-lw",
+ "verified": false,
+ "title": "The Diver Who Saw Metal Biscuits With Ears",
+ "hook": "Metal biscuits. With ears.",
+ "claim": "Did one Bronze Age ship carry goods from three continents?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "A sponge diver surfaces and says he saw metal biscuits with ears. Guess how old they were."
+  },
+  {
+   "say": "It is {1982|nineteen eighty-two}, off a cape called Uluburun, in southern Turkey. The diver is Mehmed Çakir. His biscuits are copper ingots."
+  },
+  {
+   "say": "The wreck lies on a steep slope, {44|forty-four} to {52|fifty-two} metres down. About as deep as the Statue of Liberty is tall."
+  },
+  {
+   "say": "The ship sank about {3,300|thirty-three hundred} years ago. She carried ten tonnes of copper and one tonne of tin. Together, that makes bronze."
+  },
+  {
+   "say": "Then the surprises. Blue glass. African ebony. Elephant ivory. Amber from the Baltic. A gold scarab naming Nefertiti, queen of Egypt."
+  },
+  {
+   "say": "In {2022|twenty twenty-two}, tests traced about a third of the tin to Central Asia, thousands of kilometres inland."
+  },
+  {
+   "say": "Raising it all took {11|eleven} summers and over {22,000|twenty-two thousand} dives. Who owned her, and why she sank, nobody knows."
+  },
+  {
+   "say": "So, did one Bronze Age ship carry goods from three continents? Established. The cargo is on show in Bodrum."
+  },
+  {
+   "say": "World trade, thirty-three centuries before container ships. What would you have put on board?"
+  }
+ ],
+ "shots": [
+  "Surface. A small sponge boat on a bright sea, a diver's head breaking the water. A hand-drawn sketch appears beside him: a flat slab with four handles at the corners (the 'oxhide' ingot shape). Huge text 'Metal biscuits. With ears.' Series badge 'Wreck Dive'. A guess prompt: 'How old?' with a year dial spinning.",
+  "Map of the eastern Mediterranean: pin on the south coast of Turkey near Kaş, label 'Uluburun'. Year '1982'. Name card 'Mehmed Çakir, sponge diver'. The sketch from beat 1 resolves into a real copper oxhide ingot, about 60 cm long, with a human hand for scale.",
+  "The depth gauge takes over: the picture sinks down a rocky slope past 10, 20, 30, 40 m marks; a bracket marks '44 to 52 m'. Beside the gauge, the Statue of Liberty (46 m from heel to torch) stands in the water column for scale, upside down from the surface so her torch touches the wreck depth.",
+  "The wreck on the slope seen from the side: rows of copper ingots stacked like roof tiles. Counter '3,300 years ago'. Two bars: a long copper-coloured bar '10 tonnes copper', a short silver bar '1 tonne tin'. They merge into a bronze-coloured bar on 'bronze'.",
+  "Five objects rise out of the wreck one by one, each on its own beat with a label and an origin line on a small map: a cobalt blue glass disc; a dark log 'African ebony'; a curved tusk 'elephant ivory'; honey-coloured beads 'Baltic amber'; and last, held longest, a small gold scarab, label 'Nefertiti'. Origin lines fan out to Africa, the Levant, the Baltic and Egypt.",
+  "The map pulls back to all of Eurasia. A line runs from the wreck east across Anatolia and Iran to Central Asia, label 'about 1/3 of the tin', year tag '2022 study'. The remaining two thirds get a short line to the Taurus mountains in Turkey.",
+  "Back on the gauge: a tally of divers going up and down the line like a time-lapse, counter running to '22,000+ dives', '11 summers (1984 to 1994)'. Then two question cards on the dark seabed: 'Who owned her?' and 'Why did she sink?'",
+  "Verdict ladder at 'Established'. Question line: 'One ship, three continents?' Three continent shapes light up: Africa, Asia, Europe. Sub line: 'Cargo on show: Bodrum Museum of Underwater Archaeology'.",
+  "Last image: the Bronze Age ship in profile on the surface (about 15 m, one square sail) sailing left to right; faint behind it, a modern container ship many times larger. The question card: 'What would you have put on board?'"
+ ],
+ "geo": {
+  "lat": 36.129,
+  "lon": 29.686,
+  "label": "Uluburun, near Kaş, Turkey"
+ },
+ "data": {
+  "depth_m": [
+   44,
+   52
+  ],
+  "year_lost": "about 1300 BCE (late 14th century BCE)",
+  "year_found": 1982,
+  "length_m": 15,
+  "found_by": "Mehmed Çakir, sponge diver",
+  "excavated": "1984 to 1994, Institute of Nautical Archaeology (George Bass, then Cemal Pulak)",
+  "dives": 22413,
+  "seasons": 11,
+  "copper_t": 10,
+  "tin_t": 1,
+  "compare": "Statue of Liberty, heel to torch, about 46 m",
+  "surprises": [
+   "blue glass ingots",
+   "African ebony",
+   "elephant ivory",
+   "Baltic amber",
+   "gold scarab of Nefertiti"
+  ],
+  "tin_central_asia_share": "about one third (2022 study)",
+  "museum": "Bodrum Museum of Underwater Archaeology"
+ },
+ "caption": "In 1982 a sponge diver off southern Turkey said he had seen metal biscuits with ears. They were copper ingots from a ship that sank about 3,300 years ago carrying ten tonnes of copper, a tonne of tin, African ebony, Baltic amber and a gold scarab naming Nefertiti. What would you have put on board?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Uluburun #Shipwreck #BronzeAge #Archaeology #WeighItYourself",
+ "sources": "Pulak 1998, The Uluburun shipwreck: an overview, International Journal of Nautical Archaeology · Institute of Nautical Archaeology · Powell et al. 2022, Science Advances",
+ "say_as": {
+  "Uluburun": "Oo-loo-boo-ROON",
+  "Çakir": "CHAH-kur",
+  "Bodrum": "BOH-droom",
+  "Nefertiti": "Neh-fer-TEE-tee"
+ }
+}

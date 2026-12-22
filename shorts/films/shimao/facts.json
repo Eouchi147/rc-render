@@ -1,0 +1,74 @@
+{
+ "checked": "2026-12-22",
+ "note": "One page opened: Wikipedia, Shimao (the fetch tool served a stored copy retrieved 2026-12-21). The shared web-fetch budget did not allow a second source.",
+ "facts": [
+  {
+   "claim": "The walls were long believed to be part of the Great Wall",
+   "source": "Wikipedia: Shimao",
+   "url": "https://en.wikipedia.org/wiki/Shimao",
+   "quote": "originally believed to be a section of the Great Wall of China"
+  },
+  {
+   "claim": "Jade finds led to the archaeological investigation",
+   "source": "Wikipedia: Shimao",
+   "url": "https://en.wikipedia.org/wiki/Shimao",
+   "quote": "prompted an archaeological investigation"
+  },
+  {
+   "claim": "Built about 2300 BCE (about 4,300 years ago), abandoned about 1800 BCE (so about 500 years of occupation)",
+   "source": "Wikipedia: Shimao (infobox)",
+   "url": "https://en.wikipedia.org/wiki/Shimao",
+   "quote": "Built: c. 2300 BC ... Abandoned: c. 1800 BC"
+  },
+  {
+   "claim": "Area 400 hectares",
+   "source": "Wikipedia: Shimao (infobox)",
+   "url": "https://en.wikipedia.org/wiki/Shimao",
+   "quote": "400 ha (990 acres)"
+  },
+  {
+   "claim": "The palace was a large stepped pyramid with 11 platforms, 70 metres high",
+   "source": "Wikipedia: Shimao",
+   "url": "https://en.wikipedia.org/wiki/Shimao",
+   "quote": "a large stepped pyramid ... 11 platforms, with a height of 70 meters"
+  },
+  {
+   "claim": "Jade was set into the city walls, possibly for protection",
+   "source": "Wikipedia: Shimao",
+   "url": "https://en.wikipedia.org/wiki/Shimao",
+   "quote": "jade embedded in the city walls, possibly to provide spiritual protection."
+  },
+  {
+   "claim": "About 80 skulls under the city gate, mainly of young girls, read as ritual sacrifice",
+   "source": "Wikipedia: Shimao",
+   "url": "https://en.wikipedia.org/wiki/Shimao",
+   "quote": "Around 80 skulls were found under the city gate, mainly of young girls, suggesting ritual sacrifice."
+  },
+  {
+   "claim": "Stone carvings of serpents and monsters, and stone figures with human faces",
+   "source": "Wikipedia: Shimao",
+   "url": "https://en.wikipedia.org/wiki/Shimao",
+   "quote": "relief sculptures of serpents and monsters"
+  },
+  {
+   "claim": "Leading explanation for the abandonment: a shift to a cooler, drier climate, about 2000 to 1700 BCE",
+   "source": "Wikipedia: Shimao",
+   "url": "https://en.wikipedia.org/wiki/Shimao",
+   "quote": "rapid shift to a cooler, drier climate"
+  },
+  {
+   "claim": "Coordinates 38 deg 33 min 57 s N, 110 deg 19 min 31 s E (geo 38.5658, 110.3253)",
+   "source": "Wikipedia: Shimao (infobox)",
+   "url": "https://en.wikipedia.org/wiki/Shimao",
+   "quote": "38°33′57″N 110°19′31″E"
+  }
+ ],
+ "unsure": [
+  "Single source, and it is Wikipedia. Before publishing, check the figures against the excavators' paper: Jaang, Sun, Shao and Li 2018, 'When peripheries were centres', Antiquity 92 (not opened).",
+  "'Who ruled here, and what they called the place, nobody knows' is NOT on the page opened. It rests on general knowledge (no writing has been found at the site; Shimao is the modern village name). Check or cut.",
+  "The page's body text says the site 'is dated to around 2000 BC' while its infobox says built c. 2300 BC. The script follows the infobox: 'about 4,300 years ago' and 'some 500 years'.",
+  "'Human faces' comes from the fetch tool's summary of the page ('stone figures with sculpted human faces'), not a verbatim quote.",
+  "The script does not say how much older the city is than the Great Wall, because no page was opened for the wall's dates."
+ ],
+ "overlap": "none known in the catalogue. Liangzhu (another jade-rich Neolithic city in China) may be in another worker's list in this batch: different region, different story."
+}

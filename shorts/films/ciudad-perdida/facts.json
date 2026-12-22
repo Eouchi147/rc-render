@@ -1,0 +1,65 @@
+{
+ "checked": "2026-12-22",
+ "verified": false,
+ "facts": [
+  {
+   "claim": "treasure looters were drawn to the Lost City (beat 5, in outline)",
+   "source": "National Geographic History magazine, Nov/Dec 2019 (headline only, article not opened)",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/ancient-lost-city-colombia-teyuna",
+   "quote": "Tales of ancient treasures lured looters to Colombia's 'Lost City'"
+  }
+ ],
+ "unverified": [
+  {
+   "claim": "about 1,200 stone steps up from the Buritaca river",
+   "basis": "memory; the figure is given almost everywhere",
+   "check_at": "https://www.wikipedia.org/wiki/Teyuna"
+  },
+  {
+   "claim": "founded about 800 CE by the Tairona, some 650 years before Machu Picchu (about 1450)",
+   "basis": "memory of ICANH and Global Heritage Fund wording",
+   "check_at": "https://www.wikipedia.org/wiki/Teyuna and ICANH"
+  },
+  {
+   "claim": "169 terraces, tiled or stone paths, small circular plazas",
+   "basis": "memory",
+   "check_at": "https://www.wikipedia.org/wiki/Teyuna"
+  },
+  {
+   "claim": "a few thousand inhabitants (2,000 to 8,000)",
+   "basis": "memory",
+   "check_at": "https://www.wikipedia.org/wiki/Teyuna"
+  },
+  {
+   "claim": "abandoned in the Spanish conquest period",
+   "basis": "memory",
+   "check_at": "ICANH"
+  },
+  {
+   "claim": "found in 1972 by treasure looters who followed the steps; gold figurines and ceramic urns appeared on the black market; archaeologists of the Colombian Institute of Anthropology reached it in 1976",
+   "basis": "memory",
+   "check_at": "https://www.nationalgeographic.com/history/history-magazine/article/ancient-lost-city-colombia-teyuna"
+  },
+  {
+   "claim": "Kogi, Wiwa and Arhuaco people say they visited the site regularly before 1972 and kept quiet; they call it Teyuna",
+   "basis": "memory",
+   "check_at": "https://www.wikipedia.org/wiki/Teyuna and https://theculturetrip.com/articles/was-colombias-lost-city-ever-really-lost"
+  },
+  {
+   "claim": "no road: reached only by a trek of several days",
+   "basis": "memory (about 44 km round trip, four to six days)",
+   "check_at": "https://colombia.travel/es/node/4237"
+  },
+  {
+   "claim": "geo 11.038, -73.925",
+   "basis": "memory",
+   "check_at": "https://www.wikipedia.org/wiki/Teyuna"
+  }
+ ],
+ "unsure": [
+  "Recent work (Santiago Giraldo) dates the first settlement earlier (about 650 CE) and the main stone building to 1100 to 1200; 'founded around 800' is the usual institutional line. Check which ICANH uses now.",
+  "A fourth descendant people, the Kankuamo, is often listed too; I named three.",
+  "Changed the working title (it promised the steps and the age, which the hook now carries): the new one is the film's real claim."
+ ],
+ "overlap": "none"
+}

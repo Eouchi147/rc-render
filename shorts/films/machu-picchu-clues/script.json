@@ -1,0 +1,82 @@
+{
+ "id": "machu-picchu-clues",
+ "code": "18.03",
+ "series": "Three Clues",
+ "format": "TC",
+ "engine": "engine-lw",
+ "title": "Three Clues: The City That Was Never Lost",
+ "hook": "Three clues. One lost city.",
+ "claim": "Was Machu Picchu ever lost, and did the Incas even call it that?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Name this lost city. Three clues. They get easier."
+  },
+  {
+   "say": "Clue one. It was built in the {15th|fifteenth} century as a retreat for one emperor. It is small: about {200|two hundred} buildings."
+  },
+  {
+   "say": "Clue two. It stands {2,430|two thousand four hundred and thirty} metres up in the Andes. As far as we know, Spanish conquerors never reached it."
+  },
+  {
+   "say": "Clue three. In {1911|nineteen eleven}, Yale lecturer Hiram Bingham made it world famous."
+  },
+  {
+   "say": "Got it? Three. Two. One. Machu Picchu."
+  },
+  {
+   "say": "The postcards leave something out. It was never lost. When Bingham climbed up, two farming families lived there. A local boy showed him the ruins."
+  },
+  {
+   "say": "And the name may be wrong. In {2021|twenty twenty-one}, two researchers reread Bingham's field notes, old maps and colonial land documents."
+  },
+  {
+   "say": "The Incas, they argue, called this town Huayna Picchu, after the peak beside it. Right? Strong evidence."
+  },
+  {
+   "say": "A lost city that was never lost, under a name it may never have had. How many clues did you need?"
+  }
+ ],
+ "shots": [
+  "Hook. Huge text 'Three clues. One lost city.' with the series badge. A dark mountain ridge wrapped in cloud with a big question mark where the city sits. Do NOT draw the famous sugarloaf peak or terraces yet: it gives the answer away.",
+  "Clue card 1 (hard): '15th century', 'a retreat for one emperor', then count 0 to 200 with the label 'about 200 buildings'. Small drawing: about 200 tiny stone blocks packed on a saddle between two slopes, still anonymous.",
+  "Clue card 2 (medium): an altitude ruler climbing from sea level, count 0 to 2,430 with 'metres above the sea'. Map of South America with the Andes drawn as a band, no pin. Small line: 'The Spanish conquerors never reached it (as far as we know)'.",
+  "Clue card 3 (easy): date stamp '1911'. A man in a hat with a camera on a steep mule path, label 'Hiram Bingham, lecturer at Yale'. A newspaper or magazine shape for 'world famous'.",
+  "Countdown ring on Three, Two, One. Then the reveal: 'MACHU PICCHU' huge, the classic view at last (terraces, stone houses on the saddle, the sugarloaf peak behind). Map pin at 13.163 S, 72.545 W, label 'Peru'.",
+  "The twist. Text 'It was never lost.' The terraces with crops growing in rows and two small farmhouses with smoke; label '24 July 1911: two farming families live here' and smaller 'the Recharte and the Alvarez'. A small boy walking ahead of the man in the hat; label 'A local boy leads the way'.",
+  "Three documents slide in one by one on the words: 'Bingham's own field notes', 'old maps (an atlas of 1904)', 'colonial land documents'. Date '2021' and the line 'Amado Gonzales and Bauer'. Each sheet carries the same handwritten name, still half hidden.",
+  "Verdict ladder, question 'Did the Incas call it Huayna Picchu?', answer Strong evidence. Above it the town with the peak beside it; the label 'Huayna Picchu' written over the town, an arrow from the peak ('named after the peak beside it').",
+  "Closing question card: 'How many clues did you need?' with three big tick boxes 1, 2, 3. Behind it the city in cloud again, this time with both names: 'Machu Picchu' printed, 'Huayna Picchu' handwritten."
+ ],
+ "geo": {
+  "lat": -13.163,
+  "lon": -72.545,
+  "label": "Machu Picchu",
+  "region": "Peru"
+ },
+ "data": {
+  "clues": [
+   "Built in the 15th century as a retreat for one emperor; about 200 buildings",
+   "2,430 m up in the Andes; the Spanish conquerors never reached it, as far as we know",
+   "Made world famous in 1911 by Hiram Bingham of Yale"
+  ],
+  "answer": "Machu Picchu",
+  "altitude_m": 2430,
+  "buildings": 200,
+  "bingham_date": "24 July 1911",
+  "families": [
+   "Recharte",
+   "Alvarez"
+  ],
+  "study": "Amado Gonzales and Bauer, Nawpa Pacha 42(1), 2022 (online 2021)",
+  "older_name": "Huayna Picchu"
+ },
+ "caption": "Three clues, one lost city. Can you name it before the countdown ends? Here is the twist: when the man who made it famous climbed up in 1911, two farming families were already living there, and a study argues the Incas called it by another name. How many clues did you need?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#LostCity #HistoryQuiz #Andes #Archaeology #WeighItYourself",
+ "sources": "Amado Gonzales & Bauer 2022, Ñawpa Pacha 42(1) (doi:10.1080/00776297.2021.1949833) · UNESCO World Heritage Centre · National Geographic · Andina",
+ "say_as": {
+  "Huayna": "Why-na"
+ }
+}

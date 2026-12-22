@@ -1,0 +1,24 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {"claim": "The Great Pyramid of Cholula is 66 m tall", "source": "Guinness World Records, Largest pyramid", "url": "https://guinnessworldrecords.com/world-records/largest-pyramid", "quote": "It is 66 m (216 ft) tall."},
+  {"claim": "Its base covers nearly 16 hectares", "source": "Guinness World Records, Largest pyramid", "url": "https://guinnessworldrecords.com/world-records/largest-pyramid", "quote": "its base covers an area of nearly 16 ha (39.5 acres)."},
+  {"claim": "Its volume is estimated at about 4.45 million cubic metres", "source": "Guinness World Records, Largest pyramid", "url": "https://guinnessworldrecords.com/world-records/largest-pyramid", "quote": "total volume of c. 4.45 million cubic metres"},
+  {"claim": "Khufu's pyramid at Giza is about 2.4 million cubic metres", "source": "Guinness World Records, Largest pyramid", "url": "https://guinnessworldrecords.com/world-records/largest-pyramid", "quote": "c. 2.4 million m3 (84.7 million cu ft)"},
+  {"claim": "Khufu's pyramid is the world's tallest pyramid, about 137.5 m today", "source": "Guinness World Records, Largest pyramid", "url": "https://guinnessworldrecords.com/world-records/largest-pyramid", "quote": "(as summarised by the fetch tool, not verbatim) Khufu's pyramid is the world's tallest pyramid at about 137.5 m"},
+  {"claim": "Cholula was built and extended over more than a thousand years (3rd century BCE to 9th century CE)", "source": "Guinness World Records, Largest pyramid", "url": "https://guinnessworldrecords.com/world-records/largest-pyramid", "quote": "constructed and extended by several cultures"},
+  {"claim": "Covered in soil and grass, it looks like a natural hill; a church was built on top in the 16th century and still stands", "source": "Guinness World Records, Largest pyramid", "url": "https://guinnessworldrecords.com/world-records/largest-pyramid", "quote": "(as summarised by the fetch tool, not verbatim) Today it is covered in soil and grass, so it looks more like a natural hill. In the 16th century, a church (Iglesia de Nuestra Senora de los Remedios) was built on top of the mound, and it still stands there."},
+  {"claim": "Excavation was authorised in 1931 and tunnels of about five miles (8 km) were dug, planned by Ignacio Marquina; the project lasted until 1971", "source": "INAH, Lugares INAH, Great Pyramid (Cholula)", "url": "https://lugares.inah.gob.mx/en/node/5519", "quote": "these reached an approximate length of five miles."},
+  {"claim": "Excavation authorised in 1931", "source": "INAH, Lugares INAH, Great Pyramid (Cholula)", "url": "https://lugares.inah.gob.mx/en/node/5519", "quote": "in 1931, an archeological excavation was authorized in Cholula"},
+  {"claim": "The base is almost a third of a mile on each side; Humboldt called it the biggest base in the ancient world", "source": "INAH, Lugares INAH, Great Pyramid (Cholula)", "url": "https://lugares.inah.gob.mx/en/node/5519", "quote": "At almost a third of a mile on each side, the base is only the heart of the ancient city"}
+ ],
+ "unsure": [
+  "Verdict set to Strong evidence, not Established: the 4.45 million cubic metre volume is an estimate for a mound that is still under soil; older editions of the record gave a lower estimate (about 3.3 million, from memory, not opened). Either figure is above Giza's.",
+  "Dropped from the working angle: 'the Spanish took it for a hill'. Not confirmed on a page opened this session; the film only says it looks like a natural hill today.",
+  "Guinness names Olmec and Toltec builders; that attribution is doubtful, so the film names no builders.",
+  "The built-and-used dates (3rd century BCE to 9th century CE), the 137.5 m height of Khufu's pyramid and the church are the fetch tool's summary of the Guinness page, not verbatim quotes. The WebFetch budget ran out before a second read.",
+  "The INAH page was defaced in its title bar when read (a vandal's line); the content quoted is the institute's text.",
+  "geo (19.0575 N, 98.3019 W) is the standard position of the mound, not read from a page opened this session."
+ ],
+ "overlap": "none in the catalogue. The lead has flagged Cholula and Sudan's pyramids to the other threads as taken by this batch."
+}

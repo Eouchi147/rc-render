@@ -1,0 +1,83 @@
+{
+ "id": "shimao",
+ "code": "18.36",
+ "series": "Lost and Found",
+ "format": "LF",
+ "engine": "engine-lw",
+ "title": "The Stone City With Jade in Its Walls",
+ "hook": "Mistaken for the Great Wall.",
+ "claim": "Was Shimao a great walled city, built about 4,300 years ago, that people long took for part of the Great Wall?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "People took these stone walls for a piece of the Great Wall. They belong to a city nobody remembered."
+  },
+  {
+   "say": "This is Shimao, in northern China. Built about {4,300|four thousand three hundred} years ago. {400|Four hundred} hectares, ringed by stone."
+  },
+  {
+   "say": "Its palace was a stepped pyramid: {11|eleven} platforms, {70|seventy} metres high. And set into the walls, pieces of jade, perhaps for protection."
+  },
+  {
+   "say": "Under the city gate lay about {80|eighty} skulls, mostly of young girls. Archaeologists read it as sacrifice."
+  },
+  {
+   "say": "After some {500|five hundred} years, the city emptied. The leading idea: the climate turned colder and drier, and its people moved away."
+  },
+  {
+   "say": "Then it was forgotten. What gave it away was jade. Pieces kept turning up, and archaeologists came to investigate."
+  },
+  {
+   "say": "Its carvers left serpents, monsters and human faces in stone. Who ruled here, and what they called the place, nobody knows."
+  },
+  {
+   "say": "So, a lost city, not a wall? Established. The dates, the pyramid and the jade all say so."
+  },
+  {
+   "say": "A city of stone and jade, mistaken for a wall. What else are we walking past?"
+  }
+ ],
+ "shots": [
+  "HOOK: a long dry-stone wall running over bare yellow loess hills under a wide sky. Huge text 'Mistaken for the Great Wall.' A small crossed-out tag 'GREAT WALL?' on the wall, replaced by 'A CITY'. Series badge 'Lost and Found'.",
+  "Map of China with a pin in the north (northern Shaanxi): label 'Shimao'. Then a plan view: an outer wall and an inner wall as two rough rings on the hills. Figures land as said: 'about 4,300 years ago' and '400 hectares'.",
+  "The stepped pyramid in side view: eleven stone-faced terraces stacked up a hill, a palace on top. A measuring line: '70 m', count chip '11 platforms'. Then a close-up of wall stones with thin green jade blades and discs wedged between the courses, glinting. Tag: 'jade in the walls'.",
+  "Quiet, respectful scene: the stone gateway in front view at dusk. Under its threshold a row of small pale round marks, stylised, no detail. Count chip 'about 80 skulls', tag 'mostly young girls'. Tag: 'read as ritual sacrifice'.",
+  "Timeline bar: 'c. 2300 BCE built' to 'c. 1800 BCE abandoned', bracket 'about 500 years'. The green hills fade to dry brown, a cold wind line, small figures walking away south. Tag: 'leading idea: colder, drier climate'.",
+  "The ruined wall half buried in loess. A green jade blade lies in the dust in the foreground, then a second, a third. A trowel and a survey pole enter the frame. Tag: 'the jade gave it away'.",
+  "Three stone carvings side by side, drawn as simple reliefs: a serpent, a monster face with wide eyes, a human face. Under them two blank name plates: 'RULER: ?' and 'NAME OF THE CITY: ?'.",
+  "Verdict scene: question 'A lost city, not a wall?' Verdict: Established. Three evidence chips: 'the dates', 'the pyramid', 'the jade'.",
+  "Last image: the wall at sunrise with the pyramid behind it, jade glinting between the stones. Closing question card: 'What else are we walking past?'"
+ ],
+ "geo": {
+  "lat": 38.5658,
+  "lon": 110.3253,
+  "label": "Shimao",
+  "region": "Shaanxi, northern China"
+ },
+ "data": {
+  "built": "c. 2300 BCE",
+  "abandoned": "c. 1800 BCE",
+  "age_years": "about 4,300",
+  "occupied_years": "about 500",
+  "area_ha": 400,
+  "pyramid_height_m": 70,
+  "pyramid_platforms": 11,
+  "skulls": "about 80, mostly young girls, under the city gate",
+  "jade": "embedded in the city walls, possibly for spiritual protection",
+  "carvings": [
+   "serpents",
+   "monsters",
+   "human faces"
+  ],
+  "mistaken_for": "a section of the Great Wall",
+  "abandonment_idea": "shift to a cooler, drier climate, about 2000 to 1700 BCE"
+ },
+ "caption": "For years these stone walls in northern China were taken for part of the Great Wall. They belong to Shimao: a city of 400 hectares built about 4,300 years ago, with a stepped pyramid 70 metres high and jade set into its walls. Nobody knows what its people called it. What else are we walking past?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Shimao #AncientChina #Archaeology #LostCity #WeighItYourself",
+ "sources": "Shimao site summary and its cited excavation reports (Wikipedia: Shimao)",
+ "say_as": {
+  "Shimao": "Shih-mao"
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "id": "terracotta-lie",
+ "code": "18.11",
+ "series": "Two Truths, One Lie",
+ "format": "TL",
+ "engine": "engine-lw",
+ "title": "Terracotta Army: One Famous Fact Is False",
+ "hook": "One of these is false.",
+ "claim": "Which famous fact about the Terracotta Army is false: the well, the paint or the chrome-coated swords?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Three facts about China's Terracotta Army. One of them is false. Can you spot it?"
+  },
+  {
+   "say": "One. It was found by farmers digging a well, in {1974|nineteen seventy-four}."
+  },
+  {
+   "say": "Two. The grey soldiers were once painted in bright colours. Pink faces. Red, green and purple."
+  },
+  {
+   "say": "Three. Their bronze swords were coated with chrome to stop corrosion, {2,000|two thousand} years ahead of its time."
+  },
+  {
+   "say": "Which is the lie? Three. Two. One."
+  },
+  {
+   "say": "The chrome. For decades it was a widely held belief."
+  },
+  {
+   "say": "In {2019|twenty nineteen}, a team tested {464|four hundred and sixty-four} weapon parts. Chromium turned up on only {37|thirty-seven}, mostly grips and fittings. It leaked from the lacquer. The soil probably kept the blades bright."
+  },
+  {
+   "say": "The well and the paint? Established. Farmers hit the first clay head in March {1974|nineteen seventy-four}. And the colours are real, but once dug up they can flake in {4|four} minutes."
+  },
+  {
+   "say": "So the army's real secret was its paint, not its swords. Did it fool you? Which fact did you pick?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail: a rank of grey terracotta warriors receding to the right, one in the front row painted (pink face, red and purple robe). Huge text 'One of these is false.' Series badge. A small tag 'ONE IS FALSE' appears here and stays on screen through beat 5.",
+  "Statement card 1: 'Found by farmers digging a well' with '1974'. Drawing: a narrow well shaft cut down through orchard soil, the spade stopping on a clay head. Small locator map: pin at Lintong, near Xi'an, China.",
+  "Statement card 2: 'Once painted in bright colours'. One warrior split down the middle: left half bare grey clay as seen today, right half painted: pink face, black hair, red, green and purple clothing.",
+  "Statement card 3: 'Bronze swords coated with chrome against corrosion'. A long straight bronze sword, gleaming, with a small label '2,000 years ahead of its time'.",
+  "The three cards stacked, numbered 1, 2, 3. Countdown ring on 'Three. Two. One.' Question on screen: 'Which is the lie?'",
+  "Card 3 gets a FALSE stamp and drops forward; cards 1 and 2 stay behind it. Big text: 'The chrome.' Small: 'a widely held belief'.",
+  "2019. Count up to 464 'weapon parts tested'. A row or bar of 464 marks with only 37 lit: '37 with chromium (8%)'. Sword diagram: chromium marked at the grip and fittings, where the lacquered wood once sat; the blade clean. Arrow from a lacquered scabbard or grip: 'from the lacquer'. Under it a band of soil: 'fine, slightly alkaline soil'.",
+  "Verdict ladder: Established. Sub lines: 'The well: March 1974.' 'The paint: gone in 4 minutes.' Beside it a warrior's face with flakes of pink paint curling off; tiny timer '15 seconds: it curls. 4 minutes: it flakes.'",
+  "Closing question card: 'Which fact did you pick?' The rank of warriors again, now all painted for a moment, then fading to grey."
+ ],
+ "geo": {
+  "lat": 34.385,
+  "lon": 109.273,
+  "label": "Lintong, near Xi'an",
+  "region": "Shaanxi, China"
+ },
+ "data": {
+  "statements": [
+   "Found by farmers digging a well in 1974",
+   "Once painted in bright colours",
+   "Bronze swords coated with chrome against corrosion"
+  ],
+  "lie_index": 2,
+  "lie_number": 3,
+  "lie_note": "lie_index counts from 0; the third statement is the false one",
+  "year_found": 1974,
+  "month_found": "March 1974",
+  "study_year": 2019,
+  "parts_tested": 464,
+  "parts_with_chromium": 37,
+  "share_with_chromium": "8%",
+  "paint_curls_after_s": 15,
+  "paint_flakes_after_min": 4,
+  "colours": [
+   "pink faces",
+   "red",
+   "green",
+   "purple",
+   "yellow"
+  ]
+ },
+ "caption": "Three famous facts about the Terracotta Army, and one of them is false. Found by farmers digging a well. Once painted pink, red, green and purple. Swords coated with chrome against rust. The lie is the chrome: a 2019 study of 464 weapon parts traced the chromium to lacquer. Which fact did you pick?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#TerracottaArmy #China #Archaeology #TwoTruthsOneLie #WeighItYourself",
+ "sources": "Martinón-Torres et al. 2019, Scientific Reports (doi:10.1038/s41598-019-40613-7) · UCL Institute of Archaeology 2019 · National Geographic, June 2012"
+}

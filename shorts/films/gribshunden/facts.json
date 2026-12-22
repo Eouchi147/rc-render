@@ -1,0 +1,22 @@
+{
+ "checked": null,
+ "status": "DRAFT, NOT FACT CHECKED ON LIVE PAGES. The session's web fetch budget (100 an hour, shared by all workers) ran out at about 16:01 UTC. Every row in to_check is from the writer's memory and must be confirmed before the film is voiced.",
+ "facts": [],
+ "to_check": [
+  {"claim": "Gribshunden was the flagship of King Hans (John) of Denmark and sank in the summer of 1495 off Ronneby after a fire, while at anchor, with the king ashore, on the way to a summit at Kalmar", "url": "https://en.wikipedia.org/wiki/Gribshunden", "source": "to find: Blekinge Museum or Lund University page"},
+  {"claim": "The wreck lies at about 10 m", "url": "https://en.wikipedia.org/wiki/Gribshunden", "source": "to find"},
+  {"claim": "Known to local divers since the 1970s, reported to archaeologists about 2000, identified as Gribshunden in 2013", "url": "https://en.wikipedia.org/wiki/Gribshunden", "source": "to find"},
+  {"claim": "The figurehead, a sea monster with a human figure in its jaws, was raised in 2015", "url": "https://en.wikipedia.org/wiki/Gribshunden", "source": "to find: Blekinge Museum"},
+  {"claim": "Spices found include saffron, ginger, cloves and peppercorns", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0281010", "source": "Larsson and Foley 2023, PLOS ONE, 'The king's spice cabinet'"},
+  {"claim": "The Baltic's brackish water keeps out shipworm, which is why the timber survives", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0281010", "source": "Larsson and Foley 2023 (introduction)"},
+  {"claim": "The cause of the fire is not recorded", "url": "https://en.wikipedia.org/wiki/Gribshunden", "source": "to find; some accounts mention an explosion, so check the wording 'they do not say'"},
+  {"claim": "Researchers describe it as the best preserved ship of its period (the age of Columbus and da Gama); built about 1485; about 35 m long", "url": "https://www.lunduniversity.lu.se", "source": "to find: Lund University news (Brendan Foley)"},
+  {"claim": "Position near Stora Ekon off Ronneby, about 56.13 N, 15.30 E", "url": "https://en.wikipedia.org/wiki/Gribshunden", "source": "to find"}
+ ],
+ "unsure": [
+  "Nothing was opened on a live page. The riskiest lines: 'He goes ashore' (I recall the king was not aboard when she burned), 'the few written accounts do not say' how the fire started, and the decades-long diver knowledge.",
+  "The DOI in the sources line is from memory.",
+  "The verdict rests on the research team's own claim that nothing as complete survives from those years; a museum page should carry that sentence."
+ ],
+ "overlap": "none: no film in the catalogue or the new twelve covers a medieval Baltic wreck. Batch 18 has vasa and kronan (17th century Swedish warships) in the What Sank It? format; this is a dive with a spice cabinet."
+}

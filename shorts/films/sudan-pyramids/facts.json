@@ -1,0 +1,85 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "Sudan has about 255 pyramids, more than twice Egypt's number",
+   "source": "National Geographic",
+   "url": "https://www.nationalgeographic.com/history/article/sudan-archaeology-pyramdis-kush-nubia",
+   "quote": "Their building boom left behind some 255 pyramids, more than twice the number Egypt constructed next door."
+  },
+  {
+   "claim": "Counts for Sudan run from 220 to 255",
+   "source": "IFLScience",
+   "url": "https://www.iflscience.com/which-country-has-the-most-pyramids-its-not-egypt-77332",
+   "quote": "With somewhere between 220 and 255 pyramids standing within its borders, Sudan sits at the pinnacle of the list."
+  },
+  {
+   "claim": "Egypt's usual count is about 118, and the total is disputed",
+   "source": "Live Science (Owen Jarus), quoting David Lightbody (University of Vermont) and Ann Macy Roth (NYU)",
+   "url": "https://www.livescience.com/archaeology/ancient-egyptians/how-many-ancient-egyptian-pyramids-are-there",
+   "quote": "I believe that figure is probably in the right ballpark although I haven't personally counted them all. / I don't think it's an answerable question."
+  },
+  {
+   "claim": "An Egyptologist confirms Sudan has more pyramids than Egypt",
+   "source": "Live Science, quoting David Lightbody",
+   "url": "https://www.livescience.com/archaeology/ancient-egyptians/how-many-ancient-egyptian-pyramids-are-there",
+   "quote": "there are actually more pyramids in Sudan than in Egypt"
+  },
+  {
+   "claim": "Kushite kings conquered Egypt (747 BCE) and ruled it for nearly a century",
+   "source": "National Geographic",
+   "url": "https://www.nationalgeographic.com/history/article/sudan-archaeology-pyramdis-kush-nubia",
+   "quote": "whose kings, nicknamed the Black Pharaohs, conquered Egypt in 747 B.C. and ruled the vast territory for nearly a century."
+  },
+  {
+   "claim": "Kush was a major power from the 8th century BCE to the 4th century CE; Meroe was the royal city with pyramids",
+   "source": "UNESCO World Heritage Centre, Archaeological Sites of the Island of Meroe",
+   "url": "https://whc.unesco.org/en/list/1336/",
+   "quote": "was the heartland of the Kingdom of Kush, a major power from the 8th century B.C. to the 4th century A.D."
+  },
+  {
+   "claim": "Nubian pyramids are about 6 to 30 m tall",
+   "source": "Wikipedia, Nubian pyramids (cross-checked with National Geographic: 30 to 100 feet at Meroe)",
+   "url": "https://en.wikipedia.org/wiki/Nubian_pyramids",
+   "quote": "range approximately 6-30 metres (20-98 ft) in height."
+  },
+  {
+   "claim": "They are far steeper than Egypt's: about 70 degrees, on small bases",
+   "source": "Wikipedia, Nubian pyramids",
+   "url": "https://en.wikipedia.org/wiki/Nubian_pyramids",
+   "quote": "resulting in tall, narrow structures inclined at approximately 70°. / Egyptian pyramids of similar height generally had foundation footprints at least five times larger."
+  },
+  {
+   "claim": "Heights at Meroe, far shorter than Egypt's",
+   "source": "National Geographic",
+   "url": "https://www.nationalgeographic.com/history/article/sudan-archaeology-pyramdis-kush-nubia",
+   "quote": "which range in height from 30 to one hundred feet tall, far shorter than the pyramids in nearby Egypt."
+  },
+  {
+   "claim": "More than 200 pyramids stand at Meroe",
+   "source": "National Geographic",
+   "url": "https://www.nationalgeographic.com/history/article/sudan-archaeology-pyramdis-kush-nubia",
+   "quote": "More than 200 of them spread across the sands."
+  },
+  {
+   "claim": "Meroe was the Kushite capital until the kingdom ended; built for royals (kings and queens)",
+   "source": "National Geographic; Wikipedia for Nuri",
+   "url": "https://www.nationalgeographic.com/history/article/sudan-archaeology-pyramdis-kush-nubia",
+   "quote": "the Kushite capital until the empire collapsed in A.D. 400 / Most of the 41 tombs here belong to the royals of the powerful Kingdom of Kush"
+  },
+  {
+   "claim": "Meroe pyramids coordinates 16.9375 N, 33.7486 E",
+   "source": "Wikipedia, Nubian pyramids (infobox)",
+   "url": "https://en.wikipedia.org/wiki/Nubian_pyramids",
+   "quote": "16°56′15″N 33°44′55″E"
+  }
+ ],
+ "unsure": [
+  "Egypt's total has no agreed figure (what counts as a pyramid is disputed); the script says 'about 118 is the usual count' and the verdict beat says the numbers move.",
+  "Sudan: 'around 255' is the number of pyramids known to have been built; IFLScience gives 220 to 255 standing. 'More in Sudan than in Egypt' holds on every count found.",
+  "Giza coordinates in data (29.979, 31.134) are from general knowledge for the map pin only, not opened on a page.",
+  "Left out: Giuseppe Ferlini blowing the tops off pyramids in the 1830s (true per Wikipedia, but one source only and not needed)."
+ ],
+ "overlap": "none: no existing film on Kush or Sudan's pyramids",
+ "note": "Quotes are as on the page, with dashes replaced by commas or hyphens (house rule: no em or en dash)."
+}

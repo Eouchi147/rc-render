@@ -1,0 +1,82 @@
+{
+ "checked": "2026-12-22",
+ "status": "PENDING_VERIFICATION",
+ "note": "No page could be opened for this film: the shared web-fetch budget (100 an hour for all agents) was exhausted on every attempt. The script uses only widely documented facts, written from memory. The urls below are real pages returned by web search this session, chosen as the place to confirm each claim. Do not voice this film before each row has a quote copied from the page.",
+ "facts": [
+  {
+   "claim": "Great Zimbabwe is a testimony to the Bantu civilization of the Shona between the 11th and 15th centuries",
+   "source": "UNESCO World Heritage Centre, Great Zimbabwe National Monument",
+   "url": "https://whc.unesco.org/en/list/364/",
+   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+  },
+  {
+   "claim": "in the 14th century its population exceeded 10,000 inhabitants",
+   "source": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/364/",
+   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+  },
+  {
+   "claim": "the Great Enclosure outer wall is up to about 11 m high and built of granite blocks without mortar",
+   "source": "PBS NOVA, Mysteries of Great Zimbabwe",
+   "url": "https://www.pbs.org/wgbh/nova/article/mysteries-of-great-zimbabwe",
+   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+  },
+  {
+   "claim": "finds include gold, glass beads and porcelain from China and Persia, showing long distance trade",
+   "source": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/364/",
+   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+  },
+  {
+   "claim": "the capital was abandoned about 1450",
+   "source": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/list/364/",
+   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+  },
+  {
+   "claim": "in 1871 the German explorer Karl Mauch linked the ruins to the Queen of Sheba",
+   "source": "World History Encyclopedia, The Impact of Prejudice on the History of Great Zimbabwe",
+   "url": "https://www.worldhistory.org/article/1429/the-impact-of-prejudice-on-the-history-of-great-zimbabwe/",
+   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+  },
+  {
+   "claim": "early colonial era digs (Theodore Bent 1891, Richard Hall 1902 to 1904) looked for foreign builders, and Hall's clearance removed archaeological deposits",
+   "source": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/article/1429/the-impact-of-prejudice-on-the-history-of-great-zimbabwe/",
+   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+  },
+  {
+   "claim": "Gertrude Caton-Thompson excavated in 1929, chose undisturbed deposits, and concluded Bantu origin and medieval date",
+   "source": "TrowelBlazers, Gertrude Caton-Thompson; World History Encyclopedia",
+   "url": "https://trowelblazers.com/?p=160",
+   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+  },
+  {
+   "claim": "later radiocarbon dating supported a medieval date",
+   "source": "PBS NOVA, Mysteries of Great Zimbabwe",
+   "url": "https://www.pbs.org/wgbh/nova/article/mysteries-of-great-zimbabwe",
+   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+  },
+  {
+   "claim": "the white minority government of Rhodesia pressed museums and guidebooks to cast doubt on the African origin into the 1970s (archaeologist Peter Garlake left the country in 1970)",
+   "source": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/article/1429/the-impact-of-prejudice-on-the-history-of-great-zimbabwe/",
+   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+  },
+  {
+   "claim": "the country took the name Zimbabwe at independence in 1980, after the site",
+   "source": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/article/1429/the-impact-of-prejudice-on-the-history-of-great-zimbabwe/",
+   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+  }
+ ],
+ "unsure": [
+  "EVERY row is unverified this session: the fetch budget ran out. All eleven need a page read before voicing.",
+  "Population: UNESCO, from memory, says it exceeded 10,000; other estimates run from about 10,000 to 18,000.",
+  "'Dug a part no one had disturbed': from memory she chose the Maund Ruin because earlier diggers had not touched it, and also trenched under the Conical Tower. Check the wording against the page.",
+  "'Later radiocarbon dates agreed': the first radiocarbon dates in the 1950s, on old wood, read too early; later series fit the medieval date. The line is true in summary but compresses that.",
+  "'For a century': from Mauch in 1871 to the 1970s. A round figure, not a count.",
+  "The say_as spellings (Mauch, Shona, Caton-Thompson) need the word check.",
+  "geo is the gazetteer value from memory, not from an opened page."
+ ]
+}

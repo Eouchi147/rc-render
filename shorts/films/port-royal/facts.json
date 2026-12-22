@@ -1,0 +1,91 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "the earthquake came on the morning of 7 June 1692",
+   "source": "National Geographic History",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/how-the-wickedest-city-on-earth-was-sunk-by-an-earthquake",
+   "quote": "On the morning of June 7, 1692,"
+  },
+  {
+   "claim": "7 June 1692, a massive earthquake",
+   "source": "Institute of Nautical Archaeology, Port Royal project page",
+   "url": "https://nauticalarch.org/projects/port-royal-harbor-excavation/",
+   "quote": "a massive earthquake hit Jamaica"
+  },
+  {
+   "claim": "called the wickedest city on Earth",
+   "source": "Institute of Nautical Archaeology",
+   "url": "https://nauticalarch.org/projects/port-royal-harbor-excavation/",
+   "quote": "Wickedest City on Earth"
+  },
+  {
+   "claim": "the watch stopped at 17 minutes to noon (11:43)",
+   "source": "National Geographic History",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/how-the-wickedest-city-on-earth-was-sunk-by-an-earthquake",
+   "quote": "had stopped at what was considered the exact time of the earthquake: 17 minutes to noon."
+  },
+  {
+   "claim": "a brass pocket watch, recovered in the 1959 excavation, made in Amsterdam in 1686",
+   "source": "National Geographic History",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/how-the-wickedest-city-on-earth-was-sunk-by-an-earthquake",
+   "quote": "(as read on the page, not word for word) a brass pocket watch recovered during the 1959 excavation, made in Amsterdam in 1686"
+  },
+  {
+   "claim": "about 2,000 died at once, thousands more after",
+   "source": "National Geographic History",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/how-the-wickedest-city-on-earth-was-sunk-by-an-earthquake",
+   "quote": "As many as 2,000 people were killed immediately, and thousands more died soon after."
+  },
+  {
+   "claim": "about 2,000 died at once; more later from injuries and disease",
+   "source": "Institute of Nautical Archaeology",
+   "url": "https://nauticalarch.org/projects/port-royal-harbor-excavation/",
+   "quote": "An estimated 2000 residents were killed immediately,"
+  },
+  {
+   "claim": "the houses slid into the sea",
+   "source": "Institute of Nautical Archaeology",
+   "url": "https://nauticalarch.org/projects/port-royal-harbor-excavation/",
+   "quote": "slide and disappear beneath the sea"
+  },
+  {
+   "claim": "most of the town went under",
+   "source": "National Geographic History",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/how-the-wickedest-city-on-earth-was-sunk-by-an-earthquake",
+   "quote": "most of Port Royal, including the cemetery where Henry Morgan was buried, lay beneath the watery depths."
+  },
+  {
+   "claim": "a wave (tsunami) followed",
+   "source": "National Geographic History",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/how-the-wickedest-city-on-earth-was-sunk-by-an-earthquake",
+   "quote": "(as read on the page, not word for word) a tsunami followed the earthquake; scientists believe the quake measured about 7.5"
+  },
+  {
+   "claim": "one building held a tavern, a pipe shop and a cobbler; houses were dug too",
+   "source": "Institute of Nautical Archaeology",
+   "url": "https://nauticalarch.org/projects/port-royal-harbor-excavation/",
+   "quote": "(as read on the page, not word for word) buildings included a pipe shop, tavern and cobbler shop, and residential houses"
+  },
+  {
+   "claim": "a ship in the ruins of a house; human remains under fallen bricks",
+   "source": "Institute of Nautical Archaeology",
+   "url": "https://nauticalarch.org/projects/port-royal-harbor-excavation/",
+   "quote": "(as read on the page, not word for word) human remains were found under the bricks of one fallen building, and a ship's remains lay under another"
+  },
+  {
+   "claim": "the dig ran ten years from 1981 (INA, Texas A&M, Jamaica National Heritage Trust)",
+   "source": "Institute of Nautical Archaeology",
+   "url": "https://nauticalarch.org/projects/port-royal-harbor-excavation/",
+   "quote": "concentrated for 10 years"
+  }
+ ],
+ "unsure": [
+  "The shared web-fetch budget ran out after two pages, so rows marked 'as read on the page, not word for word' carry the reader's summary of the opened page, not a copied sentence.",
+  "Left out because not confirmed on an opened page: that the sand liquefied, that two thirds (about 33 acres) sank, the population, the survivor Lewis Galdy. All are widely reported; add them only after a check.",
+  "'Just before noon' rests on National Geographic (the rector was late for lunch; the watch) and is how the eyewitness letters are usually summarised; I did not open the letters.",
+  "The dig dates: the page header says 1981 to 1991 and the text says ten years from 1981; the shots say 1981 to 1990, the usual citation.",
+  "The verdict is Strong evidence rather than Established because one stopped watch is the only evidence for the exact minute; that the earthquake sank most of the town that morning is established."
+ ],
+ "overlap": "none"
+}

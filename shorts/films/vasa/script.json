@@ -1,0 +1,88 @@
+{
+ "id": "vasa",
+ "code": "18.08",
+ "series": "What Sank It?",
+ "format": "WS",
+ "engine": "engine-lw",
+ "title": "What Sank the Vasa After Just 1,300 Metres?",
+ "hook": "1,300 metres. Then gone.",
+ "claim": "Why did Sweden's great warship sink on her first voyage?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "The king's most powerful warship sailed {1,300|thirteen hundred} metres. Then she rolled over and sank."
+  },
+  {
+   "say": "Stockholm, {1628|sixteen twenty-eight}. The Vasa sets out with {64|sixty-four} guns. A gust heels her over. Water pours through the open gunports. About {30|thirty} people die."
+  },
+  {
+   "say": "Suspect one: the captain. He left the gunports open. Locked up at once, he swore his crew was sober."
+  },
+  {
+   "say": "Suspect two: the builders. They said the king had approved the design. And the master shipwright was already dead."
+  },
+  {
+   "say": "Suspect three: the king. Under pressure from him, the admiral ordered her to sail."
+  },
+  {
+   "say": "Now the evidence. Before she left, {30|thirty} men ran back and forth across her deck. She rolled so hard the admiral stopped the test."
+  },
+  {
+   "say": "So what sank the Vasa? She was top heavy: too little hull below the water. Established. Nobody was punished. Everyone questioned was later promoted."
+  },
+  {
+   "say": "She lay {32|thirty-two} metres down for {333|three hundred and thirty-three} years. Today she is {98|ninety-eight} per cent original. So who would you blame: the captain, the builders, or the king?"
+  }
+ ],
+ "shots": [
+  "HOOK, the striking image of the film: the great warship (tall stern, rows of open gunports, sails set) heeling hard to port on a calm harbour, city skyline of spires behind. Huge text '1,300 metres.' then 'Then gone.' A short dotted track from the quay to the ship with a distance counter running 0 to 1,300 m.",
+  "Map of Stockholm harbour: pin and label 'Stockholm, 10 August 1628'; the short route from the quay towards Beckholmen island. Then the ship side on: '64 guns', a gust arrow from starboard, she leans to port, water lines pour into the lowest row of open gunports. Small text 'about 30 dead'.",
+  "Detective board, card 1 of 3: 'SUSPECT 1 · THE CAPTAIN' (name on card: Söfring Hansson). Icon: a row of open gunport lids. Note pinned to the card: 'Gunports left open'. Second note: 'Swore his crew was sober'. A small 'locked up' bar stamp.",
+  "Card 2 of 3: 'SUSPECT 2 · THE BUILDERS'. Icon: a ship's rib frame on the slipway with a shipwright's rule. Note: 'The king approved the design'. Second note: 'Master Henrik: dead more than a year' (a crossed-out name tag, no body).",
+  "Card 3 of 3: 'SUSPECT 3 · THE KING' (Gustav II Adolf). Icon: a crown above the ship. Note: 'Pressure to get her to sea'. A red string runs from the crown to an admiral's order sheet stamped 'SAIL'.",
+  "EVIDENCE scene: cross-section of the hull seen from the stern at the quay; 30 small figures run from one side of the deck to the other and back; the hull rocks further each pass; counter '30 men'; a hand-stop sign 'TEST STOPPED' by the admiral.",
+  "Verdict ladder: 'Established'. Question line: 'What sank the Vasa?' Sub lines: 'Top heavy: too little hull below the water.' and 'Nobody punished. All promoted.' A simple diagram may sit beside it: a tall block balanced on a narrow base, centre of weight marked high.",
+  "The wreck upright on the harbour floor, depth ruler to 32 m, counter running to '333 years'; then the hull rises through the surface: 'Raised 1961', '98% original'. Closing question card: 'Who would you blame?' with three choices: 'The captain · The builders · The king'."
+ ],
+ "geo": {
+  "lat": 59.321,
+  "lon": 18.097,
+  "label": "Stockholm",
+  "region": "Sweden"
+ },
+ "data": {
+  "suspects": [
+   "The captain",
+   "The builders",
+   "The king"
+  ],
+  "guilty": "None alone: the ship was top heavy (too little hull below the water for the heavy upper works), and she sailed although the stability test had been stopped",
+  "distance_m": 1300,
+  "date_lost": "10 August 1628",
+  "year_lost": 1628,
+  "guns": 64,
+  "ballast_tonnes": 120,
+  "dead_about": 30,
+  "test_men": 30,
+  "depth_m": 32,
+  "years_under_water": 333,
+  "date_raised": "24 April 1961",
+  "year_raised": 1961,
+  "original_pct": 98,
+  "names": {
+   "captain": "Söfring Hansson",
+   "admiral": "Vice Admiral Klas Fleming",
+   "designer": "Henrik Hybertsson (Master Henrik)",
+   "successor": "Hein Jacobsson",
+   "king": "Gustav II Adolf"
+  }
+ },
+ "caption": "The king's most powerful warship sailed 1,300 metres on her first voyage, rolled over and sank in front of Stockholm. Before she left, 30 men ran across her deck and she rolled so hard the test was stopped. She sailed anyway. Who would you blame: the captain, the builders, or the king?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Vasa #Shipwreck #Sweden #History #WeighItYourself",
+ "sources": "Vasa Museum, Stockholm: timeline, the disaster, the inquest (vasamuseet.se)",
+ "say_as": {
+  "Vasa": "Vahsa"
+ }
+}

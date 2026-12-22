@@ -1,0 +1,27 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {"claim": "A sealed black granite sarcophagus was found in Alexandria during a construction survey", "source": "National Geographic, K. Romey, 17 Jul 2018", "url": "https://www.nationalgeographic.com/science/article/news-alexandria-egypt-coffin-sarcophagus-archaeology", "quote": "sealed black granite sarcophagus"},
+  {"claim": "It weighs an estimated 30 tons", "source": "National Geographic, 17 Jul 2018", "url": "https://www.nationalgeographic.com/science/article/news-alexandria-egypt-coffin-sarcophagus-archaeology", "quote": "some 30 tons"},
+  {"claim": "It lay about 15 feet (about 4.6 m) below the modern street", "source": "National Geographic, 17 Jul 2018", "url": "https://www.nationalgeographic.com/science/article/news-alexandria-egypt-coffin-sarcophagus-archaeology", "quote": "just 15 feet below the modern street surface"},
+  {"claim": "It is about 2,000 years old, from the Ptolemaic period", "source": "National Geographic, 17 Jul 2018", "url": "https://www.nationalgeographic.com/science/article/news-alexandria-egypt-coffin-sarcophagus-archaeology", "quote": "some 2,000 years old"},
+  {"claim": "Size 2.7 by 1.5 by 1.8 metres", "source": "Live Science, O. Jarus, Jul 2018", "url": "https://www.livescience.com/63110-mysterious-black-sarcophagus-opened.html", "quote": "nearly 9 feet long, 5 feet wide and 6 feet tall (2.7 by 1.5 by 1.8 meters)"},
+  {"claim": "Found by ministry archaeologists in the Sidi Gaber district before construction", "source": "Live Science, Jul 2018", "url": "https://www.livescience.com/63110-mysterious-black-sarcophagus-opened.html", "quote": "inspecting an area of land in the Sidi Gaber district of Alexandria before construction took place"},
+  {"claim": "A thick layer of mortar suggested it had never been opened since the burial (Mostafa Waziri)", "source": "Live Science, Jul 2018", "url": "https://www.livescience.com/63110-mysterious-black-sarcophagus-opened.html", "quote": "was never opened after it was buried"},
+  {"claim": "It was opened on 19 July 2018: three adult skeletons in red sewage water, one with an arrow wound, perhaps soldiers", "source": "National Geographic, editor's note; Live Science", "url": "https://www.nationalgeographic.com/science/article/news-alexandria-egypt-coffin-sarcophagus-archaeology", "quote": "three adult individuals"},
+  {"claim": "The skeletons may be soldiers; one suffered a blow from an arrow", "source": "Live Science, Jul 2018", "url": "https://www.livescience.com/63110-mysterious-black-sarcophagus-opened.html", "quote": "may be those of soldiers"},
+  {"claim": "People speculated it held Alexander the Great, whose tomb has never been found", "source": "National Geographic, 17 Jul 2018", "url": "https://www.nationalgeographic.com/science/article/news-alexandria-egypt-coffin-sarcophagus-archaeology", "quote": "perhaps even that of Alexander the Great"},
+  {"claim": "Jokes and speculation about a curse", "source": "National Geographic, 17 Jul 2018; Live Science", "url": "https://www.nationalgeographic.com/science/article/news-alexandria-egypt-coffin-sarcophagus-archaeology", "quote": "countless mummy jokes about the curse it may unleash"},
+  {"claim": "An online petition asked to drink the liquid from the sarcophagus", "source": "National Geographic, 17 Jul 2018 (links the change.org petition)", "url": "https://www.nationalgeographic.com/science/article/news-alexandria-egypt-coffin-sarcophagus-archaeology", "quote": "(as summarised by the fetch tool, not verbatim) the page links a change.org petition to drink the 'mummy juice'"}
+ ],
+ "unsure": [
+  "The petition's signature count (tens of thousands, from memory) was not confirmed on an opened page, so no number is given.",
+  "Mostafa Waziri's famous remark that the world had not fallen into darkness was not on the pages opened, so it is not quoted; 'And the world went on' is the narrator's own line.",
+  "The working angle's length of 2.65 m is replaced by Live Science's 2.7 m; the narration says 'nearly three metres'.",
+  "Later lab results on the three people (ages, a woman among them, a healed hole in one skull, small gold sheets) were reported by the ministry in August 2018 but not opened this session, so they are left out. 'Perhaps soldiers' was the ministry's first reading and may be outdated: check before release.",
+  "The Ministry of Antiquities' own statements (Arabic, on its social pages) were not opened; both sources report them.",
+  "Beat order differs slightly from the FK plan: the opening (where it stands) comes before side three, because the petition only began after the red liquid was seen.",
+  "geo is central Sidi Gaber, Alexandria (about 31.22 N, 29.94 E), not read from a page."
+ ],
+ "overlap": "none"
+}

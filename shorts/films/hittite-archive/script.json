@@ -1,0 +1,86 @@
+{
+ "id": "hittite-archive",
+ "code": "18.72",
+ "series": "Just In",
+ "format": "JI",
+ "engine": "engine-lw",
+ "title": "A 3,400-Year-Old Tablet Records a Baby Princess's Death",
+ "hook": "131 new tablets. One epidemic.",
+ "claim": "Do newly found Hittite tablets record an epidemic at court and the death of an infant princess?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Announced in October {2026|twenty twenty-six}: a royal archive of the Hittite empire. One clay tablet records the death of a baby princess."
+  },
+  {
+   "say": "The site is Kayalıpınar in central Turkey, once the Hittite city of Samuha. Çiğdem Maner of Koç University leads the dig."
+  },
+  {
+   "say": "This season: {131|a hundred and thirty-one} tablets and fragments. With last year's {53|fifty-three}, that makes {184|a hundred and eighty-four}. About {3,400|three thousand four hundred} years old, in Hittite and Hurrian."
+  },
+  {
+   "say": "They read like a palace inbox. Generals in the west report enemies all around and ask for soldiers, horses and chariots."
+  },
+  {
+   "say": "And a fever is spreading among the children. Omens are read for a princess still at the breast. Another tablet records her funeral."
+  },
+  {
+   "say": "Now the caution. These are first readings, by the excavators themselves. The full texts are not yet published or checked by others."
+  },
+  {
+   "say": "So, an epidemic at a Hittite court, written down as it happened? Plausible. The tablets are real. The readings must be published."
+  },
+  {
+   "say": "Someone pressed that news into wet clay. Too early to call? Tell us."
+  }
+ ],
+ "shots": [
+  "HOOK, bulletin look: date line 'ANNOUNCED OCTOBER 2026'. Huge text '131 new tablets. One epidemic.' The striking image: one small pillow-shaped clay tablet, covered in rows of wedge marks (cuneiform), lit warm against a dark ground, drawn large and off-centre. Series badge 'Just In'.",
+  "Map of Turkey (Anatolia) with a pin in the centre-east: label 'Kayalıpınar (ancient Samuha)', small label 'Sivas province'. Credit line as a chip: 'Dig led by Çiğdem Maner, Koç University'.",
+  "Counting scene: tablets drop into a tray as small clay rectangles. Count to '131' (label 'this season, tablets and fragments'), then '+ 53 last year', then the total lands big: '184'. Under it when said: 'about 3,400 years old' and two tags 'HITTITE' and 'HURRIAN'.",
+  "'A palace inbox': three tablets laid out like letters. The first opens into a simple map of Anatolia with arrows closing in from the west, label 'letter from the generals'. Three icons count in as they are said: soldiers (spears), horses, chariots (a two-wheeled chariot).",
+  "Quiet scene. One tablet alone. Small marks for 'fever among the children'; a bird in flight (the diviners watched birds for omens) crossing the frame; then a second tablet slides beside the first, label 'her funeral rites'. No figures of the child are drawn. Tags: 'omens read for an infant princess', 'a later tablet: her death'.",
+  "Claimed versus checked, two columns. CLAIMED: 'royal archive, 184 tablets', 'epidemic among children', 'death of an infant princess', 'letters from generals'. CHECKED: 'tablets found: yes', 'full texts published: not yet', 'read by other specialists: not yet'. A tag: 'excavators' first readings'.",
+  "Verdict scene: question 'An epidemic at a Hittite court, written down?' Verdict: Plausible. Sub lines: 'The tablets are real.' / 'The readings are not published yet.'",
+  "Close on a thumb-sized patch of wet clay with a stylus pressing the last wedge. Closing question card: 'Too early to call?'"
+ ],
+ "geo": {
+  "lat": 39.62,
+  "lon": 36.52,
+  "label": "Kayalıpınar (ancient Samuha)",
+  "region": "Sivas province, Turkey"
+ },
+ "data": {
+  "announced": "October 2026 (news reports from 9 October 2026)",
+  "by": "Kayalıpınar excavation led by Assoc. Prof. Çiğdem Maner, Koç University, with the permission of Turkey's Ministry of Culture and Tourism",
+  "published": "press and agency reports only; no full publication of the texts yet",
+  "tablets_this_season": 131,
+  "tablets_last_year": 53,
+  "tablets_total": 184,
+  "age_years": "about 3,400",
+  "king": "Tudhaliya II (the reports' dating)",
+  "languages": [
+   "Hittite",
+   "Hurrian"
+  ],
+  "contents": [
+   "fever epidemic among children and infants",
+   "omens for a breastfed infant princess; a tablet with her death and funeral rites",
+   "letter from generals in western Anatolia asking for soldiers, horses and chariots",
+   "a diary-style record of bird diviners' journeys"
+  ]
+ },
+ "caption": "Announced in October 2026: a Hittite royal archive in central Turkey, now 184 tablets. The excavators' first readings describe a fever among the children of the court, and the funeral of a baby princess, 3,400 years ago. The full texts are not published yet. Too early to call?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Hittites #Archaeology #Cuneiform #Turkey #WeighItYourself",
+ "sources": "Kayalıpınar (Samuha) excavation, Koç University, reported by Daily Sabah, October 2026 · History.com, Archaeology discoveries of 2026",
+ "say_as": {
+  "Kayalıpınar": "Kah-yah-luh-puh-nar",
+  "Çiğdem Maner": "Chee-dem Mah-nair",
+  "Koç": "Coach",
+  "Samuha": "Sah-moo-hah",
+  "Hurrian": "Hurry-an",
+  "Hittite": "Hit-ite"
+ }
+}

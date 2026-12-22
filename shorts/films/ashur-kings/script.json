@@ -1,0 +1,92 @@
+{
+ "id": "ashur-kings",
+ "code": "18.75",
+ "series": "Just In",
+ "format": "JI",
+ "engine": "engine-lw",
+ "title": "Three Kings Assyria Erased From Its Own List",
+ "hook": "Three kings. Erased on purpose.",
+ "claim": "Were three kings of Assyria cut from the official king list by their rivals?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Three kings of Assyria have just turned up. Not in a tomb. In the gaps of the official list of kings."
+  },
+  {
+   "say": "The Assyrian King List survives in {3|three} cuneiform copies. Scholars long treated it as the definitive record."
+  },
+  {
+   "say": "In {2026|twenty twenty-six}, Alexander Edmonds of Münster and Eckart Frahm of Yale reread a set of damaged inscriptions. They found rulers the list leaves out."
+  },
+  {
+   "say": "An Ashur-uballit dedicated a ritual vessel to the god Ashur. He was deposed in {912|nine twelve} BCE, and his royal images were smashed."
+  },
+  {
+   "say": "A Tiglath-pileser sealed a land grant, and lasted about a year. A Shalmaneser was named on a stone monument, until someone sloppily erased him."
+  },
+  {
+   "say": "Why it matters: these were not untouchable monarchs. One royal family fought itself for the throne, and the winners edited the record."
+  },
+  {
+   "say": "The caution: each king rests on a few damaged lines, and other specialists still have to test the readings."
+  },
+  {
+   "say": "Three kings, erased from their own history. Real? Plausible."
+  },
+  {
+   "say": "And if these were cut from the list, how many more are still hiding? Give us your number."
+  }
+ ],
+ "shots": [
+  "Hook. Huge 'Three kings. Erased on purpose.' Series badge 'Just In'. A tall clay tablet column, the king list, as rows of cuneiform wedges; three rows are missing, shown as three bright empty gaps that pulse.",
+  "The list. Three clay tablets side by side, label 'Assyrian King List: 3 cuneiform copies'. A ruler line down the side with 'about 1000 to 609 BCE'. Stamp 'THE OFFICIAL RECORD'. Map inset: pin at Ashur on the Tigris (35.457 N, 43.263 E), label 'Ashur, Iraq'.",
+  "Dateline '2026'. Two name chips: 'Alexander Johannes Edmonds, University of Münster' and 'Eckart Frahm, Yale University'. A magnifier passing over a cracked, worn inscription; faint wedges sharpen under the glass.",
+  "King one. A ritual vessel (a tall bowl) with a band of wedges, label 'Ashur-uballit: a vessel for the god Ashur'. Then the number '912 BCE' and the word 'deposed'; a small royal relief figure cracks into pieces ('his images were smashed').",
+  "Kings two and three. Left: a clay tablet with round seal impressions, label 'Tiglath-pileser: a land grant, about 763 to 762 BCE, about one year'. Right: a stone stele with a line of text scratched out and recut, label 'Shalmaneser: about 747 to 745 BCE, sloppily erased', small note 'recut for Tiglath-pileser III (745 to 727 BCE)'.",
+  "A family tree of crowns with crossed lines between them (rivals), three crowns greyed out. Text 'One family, fighting itself'. A hand-like chisel mark striking names out of the list.",
+  "Claim and check ledger. Claimed: 'three kings missing from the list'. Checked so far: 'read from damaged inscriptions by two Assyriologists'. Not yet: 'tested by other specialists'. A cracked tablet with only a few lines legible.",
+  "Verdict ladder, question 'Three kings erased from Assyria's list?', answer Plausible, sub 'Each rests on a few damaged lines'.",
+  "Closing question card: 'How many more are missing?' The king list again with the three gaps filled in hot colour and several more faint gaps with question marks."
+ ],
+ "geo": {
+  "lat": 35.457,
+  "lon": 43.263,
+  "label": "Ashur",
+  "region": "Iraq"
+ },
+ "data": {
+  "announced": "Archaeology Magazine, Top 10 Discoveries of 2026 (January/February 2027 issue, online 7 December 2026)",
+  "by": "Alexander Johannes Edmonds (University of Münster) and Eckart Frahm (Yale University)",
+  "published": "the journal is not named in the magazine article that was read",
+  "king_list_copies": 3,
+  "period": "Neo-Assyrian, about 1000 to 609 BCE",
+  "kings": [
+   {
+    "name": "Ashur-uballit",
+    "evidence": "inscription on a ritual vessel dedicated to the god Ashur",
+    "dates": "10th century BCE, deposed 912 BCE, royal images smashed"
+   },
+   {
+    "name": "Tiglath-pileser",
+    "evidence": "land grant on a clay tablet with royal seal impressions",
+    "dates": "about 763 to 762 BCE, about one year"
+   },
+   {
+    "name": "Shalmaneser",
+    "evidence": "stele inscription, sloppily erased and replaced with a dedication to Tiglath-pileser III (745 to 727 BCE)",
+    "dates": "about 747 to 745 BCE"
+   }
+  ]
+ },
+ "caption": "Three kings of Assyria have just turned up, and not in the ground. They were hiding in damaged inscriptions, cut from the official king list by the rivals who came after them. If three were erased, how many more are still missing?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Assyria #Mesopotamia #Cuneiform #Archaeology #WeighItYourself",
+ "sources": "Edmonds & Frahm, reported by E. A. Powell, Archaeology Magazine, Top 10 Discoveries of 2026 (January/February 2027)",
+ "say_as": {
+  "Ashur-uballit": "Ashur oo-bah-lit",
+  "Tiglath-pileser": "Tiglath pill-ee-zer",
+  "Shalmaneser": "Shal-man-ee-zer",
+  "Münster": "Moon-ster"
+ }
+}

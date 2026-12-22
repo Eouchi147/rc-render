@@ -1,0 +1,91 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "announced in December 2026: divers found submerged Bronze Age town remains",
+   "source": "Archaeology News Online Magazine, Dario Radley, 13 Dec 2026",
+   "url": "https://archaeologymag.com/2026/12/submerged-bronze-age-town-off-the-mediterranean-coast/",
+   "quote": "Divers find submerged Bronze Age town remains off the Mediterranean coast"
+  },
+  {
+   "claim": "published in Antiquity 2026; authors Runjajić, Friesem, Nickelsberg, Arkin Shalev, Levy, Yasur-Landau",
+   "source": "Archaeology News, citing the paper",
+   "url": "https://archaeologymag.com/2026/12/submerged-bronze-age-town-off-the-mediterranean-coast/",
+   "quote": "Antiquity (2026), pp. 1-10, DOI 10.15184/aqy.2026.10498 (as reported from the page by the fetch tool, not a verbatim sentence)"
+  },
+  {
+   "claim": "the paper's DOI (not opened: the fetch service was rate limited)",
+   "source": "Antiquity",
+   "url": "https://doi.org/10.15184/aqy.2026.10498",
+   "quote": "DOI 10.15184/aqy.2026.10498, as printed on the Archaeology News page; the DOI page itself could not be opened in this session"
+  },
+  {
+   "claim": "Tel Nami is a small peninsula today",
+   "source": "Archaeology News",
+   "url": "https://archaeologymag.com/2026/12/submerged-bronze-age-town-off-the-mediterranean-coast/",
+   "quote": "is currently on a small peninsula"
+  },
+  {
+   "claim": "a thriving coastal town around 1300 to 1200 BCE",
+   "source": "Archaeology News",
+   "url": "https://archaeologymag.com/2026/12/submerged-bronze-age-town-off-the-mediterranean-coast/",
+   "quote": "a thriving coastal town around 1300 to 1200 BCE"
+  },
+  {
+   "claim": "people lived there from about 2000 BCE",
+   "source": "Archaeology News",
+   "url": "https://archaeologymag.com/2026/12/submerged-bronze-age-town-off-the-mediterranean-coast/",
+   "quote": "as far back as 2000 BCE"
+  },
+  {
+   "claim": "good weather and shifting sand exposed the remains",
+   "source": "Archaeology News",
+   "url": "https://archaeologymag.com/2026/12/submerged-bronze-age-town-off-the-mediterranean-coast/",
+   "quote": "favorable weather and shifting sand temporarily exposed remains"
+  },
+  {
+   "claim": "rectangular rooms, three cist tombs (one with its capstone), 10 stone anchors, a possible coastal structure with a line of square holes running to sea",
+   "source": "Archaeology News",
+   "url": "https://archaeologymag.com/2026/12/submerged-bronze-age-town-off-the-mediterranean-coast/",
+   "quote": "Rectangular rooms, possibly door sockets, three cist tombs (one with its capstone), 10 stone anchors, and a possible coastal structure with a line of square holes running to sea (as reported from the page by the fetch tool, not a verbatim sentence)"
+  },
+  {
+   "claim": "walls 0.4 to 1.6 m below mean sea level; tombs 0.5 to 0.8 m; coastal structure 0.5 to 1.6 m",
+   "source": "Archaeology News",
+   "url": "https://archaeologymag.com/2026/12/submerged-bronze-age-town-off-the-mediterranean-coast/",
+   "quote": "Walls lie 0.4 to 1.6 m below mean sea level. Three stone cist tombs lie 0.5 to 0.8 m below sea level. (as reported from the page by the fetch tool, not a verbatim sentence)"
+  },
+  {
+   "claim": "walled section about 45 by 5 m; coastal structure about 10 by 3 m",
+   "source": "Archaeology News",
+   "url": "https://archaeologymag.com/2026/12/submerged-bronze-age-town-off-the-mediterranean-coast/",
+   "quote": "A walled section is about 45 by 5 m. The coastal structure is about 10 by 3 m. (as reported from the page by the fetch tool, not a verbatim sentence)"
+  },
+  {
+   "claim": "the walls resemble a Middle Bronze Age building on the tell, about 2000 to 1550 BCE",
+   "source": "Archaeology News",
+   "url": "https://archaeologymag.com/2026/12/submerged-bronze-age-town-off-the-mediterranean-coast/",
+   "quote": "circa 2000 to 1550 BCE"
+  },
+  {
+   "claim": "sea level is at least 2 m higher than at the end of the Bronze Age",
+   "source": "Archaeology News",
+   "url": "https://archaeologymag.com/2026/12/submerged-bronze-age-town-off-the-mediterranean-coast/",
+   "quote": "at least 2 meters higher"
+  },
+  {
+   "claim": "the coastal structure has no direct date",
+   "source": "Archaeology News",
+   "url": "https://archaeologymag.com/2026/12/submerged-bronze-age-town-off-the-mediterranean-coast/",
+   "quote": "no direct date"
+  }
+ ],
+ "unsure": [
+  "Only ONE page could be opened (Archaeology News, 13 Dec 2026): the fetch service's hourly budget ran out before the Antiquity paper (doi above), archaeology.org (16 Dec 2026) and phys.org could be read. Several numbers are the fetch tool's report of that page, not verbatim sentences. Re-check against the paper before this film is voiced.",
+  "The team's institution is left out of the narration: a search result title names a University of Haifa underwater survey, but no page saying so was opened.",
+  "geo is approximate (Tel Nami lies just south of Neve Yam on the Carmel coast); coordinates were not on a page I opened.",
+  "Wording rule applied: the paper's own title names the modern state; narration, caption, hashtags and the sources line say Palestine or cite the paper without its title.",
+  "The working title 'Announced This Month' was changed because the film will be posted after December."
+ ],
+ "overlap": "none; atlit-yam (18.32) is a different, Neolithic site on the same coast, about 5,000 years older"
+}

@@ -1,0 +1,53 @@
+{
+ "id": "endurance",
+ "code": "18.13",
+ "series": "Wreck Dive",
+ "format": "WD",
+ "engine": "engine-lw",
+ "title": "Shackleton's Captain Was Only Four Miles Off",
+ "hook": "How far off was he?",
+ "claim": "Is the wreck found in the Weddell Sea in 2022 Shackleton's Endurance?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {"say": "A captain watches his ship sink through the ice, and writes down where. {107|A hundred and seven} years later, we learned how close he was. Take a guess."},
+  {"say": "The ship is Endurance. In {1915|nineteen fifteen}, the pack ice of the Weddell Sea crushed her. All {28|twenty-eight} men got home."},
+  {"say": "Her captain, Frank Worsley, recorded the position. Then she went down. {3,008|Three thousand and eight} metres. About {9|nine} Eiffel Towers of black water."},
+  {"say": "In {2022|twenty twenty-two}, a search team went back. Underwater robots flew over the sea floor. On the {5th|fifth} of March, they found her."},
+  {"say": "She stands upright. The wheel is still in place. And arced across the stern, you can read her name. Endurance."},
+  {"say": "And the captain? He was about {4|four} miles out. On drifting ice, more than a century ago."},
+  {"say": "What is still inside her? Nobody knows. The Antarctic Treaty protects the wreck. Nothing may be touched."},
+  {"say": "So, is this truly Shackleton's ship? Established. She signed her own name."},
+  {"say": "{4|Four} miles, after {107|a hundred and seven} years. How close was your guess?"}
+ ],
+ "shots": [
+  "Surface: white pack ice, a three-masted wooden ship heeled over and half down through a crack in the ice; a small figure writes in a notebook; hook text 'How far off was he?' huge; series badge Wreck Dive; gauge at 0 m. A counter '107 years' appears. The thumbnail.",
+  "Map of Antarctica and the Weddell Sea with a pin at the wreck (about 68.7 S, 52.3 W); label 'Endurance, 1915'; ice closing on a small hull; '28 men, all home'.",
+  "The picture sinks under the ice down the water column, blue to black; the gauge runs to 3,008 m; a stack of 9 small Eiffel Towers (330 m each) from the sea floor to the ice. A small cross on the surface marked 'Worsley's position'.",
+  "2022: a polar ship in the ice at the top (S.A. Agulhas II), a cable-free robot (Sabertooth, a torpedo-shaped vehicle with lights) flying search lines over the sea floor; date '5 March 2022'; a sonar shape of a hull appears.",
+  "The wreck upright on the sea floor seen from astern: the ship's wheel, the curved stern with the word ENDURANCE arced across it, lit by the robot's lights. The most striking image of the film.",
+  "Top view map: a cross marked 'Worsley, 1915' and the wreck 'found, 2022', a short line between them labelled 'about 4 miles' (the wreck lies south of the cross). Big '4 miles'.",
+  "The wreck with a dotted protective ring around it; label 'Protected: Antarctic Treaty. Nothing may be touched.'; a question mark over the hull.",
+  "Verdict ladder: question 'Is this Shackleton's Endurance?', answer Established; sub line 'Her name is on the stern.'",
+  "The stern lettering glowing in the dark, gauge frozen at 3,008 m; closing question card: 'How close was your guess?'"
+ ],
+ "geo": {"lat": -68.74, "lon": -52.33, "label": "Endurance wreck", "region": "Weddell Sea, Antarctica"},
+ "data": {
+  "depth_m": 3008,
+  "year_lost": 1915,
+  "year_found": 2022,
+  "date_found": "5 March 2022",
+  "years_between": 107,
+  "miss_miles": 4,
+  "miss_direction": "the wreck lay south of the recorded position",
+  "crew": 28,
+  "captain": "Frank Worsley",
+  "found_by": "Endurance22 expedition (Falklands Maritime Heritage Trust), from S.A. Agulhas II, with Saab Sabertooth underwater vehicles",
+  "eiffel_height_m": 330,
+  "eiffel_count": 9
+ },
+ "caption": "In 1915 a captain wrote down where his ship sank through the Antarctic ice. In 2022 robots found Shackleton's Endurance 3,008 metres down, her name still on the stern, and we learned how close his position was. How close was your guess?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Endurance #Shackleton #Shipwreck #Antarctica #WeighItYourself",
+ "sources": "Endurance22 and Falklands Maritime Heritage Trust, 'Endurance is found', 9 Mar 2022 · Scientific American, Mar 2022"
+}

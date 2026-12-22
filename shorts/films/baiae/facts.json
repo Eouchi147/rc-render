@@ -1,0 +1,21 @@
+{
+ "checked": null,
+ "status": "DRAFT, NOT FACT CHECKED ON LIVE PAGES. The session's web fetch budget (100 an hour, shared by all workers) ran out at about 16:01 UTC. Every row in to_check is from the writer's memory and must be confirmed before the film is voiced.",
+ "facts": [],
+ "to_check": [
+  {"claim": "Baiae was the resort of the Roman rich on the Bay of Naples; Julius Caesar and Nero had villas there", "url": "https://en.wikipedia.org/wiki/Baiae", "source": "to find: Parco Archeologico dei Campi Flegrei page; ancient sources (Tacitus, Suetonius)"},
+  {"claim": "Seneca calls Baiae a place to avoid, a 'harbour (or inn) of vices' (deversorium vitiorum), and says he left the day after he arrived", "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_51", "source": "Seneca, Epistulae Morales 51"},
+  {"claim": "Hot springs, the oyster beds of the nearby Lucrine Lake, boat parties", "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_51", "source": "Seneca Letter 51 (boat parties); Pliny on Sergius Orata's oysters"},
+  {"claim": "The lower town sank because of bradyseism in the Campi Flegrei caldera; remains now lie about 4 to 6 m under water", "url": "https://en.wikipedia.org/wiki/Baiae", "source": "to find: Parco sommerso di Baia official page"},
+  {"claim": "Outlines were first noticed from the air in the 20th century (often credited to the pilot Raimondo Bucher, 1940s or 1950s), then divers surveyed", "url": "https://en.wikipedia.org/wiki/Baiae", "source": "to find; the script only says 'last century, pilots'"},
+  {"claim": "It is a protected underwater archaeological park (since 2002); statues on the seabed are replicas and the originals are in the museum in the Castle of Baia", "url": "https://en.wikipedia.org/wiki/Baiae", "source": "to find: park and museum pages"},
+  {"claim": "The ground at the Campi Flegrei is still moving today (uplift and earthquakes at Pozzuoli since 2005, strong in 2023 to 2025)", "url": "https://www.ov.ingv.it", "source": "INGV Osservatorio Vesuviano bulletins"},
+  {"claim": "Coordinates about 40.817 N, 14.070 E", "url": "https://en.wikipedia.org/wiki/Baiae", "source": "to find"}
+ ],
+ "unsure": [
+  "Nothing was opened on a live page. I chose only claims I hold with high confidence and left out the 2024 restored marble floor and the pilot's name because I could not confirm their details.",
+  "Whether Caesar's and Nero's villas were at Baiae itself or just beside it is the kind of detail a museum page should settle; ancient writers place both there.",
+  "'A few metres down' and the shot label 'about 5 m' need the park's own figure."
+ ],
+ "overlap": "none: the catalogue's drowned-coasts film is about Ice Age sea level; this is one Roman town and a volcano"
+}

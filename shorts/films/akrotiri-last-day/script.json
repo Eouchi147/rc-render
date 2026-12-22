@@ -1,0 +1,91 @@
+{
+ "id": "akrotiri-last-day",
+ "code": "18.06",
+ "series": "Last Day",
+ "format": "POV",
+ "engine": "engine-lw",
+ "title": "The Buried Town Where Nobody Died",
+ "hook": "A buried town. No bodies.",
+ "claim": "Did the people of Akrotiri get out before the volcano buried their town?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "About {3,600|thirty-six hundred} years ago. You live in Akrotiri, on the island of Thera. The ground has been shaking for days."
+  },
+  {
+   "say": "Your street is paved. Your house is three storeys high, its walls painted with blue monkeys. Drains run under the road."
+  },
+  {
+   "say": "Now smoke rises from the mountain. You pack what you can carry. You take the jewellery. You leave the big jars of barley and beans."
+  },
+  {
+   "say": "You go, perhaps by boat. When the shaking eases, some of you return to rebuild. Then it starts again. This time you leave for good."
+  },
+  {
+   "say": "Then Thera explodes. Ash and pumice bury the town, about {60|sixty} metres deep in places."
+  },
+  {
+   "say": "Digging began in {1967|nineteen sixty-seven}. So far: painted rooms, pots, the hollows of wooden beds. Almost no jewellery. And not one victim of the eruption."
+  },
+  {
+   "say": "So, did Akrotiri get out in time? Strong evidence. But only about a tenth of the town has been dug. What became of its people, nobody knows."
+  },
+  {
+   "say": "A whole town read the warning and walked away from everything it had built. Would you have left?"
+  }
+ ],
+ "shots": [
+  "Hook. Huge text 'A buried town. No bodies.' Series badge 'Last Day'. Map of the Aegean with a pin on Thera (Santorini), label 'Akrotiri, Thera'. A time marker 'about 3,600 years ago' (count to 3,600). The horizon line shakes (use the 'hit' move) as 'shaking' is said.",
+  "The town in section: a street of flat-roofed houses, one drawn three storeys high with a small label '3 storeys'. Inside one room a wall painting in flat colour: blue monkeys climbing (simple blue silhouettes). Under the paved street a drain line draws in as 'drains' is said. Labels: 'paved street', 'wall paintings', 'drains'.",
+  "The volcano behind the town: a thin smoke plume rising as 'smoke' is said. Foreground: a small bundle and a row of big storage jars; the jars stay, label 'barley and beans, left in the jars'. A small box labelled 'jewellery' slides out of frame as 'jewellery' is said.",
+  "Sea level view: small boats leaving the shore to the right, tagged 'perhaps by boat'. Then figures come back, a ladder against a wall, label 'they return to rebuild'. The frame shakes again on 'starts again'; boats leave once more, label 'they leave for good'. The town is now empty: no figures.",
+  "The eruption: the mountain bursts, a tall dark column, ash falling over the whole frame. A depth bar grows beside the town from 0 to 60 m (count 0 to 60, unit 'm of ash and pumice, in places') until the houses are covered.",
+  "Cut to a section through the ash: the buried houses under a thick pale layer, a trench cut down from the top, label 'excavation since 1967' (year counts up to 1967). A checklist fills in as each is said: 'painted rooms' tick, 'pots' tick, 'hollows of wooden beds' tick, 'jewellery: almost none', then 'victims of the eruption: 0' with the zero large, in the hot colour.",
+  "Verdict ladder at 'Strong evidence'. Question line: 'Did Akrotiri get out in time?'. Sub lines: 'Only about a tenth of the town has been dug.' and 'Their fate at sea: unknown.' Optional small plan of the town with one tenth shaded.",
+  "Last image: the empty street, doors open, a single jar left on a step; calm sea, no boats. The question card: 'Would you have left?'"
+ ],
+ "geo": {
+  "lat": 36.3514,
+  "lon": 25.4036,
+  "label": "Akrotiri, Thera (Santorini)",
+  "region": "Aegean Sea, Greece"
+ },
+ "data": {
+  "eruption_date": "between about 1620 and 1530 BCE (debated); say 'about 3,600 years ago'",
+  "storeys": 3,
+  "ash_depth_m": 60,
+  "ash_note": "some 200 feet of ash and pumice, in places",
+  "dig_began": 1967,
+  "first_excavator": "Spyridon Marinatos",
+  "excavated_share": "about 10 per cent",
+  "wall_paintings_named": [
+   "Blue Monkeys (Room Beta 6)",
+   "The Fisherman (not in the narration, usable as a picture detail)"
+  ],
+  "left_behind": [
+   "storage jars with barley and fava beans",
+   "pottery",
+   "furniture (hollows cast in plaster: beds, tables, stools)"
+  ],
+  "taken": [
+   "jewellery and other valuables"
+  ],
+  "sequence": [
+   "earth rumbles for days, smoke from the volcano",
+   "people pack, store what they cannot carry, leave (the article says by boat to nearby islands; treat as likely, not proven)",
+   "tremors ease, residents return and gather materials to rebuild",
+   "ground trembles again, they leave a second time",
+   "eruption buries the town"
+  ],
+  "victims_found": 0
+ },
+ "caption": "A Bronze Age town was buried under volcanic ash about 3,600 years ago, and nobody has ever found a victim there. Akrotiri, on Santorini, had three-storey houses, painted walls and drains under the streets. The jars of barley are still there. The jewellery is gone. Would you have left in time?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Akrotiri #Santorini #BronzeAge #Archaeology #WeighItYourself",
+ "sources": "Excavations at Akrotiri, Thera (Archaeological Society at Athens; S. Marinatos from 1967, C. Doumas) · Smithsonian Magazine, Greece's own Pompeii (interviews with L. Zorzos and M. Nikolaidou)",
+ "say_as": {
+  "Akrotiri": "Ah-kro-TEE-ree",
+  "Thera": "THEE-ra"
+ }
+}

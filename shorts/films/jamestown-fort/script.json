@@ -1,0 +1,48 @@
+{
+ "id": "jamestown-fort",
+ "code": "18.38",
+ "series": "Lost and Found",
+ "format": "LF",
+ "engine": "engine-lw",
+ "title": "The Fort Everyone Said the River Had Taken",
+ "hook": "The river took it? No.",
+ "claim": "Did the James River wash away James Fort, the 1607 English fort at Jamestown?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {"say": "For generations, visitors to Jamestown heard the same thing. The first fort is gone. The river took it."},
+  {"say": "Jamestown, Virginia. In {1607|sixteen oh seven}, English settlers built a wooden fort here, on an island in the James River."},
+  {"say": "Inside its walls they dug wells, raised houses, and buried their dead. Then the fort fell out of use, and out of sight."},
+  {"say": "The river kept eating the island. About {20|twenty} acres went. So the story settled: the fort was under water."},
+  {"say": "One archaeologist doubted it. On the {4th|fourth} of April, {1994|nineteen ninety-four}, William Kelso started digging between the old church tower and the river."},
+  {"say": "He was hunting for stains. Dark circles in the soil, where wooden posts had rotted away. Post holes. Then ditches. Then the line of a wall."},
+  {"say": "Since then: wells, graves, foundations, and more than {4 million|four million} objects. So, did the river take the fort? Established: no."},
+  {"say": "Everyone was pointing at the water. The fort was under the grass behind them. Which lost place would you dig for?"}
+ ],
+ "shots": [
+  "HOOK, the thumbnail: a wide brown river under a big sky; on the bank a small crowd, every arm pointing out at the water. A dotted fort outline floats on the river with the label 'James Fort: lost to the river'. Huge text 'THE RIVER TOOK IT?' then a stamp 'NO.' Series badge.",
+  "Map: east coast of North America, zoom to Virginia; pin on an island in the James River, label 'Jamestown 1607'. A small wooden palisade fort is drawn on the island's river shore (early accounts describe three sides: see facts.json before drawing the shape).",
+  "Inside the fort, simple cutaway: a round well shaft, the timber frames of two houses, a row of small grave outlines. Labels 'wells', 'houses', 'graves'. Then the timber fades away until only grass is left.",
+  "The shoreline creeps inland, bite by bite; a counter runs to 'about 20 acres lost'. The dotted fort outline slides out over the water with a question mark. Label 'under water?'.",
+  "Date card '4 April 1994'. A single figure with a shovel on the grass between a ruined brick church tower and the river. Labels 'William Kelso', 'church tower', 'James River'.",
+  "Top-down view of a square trench: orange clay. Dark circles appear one by one in a row, label 'post holes'. A dark band appears, label 'ditch'. Then the circles join into one long straight line, label 'a wall line'.",
+  "A finds counter runs up to '4,000,000+ objects' with icons for a well, graves and foundations. Verdict ladder: Established. Question line 'Did the river take the fort?' Answer 'No.'",
+  "The opening picture again, but now the fort outline glows under the grass right behind the pointing crowd. Closing question card: 'Which lost place would you dig for?'"
+ ],
+ "geo": {"lat": 37.2087, "lon": -76.7783, "label": "Jamestown", "region": "Virginia, USA"},
+ "data": {
+  "built": 1607,
+  "belief": "the 1607 fort was submerged in the James River",
+  "eroded_acres": 20,
+  "dig_started": "4 April 1994",
+  "dig_place": "between the church tower and the James River",
+  "found_by": "William Kelso, Jamestown Rediscovery",
+  "features": ["post holes", "ditches", "wells", "foundations", "graves", "pits"],
+  "artifacts": "more than 4 million",
+  "striking_image": "a crowd pointing at the river while the fort outline glows under the grass behind them"
+ },
+ "caption": "For generations, visitors to Jamestown were told that the first English fort had washed into the James River. In 1994 one archaeologist started digging between the church tower and the water, and the fort was under the grass. Which lost place would you dig for?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Jamestown #Virginia #Archaeology #History #WeighItYourself",
+ "sources": "Jamestown Rediscovery (Historic Jamestowne), History of Jamestown Rediscovery"
+}

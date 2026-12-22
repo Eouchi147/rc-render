@@ -1,0 +1,78 @@
+{
+ "id": "port-royal",
+ "code": "18.15",
+ "series": "Last Day",
+ "format": "POV",
+ "engine": "engine-lw",
+ "title": "11:43: The Minute Port Royal Sank",
+ "hook": "You have until 11:43.",
+ "claim": "Did Port Royal slide into the sea at 17 minutes to noon on 7 June 1692?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "It is {7 June 1692|the seventh of June, sixteen ninety-two}. You live in Port Royal, Jamaica. Sailors call it the wickedest city on Earth."
+  },
+  {
+   "say": "A morning like any other. On your street, one brick building holds a tavern, a pipe shop and a cobbler."
+  },
+  {
+   "say": "Then, just before noon, the ground starts to move."
+  },
+  {
+   "say": "The houses do not simply fall. They slide, street after street, into the sea. Then a great wave comes in."
+  },
+  {
+   "say": "About {2,000|two thousand} people die within minutes. Thousands more will follow, from injuries and disease."
+  },
+  {
+   "say": "How do we know the minute? A brass pocket watch, made in Amsterdam in {1686|sixteen eighty-six}, came up in {1959|nineteen fifty-nine}. Its hands had stopped at {11:43|seventeen minutes to noon}."
+  },
+  {
+   "say": "Later digs found the town still down there: brick houses, a ship in the ruins of one, and people who never got out."
+  },
+  {
+   "say": "Did the town go under at that very minute? Strong evidence. A stopped watch is a witness, not proof."
+  },
+  {
+   "say": "You had no warning. Where would you have run: to the ships, or inland?"
+  }
+ ],
+ "shots": [
+  "Hook. Huge '11:43' and the line 'You have until 11:43.' Series badge 'Last Day'. A clock face at 11:42, second hand moving. Below: a sand spit town seen from the sea, brick houses and masts, label 'Port Royal, Jamaica, 7 June 1692'. Map inset: Jamaica with a pin on the tip of the spit at 17.937 N, 76.841 W.",
+  "The morning. A street front in section: one brick building with three doors labelled 'tavern', 'pipe shop', 'cobbler' (from the dig: one building held all three). Clay pipes in a row, a tankard, a shoe last as small icons. Masts behind the roofs. Clock at about 9.",
+  "The clock hand reaches 17 minutes to noon. The ground line under the houses starts to ripple; the whole frame shakes once ('hit' move). Text 'just before noon'.",
+  "The slide. The row of brick houses tilts and slides down to the left under a rising water line, one after another, still whole. Then a single big wave line sweeps in from the sea side. Keep it graphic: houses and water, no people.",
+  "Number scene: count 0 to 2,000, label 'people, within minutes'. Under it, smaller: 'thousands more from injuries and disease'. The town's outline now under the water line, only two or three roofs left above it.",
+  "The witness. A brass pocket watch, large, off-centre, rising from the seabed. Labels on the words: 'made in Amsterdam, 1686', then '1959, brought up from the harbour'. Its hands at 11:43; the digits '11:43' appear when the narrator says 'seventeen minutes to noon'.",
+  "Under water, in section: brick walls and floors on the seabed, a ship's hull lying across the ruins of one house, labels 'brick houses', 'a ship in the ruins'. Small line: 'excavated 1981 to 1990, Texas A&M, Institute of Nautical Archaeology, Jamaica National Heritage Trust'.",
+  "Verdict ladder, question 'Under at 11:43?', answer Strong evidence, sub 'One stopped watch, and letters that say: just before noon'.",
+  "Closing question card: 'Where would you have run?' with two choices drawn as arrows: 'to the ships' (masts) and 'inland' (the sand spit leading away). The watch small in the corner, stopped."
+ ],
+ "geo": {
+  "lat": 17.937,
+  "lon": -76.841,
+  "label": "Port Royal",
+  "region": "Jamaica"
+ },
+ "data": {
+  "date": "7 June 1692",
+  "time_on_watch": "11:43 (17 minutes to noon)",
+  "dead_at_once": 2000,
+  "watch": {
+   "found": 1959,
+   "made": "Amsterdam, 1686",
+   "metal": "brass"
+  },
+  "dig": "1981 to 1990, Institute of Nautical Archaeology, Texas A&M University, Jamaica National Heritage Trust",
+  "building": [
+   "tavern",
+   "pipe shop",
+   "cobbler"
+  ]
+ },
+ "caption": "It is 7 June 1692 and you live in Port Royal, Jamaica, the town sailors called the wickedest on Earth. Just before noon, whole streets slide into the sea. A brass pocket watch brought up in 1959 had stopped at 17 minutes to noon. With no warning, where would you have run: to the ships, or inland?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#PortRoyal #Jamaica #SunkenCity #Earthquake #WeighItYourself",
+ "sources": "Institute of Nautical Archaeology, Port Royal Project (with Texas A&M University and the Jamaica National Heritage Trust) · National Geographic History"
+}

@@ -1,0 +1,74 @@
+{
+ "id": "great-zimbabwe",
+ "code": "18.27",
+ "series": "Lost and Found",
+ "format": "LF",
+ "engine": "engine-lw",
+ "facts_pending": true,
+ "title": "The Stone City They Refused to Credit",
+ "hook": "The city they refused to credit.",
+ "claim": "Was Great Zimbabwe built by Africans, the ancestors of the Shona?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "For a century, colonial writers insisted Africans could not have built this African city."
+  },
+  {
+   "say": "Great Zimbabwe. From the {11th|eleventh} century, ancestors of the Shona raised a granite capital here. More than {10,000|ten thousand} people lived in it."
+  },
+  {
+   "say": "Its great wall rises up to {11|eleven} metres with no mortar. Its traders handled gold, and porcelain from as far as China."
+  },
+  {
+   "say": "By about {1450|fourteen fifty} it was abandoned. In {1871|eighteen seventy-one}, explorer Karl Mauch declared it the Queen of Sheba's palace."
+  },
+  {
+   "say": "Colonial Rhodesia loved that story. Early diggers hunted for foreign builders and shovelled away layers of African remains."
+  },
+  {
+   "say": "In {1929|nineteen twenty-nine}, Gertrude Caton-Thompson ran the honest test. She dug a part no one had disturbed and dated what lay beneath."
+  },
+  {
+   "say": "Not one item pointed anywhere but to African builders and a medieval date. Later radiocarbon dates agreed."
+  },
+  {
+   "say": "White-ruled Rhodesia still pressed its museums to blur the answer into the {1970s|nineteen seventies}. Who built it? The ancestors of the Shona. Established."
+  },
+  {
+   "say": "In {1980|nineteen eighty}, a new country took the city's name: Zimbabwe. What else has been credited to the wrong people?"
+  }
+ ],
+ "shots": [
+  "Hook. Huge 'The city they refused to credit.' Series badge 'Lost and Found'. A long curved dry stone wall in warm granite, drawn course by course, rising out of dark; a red colonial stamp 'NOT AFRICAN' sits across it, then cracks.",
+  "Where and when. Map of southern Africa, pin at Great Zimbabwe (20.27 S, 30.93 E), label 'Great Zimbabwe, near Masvingo'. A time bar '11th to 15th century'. Counter climbing to 'more than 10,000 people'. Name chip 'Ancestors of the Shona'.",
+  "The wall. Side elevation of the Great Enclosure wall with a human figure for scale and a bracket 'up to 11 m'. Close view: granite blocks fitted in courses, label 'no mortar'. Trade inset: a gold bead, glass beads and a sherd of Chinese porcelain, an arrow in from the Indian Ocean coast.",
+  "Lost. Dateline 'about 1450: abandoned', the city greying out. Then '1871', name chip 'Karl Mauch, explorer', and a storybook crown labelled 'Queen of Sheba?' with a large question mark.",
+  "The damage. A cross section of ground under the wall: clean layers of earth, then a shovel cutting them away; label 'early digs removed the upper layers'. Stamp 'THE STORY CAME FIRST'.",
+  "Found. Dateline '1929'. Name chip 'Gertrude Caton-Thompson, archaeologist'. A neat square trench in undisturbed ground, layers numbered from the top down, small finds (beads, pottery) pinned to their layers.",
+  "The result. Two tick rows: 'Builders: African' and 'Date: medieval'. Her finds laid in a row with all arrows pointing the same way. A small flask icon 'radiocarbon: agrees'.",
+  "Verdict ladder, question 'Built by the ancestors of the Shona?', answer Established, sub 'Excavation, 1929; radiocarbon since'. Small note above: 'Rhodesia pressed museums to keep it vague, into the 1970s'.",
+  "Closing question card: 'What else has been credited to the wrong people?' The conical tower and the great wall in full warm light, dateline '1980' and the word 'Zimbabwe' rising from the stone."
+ ],
+ "geo": {
+  "lat": -20.27,
+  "lon": 30.93,
+  "label": "Great Zimbabwe",
+  "region": "Zimbabwe"
+ },
+ "data": {
+  "peak": "11th to 15th century; more than 10,000 people (PENDING)",
+  "wall": "Great Enclosure outer wall up to 11 m high, dry stone, no mortar (PENDING)",
+  "lost": "abandoned about 1450; from 1871 credited to foreigners (Karl Mauch, the Queen of Sheba story)",
+  "found": "Gertrude Caton-Thompson, 1929: excavation of undisturbed deposits; African builders, medieval date"
+ },
+ "caption": "For a century, colonial writers said Africans could not have built this African city. Then one careful dig asked the ground instead of the legend. Who built Great Zimbabwe? What else has been credited to the wrong people?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#GreatZimbabwe #Zimbabwe #AfricanHistory #Archaeology #WeighItYourself",
+ "sources": "UNESCO World Heritage Centre, Great Zimbabwe National Monument; G. Caton-Thompson, The Zimbabwe Culture (1931). PENDING: no page was opened this session.",
+ "say_as": {
+  "Mauch": "Mowkh",
+  "Shona": "Show-na",
+  "Caton-Thompson": "Kay-ton Tom-son"
+ }
+}

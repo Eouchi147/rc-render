@@ -1,0 +1,95 @@
+{
+ "id": "sudan-pyramids",
+ "code": "18.05",
+ "series": "Pick One",
+ "format": "VS",
+ "engine": "engine-lw",
+ "title": "Which Country Has More Pyramids: Egypt or Sudan?",
+ "hook": "Egypt or Sudan? Pick one.",
+ "claim": "Does Sudan have more pyramids than Egypt?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Which country has more pyramids? Egypt, or Sudan? Pick now."
+  },
+  {
+   "say": "Egypt. Home of Giza, and the most famous tombs on Earth. Nobody agrees on the exact total, but about {118|a hundred and eighteen} is the usual count."
+  },
+  {
+   "say": "Sudan. Next door, further up the Nile. Once the heart of the kingdom of Kush, whose kings conquered Egypt and ruled it for nearly a century."
+  },
+  {
+   "say": "Locked in? Three. Two. One."
+  },
+  {
+   "say": "Sudan. Around {255|two hundred and fifty-five} pyramids. More than twice as many."
+  },
+  {
+   "say": "They are smaller and far steeper than Egypt's, about {6|six} to {30|thirty} metres tall, built over centuries for the kings and queens of Kush."
+  },
+  {
+   "say": "More than {200|two hundred} stand at a single place: Meroe, the kingdom's last capital."
+  },
+  {
+   "say": "So, does Sudan really beat Egypt? Established. The exact numbers move, because many are ruined and experts count differently."
+  },
+  {
+   "say": "The country with the most pyramids is not the one on the postcards. Did you pick Sudan? Be honest."
+  }
+ ],
+ "shots": [
+  "Split screen, the film's thumbnail: left half EGYPT with one broad smooth-sided pyramid (Giza profile), right half SUDAN with a tight cluster of small steep pyramids. Huge hook text 'Egypt or Sudan?' and 'Pick one.' Series badge 'Pick One'. Letters A (Egypt) and B (Sudan) on the two halves.",
+  "Egypt's half takes the frame: one broad pyramid, label 'Giza'. Count up 0 to 118 when 'a hundred and eighteen' is said, with small line 'about 118: the usual count, disputed'.",
+  "Map of the Nile running north to the Mediterranean: Egypt at the top, Sudan below (upstream is south). Pin at Meroe (16.94 N, 33.75 E), label 'Kingdom of Kush'. Small Giza pin far north for distance. Line 'ruled Egypt for nearly a century, from 747 BCE'.",
+  "Countdown ring 3, 2, 1 tied to the words Three, Two, One, with the two options side by side: A Egypt, B Sudan. Text 'Locked in?'",
+  "Sudan wins: B lights up, A dims. Two fields of pyramid marks grow at the same scale: 118 broad marks for Egypt, 255 steep marks for Sudan. Count to 255. Text 'more than twice as many'.",
+  "Two silhouettes on one ground line, same scale idea: a Kushite pyramid with sides at about 70 degrees, 6 to 30 m tall, on a small base, beside an Egyptian profile with sides at about 40 to 50 degrees and a footprint at least five times larger. A standing person for scale. Labels 'about 70°', '6 to 30 m', 'kings and queens of Kush'.",
+  "A wide field of more than 200 small steep pyramids in ragged rows on sand, some with broken tops (many are ruined). Label 'Meroe', line 'more than 200 here', 'last capital of Kush'.",
+  "Verdict ladder: Established. Question above: 'More pyramids in Sudan than in Egypt?' Sub lines: 'Exact counts differ:' / 'many are ruined.'",
+  "A postcard of Giza's broad pyramid slides away to reveal the steep pyramids of Meroe at dusk. Closing question card: 'Did you pick Sudan?' / 'Be honest.'"
+ ],
+ "geo": {
+  "lat": 16.9375,
+  "lon": 33.7486,
+  "label": "Meroe",
+  "region": "Sudan"
+ },
+ "data": {
+  "options": [
+   {
+    "name": "Egypt",
+    "value": 118,
+    "unit": "pyramids (the usual count; disputed)"
+   },
+   {
+    "name": "Sudan",
+    "value": 255,
+    "unit": "pyramids (about; counts run from 220 to 255)"
+   }
+  ],
+  "winner": "Sudan",
+  "kush_height_m": [
+   6,
+   30
+  ],
+  "kush_side_angle_deg": 70,
+  "egypt_side_angle_deg": [
+   40,
+   50
+  ],
+  "meroe_count": "more than 200",
+  "kush_conquered_egypt": "747 BCE, ruled nearly a century",
+  "giza": {
+   "lat": 29.979,
+   "lon": 31.134
+  }
+ },
+ "caption": "Egypt or Sudan: which country has more pyramids? It is Sudan, by a long way: around 255, built for the kings and queens of Kush, against roughly 118 in Egypt. They are smaller and much steeper, and more than 200 stand at one place, Meroe. Did you pick Sudan? Be honest.\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Pyramids #Sudan #Egypt #Kush #WeighItYourself",
+ "sources": "UNESCO World Heritage List 1336, Island of Meroe · National Geographic, Sudan's pyramids of Kush · Live Science, How many ancient Egyptian pyramids are there? (Lightbody, Roth)",
+ "say_as": {
+  "Meroe": "Merro-ee"
+ }
+}

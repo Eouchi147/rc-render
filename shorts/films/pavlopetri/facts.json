@@ -1,0 +1,69 @@
+{
+ "checked": "2026-12-22",
+ "note": "Only headlines returned by search could be read for this film: the session's web-fetch budget (100 an hour, shared by all workers) was used up. Rows marked 'unchecked' are from the writer's memory and need one read of the page named before the film is voiced or posted.",
+ "facts": [
+  {
+   "status": "headline only",
+   "claim": "Pavlopetri is about 5,000 years old and is called the world's oldest submerged town by the teams that surveyed it",
+   "source": "Phys.org, 2009 (University of Nottingham release)",
+   "url": "https://phys.org/news174906146.html",
+   "quote": "Headline as returned by search: World's oldest submerged town dates back 5,000 years"
+  },
+  {
+   "status": "headline only",
+   "claim": "The universities describe it as the world's oldest known submerged town",
+   "source": "University of Southampton news, October 2009",
+   "url": "https://www.southampton.ac.uk/news/2009/10/secrets-of-the-worlds-oldest-known-submerged-town.page",
+   "quote": "Page address as returned by search: secrets of the worlds oldest known submerged town"
+  },
+  {
+   "status": "unchecked",
+   "claim": "Found in 1967 by the oceanographer Nicholas Flemming (the 1968 Cambridge mapping is in data only, not spoken)",
+   "source": "University of Nottingham, Pavlopetri project",
+   "url": "https://nottingham.ac.uk/pavlopetri/projectoverview2009-2013.aspx",
+   "quote": "NOT CHECKED (fetch budget ran out): from memory, to verify on this page"
+  },
+  {
+   "status": "unchecked",
+   "claim": "At least 15 buildings, streets, courtyards, cist graves and chamber tombs, in 3 to 4 m of water",
+   "source": "Wikipedia, Pavlopetri",
+   "url": "https://en.wikipedia.org/wiki/Pavlopetri",
+   "quote": "NOT CHECKED (fetch budget ran out): from memory, to verify on this page"
+  },
+  {
+   "status": "unchecked",
+   "claim": "Submerged around 1000 BCE, probably by earthquakes",
+   "source": "Wikipedia, Pavlopetri",
+   "url": "https://en.wikipedia.org/wiki/Pavlopetri",
+   "quote": "NOT CHECKED (fetch budget ran out): from memory, to verify on this page"
+  },
+  {
+   "status": "unchecked",
+   "claim": "2009: University of Nottingham (Jon Henderson) with the Greek underwater antiquities service surveyed it with sonar; pottery showed occupation from about 3000 BCE, over 1,000 years before the Mycenaean date first given (1600 to 1100 BCE)",
+   "source": "ScienceDaily, October 2009 (University of Nottingham release)",
+   "url": "https://www.sciencedaily.com/releases/2009/10/091016101809.htm",
+   "quote": "NOT CHECKED (fetch budget ran out): from memory, to verify on this page"
+  },
+  {
+   "status": "unchecked",
+   "claim": "Threats from boats and anchors in the bay",
+   "source": "REF impact case study, University of Nottingham",
+   "url": "https://impact.ref.ac.uk/casestudies/CaseStudy.aspx?Id=28862",
+   "quote": "NOT CHECKED (fetch budget ran out): from memory, to verify on this page"
+  },
+  {
+   "status": "unchecked",
+   "claim": "Coordinates 36 31 N, 22 59 E",
+   "source": "Wikipedia, Pavlopetri",
+   "url": "https://en.wikipedia.org/wiki/Pavlopetri",
+   "quote": "NOT CHECKED (fetch budget ran out): from memory, to verify on this page"
+  }
+ ],
+ "unsure": [
+  "'Oldest sunken town' is the surveying universities' own claim; older submerged villages exist (Atlit Yam, about 9,000 years), which is why the script says 'town' with a plan and gives Strong evidence, not Established.",
+  "'More than a thousand years' rests on the old Mycenaean date (from about 1600 BCE) against the 2009 pottery (about 3000 to 2800 BCE): verify both numbers.",
+  "The 1969 paper in the sources line (Harding, Cadogan and Howell, BSA 64) is cited from memory; confirm the reference or drop it.",
+  "Whether swimming over the site is permitted today was not checked; the last beat asks it as an open question and does not state the rule."
+ ],
+ "overlap": "none: 'drowned-coasts' covers Ice Age coastlines in general, not this town"
+}

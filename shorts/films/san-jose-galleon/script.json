@@ -1,0 +1,107 @@
+{
+ "id": "san-jose-galleon",
+ "code": "18.04",
+ "series": "Your Call",
+ "format": "FK",
+ "engine": "engine-lw",
+ "title": "Who Owns a $17 Billion Shipwreck?",
+ "hook": "Four claims. One wreck.",
+ "claim": "Is the San José's cargo really worth $17 billion, and whose is it?",
+ "verdict": "Open question",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "This shipwreck may hold {$17 billion|seventeen billion dollars}. Four groups are claiming it."
+  },
+  {
+   "say": "The San José, a Spanish galleon, sank in battle with British ships off Colombia in {1708|seventeen oh eight}. About {600|six hundred} were aboard. {11|Eleven} lived."
+  },
+  {
+   "say": "Side one: Colombia. Its navy found the wreck in {2015|twenty fifteen}, {600|six hundred} metres down. By its law, the wreck is national heritage."
+  },
+  {
+   "say": "Side two: Spain. She was a warship of the Spanish state, and the grave of her crew."
+  },
+  {
+   "say": "Side three: the Qhara Qhara people of Bolivia. Their ancestors, they say, were forced to mine her silver at Potosí."
+  },
+  {
+   "say": "And an American salvage group says it found her first, in {1981|nineteen eighty-one}. It wants {$10 billion|ten billion dollars}."
+  },
+  {
+   "say": "In {2025|twenty twenty-five}, Colombia raised the first objects: a cannon, three coins, a porcelain cup. For research, it says, not treasure."
+  },
+  {
+   "say": "Is it really worth {$17 billion|seventeen billion dollars}? Open question. Nobody has counted it."
+  },
+  {
+   "say": "She still lies in the dark, with her dead. Whose is she? Your call. Comment {1|one}, {2|two} or {3|three}."
+  }
+ ],
+ "shots": [
+  "HOOK, the thumbnail: dark sea floor, the outline of a broken galleon hull with a spill of gold coins; huge text 'Four claims. One wreck.'; the figure '$17 billion' lands on 'seventeen' with a small question mark beside it (it is an estimate); series badge 'Your Call'.",
+  "Map of the Caribbean coast of Colombia: pin just off Cartagena (the wreck lies off the Baru peninsula; exact position is not published), label 'San José, 1708'. A galleon silhouette under British fire tips and sinks. Two counters: 'about 600 aboard' then '11 survived'.",
+  "Vote panel 1, big numeral 1, 'COLOMBIA'. A depth gauge runs from the surface to 600 m with the year 'found 2015' at the top; the label 'National heritage (Law 1675 of 2013)' lands on 'heritage'.",
+  "Vote panel 2, big numeral 2, 'SPAIN'. A side view of a three-masted warship with rows of gun ports (the San José carried 64 guns is NOT checked, do not label a gun count); two labels: 'A ship of the Spanish state' and 'The grave of her crew' (about 600 dead).",
+  "Vote panel 3, big numeral 3, 'QHARA QHARA, BOLIVIA'. The cone of Cerro Rico at Potosí with mine mouths; a line of silver travels from Potosí (in the Andes) to the Caribbean coast on a small South America map; label 'Forced labour in the silver mines'.",
+  "The complication, not a numbered side: a claim form stamped '1981?' ('says it found her first'), then the figure '$10 billion' counts up on 'ten billion'. Small label 'US salvage investors, in arbitration with Colombia'.",
+  "Three objects rise one by one on their words: a bronze cannon, three irregular hand-struck coins (cobs), a small porcelain cup. Dateline 'Raised November 2025'. Tag: 'Research, not treasure' in quotation marks, as Colombia's stated purpose.",
+  "Verdict ladder: 'Open question'. Question line: 'Really worth $17 billion?' Sub lines: 'Nobody has counted it.' / 'The figure is an estimate.'",
+  "The wreck in the dark, 600 m down, small and still. The three vote panels return as a stack: '1 Colombia', '2 Spain', '3 Qhara Qhara'. Closing question card: 'Whose is she? Comment 1, 2 or 3.'"
+ ],
+ "geo": {
+  "lat": 10.17,
+  "lon": -75.75,
+  "label": "off Cartagena",
+  "region": "Colombia",
+  "note": "approximate: the wreck lies off the Baru peninsula near Cartagena; the exact position is not published"
+ },
+ "data": {
+  "sides": [
+   {
+    "n": 1,
+    "name": "Colombia",
+    "case": "Its navy found the wreck in 2015; by its law (Law 1675 of 2013) it is national heritage"
+   },
+   {
+    "n": 2,
+    "name": "Spain",
+    "case": "A warship of the Spanish state, and the grave of her crew"
+   },
+   {
+    "n": 3,
+    "name": "Qhara Qhara (Bolivia)",
+    "case": "Their ancestors were forced to mine the silver at Potosí"
+   }
+  ],
+  "fourth_claim": {
+   "name": "Sea Search Armada (US salvage investors)",
+   "says": "found the wreck first, in 1981",
+   "wants": "$10 billion, in arbitration with Colombia"
+  },
+  "year_lost": 1708,
+  "year_found": 2015,
+  "depth_m": 600,
+  "aboard": "about 600",
+  "survivors": 11,
+  "value_claim": "$17 billion (a much repeated estimate; the cargo has never been counted)",
+  "raised_nov_2025": [
+   "a cannon",
+   "three coins",
+   "a porcelain cup"
+  ],
+  "potosi": {
+   "lat": -19.58,
+   "lon": -65.75,
+   "label": "Potosí"
+  }
+ },
+ "caption": "Four groups are claiming one shipwreck. The Spanish galleon San José went down off Colombia in 1708 with a cargo often valued at $17 billion, a figure nobody has been able to count. Colombia, Spain or the Qhara Qhara of Bolivia: whose is she? Comment 1, 2 or 3.\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#SanJose #Shipwreck #Colombia #Treasure #WeighItYourself",
+ "sources": "Vargas Ariza et al. 2025, Antiquity · CBS News and AP, 21 Nov 2025 · Coats 2024, The Conversation (University of Portsmouth)",
+ "say_as": {
+  "Qhara Qhara": "Kara Kara",
+  "Potosí": "Poto-see"
+ }
+}

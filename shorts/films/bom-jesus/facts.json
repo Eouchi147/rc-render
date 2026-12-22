@@ -1,0 +1,92 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "Found in April 2008 by a mine geologist who took a copper ingot for a round rock",
+   "source": "National Geographic, October 2009",
+   "url": "https://www.nationalgeographic.com/magazine/article/shipwreck",
+   "quote": "a perfectly round half sphere of rock ... picked it up and immediately realized it was a copper ingot"
+  },
+  {
+   "claim": "The site is in the diamond mining lease on Namibia's coast near the Orange River (Oranjemund), on sea bed below sea level",
+   "source": "National Geographic",
+   "url": "https://www.nationalgeographic.com/magazine/article/shipwreck",
+   "quote": "A company geologist working in mining area U-60; about 20 feet below sea level"
+  },
+  {
+   "claim": "A wall holds back the Atlantic so the sea bed can be mined",
+   "source": "National Geographic",
+   "url": "https://www.nationalgeographic.com/magazine/article/shipwreck",
+   "quote": "a massive earthen retaining wall (caption: 33-foot-tall seawall)"
+  },
+  {
+   "claim": "Tonnes of copper ingots stamped with a trident, the mark of Anton Fugger",
+   "source": "National Geographic; Wikipedia",
+   "url": "https://www.nationalgeographic.com/magazine/article/shipwreck",
+   "quote": "a staggering 22 tons of these ingots; the hallmark of Anton Fugger (Wikipedia: 1,845 copper ingots weighing about 16 to 17 tons, traced to Anton Fugger's company)"
+  },
+  {
+   "claim": "More than 2,000 gold coins",
+   "source": "National Geographic",
+   "url": "https://www.nationalgeographic.com/magazine/article/shipwreck",
+   "quote": "more than 2,000 beautiful, heavy coins"
+  },
+  {
+   "claim": "Over 100 elephant tusks",
+   "source": "Wikipedia, Bom Jesus (ship)",
+   "url": "https://en.wikipedia.org/wiki/Bom_Jesus_(ship)",
+   "quote": "paraphrase of the page: 105 elephant tusks weighing close to 2 tons"
+  },
+  {
+   "claim": "Cannons, swords and astrolabes were aboard",
+   "source": "National Geographic",
+   "url": "https://www.nationalgeographic.com/magazine/article/shipwreck",
+   "quote": "cannon and swords, ivory and astrolabes, muskets and chain mail"
+  },
+  {
+   "claim": "Portuguese gold coins of João III were minted only from 1525 to 1538, which dates the wreck",
+   "source": "National Geographic",
+   "url": "https://www.nationalgeographic.com/magazine/article/shipwreck",
+   "quote": "were minted for only a few years, from 1525 to 1538"
+  },
+  {
+   "claim": "The best match is the Bom Jesus, which sailed from Lisbon in March 1533",
+   "source": "National Geographic",
+   "url": "https://www.nationalgeographic.com/magazine/article/shipwreck",
+   "quote": "Friday, the seventh of March, 1533"
+  },
+  {
+   "claim": "The ship was Portuguese and bound for India",
+   "source": "Wikipedia, Bom Jesus (ship)",
+   "url": "https://en.wikipedia.org/wiki/Bom_Jesus_(ship)",
+   "quote": "set sail from Lisbon, Portugal, on Friday, March 7, 1533"
+  },
+  {
+   "claim": "The name is an inference: Portuguese maritime records were lost in the Lisbon earthquake of 1755",
+   "source": "Wikipedia; National Geographic",
+   "url": "https://en.wikipedia.org/wiki/Bom_Jesus_(ship)",
+   "quote": "paraphrase of the page: the identification is approximate because Portuguese maritime archives were destroyed in the 1755 Lisbon earthquake (National Geographic: So much is unknown)"
+  },
+  {
+   "claim": "Almost no human bones were found, so the crew may have got ashore",
+   "source": "Wikipedia; National Geographic",
+   "url": "https://en.wikipedia.org/wiki/Bom_Jesus_(ship)",
+   "quote": "paraphrase of the page: only a few scattered bone fragments were found, which suggests most of the crew survived or died at sea (National Geographic on survivors: That may have happened)"
+  },
+  {
+   "claim": "Archaeologists were called in by the mine (Dieter Noli, then Bruno Werz)",
+   "source": "National Geographic; Wikipedia",
+   "url": "https://www.nationalgeographic.com/magazine/article/shipwreck",
+   "quote": "paraphrase of the page: Dieter Noli is the mine's resident archaeologist; Bruno Werz directs the Southern African Institute of Maritime Archaeology"
+  }
+ ],
+ "unsure": [
+  "Copper tonnage differs by source (22 tons in National Geographic, 16 to 17 tons and 1,845 ingots on Wikipedia): the script says only 'tonnes'.",
+  "Day of the find: Wikipedia says 1 April 2008, National Geographic only April 2008: the script says 2008.",
+  "The finder: National Geographic says 'a company geologist', Wikipedia names a De Beers employee, Kaapanda Shadika. The script names nobody.",
+  "The tusk count (105) and the 1755 archive loss come from Wikipedia (secondary).",
+  "'In the desert' is true of the place (the Namib coast) but the ship lay in drained sea bed behind a sea wall, which the script says plainly.",
+  "The sources line names the Alves report and SAIMA from citations, not from pages opened here; the pages opened are National Geographic and Wikipedia."
+ ],
+ "overlap": "none"
+}

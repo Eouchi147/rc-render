@@ -1,0 +1,97 @@
+{
+ "checked": "2026-12-22",
+ "note": "Rows marked status 'unchecked' could not be opened: the session's web-fetch budget ran out (100 an hour, shared by all workers). They are from the writer's memory and need one read of the page named. Dashes in quotes replaced (house rule).",
+ "facts": [
+  {
+   "status": "checked",
+   "claim": "HMS Erebus was found on 2 September 2014 with side-scan sonar, in the southern search area",
+   "source": "Parks Canada, Finding HMS Erebus",
+   "url": "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/archeologie-archeology/decouvertes-discoveries/erebus",
+   "quote": "HMS Erebus was found on September 2, 2014. / The ship appeared on the sonar screen, plain as day."
+  },
+  {
+   "status": "checked",
+   "claim": "The search drew on Inuit knowledge",
+   "source": "Parks Canada, Finding HMS Erebus",
+   "url": "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/archeologie-archeology/decouvertes-discoveries/erebus",
+   "quote": "Since 2008, the search has drawn from Inuit knowledge, both past and present."
+  },
+  {
+   "status": "checked",
+   "claim": "Erebus lies in 11 m of water in Wilmot and Crampton Bay",
+   "source": "Wikipedia, Wrecks of HMS Erebus and HMS Terror National Historic Site",
+   "url": "https://en.wikipedia.org/wiki/Wrecks_of_HMS_Erebus_and_HMS_Terror_National_Historic_Site",
+   "quote": "in 11 m (36 ft) of water."
+  },
+  {
+   "status": "checked",
+   "claim": "Erebus was found where Inuit oral histories indicated",
+   "source": "Wikipedia, Wrecks of HMS Erebus and HMS Terror National Historic Site (quoting a news report)",
+   "url": "https://en.wikipedia.org/wiki/Wrecks_of_HMS_Erebus_and_HMS_Terror_National_Historic_Site",
+   "quote": "A big clue in the mystery is the wreck of HMS Erebus, found last year in a location indicated by Inuit oral histories."
+  },
+  {
+   "status": "checked",
+   "claim": "Terror lies in Terror Bay off the south-west coast of King William Island at 21 to 24 m; found in September 2016 by the Arctic Research Foundation",
+   "source": "Wikipedia, same page",
+   "url": "https://en.wikipedia.org/wiki/Wrecks_of_HMS_Erebus_and_HMS_Terror_National_Historic_Site",
+   "quote": "at a depth of 21-24 m (69-79 ft). / On 12 September 2016, the wreck of HMS Terror was discovered by the Arctic Research Foundation."
+  },
+  {
+   "status": "checked",
+   "claim": "Parks Canada confirmed the wreck as HMS Terror (18 September 2016); the crew of the Arctic Research Foundation's RV Martin Bergmann found it; Sammy Kogvik is thanked for passing on his knowledge; Inuit knowledge called essential to finding both ships",
+   "source": "Government of Canada news release, 26 September 2016",
+   "url": "https://www.canada.ca/en/parks-canada/news/2016/09/government-canada-confirms-wreck-terror-deepens-collaboration-inuit-nunavut-through-ownership-franklin-artifacts.html",
+   "quote": "Read in this session through the fetch tool's summary, not copied word for word: Inuit knowledge was essential to finding HMS Erebus and HMS Terror; the Inuit Heritage Trust thanks Sammy Kogvik for passing on his knowledge and helping with the find of HMS Terror. Copy the exact sentence before publishing."
+  },
+  {
+   "status": "checked",
+   "claim": "The site is jointly managed by Parks Canada and Inuit",
+   "source": "Wikipedia, same page",
+   "url": "https://en.wikipedia.org/wiki/Wrecks_of_HMS_Erebus_and_HMS_Terror_National_Historic_Site",
+   "quote": "The site is jointly managed by Parks Canada and the local Inuit."
+  },
+  {
+   "status": "unchecked",
+   "claim": "The expedition sailed from England in 1845 with 129 men in Erebus and Terror to find the Northwest Passage; none returned",
+   "source": "Parks Canada, The Franklin Expedition",
+   "url": "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/archeologie-archeology/recherche-search",
+   "quote": "NOT CHECKED (fetch budget ran out): from memory, to verify on this page"
+  },
+  {
+   "status": "unchecked",
+   "claim": "The ships were beset off King William Island and abandoned in April 1848; the crews walked south and all died",
+   "source": "Parks Canada, Searching for Franklin's lost ships",
+   "url": "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/archeologie-archeology/recherche-search",
+   "quote": "NOT CHECKED (fetch budget ran out): from memory, to verify on this page"
+  },
+  {
+   "status": "unchecked",
+   "claim": "Inuit accounts said one ship sank and the other drifted or was taken far south and sank in shallow water (the Utjulik area)",
+   "source": "Parks Canada, Inuit traditional knowledge",
+   "url": "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/inuit/qaujimajatuqangit",
+   "quote": "NOT CHECKED (fetch budget ran out; the page errored once): from memory, to verify on this page"
+  },
+  {
+   "status": "unchecked",
+   "claim": "Louie Kamookak of Gjoa Haven spent decades collecting elders' oral history about the expedition and helped point searchers to Erebus",
+   "source": "Canadian Geographic, Remembering Inuit oral historian Louie Kamookak; Edmonton Journal headline 30 March 2018: 'Inuit historian pointed way to Erebus'",
+   "url": "https://canadiangeographic.ca/article/remembering-inuit-oral-historian-louie-kamookak",
+   "quote": "NOT CHECKED beyond the two headlines returned by search ('remembering inuit oral historian louie kamookak'; 'Inuit historian pointed way to Erebus'): to verify on this page"
+  },
+  {
+   "status": "unchecked",
+   "claim": "Sammy Kogvik, a crew member on the Martin Bergmann, told of having seen a mast-like timber sticking out of the sea ice in Terror Bay some years earlier; the ship diverted and found the wreck",
+   "source": "National Geographic, 2016; Parks Canada, Finding HMS Terror",
+   "url": "https://parks.canada.ca/lhn-nhs/nu/epaveswrecks/culture/archeologie-archeology/decouvertes-discoveries/terror",
+   "quote": "NOT CHECKED (fetch budget ran out): from memory, to verify on this page"
+  }
+ ],
+ "unsure": [
+  "Wikipedia gives 7 September 2014 for the Erebus find; Parks Canada's own page says 2 September 2014. The script says only the year.",
+  "'Almost 170 years' counts from the sailing in 1845 to the 2014 find (169 years).",
+  "Left out because not opened: the number of years between Kogvik's sighting and 2016, how intact Terror is (closed hatches, window glass), Franklin's death in 1847, and the 19th century names of the Inuit witnesses.",
+  "Map positions for Terror Bay, Gjoa Haven and King William Island in data are approximate, from memory; Erebus is from the site's perimeter point on Wikipedia (68 14 44.8 N, 98 52 22.3 W)."
+ ],
+ "overlap": "none: the catalogue has no Franklin film. The topic list for batch 2 named 'Franklin expedition' as a wreck with evidence; this is that film."
+}

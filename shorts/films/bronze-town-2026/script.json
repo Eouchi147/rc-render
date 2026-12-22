@@ -1,0 +1,96 @@
+{
+ "id": "bronze-town-2026",
+ "code": "18.20",
+ "series": "Just In",
+ "format": "JI",
+ "engine": "engine-lw",
+ "title": "A Bronze Age Town Was Hiding Under 2 Metres of Sea",
+ "hook": "Less than 2 metres down.",
+ "claim": "Has a drowned part of a Bronze Age port town been found beside Tel Nami?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Announced in December {2026|twenty twenty-six}: part of a Bronze Age port town, found under less than {2|two} metres of sea."
+  },
+  {
+   "say": "This is Tel Nami, on the Carmel coast of Palestine. Around {1300|thirteen hundred} BCE it was a thriving coastal town."
+  },
+  {
+   "say": "Shifting sand uncovered the sea floor beside it. Divers mapped walls with rectangular rooms, {3|three} stone tombs, and {10|ten} stone anchors."
+  },
+  {
+   "say": "The walls look like a building on the hill, from about {2000|two thousand} to {1550|fifteen fifty} BCE. So the town once reached past today's shore."
+  },
+  {
+   "say": "Why is it under water? The sea now stands at least {2|two} metres higher than at the end of the Bronze Age."
+  },
+  {
+   "say": "Now the caution. One structure, a line of square holes running out to sea, has no direct date."
+  },
+  {
+   "say": "So, a drowned quarter of a Bronze Age town? Strong evidence. Walls, tombs and anchors agree. The holes are still a puzzle."
+  },
+  {
+   "say": "The same sand that showed it can hide it again. A town's edge, a few steps from the beach. Too early to call? Tell us."
+  }
+ ],
+ "shots": [
+  "HOOK, the striking image: a cross-section of a calm shore. A swimmer's legs or a snorkeller at the surface, and directly below, in clear shallow water, straight stone walls forming rooms on the sea floor. A depth ruler at the side reads 0 to 2 m, the walls sit between 0.4 and 1.6 m. Dateline tag 'ANNOUNCED · DECEMBER 2026'. Huge hook text 'Less than 2 metres down.'",
+  "Locator map of the eastern Mediterranean coast, pin at Tel Nami, labels 'Tel Nami' and 'Carmel coast, Palestine' (no other country names). Then a close plan view: a small peninsula jutting into a bay ('Neve Yam Bay'), the hill of the tell on it. Year card '1300 BCE: a thriving coastal town'.",
+  "Plan view of the sea floor: sand ripples sweep aside (wipe) to reveal a strip of straight walls with rectangular rooms (label 'walled strip about 45 x 5 m'), three box-shaped stone tombs, one still with its lid (label '3 cist tombs'), and ten stone anchors (flat stones each pierced by a hole) counted one by one: counter 0 to 10 'stone anchors'. Two small diver silhouettes with a measuring tape.",
+  "Split comparison: on the left the hill above water with a building outline ('on the hill: about 2000 to 1550 BCE'), on the right the same wall pattern under water. A dotted old shoreline drawn further out to sea than today's solid shoreline, label 'the town reached further'.",
+  "Sea level diagram: side view, a house wall on the old shore; the water line rises 2 m with a counter '+2 m since the end of the Bronze Age' and covers the wall.",
+  "Claimed and checked ledger. Checked column: 'walls and rooms mapped', '3 tombs', '10 anchors'. Not yet column: 'line of square holes: no direct date'. Drawing of the puzzling structure: a narrow stone strip about 10 x 3 m with a row of square holes leading out to sea, a question mark over it.",
+  "Verdict ladder: 'Strong evidence'. Question line: 'A drowned quarter of a Bronze Age town?' Sub lines: 'Walls, tombs and anchors agree.' and 'The line of holes: not explained yet.'",
+  "Sand drifting back over the walls from one side (slow wipe), beach and peninsula in the background at sunset. Closing question card: 'Too early to call?'"
+ ],
+ "geo": {
+  "lat": 32.662,
+  "lon": 34.923,
+  "label": "Tel Nami",
+  "region": "Carmel coast, Palestine"
+ },
+ "data": {
+  "announced": "December 2026 (news reports 10 to 16 December 2026)",
+  "by": "Runjajić, Friesem, Nickelsberg, Arkin Shalev, Levy and Yasur-Landau",
+  "published": "Antiquity 2026, pp. 1 to 10 (doi:10.15184/aqy.2026.10498)",
+  "site": "Tel Nami, Neve Yam Bay",
+  "town_peak_bce": "about 1300 to 1200",
+  "lived_in_since_bce": "about 2000",
+  "walls_like_building_bce": "about 2000 to 1550",
+  "wall_depth_m": [
+   0.4,
+   1.6
+  ],
+  "tomb_depth_m": [
+   0.5,
+   0.8
+  ],
+  "tombs": 3,
+  "anchors": 10,
+  "walled_strip_m": [
+   45,
+   5
+  ],
+  "coastal_structure_m": [
+   10,
+   3
+  ],
+  "sea_rise_m_at_least": 2,
+  "claimed": [
+   "walls with rectangular rooms",
+   "3 stone cist tombs",
+   "10 stone anchors",
+   "a coastal structure with a line of square holes"
+  ],
+  "not_yet_checked": [
+   "the coastal structure has no direct date",
+   "tombs only seem to join the known cemetery"
+  ]
+ },
+ "caption": "Announced in December 2026: part of a Bronze Age port town lies under less than two metres of sea beside Tel Nami, on the Carmel coast of Palestine. When the sand shifted, divers mapped walls, three stone tombs and 10 stone anchors. One structure still has no date. Too early to call?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#BronzeAge #UnderwaterArchaeology #Palestine #Archaeology #WeighItYourself",
+ "sources": "Runjajić et al. 2026, Antiquity (doi:10.15184/aqy.2026.10498) · Archaeology News, 13 Dec 2026"
+}

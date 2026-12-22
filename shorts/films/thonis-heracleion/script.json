@@ -1,0 +1,88 @@
+{
+ "id": "thonis-heracleion",
+ "code": "18.12",
+ "series": "Lost and Found",
+ "format": "LF",
+ "engine": "engine-lw",
+ "title": "Egypt's Great Port Was Hiding 6.5 km Out to Sea",
+ "hook": "A city, 6.5 km offshore.",
+ "claim": "Is the sunken city in Abu Qir Bay the lost port the Greek writers called Heracleion?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Greek writers described a great Egyptian port, Heracleion. Nobody could find it. It was {6.5|six and a half} kilometres out to sea."
+  },
+  {
+   "say": "Before Alexandria existed, every Greek ship entering Egypt had to stop here, at the mouth of the Nile."
+  },
+  {
+   "say": "By its temple stood Hapy, god of the Nile flood. {5.4|Five point four} metres of pink granite. The largest statue of an Egyptian god known."
+  },
+  {
+   "say": "Then the ground gave way. The city sat on wet clay, which a flood or an earthquake can turn to liquid. By the {8th|eighth} century, the sea had it all."
+  },
+  {
+   "say": "Searchers had only looked on land. From {1996|nineteen ninety-six}, Franck Goddio's team swept the bay with magnetometers. In {2000|two thousand}, {10|ten} metres down, there it was."
+  },
+  {
+   "say": "One black stone settled a puzzle. Egyptian texts named a port, Thonis. The stone says it stood in Thonis. Two names. One city."
+  },
+  {
+   "say": "So, is this the lost port of the Greek writers? Established. The city signed its own name."
+  },
+  {
+   "say": "Only about {5|five} per cent has been explored. If you could dive one lost city, which would it be?"
+  }
+ ],
+ "shots": [
+  "HOOK, the film's best image: a map of the Nile delta coast at Abu Qir Bay, the coastline drawn, and a pulsing pin far out in the blue water. Huge text 'A city, 6.5 km offshore.' A dashed measuring line from the shore to the pin with the label '6.5 km'. Small searchers' marks (crosses) scattered along the land, all on the wrong side of the shoreline.",
+  "Wider map of Egypt's north coast: label 'Thonis-Heracleion' at the pin, 'Alexandria (founded 331 BCE)' greyed out to the west as 'not built yet'. Ancient merchant ships sail in from the top (the Greek world) and all converge on the one pin. Label: 'the obligatory port of entry'.",
+  "The colossus: a standing statue silhouette of Hapy in pink granite (pink-red tone), with a human figure beside it for scale. Count up to '5.4 m'. Label 'Hapy, god of the Nile flood, 4th century BCE'. Second line when said: 'largest statue of an Egyptian god known'.",
+  "Cross-section: temple and big stone buildings standing on a layer of soft wet clay (label 'clay and water'). On 'gave way' the layer ripples and the buildings tilt and sink, water line rising over them. Labels as they are said: 'flood', 'earthquake', 'liquefaction'. End: '8th century CE: fully under water'.",
+  "The method is the star. A survey boat on the surface towing a sensor on a cable; under it the seabed, and a magnetic map being drawn line by line (parallel survey lanes filling in, a coloured anomaly appearing where the city is). Dates: '1996 survey begins', then '2000 found'. Depth marker counting to '10 m'. Small label: 'research area 11 x 15 km'.",
+  "A tall black stone slab (stele) standing, label 'black granodiorite, 1.99 m, decree of Nectanebo I, 380 BCE'. Two name tags slide in: 'HERACLEION (Greek)' and 'THONIS (Egyptian)' and snap together into one. Text: 'Two names. One city.'",
+  "Verdict scene: question 'The lost port of the Greek writers?' Verdict: Established. Sub line: 'The stele names the town: Thonis.'",
+  "Seabed view: many anchors scattered on the sand around ruined blocks, with the on-screen label '700+ anchors' (not spoken). A plan of the city with only a small corner lit, counter to '5% explored'. Closing question card: 'One lost city to dive. Which?'"
+ ],
+ "geo": {
+  "lat": 31.3128,
+  "lon": 30.1289,
+  "label": "Thonis-Heracleion",
+  "region": "Abu Qir Bay, Egypt"
+ },
+ "data": {
+  "offshore_km": 6.5,
+  "depth_m": 10,
+  "survey_began": 1996,
+  "year_found": 2000,
+  "found_by": "IEASM, directed by Franck Goddio",
+  "hapy_height_m": 5.4,
+  "hapy_material": "pink granite",
+  "hapy_date": "4th century BCE",
+  "stele_height_m": 1.99,
+  "stele_date_bce": 380,
+  "stele_king": "Nectanebo I",
+  "anchors": "more than 700",
+  "wrecks_identified": 125,
+  "explored_percent": 5,
+  "research_area_km": "11 x 15",
+  "founded": "about the 8th century BCE",
+  "fully_sunk": "8th century CE",
+  "alexandria_founded_bce": 331,
+  "names": {
+   "Greek": "Heracleion",
+   "Egyptian": "Thonis"
+  }
+ },
+ "caption": "Greek writers described a great Egyptian port called Heracleion, and for centuries nobody could find it. It was 6.5 km out to sea, about 10 metres down, with a 5.4 metre god in pink granite and more than 700 anchors. If you could dive one lost city, which would it be?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientEgypt #SunkenCity #Heracleion #Archaeology #WeighItYourself",
+ "sources": "European Institute for Underwater Archaeology (IEASM), Franck Goddio: Thonis-Heracleion project pages, FAQs and find sheets (Hapy, Stele of Thonis-Heracleion)",
+ "say_as": {
+  "Heracleion": "Hera-clay-on",
+  "Thonis": "Tho-niss",
+  "Hapy": "Hah-pee",
+  "Goddio": "Go-dee-oh"
+ }
+}

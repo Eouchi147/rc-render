@@ -1,0 +1,79 @@
+{
+ "id": "pi-ramesses",
+ "code": "18.28",
+ "series": "Lost and Found",
+ "format": "LF",
+ "engine": "engine-lw",
+ "title": "The Capital That Was Found in the Wrong Place",
+ "hook": "Right stones. Wrong city.",
+ "claim": "Is Qantir, not Tanis, the real site of Ramesses the Great's capital Pi-Ramesses?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Archaeologists found the lost capital of Ramesses the Great. Then it turned out the city was somewhere else."
+  },
+  {
+   "say": "Pi-Ramesses stood in Egypt's Nile Delta over three thousand years ago. By one estimate, over {300,000|three hundred thousand} people lived there."
+  },
+  {
+   "say": "Its stables had tether points for about {460|four hundred and sixty} horses, each with its own water basin."
+  },
+  {
+   "say": "Then the river failed. Around {1060|ten sixty} BCE its branch of the Nile silted up. The next kings moved the statues and obelisks to a new capital, Tanis."
+  },
+  {
+   "say": "So in the {1930s|nineteen thirties}, digging at Tanis, Pierre Montet found Ramesses carved on stone after stone. For decades, Tanis was taken for Pi-Ramesses."
+  },
+  {
+   "say": "The stones were real. The address was wrong. From the {1960s|nineteen sixties}, Manfred Bietak mapped the Delta's dead river branches, and they pointed to Qantir, a day's walk to the south."
+  },
+  {
+   "say": "Is Qantir the real Pi-Ramesses? Established. Magnetic surveys have since traced its buildings under the fields."
+  },
+  {
+   "say": "A capital moved stone by stone, and it fooled us for decades. If your city had to move, which monument would you carry first?"
+  }
+ ],
+ "shots": [
+  "HOOK, the thumbnail: a colossal seated statue of a pharaoh (plain silhouette, no face detail) with a big map pin stuck in the ground beside it, and the pin being crossed out; a second pin drops far below it. Huge text 'Right stones. Wrong city.' Series badge 'Lost and Found'.",
+  "Map of the Nile Delta (the fan of the Nile reaching the Mediterranean): pin at Qantir in the eastern Delta, label 'Pi-Ramesses, capital of Ramesses II'. Count up to 'over 300,000 people (one estimate)'. Small note 'about 18 square km'.",
+  "A long stable in plan or side view: a row of tether stones, a horse silhouette at each, a small water basin beside every one. Count 0 to 460 on 'four hundred and sixty'. Label '460 tether points, each with a basin'.",
+  "The Delta map again: one river branch (the easternmost, the Pelusiac branch) fades from blue to dry sand on 'silted up', label 'about 1060 BCE'. Then obelisks and statues slide north along a dotted line from Qantir to a new pin, 'Tanis'. Label 'some pieces over 200 tonnes'.",
+  "Tanis: toppled blocks and a broken obelisk, each stamped with a cartouche outline (an oval ring, no hieroglyph detail needed). A label goes up: 'Tanis = Pi-Ramesses' with the date '1930s, Pierre Montet'.",
+  "The label 'Tanis = Pi-Ramesses' is struck through on 'wrong'. The Delta's old river branches draw themselves as dashed lines; the easternmost one leads the eye down to Qantir, where a pin lands. Label 'Qantir' and 'Manfred Bietak, from the 1960s'. Do not print a distance (sources give 20 to 30 km).",
+  "Verdict ladder: 'Established'. Question line: 'Is Qantir the real Pi-Ramesses?' Sub lines: 'Magnetic surveys traced the city' / 'under the fields.' Behind it, faint: a magnetometer plan, pale building outlines under plough lines.",
+  "Green fields with a farmer's furrows; under the soil line, the ghost plan of streets and walls. Closing question card: 'Which monument would you carry first?'"
+ ],
+ "geo": {
+  "lat": 30.8,
+  "lon": 31.83,
+  "label": "Qantir",
+  "region": "Nile Delta, Egypt"
+ },
+ "data": {
+  "tanis": {
+   "lat": 30.977,
+   "lon": 31.88,
+   "label": "Tanis"
+  },
+  "population_one_estimate": "over 300,000",
+  "area_km2": 18,
+  "tether_points": 460,
+  "river_silted": "about 1060 BCE (Pelusiac branch)",
+  "heaviest_pieces_t": "over 200",
+  "montet": "1930s",
+  "bietak": "from the 1960s",
+  "distance_note": "Qantir lies about 20 to 30 km south of Tanis; sources differ, so no figure is spoken",
+  "ramesses_ii_reign": "1279 to 1213 BCE"
+ },
+ "caption": "Archaeologists found the lost capital of Ramesses the Great, and it was the wrong city. When the Nile branch dried up, later kings carried its statues and obelisks to Tanis, and the stones fooled everyone for decades. If your city had to move, which monument would you carry first?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientEgypt #Ramesses #Archaeology #LostCity #WeighItYourself",
+ "sources": "Bietak 1975, Tell el-Dab'a II · Pusch, Becker and Fassbinder, Qantir-Piramesse magnetic survey (Roemer- und Pelizaeus-Museum Hildesheim)",
+ "say_as": {
+  "Pi-Ramesses": "Pee-Ramesses",
+  "Qantir": "Kan-teer",
+  "Montet": "Mon-tay"
+ }
+}

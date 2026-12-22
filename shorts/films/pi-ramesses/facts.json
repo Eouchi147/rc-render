@@ -1,0 +1,67 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "Pi-Ramesses was the capital built by Ramesses II (reigned 1279 to 1213 BCE), at Qantir in the Nile Delta",
+   "source": "Wikipedia, Pi-Ramesses",
+   "url": "https://en.wikipedia.org/wiki/Pi-Ramesses",
+   "quote": "the new capital built by the Nineteenth Dynasty Pharaoh Ramesses II"
+  },
+  {
+   "claim": "One estimate gives it over 300,000 people; area about 18 square km",
+   "source": "Wikipedia, Pi-Ramesses",
+   "url": "https://en.wikipedia.org/wiki/Pi-Ramesses",
+   "quote": "a population of over 300,000"
+  },
+  {
+   "claim": "Stables with about 460 horse tether points, each with a cistern",
+   "source": "Wikipedia, Pi-Ramesses",
+   "url": "https://en.wikipedia.org/wiki/Pi-Ramesses",
+   "quote": "paraphrase of the page: cisterns beside each of the estimated 460 horse tether points in the stables"
+  },
+  {
+   "claim": "The Pelusiac branch of the Nile began silting up around 1060 BCE",
+   "source": "Wikipedia, Pi-Ramesses",
+   "url": "https://en.wikipedia.org/wiki/Pi-Ramesses",
+   "quote": "paraphrase of the page: the Pelusiac branch began silting up around 1060 BC, leaving the city without water"
+  },
+  {
+   "claim": "The Twenty-first Dynasty moved the monuments to Tanis; the largest weighed over 200 tons",
+   "source": "Wikipedia, Pi-Ramesses",
+   "url": "https://en.wikipedia.org/wiki/Pi-Ramesses",
+   "quote": "over 200 tons"
+  },
+  {
+   "claim": "Pierre Montet dug at Tanis in the 1930s and the Ramesside stonework led to its identification as Pi-Ramesses",
+   "source": "Wikipedia, Pi-Ramesses",
+   "url": "https://en.wikipedia.org/wiki/Pi-Ramesses",
+   "quote": "masses of broken Ramesside stonework"
+  },
+  {
+   "claim": "None of those monuments originated at Tanis",
+   "source": "Wikipedia, Pi-Ramesses",
+   "url": "https://en.wikipedia.org/wiki/Pi-Ramesses",
+   "quote": "none of these monuments and inscriptions originated at the site"
+  },
+  {
+   "claim": "In the 1960s Manfred Bietak mapped the Delta's branches and placed Pi-Ramesses on the easternmost one; Qantir was then recognised as the city",
+   "source": "Wikipedia, Pi-Ramesses",
+   "url": "https://en.wikipedia.org/wiki/Pi-Ramesses",
+   "quote": "paraphrase of the page: in the 1960s Manfred Bietak mapped the branches of the ancient Delta and established that Pi-Ramesses lay on the then easternmost branch; excavations followed at Tell el-Dab'a and Qantir"
+  },
+  {
+   "claim": "Magnetic surveys have traced the city's buildings under the fields at Qantir",
+   "source": "Pusch, Fenster in die Vergangenheit (title seen in search results; page NOT opened)",
+   "url": "https://www.researchgate.net/publication/320809842",
+   "quote": "UNVERIFIED beyond the title (fetch budget ran out): 'Einblicke in die Struktur der Ramses-Stadt durch magnetische Prospektion und Grabung' (insights into the structure of the Ramses city through magnetic prospection and excavation)"
+  }
+ ],
+ "unsure": [
+  "All rows but the last rest on one opened page, Wikipedia's Pi-Ramesses article (a secondary source). The session's shared web-fetch budget ran out before the excavators' pages could be opened: confirm against Bietak or the Qantir-Piramesse project before posting.",
+  "The magnetic survey sentence is supported only by the title of Pusch's volume, seen in search results. From memory it was a caesium magnetometer survey by Helmut Becker and Jörg Fassbinder in the late 1990s and early 2000s: names and dates are NOT in the script.",
+  "Distance Qantir to Tanis: Wikipedia says 'some 30 km' in one place and 100 km in another; the coordinates give about 20 km. The script says 'a day's walk to the south' and no figure.",
+  "The population figure (over 300,000) is high and is given as 'one estimate'.",
+  "The sources line names Bietak 1975 and the Hildesheim project from memory of the literature, not from pages opened here."
+ ],
+ "overlap": "none"
+}

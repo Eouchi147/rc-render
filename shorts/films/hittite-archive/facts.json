@@ -1,0 +1,80 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "A Hittite royal archive: 131 tablets and fragments this season, 53 last year, 184 in total",
+   "source": "Daily Sabah (agency report on the excavation)",
+   "url": "https://www.dailysabah.com/life/hittite-royal-archive-with-184-tablets-unearthed-in-central-turkiye/news",
+   "quote": "(fetched summary) 131 tablets and fragments this season, 53 last year, 184 total; headline: Hittite royal archive with 184 tablets unearthed in central Türkiye"
+  },
+  {
+   "claim": "Site: Kayalıpınar, Yıldızeli district, Sivas province; the ancient settlement is Samuha",
+   "source": "Daily Sabah",
+   "url": "https://www.dailysabah.com/life/hittite-royal-archive-with-184-tablets-unearthed-in-central-turkiye/news",
+   "quote": "(fetched summary) Kayalıpınar, in Yıldızeli district, Sivas province, Türkiye. The ancient settlement is Samuha."
+  },
+  {
+   "claim": "Dig led by Assoc. Prof. Çiğdem Maner of Koç University",
+   "source": "Daily Sabah",
+   "url": "https://www.dailysabah.com/life/hittite-royal-archive-with-184-tablets-unearthed-in-central-turkiye/news",
+   "quote": "(fetched summary) Associate professor Çiğdem Maner of Koç University's Department of Archaeology and History of Art"
+  },
+  {
+   "claim": "About 3,400 years old; dated by the team to the reign of Tudhaliya II; from the 2026 excavations",
+   "source": "Daily Sabah",
+   "url": "https://www.dailysabah.com/life/hittite-royal-archive-with-184-tablets-unearthed-in-central-turkiye/news",
+   "quote": "about 3,400 years ... 2026 excavations ... (fetched summary) The texts date to the reign of King Tudhaliya II."
+  },
+  {
+   "claim": "Written in Hittite and Hurrian",
+   "source": "Daily Sabah; History.com",
+   "url": "https://www.dailysabah.com/life/hittite-royal-archive-with-184-tablets-unearthed-in-central-turkiye/news",
+   "quote": "(fetched summary) Languages: Hittite and Hurrian."
+  },
+  {
+   "claim": "A fever epidemic among children and infants; omens for a breastfed baby princess; a tablet records her death and funeral rites",
+   "source": "Daily Sabah",
+   "url": "https://www.dailysabah.com/life/hittite-royal-archive-with-184-tablets-unearthed-in-central-turkiye/news",
+   "quote": "(fetched summary) A high-fever epidemic that affected children and infants ... A breastfed baby princess whose future was read from omens. A tablet records her death and funeral rites."
+  },
+  {
+   "claim": "A letter from generals in western Anatolia: enemies surround Hittite territory; they ask for soldiers, horses and chariots",
+   "source": "Daily Sabah",
+   "url": "https://www.dailysabah.com/life/hittite-royal-archive-with-184-tablets-unearthed-in-central-turkiye/news",
+   "quote": "(fetched summary) A letter from generals in western Anatolia reporting enemies surrounding Hittite territory and requesting soldiers, horses, and chariots."
+  },
+  {
+   "claim": "A diary-style record of bird diviners' journeys (basis for the bird in shot 5)",
+   "source": "Daily Sabah",
+   "url": "https://www.dailysabah.com/life/hittite-royal-archive-with-184-tablets-unearthed-in-central-turkiye/news",
+   "quote": "(fetched summary) A diary-style record of bird diviners' journeys, plus rituals, prayers, and correspondence."
+  },
+  {
+   "claim": "Not yet fully published: the texts are 'expected to provide new information'",
+   "source": "Daily Sabah",
+   "url": "https://www.dailysabah.com/life/hittite-royal-archive-with-184-tablets-unearthed-in-central-turkiye/news",
+   "quote": "are expected to provide new information"
+  },
+  {
+   "claim": "Independent summary: 131 more tablets and fragments, about 1400 B.C., Hittite and Hurrian, adding to 53; court rituals, omens, an epidemic that killed an infant princess",
+   "source": "History.com, Archaeology discoveries of 2026 (opened by the lead in this session)",
+   "url": "https://www.history.com/articles/archaeology-discoveries-2026",
+   "quote": "(fetched summary) Excavators found 131 more clay tablets and fragments, dating to about 1400 B.C., written in Hittite and Hurrian cuneiform. They add to 53 tablets found the previous year."
+  },
+  {
+   "claim": "Announced in October 2026",
+   "source": "Euronews Türkçe (date carried in the address of the report: 2026/10/09)",
+   "url": "https://tr.euronews.com/2026/10/09/sivasta-3400-yillik-hitit-kraliyet-arsivi-gun-yuzune-cikarildi",
+   "quote": "tr.euronews.com/2026/10/09/sivasta-3400-yillik-hitit-kraliyet-arsivi-gun-yuzune-cikarildi (not opened: the date is read from the address in the search result)"
+  }
+ ],
+ "unsure": [
+  "The month of the announcement (October 2026) rests on the date in the Euronews address (9 Oct 2026), found by search; neither the Daily Sabah page nor History.com gave a date. Open one dated report before publishing if the month matters.",
+  "Rows marked '(fetched summary)' carry the page content as the fetch tool returned it, not word-for-word copies.",
+  "No primary statement from Koç University or the Ministry was opened (the shared web-fetch budget ran out); the facts come from an agency report in a national daily and from History.com. That is why the verdict is Plausible and the caution beat says the texts are unpublished.",
+  "geo (39.62, 36.52) is Kayalıpınar village from memory, not confirmed on a page. Good for a map of Turkey, not for a close-up.",
+  "'Royal archive' and the reading of the epidemic and the princess are the excavators' own first readings.",
+  "The Daily Sabah summary says excavations 'have run since 2021' (under the current director); the site has been dug since 2005. Not used in the script."
+ ],
+ "overlap": "none. The catalogue's Sea Peoples films mention Hattusa; no film on Samuha or this find."
+}

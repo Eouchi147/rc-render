@@ -1,0 +1,84 @@
+{
+ "id": "mary-rose",
+ "code": "18.24",
+ "series": "What Sank It?",
+ "format": "WS",
+ "engine": "engine-lw",
+ "title": "What Sank Henry VIII's Favourite Warship?",
+ "hook": "The king watched her sink.",
+ "claim": "Why did the Mary Rose sink in the Solent on 19 July 1545?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Henry the Eighth watched his favourite warship sink. Almost five centuries on, we still argue why."
+  },
+  {
+   "say": "{19|The nineteenth of} July, {1545|fifteen forty-five}. A French fleet is in the Solent. The Mary Rose sails out to fight, and the king watches from Southsea Castle."
+  },
+  {
+   "say": "Suspect one: French guns. A French officer claimed the kill. The proof? One granite cannonball, of a stone found in England too."
+  },
+  {
+   "say": "Suspect two: weight. She carried many guns for her size. But studies put her inside the safe limit."
+  },
+  {
+   "say": "Suspect three: an open door. A survivor said she fired, turned, and a gust pushed her over. Her lowest gunports were open. The sea came in."
+  },
+  {
+   "say": "He was one of about {30|thirty} saved, from some {500|five hundred} aboard. Nothing shows the gunports were cut too low. They were open at the wrong moment."
+  },
+  {
+   "say": "So what sank the Mary Rose? Open gunports in a turn: strong evidence. Why nobody shut them, we cannot say."
+  },
+  {
+   "say": "Her admiral reportedly cried that he had men he could not rule. Who would you blame: the wind, the admiral, or the crew?"
+  }
+ ],
+ "shots": [
+  "HOOK: a Tudor warship (four masts, high castles fore and aft, rows of square gunports) heeling hard to starboard, half under the waterline, drawn large and off-centre. On a small shore in the corner, a castle and one tiny standing figure watching (the king, a silhouette with no face). Huge text: 'The king watched her sink.' Series badge 'What Sank It?'",
+  "Map of the Solent: Portsmouth at the top, the Isle of Wight at the bottom, a pin on the water between them labelled 'Mary Rose'. Date slab '19 July 1545'. A second pin 'Southsea Castle' on the shore with a sight line to the ship. French fleet as a cluster of small ship marks to the east. Small on-screen label, not spoken: '34 years in the king's service'.",
+  "Detective board, card 1 of 3: 'SUSPECT 1: FRENCH GUNS'. Drawing: a cannon and one round cannonball labelled 'granite'. A tag when said: 'that stone is found in England too'. The card ends with a grey 'NOT PROVEN' stamp.",
+  "Card 2: 'SUSPECT 2: TOO MUCH WEIGHT'. Drawing: the ship in cross-section riding low, stacked with cannon shapes. A load gauge with the needle high but inside a band labelled 'safe limit'. Stamp: 'WITHIN THE LIMIT'.",
+  "Card 3: 'SUSPECT 3: OPEN GUNPORTS'. Animated cross-section of the hull from the stern: she fires (small flashes on the starboard side), turns, a gust arrow hits the sails, the hull heels, the lowest row of square ports dips under the waterline and blue water pours in. Label on the ports: 'lowest gunports: open'.",
+  "Two numbers side by side: 'about 500 aboard' as a field of small dots, of which 'about 30 survived' stay lit while the rest fade. Then a hull side view with a ruler from waterline to the lowest ports and the note 'no evidence the ports were cut too low'.",
+  "Verdict scene: question 'What sank the Mary Rose?' Verdict: Strong evidence. Sub lines: 'Open gunports in a turn.' / 'Why they stayed open: unknown.'",
+  "The three suspects line up as small cards, now relabelled for the vote: 'THE WIND', 'THE ADMIRAL', 'THE CREW'. A small quote tag: 'men he could not rule (the story comes from his cousin)'. Closing question card: 'Who would you blame?' Small footnote on screen, not spoken: 'Raised 11 October 1982. About 19,000 objects recovered.'"
+ ],
+ "geo": {
+  "lat": 50.766,
+  "lon": -1.103,
+  "label": "Mary Rose",
+  "region": "The Solent, between Portsmouth and the Isle of Wight, England"
+ },
+ "data": {
+  "suspects": [
+   "French guns",
+   "Too much weight",
+   "Open gunports"
+  ],
+  "guilty": "Open gunports",
+  "vote_labels": [
+   "The wind",
+   "The admiral",
+   "The crew"
+  ],
+  "date_lost": "19 July 1545",
+  "year_lost": 1545,
+  "years_in_service": 34,
+  "aboard": "about 500",
+  "survivors": "about 25 to 30",
+  "first_timbers_found": 1971,
+  "raised": "11 October 1982",
+  "objects_recovered": "about 19,000",
+  "watched_from": "Southsea Castle",
+  "admiral": "Sir George Carew"
+ },
+ "caption": "Henry VIII watched his favourite warship sink in front of him in 1545. Three suspects: French guns, too much weight, or gunports left open in a turn. Only about 30 of some 500 men lived to say what happened. Who would you blame: the wind, the admiral or the crew?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#MaryRose #HenryVIII #Shipwreck #Tudors #WeighItYourself",
+ "sources": "Mary Rose Trust: Why did the Mary Rose sink?, The life of the Mary Rose, Timeline · Royal Museums Greenwich: Mary Rose",
+ "say_as": {
+  "Solent": "Soh-lent"
+ }
+}

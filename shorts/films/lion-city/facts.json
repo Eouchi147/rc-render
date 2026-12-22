@@ -1,0 +1,26 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {"claim": "Shi Cheng means Lion City, after Five Lion Mountain", "source": "Wikipedia, Shicheng, Zhejiang (page opened; stored copy of 4 Sep 2026)", "url": "https://en.wikipedia.org/wiki/Shicheng,_Zhejiang", "quote": "Shicheng's name means 'Lion City', in reference to the nearby Wu Shi Mountain (Five Lion Mountain)."},
+  {"claim": "It was flooded on purpose in 1959", "source": "Wikipedia, Shicheng, Zhejiang (page opened)", "url": "https://en.wikipedia.org/wiki/Shicheng,_Zhejiang", "quote": "The city was flooded for the purpose of industrialization by the Chinese government in the year 1959"},
+  {"claim": "It lies about 40 m down and homes, temples and paved roads survive", "source": "Wikipedia, Shicheng, Zhejiang (page opened)", "url": "https://en.wikipedia.org/wiki/Shicheng,_Zhejiang", "quote": "Many of its homes, temple structures and paved roads were preserved by being 131 feet underwater."},
+  {"claim": "About 300,000 people were relocated", "source": "Wikipedia, Shicheng, Zhejiang (page opened)", "url": "https://en.wikipedia.org/wiki/Shicheng,_Zhejiang", "quote": "Approximately 300,000 people were relocated as a result of the project."},
+  {"claim": "Five gates instead of four", "source": "Wikipedia, Shicheng, Zhejiang (page opened)", "url": "https://en.wikipedia.org/wiki/Shicheng,_Zhejiang", "quote": "The city has five entrance gates rather than the traditional four."},
+  {"claim": "265 archways, stonework dated 1777", "source": "Wikipedia, Shicheng, Zhejiang (page opened)", "url": "https://en.wikipedia.org/wiki/Shicheng,_Zhejiang", "quote": "Shī Chéng's streets contain 265 archways with surviving stonework dating to 1777"},
+  {"claim": "City walls date to the 16th century; stone buildings are Ming and Qing", "source": "Wikipedia, Shicheng, Zhejiang (page opened)", "url": "https://en.wikipedia.org/wiki/Shicheng,_Zhejiang", "quote": "The stone architecture dates to the Ming and Qing dynasties [...] the city walls date to the 16th century"},
+  {"claim": "An expedition rediscovered it in 2001", "source": "Wikipedia, Shicheng, Zhejiang (page opened)", "url": "https://en.wikipedia.org/wiki/Shicheng,_Zhejiang", "quote": "planned an expedition to explore the remains of the lost metropolis in 2001, when the city was rediscovered"},
+  {"claim": "Diving is restricted to experienced divers", "source": "Wikipedia, Shicheng, Zhejiang (page opened)", "url": "https://en.wikipedia.org/wiki/Shicheng,_Zhejiang", "quote": "Diving to Shicheng has been restricted to divers with experience of diving during the night and in deep water."},
+  {"claim": "The flooding was for a hydroelectric dam (Xin'an River station) that made Qiandao Lake", "source": "Wikipedia, Qiandao Lake (page NOT opened: fetch budget exhausted)", "url": "https://en.wikipedia.org/wiki/Qiandao_Lake", "quote": "NOT OPENED this session: the dam and the power station come from the writer's knowledge; the opened page says only 'for the purpose of industrialization'. Confirm before posting."}
+ ],
+ "unsure": [
+  "Only one page was opened for this film, and it is Wikipedia (a stored copy). Every number in the script is on that page word for word, but the primary sources behind it were not opened. The shared page-reading budget ran out.",
+  "The script says 'a dam closed' and 'the country needed power'. The opened page says only 'for the purpose of industrialization'; the hydroelectric dam is from the writer's knowledge and wants one page read (Qiandao Lake).",
+  "Relocation figures differ between sources: about 300,000 on the opened page, 290,000 in many press pieces. The script says 'about 300,000'.",
+  "Depth: the page gives 131 feet (40 m); press pieces give 26 to 40 m. The script says 'about 40 metres'.",
+  "'For decades, almost nobody looked' is a soft line: local people always knew the town was there. If the lead prefers, change to 'For decades it lay unseen'.",
+  "Geo is the middle of the lake, not the exact spot of the town.",
+  "The 13-storey comparison in shot 5 is the writer's arithmetic (40 m at about 3 m a storey), not a sourced figure.",
+  "The say_as spellings are a best guess for an English voice."
+ ],
+ "overlap": "none. No existing film covers Shi Cheng or Qiandao Lake."
+}

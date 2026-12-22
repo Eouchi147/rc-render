@@ -1,0 +1,78 @@
+{
+ "id": "rungholt",
+ "code": "18.30",
+ "series": "Lost and Found",
+ "format": "LF",
+ "engine": "engine-lw",
+ "verified": false,
+ "title": "The Church Under the Mudflats",
+ "hook": "A church. Under the mud.",
+ "claim": "Have researchers found Rungholt, the town the North Sea took in 1362?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "A town went under the North Sea in a single storm. For more than six centuries, nobody could find its church."
+  },
+  {
+   "say": "Its name was Rungholt, a trading place in North Frisia, in what is now Germany. In January {1362|thirteen sixty-two}, a storm tide broke through the dykes."
+  },
+  {
+   "say": "People named that flood the Grote Mandrenke: the great drowning of men. When the water fell back, Rungholt was gone."
+  },
+  {
+   "say": "It became a legend. A rich, proud town, punished by the sea. Sailors said its bells still rang under water."
+  },
+  {
+   "say": "The truth lay in mudflats that only show at low tide. So researchers walked out with magnetic sensors and mapped what the mud was hiding."
+  },
+  {
+   "say": "They found {54|fifty-four} dwelling mounds in a chain two kilometres long. Drains. A harbour. And in {2023|twenty twenty-three}, the footings of a church: {40|forty} metres by {15|fifteen}."
+  },
+  {
+   "say": "So, is this Rungholt? Strong evidence. A church that size served a whole district. But nothing in the mud carries the name."
+  },
+  {
+   "say": "And every tide wears a little more away. Dig it all now, or leave it to the sea?"
+  }
+ ],
+ "shots": [
+  "Hook. Wide flat horizon: grey-brown mudflat below, big sky above, a thin sea line. Huge text 'A church. Under the mud.' Series badge 'Lost and Found'. Under the surface of the mud, in section, the faint rectangle of a church plan glows as 'church' is said.",
+  "Map of the German Bight: pin in the North Frisian Wadden Sea near the small island (Hallig) of Südfall, label 'Rungholt', sub-label 'North Frisia'. Year counter runs up to 1362. A dyke line along the coast breaks in one place and blue pours across the land as 'broke through' is said.",
+  "The same coast after the flood: the land shape redrawn smaller, islands left where there was mainland. Text 'Grote Mandrenke' large, with the translation under it: 'the great drowning of men'. A dot marked Rungholt fades out under the blue on 'gone'.",
+  "Legend scene in a different, softer drawing style (so it reads as a tale, not as evidence): a town silhouette with a church tower under wavy water lines, a bell shape with rings of sound rising to a small boat on the surface. Tag: 'the legend'.",
+  "Low tide: the sea drawn back, wet mudflat with tidal channels. Two small figures pull a wheeled frame with sensors across the mud (a cart with a row of upright tubes); behind them a mapped strip appears in the hot colour, like a scanner revealing lines under the mud. Label: 'magnetic survey, at low tide only'.",
+  "The survey map from above: a chain of round mounds appears one by one along a 2 km line (counter 1 to 54, label '54 dwelling mounds', a scale bar '2 km'). Then small labels 'drains', 'harbour'. Then the hero: a long rectangle with a rounded east end draws itself, dimension lines '40 m' and '15 m', label 'church, found 2023'. For scale, a small human figure and a tennis-court-sized block beside it (a tennis court is about 24 m long).",
+  "Verdict ladder at 'Strong evidence'. Question line: 'Is this Rungholt?'. Sub lines: 'A church this size served a whole district.' and 'No inscription names the town.'",
+  "Last image: the church rectangle in the mud with water creeping back over it, tide lines advancing with each second. The question card: 'Dig it now, or leave it to the sea?'"
+ ],
+ "geo": {
+  "lat": 54.46,
+  "lon": 8.72,
+  "label": "Rungholt, near Hallig Südfall",
+  "region": "North Frisian Wadden Sea, Germany"
+ },
+ "data": {
+  "year_lost": 1362,
+  "flood_name": "Grote Mandrenke (the great drowning of men), January 1362",
+  "year_found": 2023,
+  "found_by": "Kiel University, Johannes Gutenberg University Mainz, the Centre for Baltic and Scandinavian Archaeology (ZBSA) and the State Archaeology Department of Schleswig-Holstein (ALSH)",
+  "method": "magnetic gradiometry, electromagnetic induction and seismics, then cores and small excavations at low tide",
+  "mounds": 54,
+  "chain_km": 2,
+  "church_m": [
+   40,
+   15
+  ],
+  "surveyed_km2": "more than 10"
+ },
+ "caption": "A medieval town went under the North Sea in the storm of 1362 and turned into a legend of bells ringing under the water. In 2023 researchers mapping the mudflats at low tide found the footings of its church, 40 metres long. The tides are wearing it away. Dig it now, or leave it to the sea?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Rungholt #NorthSea #LostCity #Archaeology #WeighItYourself",
+ "sources": "Kiel University, JGU Mainz, ZBSA and ALSH, joint press release, May 2023 · Wilken et al. 2024, Scientific Reports (doi:10.1038/s41598-024-66245-0)",
+ "say_as": {
+  "Rungholt": "ROONG-holt",
+  "Frisia": "FREE-zhia",
+  "Grote Mandrenke": "GROH-teh MAHN-dren-keh"
+ }
+}

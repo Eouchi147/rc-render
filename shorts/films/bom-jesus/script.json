@@ -1,0 +1,81 @@
+{
+ "id": "bom-jesus",
+ "code": "18.16",
+ "series": "Found by Accident",
+ "format": "AC",
+ "engine": "engine-lw",
+ "title": "Diamond Miners Dug Up a 500-Year-Old Ship",
+ "hook": "Looking for diamonds. Found gold.",
+ "claim": "Is the wreck in Namibia's diamond fields a Portuguese India ship of the 1530s, the lost Bom Jesus?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A man looking for diamonds picked up a strange round rock. It was copper. Under it lay a ship."
+  },
+  {
+   "say": "{2008|Two thousand eight}, the coast of Namibia, where the desert meets the Atlantic. Miners had walled off the sea to dig its dry bed for diamonds."
+  },
+  {
+   "say": "The copper came in round lumps, tonnes of them. Each was stamped with a trident, the mark of Anton Fugger's trading house."
+  },
+  {
+   "say": "Then came more than {2,000|two thousand} gold coins. Over {100|a hundred} elephant tusks. Cannons, swords, and tools for steering by the stars."
+  },
+  {
+   "say": "Archaeologists read the coins. Some were Portuguese gold pieces, struck only between {1525|fifteen twenty-five} and {1538|fifteen thirty-eight}."
+  },
+  {
+   "say": "So: a Portuguese ship bound for India. The best match is the Bom Jesus, which left Lisbon in {1533|fifteen thirty-three} and never came home."
+  },
+  {
+   "say": "A Portuguese India ship of the {1530s|fifteen thirties}? Strong evidence. Her name is a careful guess. Lisbon's records were lost in {1755|seventeen fifty-five}."
+  },
+  {
+   "say": "Almost no bones were found. The crew may have reached that empty shore. What is the best thing you ever found by accident?"
+  }
+ ],
+ "shots": [
+  "HOOK, the thumbnail: a hand lifting a dull half-sphere (a hemispherical copper ingot) out of pale sand; beneath the sand line, in cross-section, the ribs of a wooden ship and a scatter of gold coins. Huge text 'Looking for diamonds. Found gold.' Series badge 'Found by Accident'.",
+  "Map: south-west Africa, pin at Oranjemund on the Namibian coast by the mouth of the Orange River, label 'Oranjemund, Namibia, April 2008'. Then a cross-section: the Atlantic on the left held back by a tall earthen sea wall (about 10 m high), the dry sea bed on the right about 6 m below sea level, a digger at work.",
+  "A pile of round copper ingots (half-spheres, like buns); one turns to show a stamped trident. Label 'Trident: the mark of Anton Fugger'. Do not draw a tonnage figure (sources give 16 to 22 tonnes); the label 'tonnes of copper' is fine.",
+  "Three counts land on their words: 'more than 2,000 gold coins' (a spill of coins), 'over 100 elephant tusks' (a fan of curved tusks), then small drawings: a bronze cannon, a sword, an astrolabe (label 'astrolabe').",
+  "One gold coin enlarged, labelled 'portugues, King João III'. A date bar from 1525 to 1538 slides in under it: 'struck only 1525 to 1538'.",
+  "A route line from Lisbon down the Atlantic toward the Cape of Good Hope and India, stopping at the Namibian coast with a small cross. A three-masted nau silhouette. Labels 'Lisbon, March 1533' and 'Bom Jesus?' with the question mark.",
+  "Verdict ladder: 'Strong evidence'. Question line: 'A Portuguese India ship of the 1530s?' Sub lines: 'Her name is the best fit.' / 'Lisbon's records were lost in 1755.'",
+  "The empty shore: dunes, the surf line, footprints leading inland and fading out. Closing question card: 'Best thing you ever found by accident?'"
+ ],
+ "geo": {
+  "lat": -28.55,
+  "lon": 16.43,
+  "label": "Oranjemund",
+  "region": "Namibia"
+ },
+ "data": {
+  "year_found": 2008,
+  "month_found": "April 2008",
+  "year_lost": 1533,
+  "lost_note": "the Bom Jesus is the best match, not a certainty",
+  "found_by": "a geologist of the Namdeb (De Beers and Namibia) diamond mine, mining area U-60",
+  "sea_wall_height_m": 10,
+  "site_below_sea_level_m": 6,
+  "gold_coins": "more than 2,000",
+  "tusks": "over 100 (105)",
+  "copper": "tonnes of copper ingots stamped with a trident (Anton Fugger)",
+  "coin_dates": [
+   1525,
+   1538
+  ],
+  "sailed": "Lisbon, 7 March 1533",
+  "route": [
+   "Lisbon",
+   "Namibian coast",
+   "Cape of Good Hope",
+   "India"
+  ]
+ },
+ "caption": "A man looking for diamonds on the coast of Namibia picked up a round lump of copper. Under it lay a Portuguese ship with more than 2,000 gold coins, lost on the way to India almost 500 years ago. What is the best thing you ever found by accident?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Shipwreck #Namibia #Treasure #Archaeology #WeighItYourself",
+ "sources": "Smith 2009, National Geographic (Diamond Shipwreck) · Southern African Institute of Maritime Archaeology (Werz) · Alves 2011, Portuguese Ministry of Culture report"
+}

@@ -1,0 +1,79 @@
+{
+ "id": "cahokia",
+ "code": "18.23",
+ "series": "Pick One",
+ "format": "VS",
+ "engine": "engine-lw",
+ "title": "Which Was Bigger in 1250: London or Cahokia?",
+ "hook": "London or Cahokia? Pick now.",
+ "claim": "Was the Native American city of Cahokia bigger than London?",
+ "verdict": "Mixed record",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "The year is {1250|twelve fifty}. Which city is bigger: London, or Cahokia, in what is now Illinois? Pick now."
+  },
+  {
+   "say": "London. Capital of England, already more than a thousand years old, packed inside its Roman wall."
+  },
+  {
+   "say": "Cahokia. A city of earth and timber beside the Mississippi, with about {120|a hundred and twenty} mounds. The largest stands {30|thirty} metres high."
+  },
+  {
+   "say": "Locked in? Three. Two. One."
+  },
+  {
+   "say": "The famous answer is Cahokia. The better answer is London. By {1250|twelve fifty} Cahokia was already emptying, and London held tens of thousands."
+  },
+  {
+   "say": "But go back to about {1100|eleven hundred}. Cahokia at its peak: ten to twenty thousand people, by most estimates. London then: about the same. That is the real surprise."
+  },
+  {
+   "say": "So was Cahokia ever bigger than London? Mixed record. Nobody counted heads in either city. Both figures are estimates."
+  },
+  {
+   "say": "A city the size of London, north of Mexico, nine hundred years ago. Did you get it? Be honest."
+  }
+ ],
+ "shots": [
+  "HOOK, split screen thumbnail: left 'LONDON' with a walled medieval skyline (church spire, wall, river), right 'CAHOKIA' with a huge flat-topped earth mound and timber houses. Big '1250' between them. Text 'Pick now.' Series badge 'Pick One'.",
+  "Option A card: London. Skyline inside a Roman wall on the Thames; label 'London, England'. Small world locator pin.",
+  "Option B card: Cahokia. Monks Mound in profile, flat-topped, with a tiny human figure for scale: '30 m'. Count up '120 mounds'. Locator map: pin on the Mississippi opposite today's St. Louis; label 'Cahokia, Illinois'.",
+  "Both cards side by side, countdown ring on 'Three. Two. One.'",
+  "Reveal for 1250: the Cahokia card gets a small tag 'the famous answer'; the London card lights up as the winner: 'London, tens of thousands'. Cahokia's houses thinning out, 'already emptying'.",
+  "Rewind: the year counter runs back from 1250 to 1100. Two bars grow side by side: 'Cahokia 10,000 to 20,000' and 'London about the same'. Label: 'around 1100: too close to call'.",
+  "Verdict ladder: Mixed record. Question: 'Was Cahokia ever bigger than London?' Sub lines: 'No census in either city.' 'Both figures are estimates.'",
+  "Closing card: Monks Mound at dusk with a person for scale; text 'Did you get it? Be honest.'"
+ ],
+ "geo": {
+  "lat": 38.655,
+  "lon": -90.062,
+  "label": "Cahokia",
+  "region": "Illinois, USA"
+ },
+ "data": {
+  "options": [
+   {
+    "name": "London",
+    "value": "tens of thousands",
+    "unit": "people, about 1250"
+   },
+   {
+    "name": "Cahokia",
+    "value": "10,000 to 20,000",
+    "unit": "people at its peak, about 1050 to 1150"
+   }
+  ],
+  "winner": "London in 1250; about equal around 1100",
+  "mounds": 120,
+  "monks_mound_height_m": 30,
+  "peak_years": "about 1050 to 1150",
+  "question_year": 1250,
+  "rewind_year": 1100
+ },
+ "caption": "It is 1250. Which city is bigger, London or Cahokia? The famous answer is Cahokia, the city of 120 earth mounds by the Mississippi. The evidence points the other way for 1250, and to a near tie around 1100. Did you get it? Be honest.\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Cahokia #NativeAmericanHistory #MedievalLondon #Archaeology #WeighItYourself",
+ "sources": "UNESCO World Heritage Centre, Cahokia Mounds State Historic Site · Pauketat & Lopinot 1997, in Cahokia: Domination and Ideology · Keene, Centre for Metropolitan History (London)",
+ "fact_check": "pending: written from the writer's memory plus search-result headlines; the pages could not be opened (WebFetch budget for the session ran out). Every row under 'unverified' in facts.json must be opened before this film is voiced."
+}

@@ -1,0 +1,49 @@
+{
+ "id": "black-sea-wreck",
+ "code": "18.22",
+ "series": "Wreck Dive",
+ "format": "WD",
+ "engine": "engine-lw",
+ "title": "A 2,400-Year-Old Ship With Its Mast Still in Place",
+ "hook": "Guess how deep she lies.",
+ "claim": "Is the Greek ship on the floor of the Black Sea the oldest intact shipwreck ever found?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {"say": "A Greek ship sank in the Black Sea about {2,400|two thousand four hundred} years ago. Her mast is still in place. Guess how deep she lies."},
+  {"say": "She was a trading ship, {23|twenty-three} metres long. Nobody knows her name, her crew, or the day she went down."},
+  {"say": "A survey team sent a robot down. Below about {150|a hundred and fifty} metres, the Black Sea has almost no oxygen. Nothing there eats wood."},
+  {"say": "The robot kept sinking. {1,000|One thousand} metres. {2,000|Two thousand}. Deeper than six Eiffel Towers, end to end."},
+  {"say": "And there she is, on her side. Mast, rudders, even the rowing benches. Ships like this were known only from paintings on Greek vases."},
+  {"say": "A small piece was carbon dated to about {400|four hundred} BCE. But the hold is unexplored. Her cargo and her destination are unknown."},
+  {"say": "So, the oldest intact shipwreck ever found? Strong evidence. One carbon date, and a design that matches the vases."},
+  {"say": "The team left her there, in the dark, just as she fell. Would you raise her, or leave her be?"}
+ ],
+ "shots": [
+  "SURFACE, works as a thumbnail: a dark calm sea seen in section, a survey ship's silhouette on top, the depth gauge at 0 m. Far below, tiny and faint, the outline of an ancient ship with a mast. Hook text huge: 'Guess how deep she lies.' Badge: Wreck Dive. Labels: 'Black Sea, off Bulgaria', 'about 2,400 years old'.",
+  "The ship as she was, afloat, side view: an ancient Greek trading ship with one mast and square sail, a row of oars, two steering oars at the stern. Dimension line '23 m'. Three small tags with question marks: 'name?', 'crew?', 'the day she sank?'.",
+  "The dive begins: a robot submersible on a cable, lights on, leaves the survey ship. The gauge passes 150 m, where a line crosses the frame: 'below about 150 m: almost no oxygen'. Above the line a few fish and a wooden plank riddled with holes; below the line nothing swims, and a plank stays whole.",
+  "Fast descent, the picture scrolling down the gauge: count to 1,000 m, then to 2,000 m (stop just past 2,000: the wreck is 'more than 2,000 m' down). Beside the gauge six Eiffel Tower silhouettes stacked end to end from the seabed, falling just short of the surface; label '6 Eiffel Towers = 1,980 m'.",
+  "THE REVEAL, the film's most striking image: the robot's cone of light on the wreck lying on its side on a flat seabed, timbers complete. Three parts light up as they are named, each with a label: 'mast', 'rudders', 'rowing benches'. Inset at one side: a Greek red-figure vase with a painted ship (one mast, oars, a helmsman), label 'known only from vase paintings'.",
+  "A splinter of wood rises to a dial that settles on 'about 400 BCE' with the small label 'carbon date, University of Southampton'. Then the hull in section with the hold blacked out and a large question mark: labels 'cargo: unknown', 'destination: unknown'.",
+  "Verdict ladder: Strong evidence. Question line: 'The oldest intact shipwreck ever found?' Sub line: 'One carbon date, and a design that matches Greek vase paintings.'",
+  "The wreck alone in the dark as the robot's light rises away and the gauge runs back toward 0. Closing question card: 'Raise her, or leave her be?'"
+ ],
+ "geo": {"lat": 42.5, "lon": 28.45, "label": "Black Sea", "region": "off the coast of Bulgaria (position approximate)"},
+ "data": {
+  "depth_m": 2000,
+  "depth_label": "more than 2,000 m",
+  "year_lost": "about 400 BCE",
+  "year_found": 2017,
+  "year_announced": 2018,
+  "length_m": 23,
+  "found_by": "Black Sea Maritime Archaeology Project (University of Southampton with Bulgarian partners)",
+  "marks": [{"m": 150, "label": "almost no oxygen below here"}, {"m": 1000, "label": ""}, {"m": 2000, "label": "the wreck"}],
+  "compare": "6 Eiffel Towers of 330 m = 1,980 m, just short of the depth",
+  "survives": ["mast", "rudders", "rowing benches"]
+ },
+ "caption": "A Greek trading ship has been lying on the floor of the Black Sea for about 2,400 years, more than 2,000 metres down, with its mast, rudders and rowing benches still in place. Deep in the Black Sea there is almost no oxygen, so nothing eats the wood. The team left it where it fell. Would you raise it, or leave it be?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Shipwreck #BlackSea #AncientGreece #Archaeology #WeighItYourself",
+ "sources": "Black Sea Maritime Archaeology Project and University of Southampton, news release of 23 Oct 2018 · The Guardian, 23 Oct 2018 · British Museum (the Siren Vase)"
+}
