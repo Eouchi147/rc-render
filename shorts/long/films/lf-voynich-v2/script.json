@@ -1,0 +1,623 @@
+{
+ "id": "lf-voynich-v2",
+ "code": "23.65",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "A secret, or a joke?",
+ "title": "The Book Club That Can't Read Its Book",
+ "yt_title": "The Book Club That Can't Read Its Book (Voynich Manuscript)",
+ "hook": "Nobody in this club has read it.",
+ "claim": "Is there a message in the Voynich manuscript?",
+ "verdict": "Open question",
+ "narrator": "f",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Welcome to the book club! Sit down, take a biscuit. I have one question. Who has read this month's book? Nobody? Good. Because nobody has read it in about six hundred years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "This is the Voynich manuscript. It has about two hundred and forty pages. It has plants that nobody can name for sure. And it has a whole alphabet that you will not find in any other book.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The best codebreakers in the world came to this club. And professors, and computers. And they all left with a headache. So tonight, we try again. Is there a message in this book? Or is somebody laughing at us?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The book",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Let us pass the book around. Please wash your hands. It is small, about as big as a school notebook. And it is not made of paper. It is made of calfskin.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2009|two thousand and nine}, scientists cut four tiny pieces from it, each about as big as a grain of rice.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And they measured how old the skin is. The calves died between {1404|fourteen oh four} and {1438|fourteen thirty-eight}. So the skin is not a modern fake.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now open it. About half of it is plants. They have big, strange roots, and flowers like little suns. Many people have tried to name them. And they do not agree.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then there are stars, in circles, with the signs of the zodiac. Then small people, sitting in green water, between pipes. Then jars, and leaves. And at the end, a lot of short paragraphs. And each one has a little star next to it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So it looks like a book about medicine. Plants, stars, baths, and recipes. You feel that you can almost read it. And that is the cruel part.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The old members",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Our club is old. The first member that we know was Georg Baresch. He lived in Prague, and in {1639|sixteen thirty-nine}, he wrote a letter about this book.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He called it a riddle of the Sphinx. And he said that it just took up space on his shelf.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He wrote to a famous man in Rome, Athanasius Kircher. Kircher said that he could read the writing of ancient Egypt. He could not.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But nobody knew that yet. So, a friend of Baresch sent him the book. And we have no letter where Kircher says, I did it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "With the book, there was a story. An emperor, Rudolf the Second, had paid six hundred gold coins for it. That is about two kilos of gold. But this is only what somebody said that somebody said. So write it down in pencil.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1912|nineteen twelve}, a man called Wilfrid Voynich bought it near Rome. He sold old books. And after him, another bookseller asked for a hundred and sixty thousand dollars.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Nobody wanted to pay that. So in {1969|nineteen sixty-nine}, he gave it to a university, for free. And you can look at it at home, on your phone.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The professor",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "So who wants to read first? Yes, the professor! William Newbold, from Philadelphia. In {1921|nineteen twenty-one}, he stood up, and he said, I can read it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He looked at the letters with a strong lens. And he saw very small lines inside them. He said that those were the real writing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And that the writer was an English friar, Roger Bacon, who had a telescope, and saw a galaxy. Three hundred years too early!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The newspapers loved it. But ten years later, another professor, John Manly, took a lens, too. And what were the small lines? They were cracks. It was old ink, that had dried on old skin.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there was another problem. Newbold could move the letters around, until they made Latin words. And if you can move the letters, any page can tell you anything. Your shopping list can be a poem.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So our club has a rule now. If your key only works when you hold it, it is not a key.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The codebreakers",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Next, a married couple. William and Elizebeth Friedman. They were two of the best codebreakers in America. In {1944|nineteen forty-four}, William started a small group for this book.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They worked in the evenings, after the war work. They put the text on cards, for a machine. And the book won.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But look at what people found later. There are about thirty-eight thousand words. And they behave like real words! Some of them are common, and some are rare.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Some like the plant pages, and some like the stars. In a cookbook, you find the word oven. It is a little bit like that.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So it is a language! Wait. Now play a game. Guess the next letter. In English, that is hard.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In this book, it is much too easy. And sometimes, the same word comes two or three times in a row. In a row. In a row.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then the computers joined our club. In {2016|twenty sixteen}, one of them said, maybe it is Hebrew. And it gave us a sentence. She made recommendations to the priest, man of the house, and me, and people. Lovely. But the experts did not agree.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in December {2026|twenty twenty-six}, a man said that he gave the book to a new A I. It worked for more than twenty-seven hours.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And then it said, sorry. I give up. That is only his story. But honestly? It is the best answer in this club so far.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The jokers",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "And who is laughing, at the back? Ah. The jokers. They say, there is nothing to read. It is beautiful nonsense, and somebody sold it for a lot of money.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Can you do that by hand? Yes. In {2004|two thousand and four}, Gordon Rugg made a table of small pieces of words.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He put a card with three holes on it. You move the card, and you write what you see. And it looks very much like our book.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in {2022|twenty twenty-two}, they asked forty-two people to write nonsense. Try it. After a few lines, you start to repeat yourself. And that looks like our book, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But then came a man with dice, and some playing cards. In {2025|twenty twenty-five}, Michael Greshko took real Latin. The dice cut it into small pieces.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The card tells you which signs to use. And the result looks like our book. But this time, you can go back, and read the Latin.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He says that the book was almost certainly not made like that. But do you see the problem? Nonsense can look like this. And a secret can look like this. So the jokers have to stay after class.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The wrong order",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Now, everybody, stop. Because our old book expert has something to say. Her name is Lisa Fagin Davis. She looked at the handwriting. And she says that not one person wrote this book. It was five.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But the five hands jump around. One page is this person, and the next page is that person. Why would you do that? And a drawing goes over the edge of a page, and it comes back many pages later.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In October {2026|twenty twenty-six}, she and Colin Layfield told us why. They think that it was never a book like this. It was a pile of folded sheets. One writer, one sheet. And later, somebody put them together. Somebody who could not read them, either!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the pages are in the wrong order. A computer compared the words on every page. And when you put the right sheets together, some of the drawings join up again. There is also an old water stain. It jumps, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Think about what that means. For a hundred years, we read a story with the pages mixed up. And we said, this makes no sense!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is still not a translation. They cannot read it, so they cannot be sure. But now, we have a new puzzle to try.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, before we go home. Let us write our report. It is a real book, with skin from about six hundred years ago. Established. Has anybody read it already? Ruled out. No key has worked for everybody, on every page.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The pages are in the wrong order? Strong evidence. A message in there? Open question. Beautiful nonsense? Also an open question. Yes, I know. You want a winner. Me too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? A key that a stranger can use. You give it to them, and they read a page that you never saw.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And they get the same words as you. That is all. It is a small test. And in a hundred years, nobody has passed it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And you know what? I like to think that five people sat in a room, and they wrote this together. They all knew these letters.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "For them, it was not a mystery. It was just work. And one of them, I am sure, forgot to wash their hands.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So what is it? A secret, or a joke? And what would you ask them, if you had one question? Tell me. Same time next month. Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "A real, 600 year old book",
+   "grade": "Established"
+  },
+  {
+   "claim": "Somebody has read it",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "Pages in the wrong order",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "A secret message",
+   "grade": "Open question"
+  },
+  {
+   "claim": "Beautiful nonsense",
+   "grade": "Open question"
+  }
+ ],
+ "comment_prompt": "A secret, or a joke? And what would you ask the five people who wrote it?",
+ "description": "Welcome to the book club. This month's book is the Voynich manuscript: about 240 pages, plants with no sure name, and an alphabet that nobody alive can read. We let everybody speak: the professor, the codebreakers, the computers, the jokers, and an old book expert who says that the pages are in the wrong order.\n\n{chapters}\n\nThe verdicts\nA real book, 600 years old: Established\nSomebody has read it: Ruled out\nPages in the wrong order: Strong evidence\nA secret message: Open question\nBeautiful nonsense: Open question\n\nWhat would change our minds: a key that a stranger can use, on a page that you never saw, with the same result.\n\nSources\nLayfield et al. 2026, doi:10.4000/16k0a\nLive Science, October 2026, and Smithsonian Magazine, 2026, on the page order study\nGadget Review, 17 December 2026\nHans P. Kraus, bookseller\nBeinecke Rare Book and Manuscript Library, Yale University\nClemens, R.\nUniversity of Arizona news release, February 2011\nMcCrone Associates 2009, Voynich manuscript materials analysis\nZandbergen, R., The Voynich MS\nEncyclopaedia Britannica, 'Voynich manuscript'\nNewbold 1928, doi:10.9783/9781512818239\nManly 1931, doi:10.2307/2848508\nFriedman, W. F. & Friedman, E. S. 1959, Acrostics, Anagrams, and Chaucer, Philological Quarterly 38\nTablet Magazine 2013, 'Cracking the Voynich Code'\nD'Imperio, M. E. 1978, The Voynich Manuscript\nCurrier, P. 1976, Some important new statistical findings, Voynich Manuscript Symposium\nBennett, W. R. 1976, Scientific and Engineering Problem-Solving with the Computer, Prentice-Hall\nReddy, S. & Knight, K. 2011, What we know about the Voynich manuscript, Proceedings of the 5th ACL-HLT Workshop on Language Technology for C\nMontemurro et al. 2013, doi:10.1371/journal.pone.0066344\nDavis 2020, doi:10.1353/mns.2020.0011\nLindemann, L. & Bowern, C. 2020, Character entropy in modern and historical texts\nBowern et al. 2021, doi:10.1146/annurev-linguistics-011619-030613\nRugg 2004, doi:10.1080/0161-110491892755\nRugg 2004, doi:10.1038/scientificamerican0704-104\nRugg et al. 2016, doi:10.1080/01611194.2016.1206753\nTimm et al. 2020, doi:10.1080/01611194.2019.1596999\nHauer et al. 2016, doi:10.1162/tacl_a_00084\nUniversity of Alberta news, January 2018, 'Using AI to uncover ancient mysteries'\nGaskell, D. E. & Bowern, C. L. 2022, Gibberish after all? Voynichese is statistically similar to human-produced samples of meaningless text\nBowern, C. L. & Gaskell, D. E. 2022, Enciphered after all? Word-level text metrics are compatible with some types of encipherment, same proc\nGreshko 2025, doi:10.1080/01611194.2025.2566408",
+ "caption": "Welcome to the book club where nobody has read the book. The professor saw cracks. The codebreakers lost. The computer gave us one very strange sentence. And in October 2026, an expert on old books said that the pages are in the wrong order. A secret, or a joke? Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Voynich #VoynichManuscript #Codes #Books #History #WeighItYourself",
+ "sources": [
+  "Layfield, C. & Davis, L. F. 2026, Singulion structure and the Voynich Manuscript, Digital Medievalist 19, doi:10.4000/16k0a",
+  "Live Science, October 2026, and Smithsonian Magazine, 2026, on the page order study",
+  "Gadget Review, 17 December 2026 (one developer's own, unconfirmed AI test)",
+  "Hans P. Kraus, bookseller: bought for 24,500 dollars in 1961, asked up to 160,000, gave it to Yale in 1969",
+  "Beinecke Rare Book and Manuscript Library, Yale University: Beinecke MS 408 (the Voynich manuscript), catalogue record and digital facsimile; with the letter of Johannes Marcus Marci to Athanasius Kircher (1665 or 1666) found inside it",
+  "Clemens, R. (ed.) 2016, The Voynich Manuscript, Yale University Press (facsimile with essays)",
+  "University of Arizona news release, February 2011 (G. Hodgins: four samples about 1 by 6 mm, 1404 to 1438), as reported by Medievalists.net, 2011; Hodgins, G. 2012, presentation at the Voynich centenary, Villa Mondragone",
+  "McCrone Associates 2009, Voynich manuscript materials analysis (pigments consistent with the period), as summarised by Zandbergen, voynich.nu",
+  "Zandbergen, R., The Voynich MS (voynich.nu): pages on the history of the manuscript, the radiocarbon dating, the solvers, and character and word statistics (accessed October 2026)",
+  "Encyclopaedia Britannica, 'Voynich manuscript' (acquired from a Jesuit college near Rome; the Marci letter found inside the book)",
+  "Newbold, W. R. 1928, The Cipher of Roger Bacon (ed. R. G. Kent), University of Pennsylvania Press, doi:10.9783/9781512818239",
+  "Manly, J. M. 1931, Roger Bacon and the Voynich MS, Speculum 6(3): 345-391, doi:10.2307/2848508",
+  "Friedman, W. F. & Friedman, E. S. 1959, Acrostics, Anagrams, and Chaucer, Philological Quarterly 38: 1-20 (the Voynich anagram footnote)",
+  "Tablet Magazine 2013, 'Cracking the Voynich Code' (the text of Friedman's anagram and of its solution, opened after his death)",
+  "D'Imperio, M. E. 1978, The Voynich Manuscript: An Elegant Enigma, National Security Agency (Friedman's study groups; Currier's findings)",
+  "Currier, P. 1976, Some important new statistical findings, Voynich Manuscript Symposium (in D'Imperio 1978)",
+  "Bennett, W. R. 1976, Scientific and Engineering Problem-Solving with the Computer, Prentice-Hall (character entropy of the Voynich text)",
+  "Reddy, S. & Knight, K. 2011, What we know about the Voynich manuscript, Proceedings of the 5th ACL-HLT Workshop on Language Technology for Cultural Heritage (LaTeCH): 78-86",
+  "Montemurro, M. A. & Zanette, D. H. 2013, Keywords and co-occurrence patterns in the Voynich manuscript: an information-theoretic analysis, PLOS ONE 8(6): e66344, doi:10.1371/journal.pone.0066344",
+  "Davis, L. F. 2020, How many glyphs and how many scribes? Digital paleography and the Voynich manuscript, Manuscript Studies 5(1): 164-180, doi:10.1353/mns.2020.0011",
+  "Lindemann, L. & Bowern, C. 2020, Character entropy in modern and historical texts: comparison metrics for an undeciphered manuscript, arXiv:2010.14697",
+  "Bowern, C. L. & Lindemann, L. 2021, The linguistics of the Voynich manuscript, Annual Review of Linguistics 7: 285-308, doi:10.1146/annurev-linguistics-011619-030613",
+  "Rugg, G. 2004, An elegant hoax? A possible solution to the Voynich manuscript, Cryptologia 28(1): 31-46, doi:10.1080/0161-110491892755",
+  "Rugg, G. 2004, The mystery of the Voynich manuscript, Scientific American 291(1): 104-109, doi:10.1038/scientificamerican0704-104",
+  "Rugg, G. & Taylor, G. 2016, Hoaxing statistical features of the Voynich Manuscript, Cryptologia 41(3): 247-268, doi:10.1080/01611194.2016.1206753",
+  "Timm, T. & Schinner, A. 2020, A possible generating algorithm of the Voynich manuscript, Cryptologia 44(1): 1-19, doi:10.1080/01611194.2019.1596999",
+  "Hauer, B. & Kondrak, G. 2016, Decoding anagrammed texts written in an unknown language and script, Transactions of the Association for Computational Linguistics 4: 75-86, doi:10.1162/tacl_a_00084",
+  "University of Alberta news, January 2018, 'Using AI to uncover ancient mysteries' (the Hebrew guess, the translated first sentence, Kondrak's comments)",
+  "Gaskell, D. E. & Bowern, C. L. 2022, Gibberish after all? Voynichese is statistically similar to human-produced samples of meaningless text, Proceedings of the International Conference on the Voynich Manuscript 2022, CEUR Workshop Proceedings 3313",
+  "Bowern, C. L. & Gaskell, D. E. 2022, Enciphered after all? Word-level text metrics are compatible with some types of encipherment, same proceedings, CEUR Workshop Proceedings 3313",
+  "Greshko, M. A. 2025, The Naibbe cipher: a substitution cipher that encrypts Latin and Italian as Voynich Manuscript-like ciphertext, Cryptologia, doi:10.1080/01611194.2025.2566408; Newsweek and Schneier on Security reports, December 2025"
+ ],
+ "facts": [
+  {
+   "fact": "Wilfrid Voynich, a book dealer, acquired the manuscript in 1911 or 1912 from the Jesuits near Rome, in a discreet sale of part of their holdings.",
+   "source": "Zandbergen, voynich.nu (history); Britannica ('from a Jesuit college near Rome')"
+  },
+  {
+   "fact": "A letter from Johannes Marcus Marci, written in Prague and dated 1665 (or 1666), was found inside the book; Marci sent the book to Athanasius Kircher in Rome, convinced that no one else could read it.",
+   "source": "Britannica; Zandbergen, voynich.nu (the Marci letter); Beinecke MS 408"
+  },
+  {
+   "fact": "Marci reported, from Dr Raphael (Mnishovsky), that Emperor Rudolf II had paid 600 ducats for the book; Marci himself suspended judgement on Roger Bacon as author.",
+   "source": "Marci letter (Beinecke MS 408), as quoted by Zandbergen, voynich.nu"
+  },
+  {
+   "fact": "600 ducats is about 2 kg of gold (a ducat held about 3.5 g of gold).",
+   "source": "Arithmetic on the standard ducat weight; Wikipedia 'Voynich manuscript' note: 600 ducats = 67.5 troy ounces, about 2.10 kg"
+  },
+  {
+   "fact": "The name 'Jacobj a Tepenecz' at the foot of the first page, legible under ultraviolet light: Jacobus Horcicky de Tepenec, whom Rudolf II ennobled and appointed his imperial distiller.",
+   "source": "Zandbergen, voynich.nu (history); Wikipedia 'Voynich manuscript'"
+  },
+  {
+   "fact": "Georg Baresch, a Prague alchemist, wrote to Kircher in April 1639 about the book (having sent him a sample transcription earlier); the letter survives in Kircher's correspondence in Rome.",
+   "source": "Zandbergen, voynich.nu (history)"
+  },
+  {
+   "fact": "After Voynich's death the book passed to Ethel Voynich and Anne Nill; H. P. Kraus bought it in 1961 and gave it to Yale in 1969, where it is Beinecke MS 408.",
+   "source": "Zandbergen, voynich.nu (history); Beinecke Library"
+  },
+  {
+   "fact": "Some suspected Voynich himself of forging the manuscript.",
+   "source": "Barlow 1986, Cryptologia 10(4): 210-216, doi:10.1080/0161-118691861010"
+  },
+  {
+   "fact": "In 2009 the University of Arizona (Greg Hodgins) dated four samples, each about 1 by 6 mm, cut from the edges of four pages; the parchment dates to between 1404 and 1438 (announced 2011). The dating applies to the parchment, not the writing; the inks cannot be dated directly.",
+   "source": "University of Arizona news release 2011 (via Medievalists.net); Zandbergen, voynich.nu (radiocarbon)"
+  },
+  {
+   "fact": "Analysis by McCrone Associates found the paints to be materials expected of the period (azurite blue, red ochre, copper-based green).",
+   "source": "McCrone Associates 2009, via Zandbergen, voynich.nu and Wikipedia 'Voynich manuscript'"
+  },
+  {
+   "fact": "The sections: herbal (about half the pages), astronomical with zodiac roundels, 'balneological' (small nude women in pools joined by tubes), the cosmological fold-out of nine rosettes, pharmaceutical (jars beside plant parts), and recipes (short paragraphs each marked with a star).",
+   "source": "Britannica; Clemens 2016; Wikipedia 'Voynich manuscript' (126 herbal pages of about 240)"
+  },
+  {
+   "fact": "The text has 37,919 word tokens and 8,114 word types.",
+   "source": "Reddy & Knight 2011 (LaTeCH), as cited by Zandbergen, voynich.nu (word statistics)"
+  },
+  {
+   "fact": "Word frequencies follow Zipf's law: the most common word occurs about twice as often as the second, three times as often as the third.",
+   "source": "Montemurro & Zanette 2013, PLOS ONE, doi:10.1371/journal.pone.0066344; Reddy & Knight 2011 (LaTeCH)"
+  },
+  {
+   "fact": "Content words cluster in particular sections, as keywords do in real texts; the authors argue this supports a genuine message and limits the hoax hypothesis.",
+   "source": "Montemurro & Zanette 2013, PLOS ONE, doi:10.1371/journal.pone.0066344"
+  },
+  {
+   "fact": "Prescott Currier (1976) identified two 'languages', A and B, with substantially different common vocabulary: A in the herbal and pharmaceutical sections, B in the balneological section and other parts.",
+   "source": "Currier 1976 in D'Imperio 1978; Bowern & Lindemann 2021, doi:10.1146/annurev-linguistics-011619-030613"
+  },
+  {
+   "fact": "Lisa Fagin Davis (2020) identified five scribes from small differences in letter forms (loops, crossbars, feet), varying between sections but not within them.",
+   "source": "Davis 2020, Manuscript Studies 5(1): 164-180, doi:10.1353/mns.2020.0011"
+  },
+  {
+   "fact": "Second-order character entropy (h2): Voynich about 2.2 bits, against 3.0 to 3.4 for European languages.",
+   "source": "Bennett 1976, as tabulated by Zandbergen, voynich.nu (character statistics)"
+  },
+  {
+   "fact": "Compared with 294 language samples, Voynichese is distinct from every comparison text in character predictability.",
+   "source": "Lindemann & Bowern 2020, arXiv:2010.14697"
+  },
+  {
+   "fact": "Words repeat in runs, the same word two or three times in a row.",
+   "source": "Short 'voynich' (films/rewrite/voynich.json); Bowern & Lindemann 2021"
+  },
+  {
+   "fact": "William Romaine Newbold (University of Pennsylvania) presented his solution in 1921: microscopic shorthand strokes inside each letter; it made Roger Bacon the author, with a microscope and telescope, and read one drawing as the Andromeda nebula with spiral structure.",
+   "source": "Newbold 1928, The Cipher of Roger Bacon; Zandbergen, voynich.nu (solvers)"
+  },
+  {
+   "fact": "John Manly (1931) showed the strokes were cracks in the dried ink on the vellum, and that Newbold's method rearranged letters at will.",
+   "source": "Manly 1931, Speculum 6(3): 345-391, doi:10.2307/2848508"
+  },
+  {
+   "fact": "William Friedman's First Study Group (1944 to 1946) transcribed the text onto IBM punched cards.",
+   "source": "D'Imperio 1978; Zandbergen, voynich.nu (solvers); Reeds 1995, Cryptologia 19(1): 1-23"
+  },
+  {
+   "fact": "Friedman's 1959 footnote anagram ('I put no trust in anagrammatic acrostic cyphers, for they are of little real value, a waste, and may prove nothing. Finis.') was solved, after his death, as 'The Voynich MSS was an early attempt to construct an artificial or universal language of the a priori type. Friedman.'",
+   "source": "Friedman & Friedman 1959, Philological Quarterly 38: 1-20; Tablet Magazine 2013"
+  },
+  {
+   "fact": "Philosophical (a priori) languages such as Wilkins's (1668) postdate the manuscript's parchment by about two centuries; no one has assigned a plausible meaning to any Voynich prefix or suffix.",
+   "source": "Wilkins 1668; Wikipedia 'Voynich manuscript' (constructed language hypothesis)"
+  },
+  {
+   "fact": "Claimed solutions include Hebrew, abbreviated Latin, Old Turkic and a 'proto-Romance' language; none has been accepted by specialists.",
+   "source": "Zandbergen, voynich.nu (solvers); Wikipedia 'Voynich manuscript' (decipherment claims 2014 to 2020)"
+  },
+  {
+   "fact": "Hauer and Kondrak's algorithm (2016) suggested Hebrew written as alphagrams; the first sentence, passed through Google Translate, read 'She made recommendations to the priest, man of the house and me and people'; Kondrak called it a strange sentence to start a manuscript but one that makes sense, and said historians of Hebrew were needed.",
+   "source": "Hauer & Kondrak 2016, TACL 4: 75-86, doi:10.1162/tacl_a_00084; University of Alberta news, January 2018"
+  },
+  {
+   "fact": "Gordon Rugg (2004) produced Voynich-like text with a table of prefixes, middles and suffixes and a Cardan grille; the grille was described around 1550.",
+   "source": "Rugg 2004, Cryptologia 28(1): 31-46, doi:10.1080/0161-110491892755; Rugg 2004, Scientific American 291(1)"
+  },
+  {
+   "fact": "Rugg and Taylor (2016) argued the table-and-grille method reproduces Zipf's law and textual clustering.",
+   "source": "Rugg & Taylor 2016, Cryptologia 41(3): 247-268, doi:10.1080/01611194.2016.1206753"
+  },
+  {
+   "fact": "Timm and Schinner proposed 'self-citation': scribes copying and modifying earlier words; their simulation reproduces many of the text's statistical features.",
+   "source": "Timm & Schinner 2020, Cryptologia 44(1): 1-19, doi:10.1080/01611194.2019.1596999"
+  },
+  {
+   "fact": "In a Yale experiment, 42 volunteers wrote pages of meaningless text; it showed lower information content, lower conditional entropy and more repetition, like the Voynich text, but not its strong bias in where characters sit within words.",
+   "source": "Gaskell & Bowern 2022, CEUR Workshop Proceedings 3313"
+  },
+  {
+   "fact": "Encipherment methods that merge phonemic contrasts can reproduce Voynich-like word-level metrics.",
+   "source": "Bowern & Gaskell 2022, CEUR Workshop Proceedings 3313; Lindemann & Bowern 2020"
+  },
+  {
+   "fact": "Greshko's Naibbe cipher (2025): dice respace Latin or Italian plaintext into single letters and pairs; playing cards pick one of six substitution tables; the output resembles Voynichese; the author says it is almost certainly not how the manuscript was made, and its replication of Voynich B is incomplete.",
+   "source": "Greshko 2025, Cryptologia, doi:10.1080/01611194.2025.2566408; Newsweek, December 2025; Schneier on Security, December 2025"
+  },
+  {
+   "fact": "Multispectral images of the first page (taken 2014 by the Lazarus Project and RIT, released 2024) show three columns of letters in the right margin, two in the Roman alphabet and one in Voynich script, probably by Marci.",
+   "source": "The Art Newspaper, 25 September 2024 (L. F. Davis)"
+  },
+  {
+   "fact": "The book was probably a stack of single folded sheets, bound later in the wrong order; five scribes, one scribe to a sheet; word similarity, drawings across the fold and a water stain support it; the authors cannot check the order by reading.",
+   "source": "Layfield & Davis 2026, Digital Medievalist 19"
+  },
+  {
+   "fact": "A developer says an AI worked 27 hours 40 minutes on the text and then gave up; nobody else has checked this.",
+   "source": "Gadget Review, 17 December 2026"
+  },
+  {
+   "fact": "H. P. Kraus paid 24,500 dollars in 1961, asked up to 160,000, found no buyer, gave the book to Yale in 1969.",
+   "source": "Wikipedia, Hans P. Kraus"
+  },
+  {
+   "fact": "The cipher with a die and cards turns Latin or Italian into similar text and back; its author says it is almost certainly not how the book was made.",
+   "source": "Live Science 2026, on Greshko 2025"
+  }
+ ],
+ "names": [
+  {
+   "name": "Voynich",
+   "say": "VOY-nitch (in LEX)"
+  },
+  {
+   "name": "Voynichese",
+   "say": "voy-nitch-EEZ (in LEX)"
+  },
+  {
+   "name": "Wilfrid",
+   "say": "WIL-frid"
+  },
+  {
+   "name": "Johannes Marcus Marci",
+   "say": "yo-HAH-nes MAR-kus MAR-tsee"
+  },
+  {
+   "name": "Athanasius Kircher",
+   "say": "ath-uh-NAY-shus KEER-ker"
+  },
+  {
+   "name": "Rudolf",
+   "say": "ROO-dolf"
+  },
+  {
+   "name": "Beinecke",
+   "say": "BYE-neh-kee"
+  },
+  {
+   "name": "Prescott Currier",
+   "say": "PRESS-kot KUR-ee-er"
+  },
+  {
+   "name": "Lisa Fagin Davis",
+   "say": "LEE-suh FAY-gin DAY-vis"
+  },
+  {
+   "name": "William Newbold",
+   "say": "NOO-bold"
+  },
+  {
+   "name": "Roger Bacon",
+   "say": "ROJ-er BAY-kn"
+  },
+  {
+   "name": "John Manly",
+   "say": "MAN-lee"
+  },
+  {
+   "name": "William Friedman",
+   "say": "FREED-mun"
+  },
+  {
+   "name": "Gordon Rugg",
+   "say": "RUG"
+  },
+  {
+   "name": "Torsten Timm",
+   "say": "TOR-sten TIM"
+  },
+  {
+   "name": "Andreas Schinner",
+   "say": "an-DRAY-us SHIN-er"
+  },
+  {
+   "name": "Michael Greshko",
+   "say": "GRESH-ko (in LEX)"
+  },
+  {
+   "name": "Jesuits",
+   "say": "JEZ-yoo-its"
+  },
+  {
+   "name": "ducats",
+   "say": "DUCK-its"
+  },
+  {
+   "name": "palaeographer",
+   "say": "pay-lee-OG-ruh-fer"
+  },
+  {
+   "name": "cryptanalysts",
+   "say": "kript-AN-uh-lists"
+  },
+  {
+   "name": "anagrammatic",
+   "say": "an-uh-gruh-MAT-ik"
+  },
+  {
+   "name": "acrostic",
+   "say": "uh-KROSS-tik"
+  },
+  {
+   "name": "cyphers",
+   "say": "SY-ferz (an old spelling of ciphers)"
+  }
+ ],
+ "say_as": {
+  "Voynich": "Voy-nitch",
+  "Baresch": "Bah-resh",
+  "Kircher": "Keer-ker",
+  "Greshko": "Gresh-koh",
+  "Elizebeth": "Elizabeth",
+  "Athanasius": "Atha-nay-shus",
+  "A I": "A.I."
+ },
+ "pictures": [
+  "voynich/plant",
+  "voynich/leaf",
+  "voynich/jars",
+  "voynich/open",
+  "voynich/spiky"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "How old is the Voynich manuscript?"
+  },
+  {
+   "chapter": 2,
+   "question": "Who owned the unreadable book?"
+  },
+  {
+   "chapter": 3,
+   "question": "What did the professor see in the ink?"
+  },
+  {
+   "chapter": 4,
+   "question": "Can a computer read the Voynich manuscript?"
+  },
+  {
+   "chapter": 5,
+   "question": "Is the Voynich manuscript nonsense?"
+  },
+  {
+   "chapter": 6,
+   "question": "Are the Voynich pages in the wrong order?"
+  }
+ ],
+ "words": 1502
+}
