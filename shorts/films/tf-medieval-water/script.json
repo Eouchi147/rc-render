@@ -1,0 +1,84 @@
+{
+ "id": "tf-medieval-water",
+ "code": "22.34",
+ "series": "True or False?",
+ "engine": "engine-quiz",
+ "title": "Did Medieval People Avoid Water?",
+ "hook": "Beer instead of water. True or false?",
+ "claim": "Did medieval people drink beer because the water was unsafe?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Medieval London. The water will kill you, they say. So everybody drinks beer, all day long."
+  },
+  {
+   "say": "They drank beer because the water was not safe. True, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "False. People drank water. They were just picky about it."
+  },
+  {
+   "say": "In {1245|twelve forty-five}, London started work on a pipe, to bring spring water from the Tyburn right into the city. It ended at the Great Conduit, in Cheapside. Fresh water, for free."
+  },
+  {
+   "say": "Well, almost free. By {1312|thirteen twelve}, brewers, cooks and fishmongers had to pay a fee for theirs."
+  },
+  {
+   "say": "Doctors had a test for good water. Paul of Aegina, in the seventh century: no taste, and no smell."
+  },
+  {
+   "say": "So why the beer? They liked it. In a schoolbook from around {990|nine ninety}, a pupil says what he drinks. Beer, if I have any. Or water, if I have no beer."
+  },
+  {
+   "say": "Beer because the water was deadly? False. Strong evidence. Bad water they avoided, just as you would."
+  },
+  {
+   "say": "Beer if there is any, water if there is not. A thousand years later, what is your answer?"
+  }
+ ],
+ "caption": "Did medieval people drink beer because water was dangerous? Mostly a myth. London piped in fresh spring water from the thirteenth century, doctors wrote about how good water should taste, and a pupil around 990 put it best: beer, if I have any, or water, if I have no beer. And you?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#MiddleAges #London #Beer #TrueOrFalse #WeighItYourself",
+ "sources": "Aelfric's Colloquy, about 990, Fordham Medieval Sourcebook · Paul of Aegina · For the Poor to Drink and the Rich to Dress Their Meat, LAMAS Transactions 55 · Did medieval people drink water?, Medievalists.net 2026",
+ "checks": [
+  {
+   "claim": "People did drink water, as long as it came from a good source; that they did not is a myth",
+   "source": "https://www.medievalists.net/2026/05/did-medieval-people-drink-water/",
+   "quote": "One of the oddest myths about the Middle Ages is that people did not drink water."
+  },
+  {
+   "claim": "Paul of Aegina, seventh century: the best water has no taste and no smell",
+   "source": "https://www.medievalists.net/2026/05/did-medieval-people-drink-water/",
+   "quote": "the best water is devoid of quality as regards taste and smell / of all things water is of most use in every mode of regimen"
+  },
+  {
+   "claim": "London piped in fresh water from a spring outside the walls, free to the people",
+   "source": "https://www.medievalists.net/2026/05/did-medieval-people-drink-water/",
+   "quote": "Using a system of lead pipes, The Conduit brought fresh water from a spring outside the city walls"
+  },
+  {
+   "claim": "The city got the Tyburn springs in 1237 and work on the conduit began in 1245; it ended in Cheapside",
+   "source": "https://en.wikipedia.org/wiki/Great_Conduit",
+   "quote": "In 1237 the City of London acquired the springs of the Tyburn / Work on the conduit began in 1245. / brought drinking water from the Tyburn to Cheapside in the City"
+  },
+  {
+   "claim": "Conduit water was meant to be free; by 1312 cooks, brewers and fishmongers paid a fee; in 1415 the lower tap was free for the common people",
+   "source": "https://archaeologydataservice.ac.uk/catalogue/adsdata/arch-4072-1/dissemination/pdf/LAMAS_Vol55_39-68_ForThePoorToDrinkAndRichToDressTheirMeatLondonWaterConduit.pdf",
+   "quote": "conduit water was supposed to be supplied without charge / The majority of water charges were levied on brewers, fishmongers, and cooks."
+  },
+  {
+   "claim": "The pupil in Aelfric's Colloquy, about 990, a text for teaching boys to speak Latin",
+   "source": "https://sourcebooks.web.fordham.edu/source/990aelfric-colloquy.asp",
+   "quote": "And what do you drink? / Beer, if I have any, or water, if I have no beer. / A Colloquy, For Exercising Boys In Speaking Latin"
+  }
+ ],
+ "say_as": {
+  "Tyburn": "Tie burn",
+  "Aegina": "Eejyna"
+ },
+ "ask": "Beer, or water?"
+}
