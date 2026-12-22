@@ -1,0 +1,84 @@
+{
+ "id": "first-oxford-aztec",
+ "code": "22.46",
+ "series": "Which Came First?",
+ "engine": "engine-quiz",
+ "title": "Oxford or the Aztec Capital?",
+ "hook": "One fell. One sets homework.",
+ "claim": "Is Oxford University older than the Aztec capital?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "One of these fell five hundred years ago. The other still sets homework. Which one is older?"
+  },
+  {
+   "say": "Tenochtitlan was the Aztec capital: a great city on an island in a lake. Oxford is a university. It is still open."
+  },
+  {
+   "say": "So which came first? Is it A, teaching at Oxford, or B, the Aztec capital?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "A. Oxford. Nobody knows the exact start. But by {1096|ten ninety-six}, someone was teaching there."
+  },
+  {
+   "say": "And the Aztec city? Not there yet. Years go by. By {1264|twelve sixty-four}, Oxford has three colleges. The Aztec capital has not one brick."
+  },
+  {
+   "say": "Then comes {1325|thirteen twenty-five}. The story says the Mexica, the people we call Aztecs, saw an eagle on a cactus, and stopped to build."
+  },
+  {
+   "say": "Oxford first? Established. The eagle is legend, and its year is approximate. But the gap is more than two hundred years."
+  },
+  {
+   "say": "When the Spanish and their allies took the city, in {1521|fifteen twenty-one}, Oxford had been teaching for over four hundred."
+  },
+  {
+   "say": "What else is much older than it has any right to be?"
+  }
+ ],
+ "caption": "Teaching at Oxford goes back to at least 1096. The Aztec capital, Tenochtitlan, was founded around 1325. So Oxford is older, by more than two hundred years. The eagle on the cactus is a legend, but the gap is real. What else is older than it has any right to be?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Aztec #Oxford #Mexica #WhichCameFirst #WeighItYourself",
+ "sources": "University of Oxford, History · National Geographic Education, Tenochtitlan",
+ "checks": [
+  {
+   "claim": "Teaching at Oxford existed in some form in 1096; the start is not known",
+   "source": "https://www.ox.ac.uk/about/organisation/history",
+   "quote": "There is no clear date of foundation but teaching existed at Oxford in some form in 1096"
+  },
+  {
+   "claim": "Three colleges by 1264: University, Balliol and Merton, established between 1249 and 1264",
+   "source": "https://www.ox.ac.uk/about/organisation/history",
+   "quote": "University, Balliol and Merton, established between 1249 and 1264, are the oldest colleges (reader's summary of the page)"
+  },
+  {
+   "claim": "Tenochtitlan was founded around 1325 by the Mexica, whom we call Aztecs",
+   "source": "https://education.nationalgeographic.org/resource/tenochtitlan/",
+   "quote": "Tenochtitlan, the capital of the Aztec Empire, was founded by the Aztec or Mexica people around 1325 C.E."
+  },
+  {
+   "claim": "The eagle on the cactus is a legend, set on an island in Lake Texcoco",
+   "source": "https://education.nationalgeographic.org/resource/tenochtitlan/",
+   "quote": "Huitzilopochtli directed them to build where they saw an eagle perched on a cactus, eating a snake / on an island (located in what was once Lake Texcoco)"
+  },
+  {
+   "claim": "The Spanish and their allies took the city in 1521",
+   "source": "https://education.nationalgeographic.org/resource/tenochtitlan/",
+   "quote": "The Spanish conquistadors, aided by an alliance of Indigenous peoples, laid siege to the Aztec capital for 93 days"
+  },
+  {
+   "claim": "Arithmetic: 1325 less 1096 is 229 years; 1521 less 1096 is 425",
+   "source": "https://www.ox.ac.uk/about/organisation/history",
+   "quote": "teaching existed at Oxford in some form in 1096"
+  }
+ ],
+ "say_as": {
+  "Tenochtitlan": "Tenoch teetlan",
+  "Mexica": "Mesheeka"
+ },
+ "ask": "What else is older than it has any right to be?"
+}
