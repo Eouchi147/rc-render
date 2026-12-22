@@ -1,0 +1,989 @@
+{
+ "about": "Batch 22 (daily life, food, animals, games, music, medicine, money; quiz formats). One line per film; reserves by group are swapped in when a claim does not hold.",
+ "films": [
+  {
+   "code": "22.01",
+   "n": 1,
+   "id": "guess-maikop-straws",
+   "series": "What Is It?",
+   "group": "00",
+   "wave": 1,
+   "narrator": "a"
+  },
+  {
+   "code": "22.02",
+   "n": 2,
+   "id": "tf-vomitorium",
+   "series": "True or False?",
+   "group": "b",
+   "wave": 1,
+   "narrator": "d"
+  },
+  {
+   "code": "22.03",
+   "n": 3,
+   "id": "first-mammoths-pyramids",
+   "series": "Which Came First?",
+   "group": "d",
+   "wave": 1,
+   "narrator": "f"
+  },
+  {
+   "code": "22.04",
+   "n": 4,
+   "id": "cure-bald-eyesalve",
+   "series": "Would It Work?",
+   "group": "e",
+   "wave": 1,
+   "narrator": "a"
+  },
+  {
+   "code": "22.05",
+   "n": 5,
+   "id": "menu-thermopolium",
+   "series": "On the Menu",
+   "group": "g",
+   "wave": 1,
+   "narrator": "d"
+  },
+  {
+   "code": "22.06",
+   "n": 6,
+   "id": "words-sick-notes",
+   "series": "In Their Own Words",
+   "group": "h",
+   "wave": 1,
+   "narrator": "f"
+  },
+  {
+   "code": "22.07",
+   "n": 7,
+   "id": "price-yap-stones",
+   "series": "Price Check",
+   "group": "j",
+   "wave": 1,
+   "narrator": "a"
+  },
+  {
+   "code": "22.08",
+   "n": 8,
+   "id": "animals-cat-mummies-fertiliser",
+   "series": "Animals",
+   "group": "j",
+   "wave": 1,
+   "narrator": "d"
+  },
+  {
+   "code": "22.09",
+   "n": 9,
+   "id": "play-ur",
+   "series": "Play It",
+   "group": "k",
+   "wave": 1,
+   "narrator": "f"
+  },
+  {
+   "code": "22.10",
+   "n": 10,
+   "id": "music-marsoulas-conch",
+   "series": "Press Play",
+   "group": "l",
+   "wave": 1,
+   "narrator": "a"
+  },
+  {
+   "code": "22.11",
+   "n": 11,
+   "id": "guess-baby-bottle",
+   "series": "What Is It?",
+   "group": "a",
+   "wave": 1,
+   "narrator": "d"
+  },
+  {
+   "code": "22.12",
+   "n": 12,
+   "id": "tf-viking-horns",
+   "series": "True or False?",
+   "group": "b",
+   "wave": 1,
+   "narrator": "f"
+  },
+  {
+   "code": "22.13",
+   "n": 13,
+   "id": "first-cleopatra-pyramid",
+   "series": "Which Came First?",
+   "group": "d",
+   "wave": 1,
+   "narrator": "a"
+  },
+  {
+   "code": "22.14",
+   "n": 14,
+   "id": "cure-egypt-pregnancy-test",
+   "series": "Would It Work?",
+   "group": "e",
+   "wave": 1,
+   "narrator": "d"
+  },
+  {
+   "code": "22.15",
+   "n": 15,
+   "id": "menu-carmona-wine",
+   "series": "On the Menu",
+   "group": "g",
+   "wave": 1,
+   "narrator": "f"
+  },
+  {
+   "code": "22.16",
+   "n": 16,
+   "id": "words-onfim",
+   "series": "In Their Own Words",
+   "group": "h",
+   "wave": 1,
+   "narrator": "a"
+  },
+  {
+   "code": "22.17",
+   "n": 17,
+   "id": "price-cacao-money",
+   "series": "Price Check",
+   "group": "i",
+   "wave": 1,
+   "narrator": "d"
+  },
+  {
+   "code": "22.18",
+   "n": 18,
+   "id": "animals-bonn-puppy",
+   "series": "Animals",
+   "group": "k",
+   "wave": 1,
+   "narrator": "f"
+  },
+  {
+   "code": "22.19",
+   "n": 19,
+   "id": "play-roman-dice",
+   "series": "Play It",
+   "group": "l",
+   "wave": 1,
+   "narrator": "a"
+  },
+  {
+   "code": "22.20",
+   "n": 20,
+   "id": "music-hohle-fels-flute",
+   "series": "Press Play",
+   "group": "l",
+   "wave": 1,
+   "narrator": "d"
+  },
+  {
+   "code": "22.21",
+   "n": 21,
+   "id": "guess-chewing-gum",
+   "series": "What Is It?",
+   "group": "a",
+   "wave": 1,
+   "narrator": "f"
+  },
+  {
+   "code": "22.22",
+   "n": 22,
+   "id": "tf-salt-salary",
+   "series": "True or False?",
+   "group": "c",
+   "wave": 1,
+   "narrator": "a"
+  },
+  {
+   "code": "22.23",
+   "n": 23,
+   "id": "cure-trepanation",
+   "series": "Would It Work?",
+   "group": "f",
+   "wave": 1,
+   "narrator": "d"
+  },
+  {
+   "code": "22.24",
+   "n": 24,
+   "id": "menu-garum",
+   "series": "On the Menu",
+   "group": "f",
+   "wave": 1,
+   "narrator": "f"
+  },
+  {
+   "code": "22.25",
+   "n": 25,
+   "id": "words-theon-letter",
+   "series": "In Their Own Words",
+   "group": "i",
+   "wave": 1,
+   "narrator": "a"
+  },
+  {
+   "code": "22.26",
+   "n": 26,
+   "id": "life-egypt-socks",
+   "series": "Daily Life",
+   "group": "c",
+   "wave": 1,
+   "narrator": "d"
+  },
+  {
+   "code": "22.27",
+   "n": 27,
+   "id": "guess-strigil",
+   "series": "What Is It?",
+   "group": "a",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.28",
+   "n": 28,
+   "id": "guess-headrest",
+   "series": "What Is It?",
+   "group": "a",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.29",
+   "n": 29,
+   "id": "guess-glirarium",
+   "series": "What Is It?",
+   "group": "a",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.30",
+   "n": 30,
+   "id": "guess-roman-multitool",
+   "series": "What Is It?",
+   "group": "a",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.31",
+   "n": 31,
+   "id": "guess-bone-skates",
+   "series": "What Is It?",
+   "group": "a",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.32",
+   "n": 32,
+   "id": "guess-dice-tower",
+   "series": "What Is It?",
+   "group": "a",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.33",
+   "n": 33,
+   "id": "guess-whistling-vessel",
+   "series": "What Is It?",
+   "group": "a",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.34",
+   "n": 34,
+   "id": "tf-medieval-water",
+   "series": "True or False?",
+   "group": "b",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.35",
+   "n": 35,
+   "id": "tf-spices-rotten-meat",
+   "series": "True or False?",
+   "group": "b",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.36",
+   "n": 36,
+   "id": "tf-gladiator-vegetarians",
+   "series": "True or False?",
+   "group": "b",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.37",
+   "n": 37,
+   "id": "tf-urine-laundry",
+   "series": "True or False?",
+   "group": "b",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.38",
+   "n": 38,
+   "id": "tf-skull-cups",
+   "series": "True or False?",
+   "group": "b",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.39",
+   "n": 39,
+   "id": "tf-thumbs-down",
+   "series": "True or False?",
+   "group": "b",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.40",
+   "n": 40,
+   "id": "tf-sponge-stick",
+   "series": "True or False?",
+   "group": "c",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.41",
+   "n": 41,
+   "id": "tf-carrots-orange",
+   "series": "True or False?",
+   "group": "c",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.42",
+   "n": 42,
+   "id": "tf-fork-scandal",
+   "series": "True or False?",
+   "group": "c",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.43",
+   "n": 43,
+   "id": "tf-tulip-mania",
+   "series": "True or False?",
+   "group": "c",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.44",
+   "n": 44,
+   "id": "tf-olympic-amateurs",
+   "series": "True or False?",
+   "group": "c",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.45",
+   "n": 45,
+   "id": "tf-short-lives",
+   "series": "True or False?",
+   "group": "c",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.46",
+   "n": 46,
+   "id": "first-oxford-aztec",
+   "series": "Which Came First?",
+   "group": "d",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.47",
+   "n": 47,
+   "id": "first-beer-bread",
+   "series": "Which Came First?",
+   "group": "d",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.48",
+   "n": 48,
+   "id": "first-dog-farm",
+   "series": "Which Came First?",
+   "group": "d",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.49",
+   "n": 49,
+   "id": "first-wine-wheel",
+   "series": "Which Came First?",
+   "group": "d",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.50",
+   "n": 50,
+   "id": "first-cheese-milk",
+   "series": "Which Came First?",
+   "group": "d",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.51",
+   "n": 51,
+   "id": "first-can-opener",
+   "series": "Which Came First?",
+   "group": "d",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.52",
+   "n": 52,
+   "id": "cure-honey-wounds",
+   "series": "Would It Work?",
+   "group": "e",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.53",
+   "n": 53,
+   "id": "cure-borneo-amputation",
+   "series": "Would It Work?",
+   "group": "e",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.54",
+   "n": 54,
+   "id": "cure-mehrgarh-dentist",
+   "series": "Would It Work?",
+   "group": "e",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.55",
+   "n": 55,
+   "id": "cure-egypt-toe",
+   "series": "Would It Work?",
+   "group": "e",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.56",
+   "n": 56,
+   "id": "cure-nubian-beer",
+   "series": "Would It Work?",
+   "group": "e",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.57",
+   "n": 57,
+   "id": "cure-sushruta-nose",
+   "series": "Would It Work?",
+   "group": "e",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.58",
+   "n": 58,
+   "id": "cure-neanderthal-aspirin",
+   "series": "Would It Work?",
+   "group": "f",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.59",
+   "n": 59,
+   "id": "cure-pozzino-pills",
+   "series": "Would It Work?",
+   "group": "f",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.60",
+   "n": 60,
+   "id": "cure-willow-bark",
+   "series": "Would It Work?",
+   "group": "f",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.61",
+   "n": 61,
+   "id": "life-grass-beds",
+   "series": "Daily Life",
+   "group": "f",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.62",
+   "n": 62,
+   "id": "life-hair-gel",
+   "series": "Daily Life",
+   "group": "f",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.63",
+   "n": 63,
+   "id": "life-oldest-shoe",
+   "series": "Daily Life",
+   "group": "f",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.64",
+   "n": 64,
+   "id": "menu-babylonian-stew",
+   "series": "On the Menu",
+   "group": "g",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.65",
+   "n": 65,
+   "id": "menu-tarim-cheese",
+   "series": "On the Menu",
+   "group": "g",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.66",
+   "n": 66,
+   "id": "menu-first-chocolate",
+   "series": "On the Menu",
+   "group": "g",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.67",
+   "n": 67,
+   "id": "menu-lajia-noodles",
+   "series": "On the Menu",
+   "group": "g",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.68",
+   "n": 68,
+   "id": "menu-pompeii-pizza",
+   "series": "On the Menu",
+   "group": "g",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.69",
+   "n": 69,
+   "id": "menu-roman-burger",
+   "series": "On the Menu",
+   "group": "g",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.70",
+   "n": 70,
+   "id": "menu-egypt-yeast-bread",
+   "series": "On the Menu",
+   "group": "h",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.71",
+   "n": 71,
+   "id": "menu-chuno",
+   "series": "On the Menu",
+   "group": "h",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.72",
+   "n": 72,
+   "id": "menu-colosseum-snacks",
+   "series": "On the Menu",
+   "group": "h",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.73",
+   "n": 73,
+   "id": "menu-tollund-meal",
+   "series": "On the Menu",
+   "group": "h",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.74",
+   "n": 74,
+   "id": "menu-shanidar-pancake",
+   "series": "On the Menu",
+   "group": "h",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.75",
+   "n": 75,
+   "id": "guess-bog-butter",
+   "series": "What Is It?",
+   "group": "h",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.76",
+   "n": 76,
+   "id": "words-vindolanda-party",
+   "series": "In Their Own Words",
+   "group": "i",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.77",
+   "n": 77,
+   "id": "words-pompeii-graffiti",
+   "series": "In Their Own Words",
+   "group": "i",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.78",
+   "n": 78,
+   "id": "words-bath-curses",
+   "series": "In Their Own Words",
+   "group": "i",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.79",
+   "n": 79,
+   "id": "words-oldest-joke",
+   "series": "In Their Own Words",
+   "group": "i",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.80",
+   "n": 80,
+   "id": "words-sumerian-school",
+   "series": "In Their Own Words",
+   "group": "i",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.81",
+   "n": 81,
+   "id": "words-egypt-strike",
+   "series": "In Their Own Words",
+   "group": "i",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.82",
+   "n": 82,
+   "id": "price-first-coin",
+   "series": "Price Check",
+   "group": "j",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.83",
+   "n": 83,
+   "id": "price-diocletian",
+   "series": "Price Check",
+   "group": "j",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.84",
+   "n": 84,
+   "id": "price-paper-money",
+   "series": "Price Check",
+   "group": "j",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.85",
+   "n": 85,
+   "id": "price-diocles",
+   "series": "Price Check",
+   "group": "j",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.86",
+   "n": 86,
+   "id": "price-tyrian-purple",
+   "series": "Price Check",
+   "group": "j",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.87",
+   "n": 87,
+   "id": "price-plate-money",
+   "series": "Price Check",
+   "group": "j",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.88",
+   "n": 88,
+   "id": "animals-ibis",
+   "series": "Animals",
+   "group": "k",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.89",
+   "n": 89,
+   "id": "animals-berenice-pets",
+   "series": "Animals",
+   "group": "k",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.90",
+   "n": 90,
+   "id": "animals-cyprus-cat",
+   "series": "Animals",
+   "group": "k",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.91",
+   "n": 91,
+   "id": "animals-chicken-sacred",
+   "series": "Animals",
+   "group": "k",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.92",
+   "n": 92,
+   "id": "animals-tower-polar-bear",
+   "series": "Animals",
+   "group": "k",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.93",
+   "n": 93,
+   "id": "animals-cat-pawprints",
+   "series": "Animals",
+   "group": "k",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.94",
+   "n": 94,
+   "id": "animals-dog-epitaph",
+   "series": "Animals",
+   "group": "k",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.95",
+   "n": 95,
+   "id": "play-senet",
+   "series": "Play It",
+   "group": "l",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.96",
+   "n": 96,
+   "id": "play-ballgame",
+   "series": "Play It",
+   "group": "l",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.97",
+   "n": 97,
+   "id": "play-lewis-chessmen",
+   "series": "Play It",
+   "group": "l",
+   "wave": 2,
+   "narrator": "a"
+  },
+  {
+   "code": "22.98",
+   "n": 98,
+   "id": "play-kottabos",
+   "series": "Play It",
+   "group": "l",
+   "wave": 2,
+   "narrator": "d"
+  },
+  {
+   "code": "22.99",
+   "n": 99,
+   "id": "music-seikilos",
+   "series": "Press Play",
+   "group": "l",
+   "wave": 2,
+   "narrator": "f"
+  },
+  {
+   "code": "22.100",
+   "n": 100,
+   "id": "music-tut-trumpets",
+   "series": "Press Play",
+   "group": "l",
+   "wave": 2,
+   "narrator": "a"
+  }
+ ],
+ "reserves": {
+  "a": [
+   "guess-key-ring",
+   "guess-londinium-cream",
+   "guess-clay-tokens"
+  ],
+  "b": [
+   "tf-medieval-bathing",
+   "tf-ring-roses"
+  ],
+  "c": [
+   "tf-honey-never-spoils",
+   "tf-rabbit-fish"
+  ],
+  "d": [
+   "first-lighter-match",
+   "first-chopsticks-fork",
+   "first-popcorn"
+  ],
+  "e": [
+   "cure-leeches",
+   "cure-toothpaste"
+  ],
+  "f": [
+   "cure-beeswax-filling",
+   "life-oldest-trousers",
+   "life-two-sleeps"
+  ],
+  "g": [
+   "menu-herculaneum-loaf",
+   "menu-tea-tomb"
+  ],
+  "h": [
+   "guess-clay-tokens",
+   "menu-tea-tomb-2"
+  ],
+  "i": [
+   "words-lullaby",
+   "words-scribe-complaints",
+   "words-satire-trades",
+   "words-vindolanda-shopping"
+  ],
+  "j": [
+   "price-uruk-payslip",
+   "price-pepper",
+   "price-knife-money",
+   "price-cowries",
+   "price-denarius",
+   "price-deben"
+  ],
+  "k": [
+   "animals-first-zoo",
+   "animals-horse-origin",
+   "animals-pig-trial",
+   "animals-giraffe-qilin",
+   "animals-hanno",
+   "animals-silk-smuggle",
+   "animals-abuwtiyuw"
+  ],
+  "l": [
+   "play-hnefatafl",
+   "play-58-holes",
+   "play-patolli",
+   "music-hurrian-hymn",
+   "music-jiahu",
+   "music-lyres-ur",
+   "music-carnyx",
+   "guess-divje-babe"
+  ]
+ },
+ "left_to_others": {
+  "wr- series (codes 24.x)": [
+   "mummy brown paint",
+   "scurvy cure",
+   "Roman silphium",
+   "Hoxne hoard",
+   "Eyam 1665",
+   "Mansa Musa",
+   "Caesar and the pirates"
+  ],
+  "lost worlds batch": [
+   "Pompeii, Herculaneum, Titanic, Terracotta Army, Skara Brae, Catalhoyuk, Must Farm, Ceren, Ozette, Vasa, Mary Rose as subjects (food and words angles there stay here)"
+  ]
+ }
+}

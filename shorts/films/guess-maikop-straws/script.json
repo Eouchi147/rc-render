@@ -1,0 +1,67 @@
+{
+ "id": "guess-maikop-straws",
+ "code": "22.01",
+ "series": "What Is It?",
+ "engine": "engine-quiz",
+ "title": "Eight Gold Tubes and One Big Jar",
+ "hook": "Eight tubes. A, B or C?",
+ "claim": "Are the gold and silver tubes from the Maikop tomb the oldest drinking straws?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Eight tubes of gold and silver, each more than a metre long. What are they?"
+  },
+  {
+   "say": "They lay beside a man buried like a king, five and a half thousand years ago, at Maikop in the Caucasus. Four carry a little bull."
+  },
+  {
+   "say": "Is it A, a royal sceptre? B, a pole to hold up a canopy? Or C, a drinking straw?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A drinking straw. The man who dug them up in {1897|eighteen ninety-seven} called them sceptres, and the name stuck."
+  },
+  {
+   "say": "Then, in {2022|twenty twenty-two}, Viktor Trifonov looked at the tips. Each has narrow slits, like a strainer. And caught in one: grains of barley starch."
+  },
+  {
+   "say": "Barley points to beer. Early beer was thick with husks, so in Sumer people drank it through long filter straws. And this tomb held one huge jar: about seven pints each."
+  },
+  {
+   "say": "So, the oldest drinking straws we know? Plausible. Only one tube has been tested, and barley alone is not proof of beer."
+  },
+  {
+   "say": "A king, eight straws, one enormous jar. He was not planning to drink alone. Did you get it?"
+  }
+ ],
+ "caption": "Eight gold and silver tubes, more than a metre long, buried with a ruler at Maikop about 5,500 years ago. Sceptres? Canopy poles? Or the oldest drinking straws ever found? A, B or C: what was your guess?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Archaeology #BronzeAge #Beer #GuessTheObject #WeighItYourself",
+ "sources": "Trifonov et al. 2022, Antiquity (doi:10.15184/aqy.2021.22)",
+ "checks": [
+  {
+   "claim": "Eight gold and silver tubes, about 1.1 m long, c. 3500 BCE, from the Maikop kurgan dug in 1897",
+   "source": "https://archaeology.org/issues/january-february-2023/collection/russia-maikop-oldest-straws/top-10-discoveries-of-2022/",
+   "quote": "Eight gold and silver tubes / about 3.7 feet long / around 3500 B.C. / Maikop kurgan, which was excavated in 1897"
+  },
+  {
+   "claim": "First called sceptres, later canopy poles; four carry bull figurines; slits act as strainers",
+   "source": "https://www.nbcnews.com/science/science-news/ancient-scepters-actually-straws-communal-boozing-researchers-say-rcna12545",
+   "quote": "The 19th-century excavator called them scepters / Four are decorated with bull figurines / narrow slits at one end of each tube act as strainers"
+  },
+  {
+   "claim": "Residue in one tip: barley starch granules, a lime pollen grain; a jar holding about seven pints for each of eight drinkers",
+   "source": "https://www.nbcnews.com/science/science-news/ancient-scepters-actually-straws-communal-boozing-researchers-say-rcna12545",
+   "quote": "ancient barley starch, plus pollen grains and phytoliths / large enough to give each of the eight drinkers about seven pints of beer"
+  },
+  {
+   "claim": "The residue is possible, not final, evidence of beer",
+   "source": "https://archaeology.org/issues/january-february-2023/collection/russia-maikop-oldest-straws/top-10-discoveries-of-2022/",
+   "quote": "possible evidence that the tubes were used to imbibe barley beer"
+  }
+ ],
+ "ask": "Did you get it?"
+}

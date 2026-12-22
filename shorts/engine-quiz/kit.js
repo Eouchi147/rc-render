@@ -1,0 +1,160 @@
+// The engine for the quiz and daily life films (batch 22), from the "New Evidence" engine: more moves (dim, stampin, undraw, bump, flip, swing, drop, show, hide, tint, ink),
+// a move may end at a second time reference ("undraw @three ^-0.1"), and the quiz pieces at the end of this file.
+// A film is a list of scenes. A film is a list of scenes (HTML and SVG strings). Every moving part carries
+// data-a="kind time length; ..." where time is +seconds from the scene start, @word (when the narrator says it, in this
+// scene's beats), @word#2 or @word-0.2, or ^-1 (before the scene ends). seek(t) draws any moment, so frames can be stepped.
+const W = 1080, H = 1920;
+const E = { out: p => 1 - (1 - p) ** 4, io: p => p < .5 ? 8 * p ** 4 : 1 - (-2 * p + 2) ** 4 / 2, back: p => { const c = 1.7; return 1 + (c + 1) * (p - 1) ** 3 + c * (p - 1) ** 2; }, lin: p => p };
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), mix = (a, b, p) => a + (b - a) * p;
+const st = o => Object.entries(o).filter(e => e[1] != null).map(([k, v]) => k + ':' + v).join(';');
+const A = a => a ? ` data-a="${a}"` : '';
+let seedN = 7; const rnd = () => (seedN = (seedN * 16807) % 2147483647) / 2147483647, seed = n => { seedN = n; };
+// ---- pieces
+const ph = (n, x, y, w, h, o = {}) => `<div class="ph" style="${st({ left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px', 'clip-path': o.clip, transform: o.rot ? `rotate(${o.rot}deg)` : null, 'z-index': o.z, 'mix-blend-mode': o.blend })}"${A(o.a)}>` +
+  `<img src="${window.PICS}/${n}.jpg" data-l="kb ${(o.kb || [1.04, 1.14, 0, 0]).join(' ')}" style="${st({ 'object-position': o.pos || '50% 50%', filter: o.f, 'object-fit': o.fit })}">${o.tint ? `<div class="full" style="position:absolute;width:100%;height:100%;background:${o.tint};mix-blend-mode:${o.tb || 'multiply'}"></div>` : ''}</div>` +
+  (o.cr ? `<div class="cr" style="${st({ left: (o.crx ?? x + 24) + 'px', top: (o.cry ?? y + h - 44) + 'px', color: o.crc, 'text-shadow': o.crc ? 'none' : null, 'z-index': 5, transform: o.crv ? 'rotate(-90deg)' : null, 'transform-origin': '0 0' })}">${o.cr === 1 ? 'Photo: ' + window.CRED[n].credit : o.cr}</div>` : '');
+const tx = (s, x, y, size, o = {}) => { // s: string or list of lines; each line rises out of its own mask
+  const L = [].concat(s), at = o.at ?? '+0.1', each = o.each ?? .09;
+  return `<div class="t ${o.k || ''}" style="${st({ left: o.r != null ? null : x + 'px', right: o.r != null ? o.r + 'px' : null, top: y + 'px', 'font-size': size + 'px', color: o.c, 'text-align': o.al, 'line-height': o.lh, 'letter-spacing': o.ls, 'z-index': o.z ?? 4, transform: o.rot ? `rotate(${o.rot}deg)` : null, 'transform-origin': '0 0', 'font-weight': o.w, opacity: o.op })}"${A(o.a)}>` +
+    L.map((l, i) => o.a ? `<span style="display:block">${l}</span>` : `<span class="ln"><span data-a="up ${at}${i ? '~' + (i * each).toFixed(2) : ''} .7${o.out ? '; fadeo ' + o.out + ' .3' : ''}">${l}</span></span>`).join('') + '</div>';
+};
+const num = (from, to, x, y, size, o = {}) => `<div class="t ${o.k || 'c'}" style="${st({ left: o.r != null ? null : x + 'px', right: o.r != null ? o.r + 'px' : null, top: y + 'px', 'font-size': size + 'px', color: o.c, 'z-index': o.z ?? 4, 'line-height': .8 })}" data-a="fade ${o.at || '+0'} .15; count ${o.at || '+0'} ${o.d || 1.1} ${from} ${to} ${o.dec || 0} ${o.year ? 1 : 0}"><span data-n></span>${o.suf || ''}</div>`;
+const svg = (s, o = {}) => `<svg viewBox="0 0 1080 1920" style="${st({ 'z-index': o.z ?? 3, 'mix-blend-mode': o.blend })}"${A(o.a)}>${s}</svg>`;
+const box = (x, y, w, h, c, a, o = {}) => `<div style="${st({ left: x + 'px', top: y + 'px', width: w + 'px', height: h + 'px', background: c, 'clip-path': o.clip, 'z-index': o.z, 'mix-blend-mode': o.blend, 'border-radius': o.rad, transform: o.rot ? `rotate(${o.rot}deg)` : null })}"${A(a)}></div>`;
+const P = (d, s, w, a, o = '') => `<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${A(a)} ${o}/>`;
+const F = (d, f, a, o = '') => `<path d="${d}" fill="${f}" ${A(a)} ${o}/>`;
+const C = (x, y, r, f, a, o = '') => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${A(a)} ${o}/>`;
+const T = (s, x, y, size, f, a, o = '') => `<text x="${x}" y="${y}" font-size="${size}" fill="${f}" ${A(a)} ${o}>${s}</text>`;
+const G = (s, a, o = '') => `<g ${A(a)} ${o}>${s}</g>`;
+// a rough hand-cut outline through points
+const blob = (pts, k = .18, close = true) => { const n = pts.length; let d = `M${pts[0]}`; for (let i = 0; i < (close ? n : n - 1); i++) { const p = j => close ? pts[(j + n) % n] : pts[cl(j, 0, n - 1)], [a, b, c, e] = [p(i - 1), p(i), p(i + 1), p(i + 2)]; d += `C${(b[0] + (c[0] - a[0]) * k).toFixed(1)},${(b[1] + (c[1] - a[1]) * k).toFixed(1)} ${(c[0] - (e[0] - b[0]) * k).toFixed(1)},${(c[1] - (e[1] - b[1]) * k).toFixed(1)} ${c[0]},${c[1]}`; } return d + (close ? 'Z' : ''); };
+const LADDER = ['Open question', 'Awaiting discovery', 'Mixed record', 'Plausible', 'Strong evidence', 'Established'];
+const verdict = (level, o = {}) => { // the ladder leans on the right edge; the answer takes the left
+  const k = LADDER.indexOf(level), W2 = [150, 210, 280, 360, 450, 550], rows = LADDER.map((l, i) => { const y = 1200 - i * 94, on = i === k;
+    return `<rect x="${1080 - W2[i]}" y="${y}" width="${W2[i] + 4}" height="${on ? 84 : 74}" fill="${on ? 'var(--hot)' : 'var(--ink)'}" opacity="${on ? 1 : .13}" ${A(`left +${(.05 + i * .06).toFixed(2)} .6 500`)}/>` + (on ? '' : T(l, 1080 - W2[i] - 18, y + 48, 28, 'var(--ink)', `fade +${(.35 + i * .05).toFixed(2)} .3`, 'text-anchor="end" opacity=".55"')); }).join('');
+  const w = level.split(' '), at = '@' + w[0].toLowerCase();
+  return svg(rows + G(F(`M${1080 - W2[k] - 60},${1200 - k * 94 + 16}l44,26l-44,26z`, 'var(--hot)'), `left ${at}-0.15 .5 -400`)) + tx(w, 66, o.y ?? 250, o.size ?? (w.length > 1 ? 168 : 158), { k: 'c', at: at + '-0.1', c: 'var(--ink)' }) + (o.sub ? tx(o.sub, 72, w.length > 1 ? 588 : 430, 54, { k: 'n i', at: o.sat || at + '+1.2' }) : '') + tx(o.q || '', 72, o.qy ?? 168, 46, { k: 'n i', at: '+0.05', c: 'var(--ink)' });
+};
+const lockup = () => `<div id="lock" style="position:absolute;left:0;top:0;width:1080px;height:1920px;z-index:80;visibility:hidden"><svg viewBox="0 0 1080 1920" class="full" style="position:absolute"><path id="lk1" fill="var(--hot)"/><path id="lk2" fill="var(--cap)"/></svg>
+<div id="lkt" style="position:absolute;left:72px;top:1010px;color:var(--capink)"><div class="t c" style="font-size:150px;line-height:.84">Residual<br>Continuum</div><div class="t s" style="font-size:42px;margin-top:44px;color:var(--caphot,var(--hot))">residualcontinuum.com</div><div class="t s" style="font-size:31px;margin-top:10px;font-weight:500;opacity:.75;white-space:normal;width:760px">${SRC}</div></div></div>`;
+// ---- timing
+let TL, SC, DUR, WORDS, caps, SRC = '';
+const nz = s => s.toLowerCase().replace(/’/g, "'").replace(/[^a-z0-9ö']/g, '').replace(/'s$/, '');
+function ref(r, sc) {
+  let [m, a, off, plus] = r.match(/^(.+?)([+-]\d*\.?\d+)?(?:~(\d*\.?\d+))?$/); let extra = (+off || 0) + (+plus || 0);
+  if (r[0] === '+') return sc.t0 + parseFloat(r.slice(1)) + (+plus || 0);
+  if (r[0] === '^') return sc.t1 + parseFloat(r.slice(1)) + (+plus || 0);
+  const [w, n] = a.slice(1).split('#'), hit = WORDS.filter(x => x.beat >= sc.b && x.beat <= (sc.b1 ?? sc.b) && nz(x.w) === nz(w))[(+n || 1) - 1];
+  if (!hit) { (window.MISS ||= []).push(sc.b + ':' + r); return sc.t0 + .5 + extra; }
+  return hit.start + extra;
+}
+const events = [];
+async function boot(film, tl, picdir, cred) {
+  window.CRED = cred;
+  window.PICS = picdir; TL = tl; WORDS = tl.words; DUR = tl.duration; SRC = tl.sources || '';
+  const f = film(); for (const [k, v] of Object.entries(f.pal)) document.documentElement.style.setProperty('--' + k, v);
+  SC = f.scenes; SC.forEach((s, i) => { s.t0 = s.at ? ref(s.at, { b: s.b, t0: 0 }) - .12 : i ? tl.beats[s.b].start - .15 : 0; });
+  SC.forEach((s, i) => { s.t1 = i + 1 < SC.length ? SC[i + 1].t0 : DUR; });
+  document.getElementById('stage').innerHTML = SC.map((s, i) => `<div class="sc" style="z-index:${i};${st({ '--bg': s.bg, '--ink': s.ink, '--hot': s.hot })}">${s.html}</div>`).join('') + lockup();
+  document.querySelectorAll('.sc').forEach((el, i) => { const s = SC[i]; s.el = el; s.items = [];
+    el.querySelectorAll('[data-a],[data-l]').forEach(n => { const acts = (n.dataset.a || '').split(';').map(x => x.trim()).filter(Boolean).map(x => { const [k, r, d, ...p] = x.split(/\s+/), t0 = ref(r, s); return { k, t: t0, d: /^[@^]/.test(d || '') ? Math.max(.05, ref(d, s) - t0) : (+d || .5), p }; });
+      const len = acts.some(a => a.k === 'draw' || a.k === 'undraw') ? n.getTotalLength() : 0; if (len) n.style.strokeDasharray = `${len} ${len + 60}`;
+      s.items.push({ n, acts, len, l: n.dataset.l?.split(' '), base: n.style.transform || '', op: n.getAttribute('opacity') }); if (n instanceof SVGElement) { n.style.transformBox = 'fill-box'; n.style.transformOrigin = n.dataset.o || '50% 50%'; } else if (n.dataset.o) n.style.transformOrigin = n.dataset.o; });
+    if (i) events.push([s.t0, 'air']); (s.ev || []).forEach(e => events.push([ref(e[0], s), e[1]])); });
+  // captions: up to two rows, a new group at each sentence or about seven words
+  caps = []; let g = [], len = 0; const flush = () => { if (g.length) caps.push(g); g = []; len = 0; };
+  WORDS.forEach((w, i) => { if (g.length && (g[0].beat !== w.beat || len + w.w.length > 40)) flush(); g.push(w); len += w.w.length + 1; if (/[.?!]["”]?$/.test(w.w) || (/[,:]$/.test(w.w) && len > 22)) flush(); }); flush();
+  const gr = document.getElementById('grain').getContext('2d'), im = gr.createImageData(600, 1020); seed(99); for (let i = 0; i < im.data.length; i += 4) { const v = rnd() * 255; im.data[i] = im.data[i + 1] = im.data[i + 2] = v; im.data[i + 3] = 255; } gr.putImageData(im, 0, 0);
+  await document.fonts.ready; await Promise.all(['800 40px Bri', '500 40px News', 'italic 500 40px News'].map(x => document.fonts.load(x)));
+  await Promise.all([...document.images].map(i => i.decode().catch(() => (window.MISS ||= []).push('image ' + i.src.split('/').slice(-2).join('/')))));
+  return { duration: DUR, miss: window.MISS || [], events: events.sort((a, b) => a[0] - b[0]), scenes: SC.map(s => [s.t0, s.t1]) };
+}
+let lastCap = null;
+function seek(t) {
+  let cur = 0; SC.forEach((s, i) => { if (t >= s.t0) cur = i; });
+  const tr = SC[cur].tr || 'cut', D = { slab: .62, cut: 0, push: .55, side: .55, zoom: .5 }[tr], p = D ? cl((t - SC[cur].t0) / D) : 1;
+  const wp = document.getElementById('wp'), wp2 = document.getElementById('wp2'); wp.setAttribute('d', ''); wp2.setAttribute('d', '');
+  SC.forEach((s, i) => { const on = i === cur || (i === cur - 1 && p < 1); s.el.style.visibility = on ? 'visible' : 'hidden'; if (!on) return;
+    s.el.style.clipPath = ''; s.el.style.transform = '';
+    if (i === cur && p < 1) { const e = E.io(p);
+      if (tr === 'slab') { const x = mix(1500, -420, e); s.el.style.clipPath = `polygon(${x + 420}px 0,1500px 0,1500px 1920px,${x}px 1920px)`; wp.setAttribute('d', `M${x + 420},0h${190 * (1 - Math.abs(2 * e - 1)) + 20}L${x + 30},1920H${x}Z`); wp.setAttribute('fill', getComputedStyle(s.el).getPropertyValue('--hot')); }
+      if (tr === 'push') s.el.style.transform = `translateY(${(1 - e) * 1920}px)`;
+      if (tr === 'side') s.el.style.transform = `translateX(${(1 - e) * 1080}px)`;
+      if (tr === 'zoom') { const r = e * 1300; s.el.style.clipPath = `circle(${r}px at ${s.zx || 540}px ${s.zy || 900}px)`; }
+    } else if (i === cur - 1) { const e = E.io(p); if (tr === 'push') s.el.style.transform = `translateY(${-e * 700}px)`; if (tr === 'side') s.el.style.transform = `translateX(${-e * 400}px)`; }
+    const q = cl((t - s.t0) / (s.t1 - s.t0 + .6));
+    if (s.tick) s.tick(t - s.t0, s.el, r => ref(r, s) - s.t0);
+    for (const it of s.items) { let tf = '', op = 1, clip = null; const n = it.n;
+      if (it.l) { const v = it.l.slice(1).map(Number); if (it.l[0] === 'kb') tf += `translate(${v[2] * q}px,${v[3] * q}px) scale(${mix(v[0], v[1], q)})`; if (it.l[0] === 'spin') tf += `rotate(${v[0] * (t - s.t0)}deg)`; if (it.l[0] === 'drift') tf += `translate(${v[0] * q}px,${v[1] * q}px)`; if (it.l[0] === 'bob') tf += `translate(${Math.sin(t * v[2]) * v[0]}px,${Math.sin(t * v[2] * .8 + 1) * v[1]}px)`; if (it.l[0] === 'pulse') op *= .55 + .45 * Math.sin(t * v[0]); }
+      for (const a of it.acts) { const r = cl((t - a.t) / a.d), v = a.p.map(Number);
+        switch (a.k) {
+          case 'fade': op *= r; break; case 'fadeo': op *= 1 - r; break;
+          case 'up': tf += `translateY(${(1 - E.out(r)) * 118}%)`; if (r === 0) op = 0; break;
+          case 'rise': tf += `translateY(${(1 - E.out(r)) * (v[0] || 60)}px)`; op *= cl(r * 3); break;
+          case 'left': tf += `translateX(${(1 - E.out(r)) * (v[0] || 300)}px)`; if (r === 0) op = 0; break;
+          case 'move': tf += `translate(${E.io(r) * v[0]}px,${E.io(r) * v[1]}px)`; break;
+          case 'fall': tf += `translate(${r * r * (v[0] || 0)}px,${r * r * v[1]}px) rotate(${r * r * (v[2] || 0)}deg)`; break;
+          case 'turn': tf += `rotate(${E.io(r) * v[0]}deg)`; break; case 'unturn': tf += `rotate(${(1 - E.out(r)) * v[0]}deg)`; break;
+          case 'pop': tf += `scale(${r ? Math.max(0, E.back(r)) : 0})`; break; case 'scale': tf += `scale(${mix(v[0], v[1], E.io(r))})`; break;
+          case 'grow': tf += `scaleY(${E.out(r)})`; break; case 'growx': tf += `scaleX(${E.out(r)})`; break;
+          case 'draw': n.style.strokeDashoffset = it.len * (1 - E.io(r)); if (r === 0) op = 0; break;
+          case 'wr': clip = `inset(0 ${(1 - E.io(r)) * 100}% 0 0)`; break; case 'wl': clip = `inset(0 0 0 ${(1 - E.io(r)) * 100}%)`; break;
+          case 'wu': clip = `inset(${(1 - E.io(r)) * 100}% 0 0 0)`; break; case 'wd': clip = `inset(0 0 ${(1 - E.io(r)) * 100}% 0)`; break;
+          case 'wo': clip = `inset(0 0 0 ${E.io(r) * 100}%)`; break;
+          case 'fill': n.style.fill = r > 0 ? a.p[0] : ''; break; case 'hit': tf += `translate(${r < 1 ? Math.sin(r * 40) * 14 * (1 - r) * (r > 0) : 0}px,0)`; break;
+          case 'count': n.querySelector('[data-n]').textContent = mix(v[0], v[1], E.out(r)).toLocaleString('en-US', { useGrouping: !v[3], minimumFractionDigits: v[2] || 0, maximumFractionDigits: v[2] || 0 }); break;
+          case 'dim': op *= mix(1, v[0] ?? .25, E.out(r)); break;
+          case 'stampin': tf += `scale(${r ? mix(2.6, 1, E.out(cl(r * 1.6))) + (r < 1 ? Math.sin(r * 28) * .02 * (1 - r) : 0) : 0})`; op *= cl(r * 5); break;
+          case 'undraw': n.style.strokeDashoffset = -it.len * cl(r); break;
+          case 'bump': tf += `scale(${1 + Math.sin(cl(r) * Math.PI) * (v[0] || .07)})`; break;
+          case 'flip': tf += `scaleX(${Math.abs(Math.cos(E.io(r) * Math.PI))})`; break;
+          case 'swing': tf += `rotate(${(1 - E.out(r)) * Math.sin(r * 14) * (v[0] || 12)}deg)`; break;
+          case 'drop': tf += `translateY(${(1 - (r < .7 ? E.out(r / .7) : 1 - Math.sin((r - .7) / .3 * Math.PI) * .04)) * -(v[0] || 500)}px)`; if (r === 0) op = 0; break;
+          case 'show': if (r === 0) op = 0; break; case 'hide': if (r > 0) op = 0; break;
+          case 'tint': n.style.background = r > 0 ? a.p[0] : ''; break; case 'ink': n.style.color = r > 0 ? a.p[0] : ''; break;
+          default: throw new Error('no such move: ' + a.k);
+        } }
+      if (it.acts.length || it.l) { n.style.transform = (it.base + ' ' + tf).trim(); n.style.opacity = op * (it.op ?? 1); if (clip) n.style.clipPath = clip; } } });
+  // captions
+  const cg = caps.find((g, i) => t >= g[0].start - .08 && t < (caps[i + 1] ? Math.min(caps[i + 1][0].start - .08, g.at(-1).end + .7) : g.at(-1).end + .5)), box = document.getElementById('cap');
+  const L = lockT(); const show = cg && t < L;
+  if (show) { if (lastCap !== cg) { const tot = cg.reduce((a, w) => a + w.w.length + 1, 0), rows = [[]]; let n = 0; cg.forEach(w => { if (tot > 24 && rows.length === 1 && n > 0 && n + w.w.length / 2 > tot * .5) rows.push([]); rows.at(-1).push(w); n += w.w.length + 1; }); box.innerHTML = rows.map(r => `<div class="row">${r.map(w => `<i data-s="${w.start}" data-e="${w.end}">${w.w}</i>`).join(' ')}</div>`).join(''); lastCap = cg; }
+    box.querySelectorAll('i').forEach(i => { const s = +i.dataset.s - .04; i.className = t >= s ? (t < +i.dataset.e + .06 ? 'now' : 'on') : ''; }); const k = E.out(cl((t - cg[0].start + .08) / .22)); box.style.transform = `translateX(${(1 - k) * -90}px)`; box.style.visibility = 'visible'; } else box.style.visibility = 'hidden';
+  document.getElementById('prog').style.transform = `scaleY(${t / DUR})`;
+  const f = Math.floor(t * 10); document.getElementById('grain').style.transform = `translate(${(f * 37) % 50}px,${(f * 53) % 50}px)`;
+  // the lockup: two leaning slabs climb from the bottom right
+  const lk = document.getElementById('lock'), r = cl((t - L) / .8); lk.style.visibility = r > 0 ? 'visible' : 'hidden';
+  if (r > 0) { const a = mix(1960, 830, E.out(r)), b = mix(2100, 900, E.out(cl((t - L - .1) / .8))); document.getElementById('lk1').setAttribute('d', `M0,${a + 120}L1080,${a - 260}V1930H0Z`); document.getElementById('lk2').setAttribute('d', `M0,${b + 90}L1080,${b - 200}V1930H0Z`); const k = document.getElementById('lkt'), z = E.out(cl((t - L - .3) / .7)); k.style.transform = `translateY(${(1 - z) * 260}px)`; k.style.opacity = z; }
+}
+const lockT = () => WORDS.at(-1).end + .55;
+// ---- batch 22: quiz pieces and drawing shorthands
+const R = (x, y, w, h, f, a, o = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${A(a)} ${o}/>`;
+const El = (x, y, rx, ry, f, a, o = '') => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${f}" ${A(a)} ${o}/>`;
+const Ln = (x1, y1, x2, y2, s, w, a, o = '') => `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${s}" stroke-width="${w}" stroke-linecap="round" ${A(a)} ${o}/>`;
+const Pg = (pts, f, a, o = '') => `<polygon points="${pts.map(p => p.join(',')).join(' ')}" fill="${f}" ${A(a)} ${o}/>`;
+const hatch = (id, c, gap = 18, w = 7, ang = 45) => `<defs><pattern id="${id}" width="${gap}" height="${gap}" patternUnits="userSpaceOnUse" patternTransform="rotate(${ang})"><rect width="${w}" height="${gap}" fill="${c}"/></pattern></defs>`;
+const dots = (id, c, gap = 26, r = 5) => `<defs><pattern id="${id}" width="${gap}" height="${gap}" patternUnits="userSpaceOnUse"><circle cx="${gap / 2}" cy="${gap / 2}" r="${r}" fill="${c}"/></pattern></defs>`;
+// the series tag, top left: badge('What is it?')
+const badge = (s, o = {}) => `<div class="badge" style="${st({ left: (o.x ?? 60) + 'px', top: (o.y ?? 150) + 'px', background: o.bg || 'var(--ink)', color: o.c || 'var(--bg)', 'z-index': 9 })}" data-a="wr ${o.at || '+0'} .4">${s}</div>`;
+// answer cards: opts([{t: 'A lamp', at: '@lamp'}, ...], {ok: 1, rev: '@answer'}). At rev the right card fills and ticks, the others fade back.
+const opts = (L, o = {}) => { const x = o.x ?? 60, y = o.y ?? 640, w = o.w ?? 880, h = o.h ?? 168, gap = o.gap ?? 26, rev = o.rev;
+  return L.map((it, i) => { const good = i === o.ok, at = it.at || `+${(.2 + i * .25).toFixed(2)}`;
+    return `<div class="opt" style="left:${x}px;top:${y + i * (h + gap)}px;width:${it.w || w}px;height:${h}px;z-index:6" data-a="left ${at} .55 -900${rev ? (good ? `; bump ${rev} .5 .06` : `; dim ${rev} .4 .22`) : ''}">` +
+      `<div class="ob"></div>` + (good && rev ? `<div class="og" data-a="wr ${rev} .4"></div>` : '') +
+      `<div class="ol"${good && rev ? ` data-a="tint ${rev} var(--ink); ink ${rev} var(--bg)"` : ''}>${it.k || 'ABCD'[i]}</div><div class="ot" style="font-size:${it.size || o.size || 62}px"${good && rev && o.okink ? ` data-a="ink ${rev} ${o.okink}"` : ''}>${it.t}</div>` +
+      (good && rev ? `<svg class="otick" viewBox="0 0 100 100"><path d="M16,54L40,78L86,24" fill="none" stroke="${o.okink || 'currentColor'}" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" data-a="draw ${rev}+0.15 .35"/></svg>` : '') + `</div>`; }).join(''); };
+// the countdown: a ring that empties while the narrator says "Three. Two. One." (w: the three words; from, to: when it runs)
+const timer = (x, y, r, o = {}) => { const w = o.w || ['@three', '@two', '@one'], from = o.from || w[0], to = o.to || '^-0.05', sw = o.sw || 24, d = `M${x},${y - r}A${r},${r} 0 1 1 ${x - .01},${y - r}`;
+  return svg(`<path d="${d}" fill="${o.fill || 'none'}" stroke="${o.track || 'var(--ink)'}" stroke-width="${sw}" opacity="${o.fill ? 1 : .18}"/>` + `<path d="${d}" fill="none" stroke="${o.c || 'var(--hot)'}" stroke-width="${sw}" data-a="undraw ${from} ${to}"/>` +
+    w.map((ww, i) => T(3 - i, x, y + r * .4, r * 1.2, o.ink || 'var(--ink)', `pop ${ww}-0.06 .22; hide ${w[i + 1] ? w[i + 1] + '-0.06' : to} .1`, 'text-anchor="middle" style="font-weight:800;font-stretch:75%"')).join(''), { z: o.z ?? 6 }); };
+// a rubber stamp that slams in: stamp('FALSE', 500, 900, {at: '@false'})
+const stamp = (s, x, y, o = {}) => `<div class="stamp" style="${st({ left: x + 'px', top: y + 'px', 'font-size': (o.size || 150) + 'px', color: o.c || 'var(--hot)', background: o.bg, transform: `rotate(${o.rot ?? -7}deg)`, 'z-index': o.z ?? 8 })}" data-a="stampin ${o.at || '+0.2'} .34">${s}</div>`;
+// a timeline down the page: tline([{yr: -2560, l: 'Great Pyramid', sub: 'about 2560 BCE', at: '@pyramid'}, ...], {y0, y1, spans: [{a: -2560, b: -2000, at: '@years'}]})
+// places are in proportion to the years between y0 and y1; give an item its own y (pixels) when two would sit closer than about 150
+const tline = (items, o = {}) => { const x = o.x ?? 150, y0 = o.y0 ?? 430, y1 = o.y1 ?? 1230, ys = items.map(i => i.yr), mn = o.min ?? Math.min(...ys), mx = o.max ?? Math.max(...ys), Y0 = v => y0 + (v - mn) / (mx - mn) * (y1 - y0), PY = Object.fromEntries(items.filter(i => i.y != null).map(i => [i.yr, i.y])), Y = v => PY[v] ?? Y0(v), ln = o.line || 'var(--ink)';
+  return svg(P(`M${x},${y0 - 50}V${y1 + 50}`, ln, 10, `draw ${o.at || '+0'} .8`) + (o.spans || []).map(s => R(x - 5, Math.min(Y(s.a), Y(s.b)), 10, Math.abs(Y(s.b) - Y(s.a)), s.c || 'var(--hot)', `grow ${s.at} .7`, `data-o="50% ${Y(s.b) > Y(s.a) ? 0 : 100}%"`) + P(`M${x - 34},${Y(s.a)}H${x - 70}V${Y(s.b)}H${x - 34}`, s.c || 'var(--hot)', 8, `draw ${s.at} .6`)).join('') +
+    items.map(it => C(x, Y(it.yr), it.r || 24, it.c || 'var(--hot)', `pop ${it.at || '+0.3'} .35`, `stroke="${ln}" stroke-width="8"`)).join('')) +
+    items.map(it => tx(it.l, x + 62, Y(it.yr) - (it.size || 70) * .62 + (it.dy || 0), it.size || 70, { k: 'c', at: it.at || '+0.3', c: it.tc }) + (it.sub ? tx(it.sub, x + 64, Y(it.yr) + (it.size || 70) * .36 + (it.dy || 0), it.ss || 42, { k: 'n i', at: (it.at || '+0.3') + '~0.12', c: it.tc }) : '')).join(''); };
+// a speech bubble path for svg(): F(bubble(80, 300, 700, 360, {tail: 'bl'}), cream)
+const bubble = (x, y, w, h, o = {}) => { const r = o.r ?? 44, t = o.tail || 'bl', tw = o.tw || 70, th = o.th || 80, tx0 = t[1] === 'l' ? x + r + 40 : x + w - r - 40 - tw;
+  return `M${x + r},${y}H${x + w - r}Q${x + w},${y} ${x + w},${y + r}V${y + h - r}Q${x + w},${y + h} ${x + w - r},${y + h}` + (t[0] === 'b' ? `H${tx0 + tw}L${t[1] === 'l' ? tx0 - 10 : tx0 + tw + 10},${y + h + th}L${tx0},${y + h}` : '') + `H${x + r}Q${x},${y + h} ${x},${y + h - r}V${y + r}Q${x},${y} ${x + r},${y}Z`; };
