@@ -1,0 +1,661 @@
+{
+ "id": "lf-herculaneum-v2",
+ "code": "23.68",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Which lost book do you want back?",
+ "title": "The Patient Who Cannot Open Up",
+ "yt_title": "The Patient Who Cannot Open Up (Herculaneum Scrolls)",
+ "hook": "Doctor, it hurts when I open up.",
+ "claim": "Can we read burnt books without opening them?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "warm",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Next patient, please. Hello. Come in, sit down. Oh. You cannot sit down. You are a piece of charcoal. So, tell me, where does it hurt? Everywhere. And when? When I open up.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is a real problem. Because this patient is a book. It is about two thousand years old. A volcano cooked it. There are words inside. And if you try to open it, it falls apart, like burnt toast.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "For almost three hundred years, doctors tried to help. Most of them made it worse. But in {2026|twenty twenty-six}, something changed. In the waiting room, one after another, the patients started to talk. So let us read the file.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The accident",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "First, what happened? It is the year {79|seventy-nine}. Vesuvius explodes. On the coast, there is a town called Herculaneum. And next to it, there is a very big house, right by the sea. In that house, there is a library.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then a cloud of gas and ash comes down. It is hotter than your oven. The books do not burn, because there is almost no air.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They bake. And then about twenty metres of rock cover everything. It is a terrible accident. It is also the only reason that we still have them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Think about it. The other old libraries are gone. In normal air, paper like this gets wet, and it rots.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The big libraries of Greece and Rome had many thousands of books. This is the only one that is still here. The volcano destroyed it, and the volcano kept it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1750|seventeen fifty}, men were digging a well, and they hit a beautiful floor. So the king sent workers into the ground. They found statues.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And they found hundreds of black lumps. They thought it was old wood, or old fishing nets. Then one broke. And there was writing in it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The bad doctors",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Now, please, do not try this at home. The first doctors had one idea. Cut it! They cut the rolls in half, with a knife.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They copied the page that they saw. Then they scraped it away, to see the next page. To read a page, they had to kill it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then, in {1753|seventeen fifty-three}, a priest came from Rome. His name was Antonio Piaggio. He was the first good doctor. He built a small machine. He put soft skin on the back of the paper, and thin threads. And he pulled. Very, very slowly.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "How slowly? A letter from Naples says that one year of work opened half of one book. Half! I have patients who wait less for an appointment.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But it worked. And many other people tried other things. They tried gas. They tried chemicals. Sometimes, the patient was mush.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So today, there are two groups. There are the ones that somebody opened, and they are in thousands of little pieces.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there are a few hundred that nobody opened. They are still closed. And for a long time, that was the best thing that you could do for them. Nothing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "What they said",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "But the open ones did talk. And everybody was so excited! Maybe it was a lost play. Maybe it was a lost poem.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They opened the first book. And it was a man who explained, for many pages, that music does not make you a better person.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "His name was Philodemus. He was a Greek thinker, from Gadara, in Jordan of today. And he wrote more than half of the books that we can name.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So maybe it was his own library. Imagine that. You dig up the last library in the world, and it is mostly one man.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But I like him. He thought that a good life is simple. Calm days. Good food. Good friends. He wrote about anger, and about how to run a house.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And he gave some of his books to his students, by name. One of them was a young poet, called Virgil. Not bad, for a class.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And who owned the house? A good guess is a man called Piso. He was the father of the wife of Julius Caesar. And he was a friend of Philodemus. It fits well. But nobody has found his name on the door.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The scan",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "So how do you look inside a patient, and you do not cut? You know this one. You put them in a scanner.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A man called Brent Seales, in Kentucky, worked on this for about twenty years. The X-rays make thin slices. You find the paper in every slice. And the computer rolls it out flat.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2009|two thousand and nine}, they tried it. And it worked! They could see every layer. And they could not see one letter. Why? The ink is made of soot.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the paper is burnt. So it is black on black. It is a black cat, in a dark room, and the cat is a poem.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So they needed stronger light, and more eyes. In {2023|twenty twenty-three}, they put the scans on the internet, and they said, whoever can read this gets money.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And one man looked at the pictures for hours. He saw something small. It looked like dry mud, with cracks. That was the ink.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then a student, Luke Farritor, taught his computer to look for those cracks. One night, on his phone, he saw letters. It was a Greek word. Porphyras.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It means purple. It was the first word that anybody ever read inside a closed scroll. So the patient opened its mouth, after two thousand years, and it said, purple.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The full check-up",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "After that, it went fast. In {2024|twenty twenty-four}, three young men read whole columns. The writer asks, if food is rare, does it taste better?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And he says, no, not really. Even simple bread can be just as good. So a book waits for two thousand years, and then it talks about lunch.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2025|twenty twenty-five}, a scroll in Oxford told us its name. On Vices. It is about bad habits. And the writer is, of course, Philodemus. He is like that friend who is in every photo.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And then, in June {2026|twenty twenty-six}, the big day. One scroll, from the first turn to the last. All of it that is left.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is about as thick as your thumb. In there was almost one and a half metres of text. And it was a patient that the old doctors had given up on.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And this one is not Philodemus! It seems to come from the other school, the Stoics. It says, more or less, we can search, but we will find nothing, if we go away from our own nature.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The top of every column is missing. And so is the name of the writer. He finally talks, and he forgets to say who he is.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The waiting room",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "And now, the waiting room. Since October {2026|twenty twenty-six}, five more closed scrolls have said their first words. Listen. Number one. Everything that happens. That is all. Everything that happens! What? What happens? We do not know. The next letters are still in the dark.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Number two. Worth choosing, for its own sake. I want that on a cup. Number three is still shy. It says, and to the difference. Number four is in two pieces. One half says, of this man. The other half says, all things.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And number five talked in December. It says, the righteous. In Greek, it is a word for a woman, or for a thing. The righteous what? She has not told us yet.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But wait. Can a computer see letters that are not there? Yes, it can. People see faces in clouds, too. So there are tests. For the last one, they gave the computer the layers in the wrong order.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the letters went away. That is good. A real letter needs the right place. And then people who know old Greek must read it, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there is a new idea. In some of the ink, there is a little lead.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In September {2026|twenty twenty-six}, a team baked their own scrolls, with lead in the ink, and the scanner could read them. So maybe some patients are easier than we thought.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, here is my report. Can we read a closed scroll? Established. Different teams found the same letters. Is one of them read to the end? Strong evidence. It is new, and other experts still have to check it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Was it the house of Piso? Plausible. Are there more books in the ground? That is plausible, too. A big part of the house is still under the rock. And a great library of lost Latin books? Awaiting discovery. Nobody has dug there yet.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? If other experts read the same scroll, and they find other words. Or if somebody opens the lower floors, and the rooms are empty.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Somebody loved these books. When the mountain exploded, some of them were in boxes. Maybe somebody was carrying them out. That person did not finish. So we are finishing it now. One word at a time. Purple. Everything that happens. For its own sake.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There are hundreds more in the waiting room. So tell me. Which lost book do you want back? Next patient, please. And you, at home. Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Reading a closed scroll",
+   "grade": "Established"
+  },
+  {
+   "claim": "One scroll, read to the end",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "It was the house of Piso",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "More books in the ground",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "A great lost Latin library",
+   "grade": "Awaiting discovery"
+  }
+ ],
+ "comment_prompt": "Which lost book do you want back?",
+ "description": "This patient is two thousand years old, burnt, and cannot open up. Vesuvius baked the only library of the Greek and Roman world that survived. The first doctors used knives. Now we have scanners, and since October 2026 five more closed scrolls have said their first words. Here is the file.\n\n{chapters}\n\nThe verdicts\nReading a closed scroll: Established\nOne scroll, read to the end: Strong evidence\nIt was the house of Piso: Plausible\nMore books still in the ground: Plausible\nA great lost Latin library: Awaiting discovery\n\nWhat would change our minds: outside experts who read the same scroll and find other words, or a dig into the lower floors of the villa that finds the rooms empty.\n\nSources\nVesuvius Challenge, 17 December 2026, First letters discovered in PHerc. 358\nVesuvius Challenge, 24 November 2026, Both halves of PHerc. 846 give up their first letters\nVesuvius Challenge, 15 November 2026, First letters emerge from PHerc. 211\nVesuvius Challenge, 2 November 2026, Writing seen in PHerc. 306B, for the first time in 2000 years\nVesuvius Challenge, 8 October 2026, First Letters Prize awarded for PHerc. 343\nSeiler et al. 2026, doi:10.1371/journal.pone.0353485\nDiamond Light Source, 25 June 2026, New secrets revealed from the Herculaneum scrolls\nAngelotti, G., Parsons, S., Nicolardi, F., Nader, Y., Johnson, S. et al.\nVesuvius Challenge 2023, 'First word discovered in unopened Herculaneum scroll by 21yo computer science student'\nVesuvius Challenge 2024, 'Vesuvius Challenge 2023 Grand Prize awarded\nVesuvius Challenge 2026, 'An entire Herculaneum scroll has been read for the first time'\nNicolardi, F., Delattre, D., Del Mastro, G., Janko, R. & Fowler, R. 2024, The final columns of PHerc.Paris. 4 revealed through virtual unwra\nJanko, R. 2025, Reading the new aesthetic treatise from Herculaneum with AI, abstract, Society for Classical Studies 156th Annual Meeting\nBodleian Libraries, University of Oxford 2025, press release on the title of PHerc. 172\nSeales et al. 2016, doi:10.1126/sciadv.1601247\nMocella et al. 2015, doi:10.1038/ncomms6895\nParker et al. 2019, doi:10.1371/journal.pone.0215775\nParsons, S., Parker, C. S., Chapman, C., Hayashida, M. & Seales, W. B. 2023, EduceLab-Scrolls\nBrun et al. 2016, doi:10.1073/pnas.1519958113\nGiordano et al. 2018, doi:10.1016/j.epsl.2018.03.023\nPaderni, C. 1753, Extract of a letter from Signor Camillo Paderni, to Dr. Mead, concerning the antiquities dug up from the antient Herculane\nA learned gentleman of Naples 1755, Copy of a letter dated February 25, 1755, concerning the books and antient writings dug out of the ruins\nSider, D. 2005, The Library of the Villa dei Papiri at Herculaneum, J. Paul Getty Museum, Los Angeles\nJanko, R. 2002, The Herculaneum library\nMoran 2024, doi:10.1017/S2058631023000703\nDelattre, D. 2007, Philodème de Gadara, Sur la musique, Livre IV, Les Belles Lettres, Paris\nWoodward, L. H. 2009, Diogenes of Babylon\nScappaticcio, M. C. 2010, PHerc. 817\nMcOsker et al. 2024, doi:10.1093/bics/qbae031\nBlank, D. 2019, Philodemus, Stanford Encyclopedia of Philosophy\nJ. Paul Getty Museum 2019, Buried by Vesuvius\nParco Archeologico di Ercolano\nCISPE\nMcOsker, M. 2024, comment\nDiamond Light Source, the storage ring",
+ "caption": "This patient is two thousand years old, burnt, and cannot open up. It is a book. The first doctors used knives. Now a scanner reads it, closed. The first word was purple. And since October, five more scrolls have started to talk. One of them said: worth choosing, for its own sake. Which lost book do you want back? Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Herculaneum #Vesuvius #AncientBooks #Archaeology #History #WeighItYourself",
+ "sources": [
+  "Vesuvius Challenge, 17 December 2026, First letters discovered in PHerc. 358",
+  "Vesuvius Challenge, 24 November 2026, Both halves of PHerc. 846 give up their first letters",
+  "Vesuvius Challenge, 15 November 2026, First letters emerge from PHerc. 211",
+  "Vesuvius Challenge, 2 November 2026, Writing seen in PHerc. 306B, for the first time in 2000 years; reading by N. Bodill",
+  "Vesuvius Challenge, 8 October 2026, First Letters Prize awarded for PHerc. 343",
+  "Seiler, D., LaManna, J. M., Kreimer, D. et al. 2026, PLOS One, 16 September 2026, doi:10.1371/journal.pone.0353485 (lead in the ink of test scrolls)",
+  "Diamond Light Source, 25 June 2026, New secrets revealed from the Herculaneum scrolls",
+  "Angelotti, G., Parsons, S., Nicolardi, F., Nader, Y., Johnson, S. et al. (27 authors, with Seales, W. B.) 2026, Complete virtual unwrapping and reading of a rolled Herculaneum papyrus, arXiv:2606.29085 (preprint, 27 June 2026)",
+  "Vesuvius Challenge 2023, 'First word discovered in unopened Herculaneum scroll by 21yo computer science student' (First Letters prize announcement, 12 October 2023)",
+  "Vesuvius Challenge 2024, 'Vesuvius Challenge 2023 Grand Prize awarded: we can read the scrolls!' (5 February 2024)",
+  "Vesuvius Challenge 2026, 'An entire Herculaneum scroll has been read for the first time' (25 June 2026); 'Open Problems: Why Reading Every Herculaneum Scroll Is Still a Challenge' (2026); FAQ and homepage counts",
+  "Nicolardi, F., Delattre, D., Del Mastro, G., Janko, R. & Fowler, R. 2024, The final columns of PHerc.Paris. 4 revealed through virtual unwrapping, Cronache Ercolanesi 54: 9-27",
+  "Janko, R. 2025, Reading the new aesthetic treatise from Herculaneum with AI, abstract, Society for Classical Studies 156th Annual Meeting",
+  "Bodleian Libraries, University of Oxford 2025, press release on the title of PHerc. 172 (6 May 2025), as reported by Fine Books Magazine and CNN (6 May 2025)",
+  "Seales, W. B., Parker, C. S., Segal, M., Tov, E., Shor, P. & Porath, Y. 2016, From damage to discovery via virtual unwrapping: Reading the scroll from En-Gedi, Science Advances 2(9): e1601247, doi:10.1126/sciadv.1601247",
+  "Mocella, V., Brun, E., Ferrero, C. & Delattre, D. 2015, Revealing letters in rolled Herculaneum papyri by X-ray phase-contrast imaging, Nature Communications 6: 5895, doi:10.1038/ncomms6895",
+  "Parker, C. S., Parsons, S., Bandy, J., Chapman, C., Coppens, F. & Seales, W. B. 2019, From invisibility to readability: Recovering the ink of Herculaneum, PLOS ONE 14(5): e0215775, doi:10.1371/journal.pone.0215775",
+  "Parsons, S., Parker, C. S., Chapman, C., Hayashida, M. & Seales, W. B. 2023, EduceLab-Scrolls: Verifiable recovery of text from Herculaneum papyri using X-ray CT, arXiv:2304.02084",
+  "Brun, E., Cotte, M., Wright, J. et al. 2016, Revealing metallic ink in Herculaneum papyri, PNAS 113(14): 3751-3754, doi:10.1073/pnas.1519958113",
+  "Giordano, G., Zanella, E., Trolese, M. et al. 2018, Thermal interactions of the AD79 Vesuvius pyroclastic density currents and their deposits at Villa dei Papiri (Herculaneum archaeological site, Italy), Earth and Planetary Science Letters 490: 180-192, doi:10.1016/j.epsl.2018.03.023",
+  "Paderni, C. 1753, Extract of a letter from Signor Camillo Paderni, to Dr. Mead, concerning the antiquities dug up from the antient Herculaneum, dated from Naples, Nov. 18, 1752, Philosophical Transactions 48 (read 8 February 1753)",
+  "A learned gentleman of Naples 1755, Copy of a letter dated February 25, 1755, concerning the books and antient writings dug out of the ruins of an edifice near the site of the old city of Herculaneum, Philosophical Transactions 49 (read 17 April 1755)",
+  "Sider, D. 2005, The Library of the Villa dei Papiri at Herculaneum, J. Paul Getty Museum, Los Angeles; reviewed by J. Stronk, Bryn Mawr Classical Review 2006.01.41",
+  "Janko, R. 2002, The Herculaneum library: some recent developments, Estudios Clásicos 121",
+  "Moran, J. 2024, As clear as Herculaneum mud: a plea for clarity, Journal of Classics Teaching 25: 65-66, doi:10.1017/S2058631023000703",
+  "Delattre, D. 2007, Philodème de Gadara, Sur la musique, Livre IV, Les Belles Lettres, Paris; and Delattre, D., Éditer et traduire le De Musica IV de Philodème (Università di Siena, QRO)",
+  "Woodward, L. H. 2009, Diogenes of Babylon: a Stoic on music and ethics, MPhil thesis, University College London",
+  "Scappaticcio, M. C. 2010, PHerc. 817: echi virgiliani e 'pseudoaugusteismo', Cronache Ercolanesi 40: 99-136",
+  "McOsker, M. & Fratantuono, L. 2024, Teaching Vergil to write: Vergil's aesthetics and the influence of Philodemus and Parthenius, Bulletin of the Institute of Classical Studies, doi:10.1093/bics/qbae031",
+  "Blank, D. 2019, Philodemus, Stanford Encyclopedia of Philosophy (first published 2013, revised 2019); Internet Encyclopedia of Philosophy, 'Philodemus of Gadara'",
+  "J. Paul Getty Museum 2019, Buried by Vesuvius: Treasures from the Villa dei Papiri (exhibition texts)",
+  "Parco Archeologico di Ercolano (Ministero della Cultura), The Villa of the Papyri (official site page); The Herculaneum Society (Oxford), The Villa of the Papyri",
+  "CISPE (Centro Internazionale per lo Studio dei Papiri Ercolanesi 'Marcello Gigante'), history of the Herculaneum papyri and The Villa dei Papiri",
+  "McOsker, M. 2024, comment: AI will let us read lost ancient works in the library at Herculaneum for the first time, UCL News, February 2024",
+  "Diamond Light Source, the storage ring (over 560 metres); ESRF, BM18 beamline (220 metres) and the storage ring (844 metres)"
+ ],
+ "facts": [
+  {
+   "fact": "The villa was found in 1750 when well-diggers reached a floor of coloured marble; it was explored from 1750 by underground tunnels under the Swiss engineer Karl Weber, in rock-hard volcanic material, by smoky torchlight and in poisonous gases.",
+   "source": "The Herculaneum Society (Oxford), The Villa of the Papyri; J. Paul Getty Museum 2019 (exhibition texts: low light, poor air, noxious fumes); pompeiiinpictures, Villa dei Papiri (a floor inlaid with polychrome marble, 1750)"
+  },
+  {
+   "fact": "The villa lies under about 20 to 25 m of volcanic deposits and ran for more than 250 m along the coast.",
+   "source": "Wikipedia, Villa of the Papyri (20 to 25 m; more than 250 m of coastline); Archeologia Viva 118 (2006), 250 m along the coast; McOsker 2024 (UCL News: 20 metres underground)"
+  },
+  {
+   "fact": "The pyroclastic currents that buried the villa were about 350 °C on average where the deposits are undisturbed (300 to 440 °C), about 265 °C where they mixed with outside air.",
+   "source": "Giordano et al. 2018, Earth and Planetary Science Letters 490: 180-192, doi:10.1016/j.epsl.2018.03.023"
+  },
+  {
+   "fact": "About ninety sculptures in bronze and marble came out of the villa.",
+   "source": "J. Paul Getty Museum 2019 (approximately ninety sculptures); Wikipedia, Villa of the Papyri (at least 80)"
+  },
+  {
+   "fact": "The first papyri were found on 19 October 1752; the excavators first took them for logs or carbonised fishing nets, until one broke and showed writing.",
+   "source": "Sider 2005, as reviewed by Stronk, BMCR 2006.01.41 (19 October 1752); J. Paul Getty Museum 2019 ('logs or carbonized fishing nets')"
+  },
+  {
+   "fact": "On 18 November 1752 Camillo Paderni, keeper of the royal museum, wrote to Dr Richard Mead in London that many volumes of papyrus had been found 'turn'd to a sort of charcoal', so brittle that a touch turned them to ashes.",
+   "source": "Paderni 1753, Philosophical Transactions 48 (letter dated Naples, 18 November 1752, read 8 February 1753)"
+  },
+  {
+   "fact": "The inventories list about 1,826 (1979) to 1,850 (2000) items, many of them pieces of the same roll; estimates of separate books run from about 700 to between 800 and 1,100. The Getty puts it at about 1,100 rolls, the park at over 1,800 scrolls.",
+   "source": "Moran 2024, Journal of Classics Teaching 25: 65-66; J. Paul Getty Museum 2019; Parco Archeologico di Ercolano"
+  },
+  {
+   "fact": "Of about 75 identified works, 44 (58 percent) are by Philodemus.",
+   "source": "Moran 2024; Sider 2005 via Stronk 2006 ('the author of forty-four rolls')"
+  },
+  {
+   "fact": "The villa is often attributed to Lucius Calpurnius Piso Caesoninus, Julius Caesar's father-in-law and the patron of Philodemus; the attribution rests on that connection.",
+   "source": "The Herculaneum Society (Oxford); J. Paul Getty Museum 2019; Blank 2019, SEP 'Philodemus'; IEP 'Philodemus of Gadara'"
+  },
+  {
+   "fact": "Early openers cut rolls into halves, copied the exposed layer and scraped it away to reach the next, destroying hundreds.",
+   "source": "McOsker 2024, UCL News ('cut into halves, then the insides were scooped out'); Wikipedia, Camillo Paderni (slicing scrolls in half, removing layers)"
+  },
+  {
+   "fact": "Antonio Piaggio, a Genoese priest and curator of manuscripts at the Vatican, was sent to Portici in June 1753 at the king's request and built the machine that opened almost all the texts we have.",
+   "source": "CISPE, history of the Herculaneum papyri; Wikipedia, Antonio Piaggio"
+  },
+  {
+   "fact": "A letter of 25 February 1755 describes the machine: threads gummed to the back of the papyrus, pulled by degrees while a fine instrument loosens the layers, the back lined with 'exceeding thin leaves of onion'; a little writing took five or six days, and a whole year had gone on about half of one roll.",
+   "source": "A learned gentleman of Naples 1755, Philosophical Transactions 49; quoted in Encyclopaedia Britannica, 6th ed. (1823)"
+  },
+  {
+   "fact": "The first roll-end unrolled with Piaggio's machine, from 1754, was PHerc. 1497, Philodemus' On Music, Book 4; the 1755 letter calls it a small philosophical tract on music.",
+   "source": "Delattre, Éditer et traduire le De Musica IV (QRO); Delattre 2007; A learned gentleman of Naples 1755"
+  },
+  {
+   "fact": "In On Music IV, Philodemus argues against the Stoic Diogenes of Babylon that music does not have the power to alter character.",
+   "source": "Woodward 2009 (UCL MPhil thesis), on De Musica IV; Delattre 2007"
+  },
+  {
+   "fact": "Scholars hoped the rolls held lost classics such as Greek tragedies; the first texts were Philodemus.",
+   "source": "Il Post, 20 October 2023, 'La storia dei papiri carbonizzati di Ercolano'"
+  },
+  {
+   "fact": "Philodemus (about 110 to about 30 BCE) came from Gadara, now Umm Qais in Jordan; before the papyri, only some of his short poems, in the Palatine Anthology, were known.",
+   "source": "Blank 2019, SEP 'Philodemus'; IEP 'Philodemus of Gadara'"
+  },
+  {
+   "fact": "Unrolled, a roll could run for several metres: the reconstructed On Music IV had 152 columns over about 11 m; the 2009 estimate for the Paris rolls was 11 to 15 m; the Vesuvius Challenge gives 15 to 30 feet as usual.",
+   "source": "Delattre (QRO); Wikipedia, Herculaneum papyri (2009 Institut de France and CNRS estimate); Vesuvius Challenge FAQ"
+  },
+  {
+   "fact": "Besides Philodemus, the library holds books of Epicurus' On Nature, Stoic works (Chrysippus) and Latin texts, among them a Latin hexameter poem on the battle of Actium (PHerc. 817), its author unknown.",
+   "source": "Janko 2002, Estudios Clásicos 121; Wikipedia, Herculaneum papyri; Scappaticcio 2010, Cronache Ercolanesi 40: 99-136"
+  },
+  {
+   "fact": "Multispectral (infrared) imaging of the opened papyri by Brigham Young University with the National Library of Naples, from 1999, made them far more legible; about 1,600 papyri were imaged by 2011.",
+   "source": "CISPE; Wikipedia, Herculaneum papyri"
+  },
+  {
+   "fact": "Estimates of the rolls still unopened differ: about 270 (Janko) to more than 600 (Vesuvius Challenge, which counts 'unopened and unreadable').",
+   "source": "Janko 2025, SCS abstract; Vesuvius Challenge homepage (2026); McOsker 2024 ('up to 300')"
+  },
+  {
+   "fact": "In 2009 Seales' team made the first tomographic scans of closed Herculaneum rolls (PHerc. Paris 3 and 4, Institut de France): the layers showed, the carbon ink did not.",
+   "source": "Parsons et al. 2023, EduceLab-Scrolls, arXiv:2304.02084"
+  },
+  {
+   "fact": "The En-Gedi scroll, found in 1970 in the ark of the synagogue at En-Gedi, burned around 600 CE, was virtually unwrapped by Seales' team in 2015: the first two chapters of Leviticus; micro-CT picked up traces of metal in its ink.",
+   "source": "Seales et al. 2016, Science Advances, doi:10.1126/sciadv.1601247; University of Kentucky news, 20 July 2015; Phys.org, 21 September 2016"
+  },
+  {
+   "fact": "Herculaneum ink is lamp black, made from soot and almost pure carbon, on carbonised papyrus, so it gives little or no X-ray contrast; some inks also contain lead.",
+   "source": "Parsons et al. 2023; Brun et al. 2016, PNAS, doi:10.1073/pnas.1519958113"
+  },
+  {
+   "fact": "Synchrotrons used for the scrolls: Diamond Light Source (UK), storage ring over 560 m; ESRF, Grenoble, storage ring 844 m, its BM18 beamline 220 m long.",
+   "source": "Diamond Light Source, storage ring page; Wikipedia, ESRF; ESRF, BM18 overview"
+  },
+  {
+   "fact": "X-ray phase-contrast tomography at the ESRF (beamline ID17, December 2013) revealed Greek letters inside the rolled PHerc. Paris 4.",
+   "source": "Mocella et al. 2015, Nature Communications 6: 5895, doi:10.1038/ncomms6895"
+  },
+  {
+   "fact": "A model trained on fragments whose ink is visible in (infrared) photographs can detect carbon ink in micro-CT.",
+   "source": "Parker et al. 2019, PLOS ONE, doi:10.1371/journal.pone.0215775"
+  },
+  {
+   "fact": "The Vesuvius Challenge was launched on 15 March 2023 by Nat Friedman and Daniel Gross with Brent Seales, releasing the scans to all with prizes.",
+   "source": "Semafor, 15 March 2023; Vesuvius Challenge homepage (founding sponsors)"
+  },
+  {
+   "fact": "In early August 2023 Casey Handmer found the 'crackle' pattern of ink; Luke Farritor, 21, a computer science student, trained a model on it and found ΠΟΡΦΥΡΑϹ, porphyras, 'purple'; Youssef Nader independently found the same word in the same area by another method; the papyrologists annotated the letters independently and unanimously; prizes announced 12 October 2023.",
+   "source": "Vesuvius Challenge 2023, First Letters announcement"
+  },
+  {
+   "fact": "On 5 February 2024 Youssef Nader, Luke Farritor and Julian Schilliger won the $700,000 Grand Prize: about 15 columns, more than 2,000 characters, about 5% of the scroll; its subject is pleasure, with food and music, very likely by Philodemus; one passage holds that scarce things are not for that reason more pleasant than abundant ones.",
+   "source": "Vesuvius Challenge 2024, Grand Prize announcement; Nicolardi et al. 2024, Cronache Ercolanesi 54"
+  },
+  {
+   "fact": "In May 2025 the title 'Philodemus, On Vices, Book 1' was read in PHerc. 172 (Bodleian Libraries, Oxford; scanned at Diamond Light Source in July 2024), found independently by Marcel Roth and Micha Nowak (University of Würzburg) and by Sean Johnson (Vesuvius Challenge); $60,000 First Title Prize.",
+   "source": "Bodleian Libraries press release, 6 May 2025 (Fine Books Magazine); CNN, 6 May 2025; Smithsonian, May 2025"
+  },
+  {
+   "fact": "Philodemus dedicated works on slander, envy and greed to his students Quintilius, Plotius Tucca, Varius Rufus and Vergil.",
+   "source": "McOsker & Fratantuono 2024, BICS, doi:10.1093/bics/qbae031; IEP 'Philodemus of Gadara'"
+  },
+  {
+   "fact": "PHerc. 1667 (Naples) is the first Herculaneum roll completely unwrapped and read without opening (announced 25 June 2026): earlier attempts in the 19th century, in November 1969 (Fackelmann) and in the 1980s (the Oslo method) had destroyed its outer layers; it shrank from 4.9 to 2 cm across; 8 cm survive of an original 19 to 24 cm height; 31 wraps, 22 columns, about 860 cm² of writing, about 1.4 m of papyrus; scanned on the ESRF's BM18 beamline at 2.4 µm voxels.",
+   "source": "Angelotti et al. 2026, arXiv:2606.29085; Vesuvius Challenge 2026; University of Kentucky news, June 2026 ('deemed completely unreadable' after the 1980s)"
+  },
+  {
+   "fact": "PHerc. 1667 appears to be Stoic ethics (human nature, impulse, moral progress); it names Aristocreon, nephew and disciple of Chrysippus; its handwriting dates to the 2nd century BCE, not excluding the very late 3rd; no author or title survives; only the lower parts of the columns survive, with gaps.",
+   "source": "Angelotti et al. 2026; Vesuvius Challenge 2026"
+  },
+  {
+   "fact": "PHerc. 139 carries the title 'Philodemus, On Gods, Book 8': the first evidence that the work had at least eight books.",
+   "source": "Angelotti et al. 2026"
+  },
+  {
+   "fact": "In the new BM18 scan of PHerc. Paris 4, the ink is visible directly in the tomographic volume, an independent check of the machine-learning readings.",
+   "source": "Angelotti et al. 2026"
+  },
+  {
+   "fact": "The completeness of the reading is defined by explicit criteria: the traced surface tight to the papyrus, letterforms stable across renderings, and the transcription endorsed by papyrologists.",
+   "source": "Angelotti et al. 2026"
+  },
+  {
+   "fact": "The team's own assessment: the process 'is not guaranteed to work everywhere'; compressed regions blur into haze.",
+   "source": "Vesuvius Challenge 2026, Open Problems"
+  },
+  {
+   "fact": "Much of the villa still lies buried beneath the modern town; the 1996 to 1998 excavations exposed only the atrium area and found at least two lower levels, with rooms still blocked by eruption material.",
+   "source": "Parco Archeologico di Ercolano; herculaneum.uk, Villa dei Papiri, the lower levels; CISPE, The Villa dei Papiri"
+  },
+  {
+   "fact": "Papyri were found in several places in the villa, including 101 in three carrying-boxes in a colonnade; Longo Auricchio and Capasso proposed that people were trying to rescue the books; Janko argues that many more rolls await discovery.",
+   "source": "Janko 2002, Estudios Clásicos 121"
+  },
+  {
+   "fact": "The unexcavated part of the villa may hold a Latin library (Sider); Janko argues for a main library still to be recovered.",
+   "source": "Sider 2005 via Stronk 2006; Janko 2025, SCS abstract"
+  },
+  {
+   "fact": "First words since October 2026: PHerc. 343 everything that happens or is generated; 306B choiceworthy for its own sake; 211 possibly and to the difference; 846A of this man, 846B all things; 358 possibly the righteous, feminine.",
+   "source": "Vesuvius Challenge winners page and posts, 8 October to 17 December 2026"
+  },
+  {
+   "fact": "In the PHerc. 358 check the CT layers were fed in reverse order and the letters disappeared.",
+   "source": "Vesuvius Challenge, 17 December 2026"
+  },
+  {
+   "fact": "PHerc. 1667: about 22 columns over about 1.4 to 1.5 m of papyrus, only the lower part of each column survives, names Aristocreon, author and title lost.",
+   "source": "Vesuvius Challenge and Diamond Light Source, 25 June 2026; arXiv 2606.29085"
+  },
+  {
+   "fact": "The passage on departing from our own nature is a paraphrase of the published translation of PHerc. 1667.",
+   "source": "scrollprize.org/firstscroll"
+  },
+  {
+   "fact": "Lead was detected in test scrolls at every strength tried; the authors suggest looking for real scrolls with lead in the ink.",
+   "source": "PLOS One, 16 September 2026"
+  }
+ ],
+ "names": [
+  {
+   "name": "Vesuvius",
+   "say": "vuh-SOO-vee-us"
+  },
+  {
+   "name": "Herculaneum",
+   "say": "her-kyoo-LAY-nee-um (in LEX)"
+  },
+  {
+   "name": "Pompeii",
+   "say": "pom-PAY (in LEX)"
+  },
+  {
+   "name": "Naples",
+   "say": "NAY-pulz"
+  },
+  {
+   "name": "Lucius Calpurnius Piso",
+   "say": "LOO-shus kal-PUR-nee-us PY-soh"
+  },
+  {
+   "name": "Antonio Piaggio",
+   "say": "an-TOH-nee-oh pee-AH-joh"
+  },
+  {
+   "name": "Philodemus",
+   "say": "fil-oh-DEE-mus (in LEX)"
+  },
+  {
+   "name": "Gadara",
+   "say": "GAD-uh-ruh"
+  },
+  {
+   "name": "Epicurus",
+   "say": "ep-ih-KYOOR-us"
+  },
+  {
+   "name": "Stoics",
+   "say": "STOH-iks"
+  },
+  {
+   "name": "Stoic",
+   "say": "STOH-ik"
+  },
+  {
+   "name": "Actium",
+   "say": "AK-tee-um"
+  },
+  {
+   "name": "Seales",
+   "say": "SEELZ (in LEX)"
+  },
+  {
+   "name": "Kentucky",
+   "say": "ken-TUK-ee"
+  },
+  {
+   "name": "En-Gedi",
+   "say": "en-GED-ee"
+  },
+  {
+   "name": "Leviticus",
+   "say": "lih-VIT-ih-kus"
+  },
+  {
+   "name": "synchrotrons",
+   "say": "SING-kroh-tronz"
+  },
+  {
+   "name": "Grenoble",
+   "say": "gruh-NOH-bul"
+  },
+  {
+   "name": "Nat Friedman",
+   "say": "NAT FREED-mun"
+  },
+  {
+   "name": "Casey Handmer",
+   "say": "KAY-see HAND-mer"
+  },
+  {
+   "name": "Luke Farritor",
+   "say": "LOOK FAIR-ih-tor"
+  },
+  {
+   "name": "porphyras",
+   "say": "POR-fur-ahs"
+  },
+  {
+   "name": "Youssef Nader",
+   "say": "YOO-sef NAH-der"
+  },
+  {
+   "name": "Julian Schilliger",
+   "say": "JOO-lee-un SHILL-ih-ger"
+  },
+  {
+   "name": "Virgil",
+   "say": "VUR-jil"
+  },
+  {
+   "name": "Aristocreon",
+   "say": "air-iss-TOK-ree-on"
+  }
+ ],
+ "say_as": {
+  "Philodemus": "Fillo-deemus",
+  "Piaggio": "Pee-adjo",
+  "Porphyras": "Por-fee-rass",
+  "Gadara": "Gaddara",
+  "Piso": "Pee-so",
+  "Farritor": "Farriter",
+  "Herculaneum": "Hercu-lay-nee-um"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Why did these books survive?"
+  },
+  {
+   "chapter": 2,
+   "question": "How do you open a burnt book?"
+  },
+  {
+   "chapter": 3,
+   "question": "What was in the last library?"
+  },
+  {
+   "chapter": 4,
+   "question": "What was the first word?"
+  },
+  {
+   "chapter": 5,
+   "question": "Can we read a whole closed scroll?"
+  },
+  {
+   "chapter": 6,
+   "question": "What did the scrolls say this autumn?"
+  }
+ ],
+ "words": 1536
+}
