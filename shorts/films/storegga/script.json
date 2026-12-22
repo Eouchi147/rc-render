@@ -1,0 +1,41 @@
+{
+ "id": "storegga",
+ "code": "21.33",
+ "series": "The Day",
+ "engine": "engine-sky",
+ "title": "The Wave That Hit Stone Age Britain",
+ "hook": "A green moss kept the date.",
+ "claim": "Did a giant tsunami hit Stone Age Britain about 8,150 years ago?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "One autumn, about {8,150|eight thousand one hundred and fifty} years ago, the sea rose up and ran into Stone Age Britain."
+  },
+  {
+   "say": "Off Norway, a slab of seabed had given way. More than {1,000|a thousand} cubic kilometres slid into the deep, and pushed the sea ahead of it."
+  },
+  {
+   "say": "In western Norway, the water climbed at least ten metres. In Shetland, at least twenty."
+  },
+  {
+   "say": "Mainland Scotland got a lower wave, a few metres high. But near Montrose, a computer model runs it {30|thirty} kilometres inland."
+  },
+  {
+   "say": "Doggerland, the low country between Britain and Europe, is often said to have drowned that day. But seabed cores suggest the water drained away. The slowly rising sea took the rest."
+  },
+  {
+   "say": "How do we know it was autumn? Moss. The wave buried it alive, and some was still green when dug up. Its growth points to around late October."
+  },
+  {
+   "say": "So did the wave hit Britain? Established. How many people died? Unknown."
+  },
+  {
+   "say": "The moss kept the season. It could not keep the names."
+  }
+ ],
+ "caption": "About 8,150 years ago a huge slab of seabed slid away off Norway and sent a tsunami into Stone Age Britain. In Shetland the water climbed at least 20 metres. We even know the season, because the wave buried moss alive and some of it was still green when it was dug up. If you lived on that coast, which hill would you have run to?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Storegga #Tsunami #Doggerland #Scotland #WeighItYourself",
+ "sources": "Bondevik et al. 2003, Eos 84 · Walker et al. 2020, Antiquity 94 · Bateman et al. 2021, Boreas (doi:10.1111/bor.12532) · Earth Magazine 2015, Ancient moss reveals tsunami timing"
+}

@@ -1,0 +1,35 @@
+{
+ "id": "trex-stegosaurus",
+ "code": "21.44",
+ "series": "Time Twist",
+ "engine": "engine-sky",
+ "title": "T. rex Lived Closer to You Than to Stegosaurus",
+ "hook": "They never met.",
+ "claim": "Did T. rex live closer in time to us than to Stegosaurus?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "{T. rex|Tee rex} lived closer in time to you than to Stegosaurus."
+  },
+  {
+   "say": "Stegosaurus lived about {150|a hundred and fifty} million years ago. Nine metres long, with a brain around the size of a plum."
+  },
+  {
+   "say": "{T. rex|Tee rex} arrived about {68|sixty-eight} million years ago. By {66|sixty-six} million, it was gone."
+  },
+  {
+   "say": "Now count. Last Stegosaurus to first {T. rex|Tee rex}: about {77|seventy-seven} million years. Last {T. rex|Tee rex} to you: {66|sixty-six} million."
+  },
+  {
+   "say": "It feels wrong because they share a toy box. In {1940|nineteen forty}, Disney's Fantasia even had them fight."
+  },
+  {
+   "say": "Closer to you? Established. By the time of {T. rex|Tee rex}, Stegosaurus may already have been a fossil."
+  }
+ ],
+ "caption": "About 77 million years separate the last Stegosaurus from the first T. rex. Only 66 million separate the last T. rex from you. They shared a toy box and a Disney fight scene, and missed each other by an age. Which film or toy first told you they lived together?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#TRex #Stegosaurus #Dinosaurs #DeepTime #WeighItYourself",
+ "sources": "Natural History Museum, Dino Directory: Stegosaurus · Smithsonian National Museum of Natural History, A New View of T. rex · Black 2012, Smithsonian Magazine, On Dinosaur Time"
+}

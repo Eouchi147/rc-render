@@ -1,0 +1,44 @@
+{
+ "id": "hipparchus-catalogue",
+ "code": "21.34",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "The Star Catalogue Under Another Book",
+ "hook": "Scraped off. Written over. Read.",
+ "claim": "Do the erased pages of a Sinai manuscript hold part of Hipparchus' lost star catalogue?",
+ "verdict": "Plausible",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Somebody scraped star positions off this page, and wrote another book on top. They may be two thousand one hundred years old."
+  },
+  {
+   "say": "It comes from Saint Catherine's Monastery, in Egypt's Sinai. In {2012|twenty twelve}, a student, Jamie Klair, spotted Greek under the Syriac."
+  },
+  {
+   "say": "Photographed in many colours of light, the scraped letters came back. Some were numbers."
+  },
+  {
+   "say": "They describe the Northern Crown, a small arc of stars. Its size, and its outermost stars."
+  },
+  {
+   "say": "The Earth wobbles, so star positions slide, about one degree in {72|seventy-two} years. Run the sky backwards until the numbers fit."
+  },
+  {
+   "say": "The team stopped at about {129 BCE|one twenty-nine B-C-E}, the time of the Greek astronomer {Hipparchus|Hip-ar-kus}. His star catalogue is lost. They put the match within one degree."
+  },
+  {
+   "say": "But in {2024|twenty twenty-four}, two historians answered. The numbers don't fit that date, they said, and the wording isn't his."
+  },
+  {
+   "say": "So, is it his catalogue? Plausible. This copy was made centuries after him, and copies pick up mistakes."
+  },
+  {
+   "say": "Somebody measured the sky. Somebody else needed the page."
+  }
+ ],
+ "caption": "Under a medieval book from Sinai is an older text, scraped away, that gives star positions in numbers. One team says they fit the sky of about 129 BCE and the lost catalogue of Hipparchus. Two historians say they do not. Which lost book would you most like to find hiding under another one?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Hipparchus #Astronomy #Palimpsest #Sinai #WeighItYourself",
+ "sources": "Gysembergh, Williams & Zingg 2022, J. Hist. Astronomy · Grasshoff & Hoffmann 2024, J. Hist. Astronomy (doi:10.1177/00218286241256345) · Schironi 2024 (arXiv:2410.19228) · CNRS 2022"
+}

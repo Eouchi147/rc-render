@@ -1,0 +1,38 @@
+{
+ "id": "gobekli-stonehenge",
+ "code": "21.30",
+ "series": "Time Twist",
+ "engine": "engine-sky",
+ "title": "Stonehenge Is Closer to You Than to This",
+ "hook": "Stonehenge is the young one.",
+ "claim": "Is Göbekli Tepe further in time from Stonehenge than Stonehenge is from us?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "When Stonehenge was brand new, Göbekli Tepe was already older than Stonehenge is today."
+  },
+  {
+   "say": "South east Turkey, around {9500|ninety-five hundred} BCE. Hunter-gatherers raise carved stone pillars, some {5.5|five and a half} metres tall."
+  },
+  {
+   "say": "Southern England, around {3000|three thousand} BCE. Stonehenge begins as a round ditch, dug with antler tools. The giant stones come centuries later."
+  },
+  {
+   "say": "Now count. Pillars to ditch: about {6,500|six thousand five hundred} years. Ditch to you: about {5,000|five thousand}."
+  },
+  {
+   "say": "It feels wrong because both sit in one drawer, marked very old."
+  },
+  {
+   "say": "So is the first gap longer? Established. Shift the dates by centuries and it still holds."
+  },
+  {
+   "say": "The people digging at Stonehenge were closer to your phone than to those pillars."
+  }
+ ],
+ "caption": "Göbekli Tepe's early pillars went up around 9500 BCE. Stonehenge's first ditch was dug around 3000 BCE. That puts about 6,500 years between them, and only about 5,000 between Stonehenge and you. Which would you rather have watched being built?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#GobekliTepe #Stonehenge #Neolithic #Archaeology #WeighItYourself",
+ "sources": "German Archaeological Institute 2016, How old is it? Dating Göbekli Tepe · UNESCO World Heritage List 1572, Göbekli Tepe · English Heritage, History of Stonehenge; Building Stonehenge"
+}

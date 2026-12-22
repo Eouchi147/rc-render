@@ -1,0 +1,41 @@
+{
+ "id": "year-of-confusion",
+ "code": "21.43",
+ "series": "Why Is It Like That",
+ "engine": "engine-sky",
+ "title": "The Year That Lasted 445 Days",
+ "hook": "Caesar made one year 445 days.",
+ "claim": "Did Julius Caesar really stretch one year to 445 days?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "One year in Rome lasted {445|four hundred and forty-five} days. It was on purpose. Your leap day comes from that repair."
+  },
+  {
+   "say": "The Roman year had {355|three hundred and fifty-five} days, about ten short of the Sun. Priests added a spare month now and then."
+  },
+  {
+   "say": "But some did it for personal reasons. The calendar slipped about ninety days."
+  },
+  {
+   "say": "So in {46|forty-six} BCE, Julius Caesar, advised by the astronomer {Sosigenes|So-sij-in-eez}, put them all back in one year."
+  },
+  {
+   "say": "Then a simpler rule: a leap day every fourth year. The priests misread it, and did it every third. Augustus had to pause it."
+  },
+  {
+   "say": "It still ran eleven minutes a year too long. In {1582|fifteen eighty-two}, Pope Gregory's reform skipped ten days."
+  },
+  {
+   "say": "So, a year of {445|four hundred and forty-five} days? Established. A Roman writer called it the last year of confusion."
+  },
+  {
+   "say": "September still means month seven. Caesar fixed the year. He left the label."
+  }
+ ],
+ "caption": "In 46 BCE Julius Caesar stretched one Roman year to 445 days, to put the calendar back in step with the seasons. Then he brought in the leap day, and the priests promptly got it wrong. If you were handed 90 extra days in one year, which month would you put them in?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#JuliusCaesar #AncientRome #LeapYear #Calendar #WeighItYourself",
+ "sources": "Censorinus and Macrobius, in Smith's Dictionary, Calendarium (LacusCurtius) · Encyclopaedia Romana, The Roman Calendar (University of Chicago) · Royal Observatory of Belgium, The Roman and Julian calendars"
+}

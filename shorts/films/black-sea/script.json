@@ -1,0 +1,44 @@
+{
+ "id": "black-sea",
+ "code": "21.39",
+ "series": "Earth's Receipts",
+ "engine": "engine-sky",
+ "title": "Did the Black Sea Fill in a Rush?",
+ "hook": "Dunes on the sea floor.",
+ "claim": "Did the Mediterranean burst into the Black Sea in a sudden, giant flood?",
+ "verdict": "Mixed record",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "There are beach dunes on the floor of the Black Sea. Wind built them, in the open air."
+  },
+  {
+   "say": "In the Ice Age, this was a giant freshwater lake, and far lower."
+  },
+  {
+   "say": "Then the Mediterranean rose, and salt water came in through the Bosporus. How fast?"
+  },
+  {
+   "say": "In {1997|nineteen ninety-seven}, William Ryan and Walter Pitman's team read the shells in the mud. Lake species below, sea species on top."
+  },
+  {
+   "say": "Here is the odd part. The first sea shells were about the same age at {49|forty-nine} metres deep and at {123|a hundred and twenty-three}."
+  },
+  {
+   "say": "So they proposed a burst. Up to {60|sixty} centimetres a day. {100,000|A hundred thousand} square kilometres drowned in a year."
+  },
+  {
+   "say": "But a Danube delta core pointed to five or ten metres, if it flooded at all. Others see a gradual rise."
+  },
+  {
+   "say": "So, did it fill in a rush? Mixed record. The drowned shore is real. The speed and the date are still argued."
+  },
+  {
+   "say": "The sea left a receipt. The amount is smudged."
+  }
+ ],
+ "caption": "There are beach dunes on the floor of the Black Sea. One team read the shells around them as a flood that drowned 100,000 square kilometres in under a year. Others read the same sea and see a few metres, or a slow rise. If the water outside your door came up half a metre a day, what would you carry out first?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#BlackSea #Bosporus #Geology #IceAge #WeighItYourself",
+ "sources": "Ryan et al. 1997, Marine Geology (doi:10.1016/S0025-3227(97)00007-8) · Giosan et al. 2009, Quaternary Science Reviews (WHOI) · Aksu & Hiscott 2022, Earth-Science Reviews (doi:10.1016/j.earscirev.2022.103960)"
+}

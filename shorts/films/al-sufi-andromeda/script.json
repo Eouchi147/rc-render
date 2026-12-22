@@ -1,0 +1,44 @@
+{
+ "id": "al-sufi-andromeda",
+ "code": "21.48",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "The Galaxy in the Fish's Mouth",
+ "hook": "A galaxy, in a fish's mouth.",
+ "claim": "Did al-Sufi write down another galaxy a thousand years ago?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "The oldest written record we know of another galaxy puts it in the mouth of a fish."
+  },
+  {
+   "say": "Around {964|nine sixty-four}, in Iran, the astronomer {al-Sufi|al Soo-fee} wrote his Book of the Fixed Stars. He took Ptolemy's old list and updated how bright the stars looked."
+  },
+  {
+   "say": "Every constellation got two portraits. One as seen in the sky. One as on a globe, flipped."
+  },
+  {
+   "say": "Where the Greeks saw a woman, {Andromeda|An-drom-eda}, Arab stargazers saw two fish. He drew both, fish across her body."
+  },
+  {
+   "say": "And at a fish's mouth, he marked a little cloud. A smear."
+  },
+  {
+   "say": "In {1923|nineteen twenty-three}, Edwin Hubble found a star in that smear, fading and brightening every {31|thirty-one} days."
+  },
+  {
+   "say": "That beat gave him a distance. Today's figure is two and a half million light years."
+  },
+  {
+   "say": "So, is the little cloud another galaxy? Established. Who noticed it first? We can't say."
+  },
+  {
+   "say": "The light in that smear set out when our ancestors were chipping stone tools. In November, you can go out and meet it."
+  }
+ ],
+ "caption": "Around 964, al-Sufi marked a little cloud at the mouth of a fish in his book of the stars. It is the oldest written record we know of another galaxy, and its light had been travelling for about 2.5 million years. Have you ever seen the Andromeda Galaxy without a telescope, and where were you standing?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AlSufi #Andromeda #Galaxy #Astronomy #WeighItYourself",
+ "sources": "Science Museum (London) blog, Updating Stars and Observing the Andromeda Galaxy · Hafez 2010, PhD thesis, James Cook University · NASA, Messier 31 · NASA, Hubble Views the Star That Changed the Universe"
+}
