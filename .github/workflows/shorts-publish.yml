@@ -14,6 +14,8 @@ jobs:
       - uses: actions/checkout@v4
         with: {fetch-depth: 2}
       - run: |
+          # a merge brings in other branches' job files: they already ran there, so a merge commit starts nothing
+          if git rev-parse -q --verify HEAD^2 > /dev/null; then echo 'merge commit: nothing to run'; exit 0; fi
           f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- shorts/publish/ | grep '\.json$' | tail -1); echo "$f"
           python3 -c "import json,sys;j=json.load(open(sys.argv[1]));assert j.get('approved'),'no approval noted';print('\n'.join(j['films']))" "$f" > ids
           RID=$(gh api "repos/$GH_REPO/releases/tags/films" --jq .id); gh api "repos/$GH_REPO/releases/$RID/assets?per_page=100" --paginate --jq '.[].name' > have; wc -l have

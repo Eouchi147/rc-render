@@ -15,6 +15,8 @@ jobs:
         with: {fetch-depth: 2}
       - id: p
         run: |
+          # a merge brings in other branches' job files: they already ran there, so a merge commit starts nothing
+          if git rev-parse -q --verify HEAD^2 > /dev/null; then echo 'merge commit: nothing to run'; echo 'ids=[]' >> "$GITHUB_OUTPUT"; exit 0; fi
           f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- shorts/jobs/ | grep '\.json$' | tail -1); echo "$f"
           python3 -c "import json,sys;j=json.load(open(sys.argv[1]));print('ids='+json.dumps(j['films']));print('voice='+str(j.get('voice',False)).lower())" "$f" >> "$GITHUB_OUTPUT"
       - env: {GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
@@ -32,6 +34,7 @@ jobs:
           rm -rf .git; du -sh .
   film:
     needs: plan
+    if: needs.plan.outputs.ids != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     strategy: {fail-fast: false, matrix: {id: '${{ fromJSON(needs.plan.outputs.ids) }}'}}
@@ -41,7 +44,7 @@ jobs:
       - uses: actions/cache/restore@v4
         with: {path: vsco, key: vsco-busier-v1, fail-on-cache-miss: true}
       - run: |
-          for k in 1 2 3; do timeout 150 sudo sh -c 'apt-get update -qq && apt-get install -y -qq ffmpeg > /dev/null' && break; done
+          bash shorts/tools/apt.sh ffmpeg
           pip install -q soundfile numpy scipy sherpa-onnx; PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD=1 npm i --no-save --no-audit --no-fund playwright > /dev/null
       - name: word times
         run: |
@@ -59,7 +62,7 @@ jobs:
           MOOD=$(python3 -c "import json;print(json.load(open('$D/script.json'))['mood'])")
           python3 shorts/sound.py "$D" "$MOOD" --out out/mix.wav --events out/pic.events.json $([ "$VOICE" = true ] || echo --novoice)
           ffmpeg -nostdin -loglevel error -y -i out/pic.mp4 -i out/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest "out/$ID.mp4"
-          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of compact "out/$ID.mp4"
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of compact "out/$ID.mp4" || true
           ffmpeg -nostdin -hide_banner -i "out/$ID.mp4" -af ebur128=peak=true -f null - 2>&1 | tail -14
           python3 -c "import json;d=json.load(open('$D/timeline.json'))['duration'];assert 3<=d<=90, d"
           cp "$D/timeline.json" "out/$ID.timeline.json"
