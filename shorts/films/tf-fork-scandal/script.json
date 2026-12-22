@@ -1,0 +1,75 @@
+{
+ "id": "tf-fork-scandal",
+ "code": "22.42",
+ "series": "True or False?",
+ "engine": "engine-quiz",
+ "title": "Was the Fork an Insult to God?",
+ "hook": "A princess, a golden fork and a furious saint",
+ "claim": "Did a medieval churchman really call the fork an insult to God?",
+ "verdict": "Mixed record",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A princess lifts her dinner on a golden fork. A saint is so shocked that he writes it down."
+  },
+  {
+   "say": "She was probably Maria of Constantinople. In {1004|the year one thousand and four}, she married the doge's son. In Venice, people used their fingers."
+  },
+  {
+   "say": "So, true or false? The fork was once called an insult to God."
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "Half true. The scolding is real. The saint was Peter Damian, writing about fifty years after she died."
+  },
+  {
+   "say": "His list: she washed in dew. Servants cut up her food. Perfume filled her rooms. And she ate with a golden, two-pronged fork."
+  },
+  {
+   "say": "So the sin was luxury. The fork was exhibit D. And that famous line, that God gave us natural forks, our fingers? It is not in his story."
+  },
+  {
+   "say": "England laughed. Thomas Coryat learned the fork in Italy, and a friend called him Furcifer: fork carrier, and also, villain."
+  },
+  {
+   "say": "Mixed record. The scolding is real. The quote has no source that we could find."
+  },
+  {
+   "say": "Now, which habit at your table will shock people in {500|five hundred} years?"
+  }
+ ],
+ "caption": "A Byzantine princess, a golden fork and a saint who was not amused. The scolding is real. The famous quote about God and our fingers is much harder to trace. Which of our table habits will shock people in 500 years?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#History #Byzantium #Venice #FoodHistory #WeighItYourself",
+ "sources": "Peter Damian, 11th century, tr. in Norwich, A History of Venice · Coryat 1611, Coryat's Crudities · Wright 1862, A History of Domestic Manners",
+ "checks": [
+  {
+   "claim": "Peter Damian's story in translation (Norwich): dew for washing, eunuchs who cut up her food, a golden instrument with two prongs, rooms heavy with perfume. The passage neither calls the fork an insult to God nor mentions natural forks. It has long been pinned on Theodora Doukaina, but probably means Maria",
+   "source": "https://en.wikipedia.org/wiki/Theodora_Doukaina_Selvo",
+   "quote": "Nor did she deign to touch her food with her fingers / she would impale on a certain golden instrument with two prongs and thus carry to her mouth / refers probably to Maria Argyropoulina"
+  },
+  {
+   "claim": "Maria married Giovanni Orseolo, the doge's son, in 1004, died in 1006 or 1007, and was criticised about fifty years after; forks were unfamiliar in western Europe",
+   "source": "https://en.wikipedia.org/wiki/Maria_Argyropoulina",
+   "quote": "In 1004 Maria was married to Giovanni Orseolo, the son of the Doge of Venice Pietro II Orseolo / Half a century after her death, she was criticised by / for her use of a fork for eating (forks being unfamiliar in Western Europe at the time)"
+  },
+  {
+   "claim": "The natural forks line is quoted in English from a modern popular book, with no Latin, and is not given as Damian's",
+   "source": "http://calebreynolds.blogspot.com/2013/12/forks-and-byzantine-princess.html",
+   "quote": "God in his wisdom has provided man with natural forks - his fingers. / Therefore it is an insult to Him to substitute artificial metallic forks for them when eating."
+  },
+  {
+   "claim": "Coryat took up the fork he saw in Italy; his friend Whittaker called him furcifer at table: one who carries a fork, properly a villain who deserves the gallows (Wright 1862, quoting Coryat)",
+   "source": "https://etiquipedia.blogspot.com/2019/05/furcifer-forks-and-coryat.html",
+   "quote": "The Italian cannot by any means indure to have his dish touched with fingers / a villain who deserves the gallows"
+  }
+ ],
+ "say_as": {
+  "Coryat": "Corry at",
+  "Furcifer": "Fur sif er",
+  "doge's": "dohj's"
+ },
+ "ask": "Which of our table habits will shock people in 500 years?"
+}
