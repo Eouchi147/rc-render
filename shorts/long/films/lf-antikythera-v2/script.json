@@ -1,0 +1,646 @@
+{
+ "id": "lf-antikythera-v2",
+ "code": "23.61",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "How many stars from you?",
+ "title": "Unboxing the Oldest Computer",
+ "yt_title": "Unboxing the Oldest Computer (It Came 2,000 Years Late)",
+ "hook": "No battery. No plug.",
+ "claim": "Is the Antikythera mechanism really a two thousand year old computer?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Today, we are opening the oldest computer in the world. It has no battery. It has no plug. And it was under the sea for almost two thousand years. So, let us see what is in the box.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is about as big as a shoe box. On the side, there was a handle. You turn it, and the sky moves. The Sun, the Moon, and maybe all the planets that people knew. It even tells you when the next Olympic Games are.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So who made a thing like that, more than a thousand years before the first clock with gears?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And does it really do what it says on the box? This is an honest review. And I will read you the manual, too. Because we still have it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The delivery",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "First, the delivery. One star. The computer was on a ship, with bronze statues, and glass, and wine.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Around {60|sixty} BCE, the ship sank, near a small Greek island called Antikythera. So the parcel arrived in {1901|nineteen oh one}. That is almost two thousand years late.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The men who brought it were sponge divers. They went down more than forty metres, in metal helmets, with about five minutes on the bottom. One of them died. So we will not joke about them. Without those men, there is no review.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And when it came to the museum in Athens, nobody knew what it was. It was a green lump. It stayed there for months.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then the wood inside it dried, and the lump broke open. And there was a wheel in it. A wheel with teeth.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Today, it is in eighty-two pieces. And about two thirds of it are missing. Is the rest still down there? Divers are still looking.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in November {2026|twenty twenty-six}, their team told us something new. There may not be one ship. There may be two. Or one big ship, that broke in half.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So if a part of your order is missing, please wait. They are working on it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The screen",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Now, the screen. It is round, and it is made of bronze. On the outside, there is a ring for the days. Inside it, there is a ring for the stars, with twelve signs.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "You turn the handle until you find your day. It can be your birthday. And the sky of that day comes to you.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "How? With gears. X-rays show thirty of them, inside the green lumps. And one of them has a hundred and twenty-seven teeth. Somebody cut them by hand. And each tooth is smaller than a grain of rice.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Why that number? Because in nineteen years, the Moon goes around the sky two hundred and fifty-four times. And half of that is a hundred and twenty-seven. So this is not just a wheel. It is the Moon, written in teeth.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And here is my favourite part. The real Moon does not always move at the same speed. When it is closer to us, it goes faster. The Greeks had seen that.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So they put two wheels together, and they moved one of them a little bit to the side. About one millimetre. A small pin pushes in a slot. And the Moon on the screen slows down, and speeds up, just like the real one.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there is a small ball next to it. It is half black, and half silver. It turns, and it shows you if the Moon is full. For the screen, five stars. My phone cannot do that with a pin.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The apps",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Turn it around, because there is more on the back. Let us look at the apps. The first one is a calendar. It is a long spiral, with two hundred and thirty-five months.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is nineteen years. Then the Sun and the Moon meet in the same place again, and you go back to the start.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The second app gives you a warning. It has a small box for every month, for eighteen years. Most of the boxes are empty.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But some of them have a letter. One letter means that the Sun will go dark. The other one means that the Moon will. And it even gives you the hour.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the colour! Black. Or red, like fire. Today, we know that you cannot plan the colour. But imagine that night. Everybody is afraid. Everybody is shouting. And you have a box that says, relax. It is only the shadow of the Earth.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the last app is for sport. It is a small dial, with four parts. One part for every year. And on it, you can read the names of the big games.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "One of them is Olympia. So the Sun, the Moon, and the Olympic Games are all in one box. These people knew what customers want.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The manual",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Now, the manual. Nobody reads the manual. But for this one, people used a machine that weighs eight tonnes. It is an X-ray scanner. In {2005|two thousand and five}, it came to the museum, because the computer was too weak to travel.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there it was. Thousands of Greek letters, most of them about two millimetres tall. Some of them were hidden inside the lumps, and nobody had read them for two thousand years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They were on the doors of the box. One line talks about a little golden ball. That is the Sun. And then it goes through the planets, one by one.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But here is the strange thing. In the gears that we have, there are no planets. So where are they?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A team in London says that they are lost. In {2021|twenty twenty-one}, they showed how the front could work, with sixty-nine gears. That means that more than half of the machine is still missing. Their model is beautiful. But nobody has found those gears.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in the summer of {2026|twenty twenty-six}, a team from Greece said something else. Maybe there were no planet gears. Maybe the text itself told you how to find the planets, with the parts that we already have.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is a very new paper, and other experts still have to check it. So, is something missing from the box? Or did we not read the manual?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The bugs",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Every computer has bugs. In {2025|twenty twenty-five}, two scientists from Argentina built this one again, inside a modern computer. And they turned the handle. After about four months, it stopped.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Four months! So did somebody buy a broken computer? Maybe not. The team says that nobody would make something so difficult, if it did not work.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The problem may be us. We are measuring wheels that were in the sea for two thousand years. Of course they are bent.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And you can build it in real metal. Michael Wright worked at a museum in London, and he made one with his own hands. You turn it, and the sky goes around.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then there is the ring for the days. It is broken, so we cannot count all the holes. For years, people thought that there were three hundred and sixty-five.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A year of the Sun. Then a man who makes videos about building this computer measured the holes again.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And two scientists in Glasgow took his numbers. They usually look for waves in space, from black holes. And they said, no. It is probably three hundred and fifty-four.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A year of the Moon. It is a small number. But it changes how you read the screen. And people are still arguing about it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The maker",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So who made it? You can look for a name, but there is nothing. There are only clues. The language is Greek.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The names of the months come from the family of Corinth. And on the dial for the games, there is probably a small festival from the island of Rhodes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Rhodes is interesting. A great astronomer called Hipparchus worked there. And a Roman writer called Cicero had a teacher from Rhodes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He says that this man made a ball that shows the Sun, the Moon, and five planets. And he says that Archimedes made one, too. So maybe this was not the only one.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then where are the others? Well, bronze is money. When something breaks, you melt it. And then you have a pot, or a sword, or a coin. We only have this one because it sank.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And after it, for more than a thousand years, we know of nothing so clever. That is why some people say that it came from somewhere else. From a lost world.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Or from the stars. But look closely. The teeth were cut by hand, and they are not perfect. And in this box, the Earth is in the middle. A visitor from space would know better.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, here is my final score. A Greek computer that shows the Sun, the Moon, and eclipses? Established. We have the gears, and we can read the words. Did it show the planets, too? Strong evidence. The manual talks about them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Do we know how? The model from London, with its sixty-nine gears, is Plausible. Who made it? Open question. And a machine from the stars, or from another time? Ruled out. It is Greek on every side.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? One small wheel that belongs to a planet. It may be in the sand right now, next to a ship. Or next to two.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So, should you buy it? It came two thousand years late. It is in eighty-two pieces. The screen is broken. And you have to turn it by hand. Five stars.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Because people looked at the sky every night, for hundreds of years, and they wrote it down.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And then somebody put all of that into a box, so that you can hold it. So what else did they make, that did not sink? Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "A Greek computer of the sky",
+   "grade": "Established"
+  },
+  {
+   "claim": "It showed the planets, too",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "The model with 69 gears",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "Who made it",
+   "grade": "Open question"
+  },
+  {
+   "claim": "From the stars, or another time",
+   "grade": "Ruled out"
+  }
+ ],
+ "comment_prompt": "You turn the handle to one day. Which day do you want to see in the sky?",
+ "description": "An honest review of the oldest computer in the world. It has no plug, it arrived two thousand years late, and we still have the manual. We open the box from the Antikythera shipwreck: the screen, the apps, the bugs, and the question of who made it.\n\n{chapters}\n\nThe verdicts\nA Greek computer of the Sun, the Moon and eclipses: Established\nIt showed the planets, too: Strong evidence\nThe London model with 69 gears: Plausible\nIts maker: Open question\nA machine from another world or time: Ruled out\n\nWhat would change our minds: one gear wheel that belongs to a planet.\n\nSources\nOgloblin Ramirez et al. 2026, doi:10.1080/10572414.2026.2679631\nVoulgaris, A., Papathanassiou, M. K., Mouratidis, C. & Vossinakis, A. 2026, Reconstructing the Antikythera Mechanism's Front Cover\nWoan, G. & Bayley, J. 2024, An Improved Calendar Ring Hole-Count for the Antikythera Mechanism, Horological Journal, July 2024\nBudiselic, C., Thoeni, A. T., Dubno, M. & Ramsey, A. T. 2020, The Antikythera Mechanism\nSwiss School of Archaeology in Greece 2025, press release on the Antikythera hull, 9 July 2025\nFreeth et al. 2006, doi:10.1038/nature05357\nFreeth et al. 2008, doi:10.1038/nature07130\nFreeth, T. & Jones, A. 2012, The Cosmos in the Antikythera Mechanism, ISAW Papers 4\nFreeth 2014, doi:10.1371/journal.pone.0103275\nFreeth et al. 2021, doi:10.1038/s41598-021-84310-w\nCarman et al. 2014, doi:10.1007/s00407-014-0145-5\nPrice 1959, doi:10.1038/scientificamerican0659-60\nPrice 1974, doi:10.2307/1006146\nJones, A. 2018, 'Like Opening a Pyramid and Finding an Atomic Bomb'\nJones, A. 2017, A Portable Cosmos\nJones, A. 2020, The Epoch Dates of the Antikythera Mechanism\nAnastasiou, M., Bitsakis, Y., Jones, A., Moussas, X., Steele, J. M., Tselikas, A. & Zafeiropoulou, M. 2016, The Inscriptions of th\nWright, M. T., Bromley, A. G. & Magou, H. 1995, Simple X-ray tomography and the Antikythera Mechanism, PACT 45\nWright, M. T. 2006, The Antikythera Mechanism and the early history of the moon-phase display, Antiquarian Horology 29\nWright 2007, doi:10.1179/030801807X163670\nZapheiropoulou, M. 2012, The Antikythera shipwreck and the treasures, Proceedings of Science 170\nIversen 2017, doi:10.2972/hesperia.86.1.0129\nVoulgaris, A., Mouratidis, C. & Vossinakis, A. 2023, The Initial Calibration Date of the Antikythera Mechanism after the Saros Spi\nSzigety, E. G. & Arenas, G. F. 2025, The Impact of Triangular-Toothed Gears on the Functionality of the Antikythera Mechanism, arX\nCicero, De Re Publica 1.21-22\nScience Museum, London",
+ "caption": "We unboxed the oldest computer in the world. No battery, no plug, two thousand years late, and in 82 pieces. The manual is still inside. Verdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Antikythera #AncientGreece #Unboxing #Computer #Engineering #WeighItYourself",
+ "sources": [
+  "Freeth, T., Bitsakis, Y., Moussas, X., Seiradakis, J. H., Tselikas, A., Mangou, H., Zafeiropoulou, M., Hadland, R., Bate, D., Ramsey, A., Allen, M., Crawley, A., Hockley, P., Malzbender, T., Gelb, D., Ambrisco, W. & Edmunds, M. G. 2006, Decoding the ancient Greek astronomical calculator known as the Antikythera Mechanism, Nature 444: 587-591, doi:10.1038/nature05357",
+  "Freeth, T., Jones, A., Steele, J. M. & Bitsakis, Y. 2008, Calendars with Olympiad display and eclipse prediction on the Antikythera Mechanism, Nature 454: 614-617, doi:10.1038/nature07130",
+  "Freeth, T. & Jones, A. 2012, The Cosmos in the Antikythera Mechanism, ISAW Papers 4 (Institute for the Study of the Ancient World, New York University)",
+  "Freeth, T. 2014, Eclipse Prediction on the Ancient Greek Astronomical Calculating Machine Known as the Antikythera Mechanism, PLoS ONE 9(7): e103275, doi:10.1371/journal.pone.0103275",
+  "Freeth, T., Higgon, D., Dacanalis, A., MacDonald, L., Georgakopoulou, M. & Wojcik, A. 2021, A Model of the Cosmos in the ancient Greek Antikythera Mechanism, Scientific Reports 11: 5821, doi:10.1038/s41598-021-84310-w; UCL News, 12 March 2021, Experts recreate a mechanical Cosmos for the world's first computer",
+  "Carman, C. C. & Evans, J. 2014, On the epoch of the Antikythera mechanism and its eclipse predictor, Archive for History of Exact Sciences 68: 693-774, doi:10.1007/s00407-014-0145-5",
+  "Price, D. de S. 1959, An Ancient Greek Computer, Scientific American 200(6): 60-67, doi:10.1038/scientificamerican0659-60",
+  "Price, D. de S. 1974, Gears from the Greeks: The Antikythera Mechanism, a Calendar Computer from ca. 80 B.C., Transactions of the American Philosophical Society 64(7): 1-70, doi:10.2307/1006146",
+  "Jones, A. 2018, 'Like Opening a Pyramid and Finding an Atomic Bomb': Derek de Solla Price and the Antikythera Mechanism, Proceedings of the American Philosophical Society 162(3)",
+  "Jones, A. 2017, A Portable Cosmos: Revealing the Antikythera Mechanism, Scientific Wonder of the Ancient World (Oxford University Press); Jones, A. 2017, New finds from the Antikythera shipwreck, OUPblog, October 2017",
+  "Jones, A. 2020, The Epoch Dates of the Antikythera Mechanism (with an Appendix on its Authenticity), ISAW Papers 17",
+  "Anastasiou, M., Bitsakis, Y., Jones, A., Moussas, X., Steele, J. M., Tselikas, A. & Zafeiropoulou, M. 2016, The Inscriptions of the Antikythera Mechanism, Almagest 7(1): 1-310 (incl. Bitsakis & Jones, The Back Cover Inscription; Anastasiou et al., The Back Dial and Back Plate Inscriptions)",
+  "Wright, M. T., Bromley, A. G. & Magou, H. 1995, Simple X-ray tomography and the Antikythera Mechanism, PACT 45: 531-543",
+  "Wright, M. T. 2006, The Antikythera Mechanism and the early history of the moon-phase display, Antiquarian Horology 29(3): 319-329",
+  "Wright, M. T. 2007, The Antikythera Mechanism reconsidered, Interdisciplinary Science Reviews 32(1): 27-43, doi:10.1179/030801807X163670",
+  "Zapheiropoulou, M. 2012, The Antikythera shipwreck and the treasures, Proceedings of Science 170 (From Antikythera to the Square Kilometre Array)",
+  "Iversen, P. A. 2017, The Calendar on the Antikythera Mechanism and the Corinthian Family of Calendars, Hesperia 86(1): 129-203, doi:10.2972/hesperia.86.1.0129",
+  "Voulgaris, A., Mouratidis, C. & Vossinakis, A. 2023, The Initial Calibration Date of the Antikythera Mechanism after the Saros Spiral Mechanical Apokatastasis, Almagest 14(1)",
+  "Szigety, E. G. & Arenas, G. F. 2025, The Impact of Triangular-Toothed Gears on the Functionality of the Antikythera Mechanism, arXiv:2504.00327",
+  "Cicero, De Re Publica 1.21-22 (the sphere of Archimedes taken from Syracuse); De Natura Deorum 2.88 (the sphere of Posidonius)",
+  "Science Museum, London: Byzantine sundial-calendar, AD 400-600, inv. 1983-1393; History of Science Museum, Oxford: geared astrolabe of Muhammad ibn Abi Bakr, Isfahan, 1221/2",
+  "Ogloblin Ramirez, I. et al. 2026, the geology of the Antikythera wreck site, International Journal of Nautical Archaeology, doi:10.1080/10572414.2026.2679631",
+  "Voulgaris, A., Papathanassiou, M. K., Mouratidis, C. & Vossinakis, A. 2026, Reconstructing the Antikythera Mechanism's Front Cover Plate Text, preprint, Research Square rs-10333250 (27 July 2026)",
+  "Woan, G. & Bayley, J. 2024, An Improved Calendar Ring Hole-Count for the Antikythera Mechanism, Horological Journal, July 2024; arXiv:2403.00040",
+  "Budiselic, C., Thoeni, A. T., Dubno, M. & Ramsey, A. T. 2020, The Antikythera Mechanism: Evidence of a Lunar Calendar, Horological Journal",
+  "Swiss School of Archaeology in Greece 2025, press release on the Antikythera hull, 9 July 2025"
+ ],
+ "facts": [
+  {
+   "fact": "Shortly before Easter 1900, sponge divers from Symi, sailing home eastwards from Tunisian waters, sheltered from storms at Antikythera, in the channel between Kythera and Crete; the diver Elias Stadiatis went down about 42 m and found a wrecked ship with bronze and marble statues; a larger-than-life bronze right arm was brought up.",
+   "source": "Price 1974, Gears from the Greeks, pp. 7-8"
+  },
+  {
+   "fact": "The salvage ran from the end of November 1900 to the end of September 1901 with Greek navy ships; one diver was killed and two permanently disabled.",
+   "source": "Price 1974; Zapheiropoulou 2012 (ten months, three Royal Navy ships); Hilts 2014 (diver Georgios Kritikos died of decompression sickness)"
+  },
+  {
+   "fact": "The 1900 divers wore metal helmets with air hoses to the surface and allowed themselves only about five minutes on the bottom.",
+   "source": "Hilts 2014, Scientific American Expeditions blog"
+  },
+  {
+   "fact": "The wreck lies at roughly 42 to 50 m (Price: about 42 m; Zapheiropoulou: about 50 m); the narration says 'more than forty metres'.",
+   "source": "Price 1974; Zapheiropoulou 2012"
+  },
+  {
+   "fact": "The cargo included bronze and marble statues, glassware and pottery; ancient bronze statuary rarely escaped the melting pot.",
+   "source": "Zapheiropoulou 2012; Jones 2017, OUPblog"
+  },
+  {
+   "fact": "The mechanism lay unnoticed as a formless lump until May 1902; the drying wooden case shrank and the lump cracked apart, exposing gears and inscriptions.",
+   "source": "Price 1974"
+  },
+  {
+   "fact": "The pre-1920s sources unanimously say Spyridon Stais (1859-1932), a former education minister, noticed the fragments first, on a visit to the National Archaeological Museum on 18 or 20 May 1902; many later accounts credit his cousin, the archaeologist Valerios Stais.",
+   "source": "Jones 2018, Proceedings of the American Philosophical Society 162(3)"
+  },
+  {
+   "fact": "Derek de Solla Price began work on the mechanism around 1951, examined the fragments in Athens in summer 1958, and published 'An Ancient Greek Computer' in Scientific American in June 1959.",
+   "source": "Price 1974; Price 1959"
+  },
+  {
+   "fact": "At the AAAS meeting of 30 December 1958, Price's talk was reported with phrases such as 'like finding a jet plane in the tomb of King Tut'.",
+   "source": "Jones 2018"
+  },
+  {
+   "fact": "In 1971 Price, with Charalambos Karakalos of the Greek Atomic Energy Commission, used gamma-ray and X-ray radiography to see the gears through the corrosion; teeth were counted on the radiographs.",
+   "source": "Price 1974"
+  },
+  {
+   "fact": "A gear of 127 teeth (half of 254) gives the 254 sidereal months of the Moon in 19 years; the Moon train is 64/38 x 48/24 x 127/32 = 254/19.",
+   "source": "Price 1974; Freeth et al. 2006 (supplementary gear table); Marchant 2008"
+  },
+  {
+   "fact": "Price's reconstruction rested on a misunderstood connection in the internal gearing, which Wright and Bromley corrected.",
+   "source": "Wright 2007; Jones 2018 (Price's 'differential')"
+  },
+  {
+   "fact": "Michael Wright, curator of mechanical engineering at the Science Museum in London, with Allan Bromley used linear X-ray tomography in the 1990s; Wright proposed that the back dials are spirals, identified a Moon-phase display (a rotating half-silvered ball) and built working replicas.",
+   "source": "Wright, Bromley & Magou 1995; Wright 2006; Seiradakis 2012; Jones 2019 (BBC Science Focus)"
+  },
+  {
+   "fact": "In 2005 the Antikythera Mechanism Research Project imaged the fragments with microfocus X-ray CT (X-Tek) and reflectance imaging (Hewlett-Packard); the CT system, about eight tonnes, was shipped to Athens because the fragments were too fragile to move; about 600 GB of data were collected in two weeks.",
+   "source": "Freeth et al. 2006; Ramsey 2012; Anastasiou et al. 2016 (General Preface)"
+  },
+  {
+   "fact": "The HP reflectance rig was a metre-wide dome of flashbulbs photographing each surface lit from 50 directions.",
+   "source": "Marchant 2009 (Decoding the Heavens blog, 'Tricks of the light')"
+  },
+  {
+   "fact": "82 fragments survive, with 30 gears: 27 in Fragment A and one each in Fragments B, C and D; only about a third of the original survives.",
+   "source": "Freeth et al. 2006; Freeth et al. 2021"
+  },
+  {
+   "fact": "The mechanism was probably hand-driven; the four-spoked main wheel b1 turns at the rate of the mean Sun, once a year; the front dial showed the Sun and Moon in the zodiac and a calendar.",
+   "source": "Freeth et al. 2006; Freeth & Jones 2012"
+  },
+  {
+   "fact": "The Moon's variable speed is modelled by a pin-and-slot on gears k1 and k2 (50 teeth each), on arbors about 1.1 mm apart; they ride on gear e3, which turns at the rate of the Moon's apogee, about 9 years: a mechanical version of Hipparchus' lunar theory.",
+   "source": "Freeth et al. 2006; Freeth & Jones 2012"
+  },
+  {
+   "fact": "Back dials: an upper five-turn spiral of 235 lunar months (the 19-year Metonic cycle) and a lower four-turn spiral of 223 months (the Saros eclipse cycle); eclipse glyphs give Sigma for a lunar eclipse, Eta for a solar one, and the hour.",
+   "source": "Freeth et al. 2006; Anastasiou et al. 2016"
+  },
+  {
+   "fact": "The Saros dial carried 51 glyphs in the full reconstruction (38 lunar and 28 solar predictions); about 20 glyph cells survive; the eclipse times have RMS errors of about 1.7 hours.",
+   "source": "Freeth 2014; Anastasiou et al. 2016"
+  },
+  {
+   "fact": "A subsidiary dial follows the four-year cycle of the Olympiad and the Panhellenic games (Isthmia, Olympia, Nemea, Pythia, probably the Naa of Dodona and very probably the Halieia of Rhodes); the month names are Corinthian.",
+   "source": "Freeth et al. 2008; Anastasiou et al. 2016; Iversen 2017"
+  },
+  {
+   "fact": "CT doubled the number of deciphered inscriptions; letters range from about 1.2 to 3.0 mm tall, most about 2 mm.",
+   "source": "Freeth et al. 2006; Anastasiou et al. 2016; Jones 2018"
+  },
+  {
+   "fact": "The Back Cover Inscription describes the displays: the planets in order outward from the Earth, the Sun's 'golden little sphere', the Moon's sphere half black and half white.",
+   "source": "Bitsakis & Jones 2016 (Almagest 7(1))"
+  },
+  {
+   "fact": "The Back Plate Inscription describes eclipses with colours (black, fiery red, partly restored), sizes and wind directions: the only Greco-Roman source known to suggest predicting eclipse colours.",
+   "source": "Anastasiou et al. 2016"
+  },
+  {
+   "fact": "The case is estimated at about 315 x 190 x 100 mm (uncertain), about the size of a shoebox.",
+   "source": "Freeth et al. 2006"
+  },
+  {
+   "fact": "CT revealed the numbers 462 (Venus) and 442 (Saturn) in the Front Cover Inscription: period relations of 289 synodic cycles in 462 years and 427 in 442 years.",
+   "source": "Freeth et al. 2021"
+  },
+  {
+   "fact": "The 2021 UCL model has 69 gears (34 in front of the main wheel for the Cosmos display); its line-of-nodes indicator is a hypothetical element; the team said its feasibility still has to be tested by building it with ancient techniques.",
+   "source": "Freeth et al. 2021; UCL News 2021 (A. Wojcik)"
+  },
+  {
+   "fact": "A 2025 simulation of the triangular teeth found the tooth shape alone negligible, but the measured manufacturing errors would cause jamming or disengagement; the authors judge it unlikely that such a device was built not to work and question whether the measured errors reflect the original.",
+   "source": "Szigety & Arenas 2025, arXiv:2504.00327"
+  },
+  {
+   "fact": "Teeth are triangular, hand-made, mean module about 0.47 mm (a pitch of about 1.5 mm); poor tooth-form and uneven division were inevitable with simple means.",
+   "source": "Freeth & Jones 2012; Wright 2007"
+  },
+  {
+   "fact": "The wreck's coins (32 cistophoric tetradrachms of Pergamon and 4 of Ephesos, issued between 104 and 67 BCE) date its sinking to about 70 to 60 BCE.",
+   "source": "Zapheiropoulou 2012; Jones 2017"
+  },
+  {
+   "fact": "The letterforms were dated to the second half of the second century BCE (150 to 100 BCE); others place them closer to the wreck.",
+   "source": "Freeth et al. 2006; Jones 2018; Iversen 2017"
+  },
+  {
+   "fact": "Price dated the dial setting to about 87 BCE.",
+   "source": "Price 1974"
+  },
+  {
+   "fact": "The eclipse dial's epoch: full Moon of 12 May 205 BCE (Carman & Evans 2014; Freeth 2014); the calendar start shortly after the new moon of 23 August 205 BCE (Iversen 2017); epochs in 205 BCE (Jones 2020); 22/23 December 178 BCE preferred by Voulgaris et al. 2023. The epoch need not be the date of manufacture.",
+   "source": "Carman & Evans 2014; Freeth 2014; Iversen 2017; Jones 2020; Voulgaris et al. 2023"
+  },
+  {
+   "fact": "The calendar belongs to the Corinthian family, used at Corinth or its colonies (Syracuse or northwest Greece / Epirus); Iversen argues it was built on Rhodes, possibly for a client from Epirus.",
+   "source": "Freeth et al. 2008; Iversen 2017; Anastasiou et al. 2016"
+  },
+  {
+   "fact": "Hipparchus made his observations on Rhodes in the second century BCE.",
+   "source": "Jones 2017"
+  },
+  {
+   "fact": "Cicero describes Archimedes' sphere, taken to Rome by Marcellus after Syracuse fell in 212 BCE, showing the Sun, the Moon, the five planets and eclipses; and a sphere recently made by Posidonius.",
+   "source": "Cicero, De Re Publica 1.21-22; De Natura Deorum 2.88"
+  },
+  {
+   "fact": "Ancient astronaut books (von Daniken's, per Marchant) and TV (Ancient Aliens: Origins, 2024) present the mechanism as a puzzle of ancient technology, beyond its time or alien-inspired.",
+   "source": "Marchant 2009 (blog 'Alien hands', on von Daniken's books); Ancient Aliens: Origins S1E9 'Extraterrestrial Devices' (History, 2024)"
+  },
+  {
+   "fact": "The Byzantine sundial-calendar (AD 400-600) is the second oldest known geared calendar; the geared astrolabe of Isfahan (1221/2) is the oldest complete geared machine, from a largely lost tradition going back to the Antikythera mechanism.",
+   "source": "Science Museum, London; History of Science Museum, Oxford"
+  },
+  {
+   "fact": "Nothing as complex is known until the medieval astronomical clocks, about a thousand years later.",
+   "source": "Britannica; Marchant 2008"
+  },
+  {
+   "fact": "In 2024 the excavation (Swiss School of Archaeology in Greece with the Ephorate of Underwater Antiquities) uncovered a large section of the ship's hull.",
+   "source": "University of Geneva 2024"
+  },
+  {
+   "fact": "The wreck site may hold at least two ships of the first century BCE, or one large ship that broke apart: area B lies about 200 m southeast of area A; none of the explanations is confirmed.",
+   "source": "Ogloblin Ramirez et al. 2026, IJNA; Greek Reporter, 24 Nov 2026"
+  },
+  {
+   "fact": "A July 2026 preprint reconstructs the front cover text as a general text on the motions of the five planets that let the user find planets with the existing parts; not yet peer reviewed.",
+   "source": "Voulgaris et al. 2026, Research Square rs-10333250"
+  },
+  {
+   "fact": "The calendar ring most likely had 354 or 355 holes; 365 is strongly disfavoured. Data: Budiselic et al. 2020; method: Bayesian statistics used for gravitational waves.",
+   "source": "Woan & Bayley 2024; University of Glasgow, 27 June 2024"
+  }
+ ],
+ "names": [
+  {
+   "name": "Antikythera",
+   "say": "an-tee-kih-THEER-uh"
+  },
+  {
+   "name": "Symi",
+   "say": "SEE-mee"
+  },
+  {
+   "name": "Elias Stadiatis",
+   "say": "eh-LEE-ahs stah-dee-AH-tees"
+  },
+  {
+   "name": "Spyridon Stais",
+   "say": "spee-REE-thon STAH-ees"
+  },
+  {
+   "name": "Valerios",
+   "say": "vah-LEH-ree-oss"
+  },
+  {
+   "name": "Derek de Solla Price",
+   "say": "DEH-rik duh SOL-uh PRYSS"
+  },
+  {
+   "name": "Charalambos Karakalos",
+   "say": "khah-RAH-lahm-boss kah-RAH-kah-loss"
+  },
+  {
+   "name": "Tutankhamun",
+   "say": "too-tahn-KAH-moon (in LEX)"
+  },
+  {
+   "name": "Allan Bromley",
+   "say": "AL-un BROM-lee"
+  },
+  {
+   "name": "Hipparchus",
+   "say": "hip-AR-kus (in LEX)"
+  },
+  {
+   "name": "Selene",
+   "say": "seh-LEE-nee"
+  },
+  {
+   "name": "Helios",
+   "say": "HEE-lee-oss"
+  },
+  {
+   "name": "Babylonian",
+   "say": "bab-ih-LOH-nee-un"
+  },
+  {
+   "name": "Corinth",
+   "say": "KOR-inth"
+  },
+  {
+   "name": "Corinthian",
+   "say": "kuh-RIN-thee-un"
+  },
+  {
+   "name": "Epirus",
+   "say": "eh-PIE-rus"
+  },
+  {
+   "name": "Syracuse",
+   "say": "SIGH-ruh-kyooz"
+  },
+  {
+   "name": "Archimedes",
+   "say": "ar-kih-MEE-deez"
+  },
+  {
+   "name": "Posidonius",
+   "say": "poss-ih-DOH-nee-us"
+  },
+  {
+   "name": "Cicero",
+   "say": "SISS-uh-roh"
+  },
+  {
+   "name": "Byzantine",
+   "say": "bih-ZAN-tyne"
+  },
+  {
+   "name": "Isfahan",
+   "say": "iss-fuh-HAHN"
+  }
+ ],
+ "say_as": {
+  "Antikythera": "Anti-kith-era",
+  "Hipparchus": "Hip-parkus",
+  "Archimedes": "Arky-meedees",
+  "Cicero": "Sisser-oh",
+  "Corinth": "Corrinth"
+ },
+ "pictures": [
+  "antikythera/front",
+  "antikythera/side",
+  "antikythera/three",
+  "antikythera/copy",
+  "antikythera/head",
+  "antikythera/feet",
+  "antikythera/youth"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Why did this parcel arrive 2,000 years late?"
+  },
+  {
+   "chapter": 2,
+   "question": "How do you put the Moon in a box?"
+  },
+  {
+   "chapter": 3,
+   "question": "What was on the back of the oldest computer?"
+  },
+  {
+   "chapter": 4,
+   "question": "What does a 2,000 year old manual say?"
+  },
+  {
+   "chapter": 5,
+   "question": "Did the oldest computer have a bug?"
+  },
+  {
+   "chapter": 6,
+   "question": "Who made the oldest computer?"
+  }
+ ],
+ "words": 1631
+}
