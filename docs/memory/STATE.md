@@ -24,9 +24,9 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 
 ## Batch 19, ancient engineering (added 22 Dec 2026)
 
-- 100 films in shorts/films/ with "engine": "engine-19", codes 19.01 to 19.100: How It Worked 31, Myth Check 21, Built to Last 17, What Is It? 17, Lost Recipe 14. About 55 to 70 seconds each, drawn in code; a few of the first ones also use openly licensed photographs with the credit on screen.
-- The kit and its manual: shorts/engine-19/GUIDE.md. Script sources: shorts/b19/w01.py to w07.py. Render jobs: shorts/jobs/b19-1.json to b19-8.json.
-- Not approved: drafts in rc-shorts only. A review page for any batch: shorts/tools/review.py.
+- 100 films in shorts/films/ with "engine": "engine-19", codes 19.01 to 19.100: How It Worked 31, Myth Check 21, Built to Last 17, What Is It? 17, Lost Recipe 14. 52 to 73 seconds each, drawn in code; a few of the first ones also use openly licensed photographs with the credit on screen.
+- The kit and its manual: shorts/engine-19/GUIDE.md. Script sources: shorts/b19/w01.py to w07.py. Render jobs: shorts/jobs/b19-1.json to b19-10.json.
+- All 100 rendered and checked on 22 Dec 2026: length, size, loudness, voice in the mix, contact sheet, empty moments (shorts/tools/empty.py). Not approved: drafts in rc-shorts only. A review page for any batch: shorts/tools/review.py.
 
 ## Not verified on 17 Nov
 
