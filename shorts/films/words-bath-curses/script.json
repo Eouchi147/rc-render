@@ -1,0 +1,78 @@
+{
+ "id": "words-bath-curses",
+ "code": "22.78",
+ "series": "In Their Own Words",
+ "engine": "engine-quiz",
+ "title": "Two Gloves, One Terrible Curse",
+ "hook": "He lost two gloves, so he asked a goddess for the thief's eyes.",
+ "claim": "Did people in Roman Bath really curse thieves over gloves and pots?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Someone stole two gloves. So {Docimedis|Docky meedis} asked a goddess to take the thief's mind. And his eyes."
+  },
+  {
+   "say": "He scratched it on lead, smaller than a postcard. It went into the hot spring at Bath, in Roman Britain."
+  },
+  {
+   "say": "He was not alone. The spring held about {130|one hundred and thirty} curses. Nearly all are about stolen things."
+  },
+  {
+   "say": "The goddess {Sulis|Soolis} ran a lost property office, with threats. Solinus lost his bathing tunic and cloak. His demand: no sleep or health for the thief."
+  },
+  {
+   "say": "Next: a bronze pot. What does its owner want? A, the money? B, an apology? Or C, blood, in the pot?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. The thief's own blood, spilled into the pot. And it is written backwards."
+  },
+  {
+   "say": "With no name to give, the curse covers everyone: woman or man, slave or free, boy or girl."
+  },
+  {
+   "say": "Real curses? Established. But the gloves are a best guess: that Latin word is almost unknown."
+  },
+  {
+   "say": "Did he get them back? Nobody knows. What small theft would you curse someone for?"
+  }
+ ],
+ "caption": "In Roman Bath, people who had been robbed wrote to the goddess of the hot spring, on lead. One man lost two gloves and asked for the thief's mind and eyes. What small theft would you curse someone for?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#RomanBritain #Bath #Archaeology #History #WeighItYourself",
+ "sources": "Tomlin 1988, Tabellae Sulis 5, 32 and 44 (Roman Inscriptions of Britain online) · Roman Baths Museum, Bath",
+ "checks": [
+  {
+   "claim": "Docimedis lost two gloves; the thief should lose his mind and eyes in the temple; a lead alloy sheet 68 by 99 mm, 2nd to 4th century, found in 1979 in the hot spring under the King's Bath",
+   "source": "https://romaninscriptionsofbritain.org/inscriptions/TabSulis5",
+   "quote": "Docimedis has lost two gloves / D]ocimedis p]erdidi(t) manicilia dua qui illas involavi(t) ut mentes sua(s) perd[at] et oculos su[o]s in fano ubi destina(t) / W 68 x H 99 mm"
+  },
+  {
+   "claim": "The word for gloves is hardly known elsewhere, and the editors leave the meaning open",
+   "source": "https://romaninscriptionsofbritain.org/inscriptions/TabSulis5",
+   "quote": "commentary on manicilium: almost unattested; read as gloves, with the question left open (the reader's summary)"
+  },
+  {
+   "claim": "The bronze vessel: the thief is to spill his own blood into it; every kind of person is covered; the letters of each line run in reverse",
+   "source": "https://romaninscriptionsofbritain.org/inscriptions/TabSulis44",
+   "quote": "(The person) who has lifted my bronze vessel is utterly accursed. I give (him) to the temple of Sulis, whether woman or man, whether slave or free, whether boy or girl, and let him who has done this spill his own blood into the vessel itself / written R. to L. in reverse sequence but preserving the line sequence of the original text"
+  },
+  {
+   "claim": "About 130 tablets, found in 1979/1980; all but one about stolen goods",
+   "source": "https://en.wikipedia.org/wiki/Bath_curse_tablets",
+   "quote": "In 1979/1980, around 130 tablets were discovered in an excavation of the \"Sacred Spring\" under the King's Bath. / All but one of the 130 Bath curse tablets concern the restitution of stolen goods."
+  },
+  {
+   "claim": "Solinus: bathing tunic and cloak; sleep and health denied until the things come back",
+   "source": "https://en.wikipedia.org/wiki/Bath_curse_tablets",
+   "quote": "Solinus to the goddess Sulis Minerva. I give to your divinity and majesty [my] bathing tunic and cloak."
+  }
+ ],
+ "say_as": {
+  "Solinus": "So line us"
+ },
+ "ask": "What small theft would you curse someone for?"
+}
