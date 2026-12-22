@@ -1,6 +1,6 @@
 name: dois
 on:
-  push: {paths: ['research/dois.py', 'shorts/scripts.py']}
+  push: {paths: ['research/dois.py', 'research/doi_check.txt']}
 permissions: {contents: read}
 jobs:
   check: {runs-on: ubuntu-24.04, timeout-minutes: 5, steps: [{uses: actions/checkout@v4}, {run: python3 research/dois.py}]}
