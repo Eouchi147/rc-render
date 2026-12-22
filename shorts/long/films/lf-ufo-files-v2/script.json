@@ -1,0 +1,523 @@
+{
+ "id": "lf-ufo-files-v2",
+ "code": "23.63",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Have you ever seen one?",
+ "title": "A Birdwatcher's Guide to UFOs",
+ "yt_title": "A Birdwatcher's Guide to UFOs (With the Newest Files)",
+ "hook": "One of the UFOs was a jet pack.",
+ "claim": "Do the official files show alien craft?",
+ "verdict": "Awaiting discovery",
+ "narrator": "a",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "One of the UFOs in the newest American report was a person with a jet pack. I am not joking. The list says sixty balloons, forty-four satellites, four planes, two birds, two drones, one rocket. And one jet pack.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So come in, and close the door. This is a hut for people who watch birds. And tonight, we do it with UFOs. Because bird watchers do not ask, is it real? They ask, what kind?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2026|twenty twenty-six}, America opened its UFO files, nine times in one year. So here are your binoculars, and here is your book. It has six kinds. Five are common. And one is very rare.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The balloon",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Kind number one. The balloon. It is round, it is quiet, and it goes where the wind goes. It is the most common one in the book. And the most famous one, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "July, {1947|nineteen forty-seven}. A farm near Roswell, in New Mexico. A man finds strange things on the ground. Rubber, silver paper, and thin sticks.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the army tells the newspapers that it has a flying saucer. One day later, the army says, no. It was a weather balloon.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And that was not the whole truth. In {1994|nineteen ninety-four}, the Air Force told the secret. Its name was Mogul.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It was a long line of balloons, longer than a football field, and it had microphones. They were listening for the sound of a Russian bomb.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the strange signs that people saw on the sticks? One of the scientists had an answer. He said that a toy company made some of the parts. And they used tape with little flowers on it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But the story did not stop. In {2002|two thousand and two}, the man who sent out that first message to the newspapers signed a paper.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He said that he had seen a craft, and bodies. That was fifty-five years later. In October {2026|twenty twenty-six}, his paper was in the files, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And to be fair, the army did not help. Its messages from that time were destroyed, and nobody knows who did it. But a secret balloon fits what was on the ground. And nobody has shown us anything else.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The shiny one",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Kind number two. The shiny one. It is a bright light, high up, just after sunset. And it makes no sound.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1955|nineteen fifty-five}, America had a new spy plane. The {U-2|U two}. It flew at about eighteen kilometres. A normal plane flew at six, or lower.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in the evening, when it was dark on the ground, the Sun was still shining on its silver wings.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So people looked up, and they saw fire in the sky. They wrote letters to the Air Force.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the people at the Air Force knew what it was, but they could not say it. So they said, it was ice, or it was the weather.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The CIA later wrote that more than half of the UFO reports of those years were its own spy planes. Other people have counted, and they say that this is much too high. But some of them were, for sure.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And today, the shiny one is a satellite. Same trick. It is dark down here, and the Sun is still shining up there. A new computer tool looked at old reports like that. And it closed two hundred and thirty-eight of them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The ghost",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Kind number three. The ghost. You do not see this one with your eyes. You see it on a screen.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "July, {1952|nineteen fifty-two}. Washington, at night. A man at the airport looks at his radar, and there are seven dots, where there should be nothing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "People see lights in the sky, too. The jets come, and the dots are gone. The jets go home, and the dots come back.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And one week later, it happens again. Dots near the White House! It is on front pages everywhere. So the Air Force calls the journalists. And in December {2026|twenty twenty-six}, we got a tape of that day, so you can listen to it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Their answer was the air. On a hot night, warm air can sit on top of cold air, like a lid. And then the radar beam bends. It goes down, and it sees cars, and houses. And the radar thinks that they are flying.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A study one year later found warm air like that almost every time. But the men at the radar did not agree.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in the new files, some officers write that they did not know of any weather that could do this. So it is a good answer, but not a perfect one.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There is also a funny page. Somebody had an idea. Let us use the flying saucers to scare the Russians! And the head of Air Force intelligence said, no. We already thought of that.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The fast one",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Kind number four. The fast one. And this one has a famous video. It is called Go Fast. A Navy jet films a small, white thing, and it is flying over the sea like a bullet.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But look out of the window of a train. The trees next to you go very fast. The mountain goes with you. And the trees are not moving at all. You are moving.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2025|twenty twenty-five}, the Pentagon did the maths. The thing was not near the water. It was four kilometres up.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And up there, the wind was blowing at more than a hundred kilometres an hour. So the fast one was slow. It was going with the wind.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And now, my favourite. In September {2026|twenty twenty-six}, a new video came out. Six small balls, flying together. The military report said more than seven hundred kilometres an hour.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then some scientists looked at it, one picture at a time. And the balls were getting brighter and darker. Again and again, seven or eight times in one second. Each one with its own beat. Do you know what does that?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Wings. They think that it was six birds. And one of the scientists is an astronomer who is looking for alien machines!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They are not completely sure, because it is very high for birds. But we are in a bird hut. This is a good day.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The decoy",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Kind number five. The decoy. You know the wooden duck, that people put on the water? It looks like a duck. But somebody made it, to fool the other ducks.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2025|twenty twenty-five}, a newspaper found out that the Air Force had one. For many years, new officers in secret jobs got a photo of a flying saucer. And they were told, this is alien, you will work on it, and you must never talk.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It was a test, or a joke. And many of them never heard that it was not true. In {2023|twenty twenty-three}, the Pentagon told everybody to stop it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So now think about {2023|twenty twenty-three}. A man called David Grusch spoke in Congress. He had worked in intelligence.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He said that America has craft that humans did not make, and bodies. He was under oath. But he had not seen them himself. Other people had told him.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Is he wrong? We cannot say that. Did those people see a wooden duck? We cannot say that, either.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The Pentagon looked at its own files, and it says that it found no alien machines. But the Pentagon also made the duck. So we need to see the thing itself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The rare one",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "And now, be very quiet. Kind number six. The rare one. This is the one that is not in the book.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "November, {2004|two thousand and four}. The sea near San Diego. For days, a Navy ship has seen strange things on its radar.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So two jets go to look. Four people. And the pilot, David Fravor, looks down, and the water is white, as if something is under it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And over the water, there is a small, white thing, like a Tic Tac. No wings. No smoke.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He goes down to look at it, and it comes up to look at him. And then it is gone. He said that under oath. And he was there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What was it? Nobody has given us an official answer. There is a video, from later that day, but it does not show much.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the radar data is not public. So we have good eyes, and a bad photo. Every bird watcher knows this problem.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there are more. Near Virginia, Navy ships saw about a hundred things in the air, and two small boats with nobody in them. That one is still open. It could be drones.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But rare is not the same as magic. In that newest report, there were three hundred and nineteen sightings. And one hundred and ninety-one of them did not have enough data. That does not mean aliens. It means a bad photo.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So let us fill in the book. A secret balloon at Roswell. Strong evidence. Spy planes that people took for UFOs. Established. And Go Fast? It was slow. Strong evidence.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The Tic Tac? Open question. Four people saw it, and nobody can tell us what it was. And alien craft in a secret hangar? Awaiting discovery. There are sworn words. But there is nothing that you can put on a table.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? One piece of metal, and three laboratories that do not know each other. Or all the radar data from that day near San Diego. Open it, and let everybody look.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And one more thing. Most reports come from places where the military has a lot of cameras. So maybe the sky is not stranger there. There are just more people in the hut.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So look up. Write down the time, and the place, and which way it went. And film something next to it, like a tree. Have you ever seen one? Tell me what kind it was. Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "A secret balloon at Roswell",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "Spy planes taken for UFOs",
+   "grade": "Established"
+  },
+  {
+   "claim": "Go Fast was slow",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "The Tic Tac",
+   "grade": "Open question"
+  },
+  {
+   "claim": "Alien craft in a hangar",
+   "grade": "Awaiting discovery"
+  }
+ ],
+ "comment_prompt": "Have you ever seen one? Balloon, shiny one, ghost, fast one, decoy, or the rare one?",
+ "description": "One of the UFOs in the newest official report was a person with a jet pack. So we sit down in a bird hut with binoculars, and sort the UFO files by kind: the balloon, the shiny one, the ghost, the fast one, the decoy, and the rare one that is not in the book.\n\n{chapters}\n\nThe verdicts\nA secret balloon at Roswell: Strong evidence\nSpy planes taken for UFOs: Established\nGo Fast was slow: Strong evidence\nThe Tic Tac: Open question\nAlien craft in a hangar: Awaiting discovery\n\nWhat would change our minds: one piece of material tested by independent laboratories, or the full radar data from the Tic Tac day.\n\nSources\nAll-domain Anomaly Resolution Office 2026, Fiscal Year 2025 Consolidated Annual Report on Unidentified Anomalous Phenomena\nAll-domain Anomaly Resolution Office 2025, Go Fast Case Resolution\nHaqq-Misra, J., Loeb, A. et al. 2026, analysis of six objects in an infrared video released on 18 September 2026, arXiv, arXiv:2610.08692\nUS Department of War 2026, ninth release of UAP files\nBorden, R. C. & Vickers, T. K. 1953, A Preliminary Study of Unidentified Targets Observed on Air Traffic Control Radars, Civil Aeronautics Administrat\nRoswell Daily Record, 8 July 1947\nUS General Accounting Office 1995, Government Records\nWeaver, R. L. & McAndrew, J. 1995, The Roswell Report\nMcAndrew, J. 1997, The Roswell Report\nSaler, B., Ziegler, C. A. & Moore, C. B. 1997, UFO Crash at Roswell\nNational Archives\nHaines, G. K. 1997, CIA's Role in the Study of UFOs, 1947-90, Studies in Intelligence 1\nCooper, H., Blumenthal, R. & Kean, L. 2017, Glowing Auras and 'Black Money'\nUS Department of Defense 2020, Statement by the Department of Defense on the Release of Historical Navy Videos, 27 April 2020\nFravor, D. 2023, written statement to the House Committee on Oversight and Accountability, Subcommittee on National Security, the Border, and Foreign\nOffice of the Director of National Intelligence 2021, Preliminary Assessment\nUS House of Representatives 2023, Unidentified Anomalous Phenomena\nNASA 2023, Unidentified Anomalous Phenomena Independent Study Team Report\nAll-domain Anomaly Resolution Office\nSchectman, J. & Viswanatha, A. 2025, The Pentagon Disinformation That Fueled America's UFO Mythology, The Wall Street Journal, 6 June 2025\nNPR 2026, Trump directs government to release files on UFOs",
+ "caption": "60 balloons, 44 satellites, 4 planes, 2 birds, 2 drones, 1 rocket and 1 jet pack: that is what the newest official report found behind 114 UFOs. We take our binoculars and sort the files like birds. Five kinds are common. One is very rare. Verdict on alien craft: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#UFO #UAP #Roswell #TicTac #UFOFiles #WeighItYourself",
+ "sources": [
+  "All-domain Anomaly Resolution Office 2026, Fiscal Year 2025 Consolidated Annual Report on Unidentified Anomalous Phenomena (319 reports, 114 closed, 191 without enough data; published July 2026)",
+  "All-domain Anomaly Resolution Office 2025, Go Fast Case Resolution (6 February 2025)",
+  "Haqq-Misra, J., Loeb, A. et al. 2026, analysis of six objects in an infrared video released on 18 September 2026, arXiv:2610.08692",
+  "US Department of War 2026, ninth release of UAP files (11 December 2026): 58 documents and a press conference tape from the Washington sightings of July 1952",
+  "Borden, R. C. & Vickers, T. K. 1953, A Preliminary Study of Unidentified Targets Observed on Air Traffic Control Radars, Civil Aeronautics Administration Technical Development Report 180",
+  "Roswell Daily Record, 8 July 1947 ('RAAF Captures Flying Saucer on Ranch in Roswell Region') and 9 July 1947 ('Harassed Rancher Who Located Saucer Sorry He Told About It')",
+  "US General Accounting Office 1995, Government Records: Results of a Search for Records Concerning the 1947 Crash Near Roswell, New Mexico, GAO/NSIAD-95-187 (28 July 1995)",
+  "Weaver, R. L. & McAndrew, J. 1995, The Roswell Report: Fact vs. Fiction in the New Mexico Desert (US Air Force; includes the 1994 Weaver report and McAndrew's synopsis of Project Mogul)",
+  "McAndrew, J. 1997, The Roswell Report: Case Closed (US Air Force, Headquarters USAF)",
+  "Saler, B., Ziegler, C. A. & Moore, C. B. 1997, UFO Crash at Roswell: The Genesis of a Modern Myth (Smithsonian Institution Press)",
+  "National Archives (NARA), Project BLUE BOOK: Unidentified Flying Objects, research guide (12,618 sightings, 701 unidentified; termination 17 December 1969)",
+  "Haines, G. K. 1997, CIA's Role in the Study of UFOs, 1947-90, Studies in Intelligence 1(1) (CIA Center for the Study of Intelligence)",
+  "Cooper, H., Blumenthal, R. & Kean, L. 2017, Glowing Auras and 'Black Money': The Pentagon's Mysterious U.F.O. Program, The New York Times, 16 December 2017",
+  "US Department of Defense 2020, Statement by the Department of Defense on the Release of Historical Navy Videos, 27 April 2020",
+  "Fravor, D. 2023, written statement to the House Committee on Oversight and Accountability, Subcommittee on National Security, the Border, and Foreign Affairs, 26 July 2023",
+  "Office of the Director of National Intelligence 2021, Preliminary Assessment: Unidentified Aerial Phenomena (25 June 2021)",
+  "US House of Representatives 2023, Unidentified Anomalous Phenomena: Implications on National Security, Public Safety, and Government Transparency, hearing of 26 July 2023 (testimony of D. Grusch, D. Fravor, R. Graves)",
+  "NASA 2023, Unidentified Anomalous Phenomena Independent Study Team Report (14 September 2023; chair D. Spergel), including the GOFAST analysis",
+  "All-domain Anomaly Resolution Office (AARO) 2024, Report on the Historical Record of U.S. Government Involvement with Unidentified Anomalous Phenomena, Volume I (8 March 2024)",
+  "Schectman, J. & Viswanatha, A. 2025, The Pentagon Disinformation That Fueled America's UFO Mythology, The Wall Street Journal, 6 June 2025",
+  "NPR 2026, Trump directs government to release files on UFOs (19-20 February 2026); US Department of War, UAP file releases of 8 May, 22 May, 12 June, 10 July, 7 August and 18 September 2026"
+ ],
+ "facts": [
+  {
+   "fact": "Fravor's encounter was on 14 November 2004, off the coast of San Diego; two F/A-18F jets, four aviators (Fravor, Alex Dietrich and their back-seaters); the object was white, Tic Tac shaped, about the size of an F/A-18, with no wings, markings or exhaust plumes; it moved over a patch of white water on a calm sea.",
+   "source": "Fravor 2023 written statement to the House subcommittee (26 July 2023); CBS News 26 July 2023; Cooper, Blumenthal & Kean 2017, NYT"
+  },
+  {
+   "fact": "As Fravor descended towards it, 'the object suddenly shifted its longitudinal axis, aligned it with my aircraft and began to climb', then 'rapidly accelerated and disappeared'; the ship's air controller told him its Aegis radar had been observing such objects for the previous two weeks; the infrared video was filmed later that day by another crew.",
+   "source": "Fravor 2023 written statement (House Oversight subcommittee, 26 July 2023)"
+  },
+  {
+   "fact": "Brazel found the debris on 14 June 1947, about seven or eight miles from his ranch house: rubber strips, tinfoil, a rather tough paper and sticks, about five pounds, with Scotch tape and 'some tape with flowers printed upon it'; no sign of metal for an engine or of propellers; he had found two weather balloons before and this did not resemble them.",
+   "source": "Roswell Daily Record, 9 July 1947"
+  },
+  {
+   "fact": "Project Mogul's radar reflectors were made of balsa wood and metallised paper by a toy company that, in a time of shortage, sealed them with its own plastic tape printed with pink and purple flowers and geometric designs; the flight blamed for the debris (Flight 4, launched from Alamogordo on 4 June 1947) carried up to 23 balloons spaced 20 feet apart (more than 130 m).",
+   "source": "Weaver & McAndrew 1995, The Roswell Report: Fact vs. Fiction (McAndrew's synopsis of Project Mogul)"
+  },
+  {
+   "fact": "The 1997 Air Force report attributed the 'bodies' to anthropomorphic test dummies: 67 dummies on 43 high-altitude balloon flights launched and recovered across New Mexico between June 1954 and February 1959 (projects High Dive and Excelsior), and to events 'consolidated' from many years into a few days of July 1947.",
+   "source": "McAndrew 1997, The Roswell Report: Case Closed (USAF)"
+  },
+  {
+   "fact": "Roswell Army Air Field administrative records (March 1945 to December 1949) and outgoing messages (October 1946 to December 1949) were destroyed; the disposition form 'does not indicate what organization or person destroyed the records and when or under what authority'. The 509th Bomb Group history for July 1947 says the 'flying disc' turned out to be a radar tracking balloon.",
+   "source": "GAO 1995, GAO/NSIAD-95-187"
+  },
+  {
+   "fact": "From 1947 to 1969, 12,618 sightings were reported to Project Blue Book (with its predecessors Sign and Grudge); 701 remain 'unidentified'. Blue Book ran from March 1952 at Wright-Patterson AFB, Ohio; its termination was announced on 17 December 1969 after the University of Colorado study and a National Academy of Sciences review.",
+   "source": "National Archives, Project BLUE BOOK research guide; Wikipedia summary of the project's dates"
+  },
+  {
+   "fact": "J. Allen Hynek, Blue Book's astronomer consultant, started out sceptical and came to consider a minority of reports unexplained and worth scientific study.",
+   "source": "Hynek 1972, The UFO Experience: A Scientific Inquiry"
+  },
+  {
+   "fact": "The U-2 was being tested by August 1955 and flew at about 60,000 feet (about 18 km), when most airliners flew at 10,000 to 20,000 feet; the early U-2s were silver and, especially at sunrise and sunset, 'often appeared as fiery objects to observers below'. CIA officials later estimated that 'over half of all UFO reports from the late 1950s through the 1960s were accounted for by manned reconnaissance flights' (U-2 and OXCART); Blue Book investigators aware of the flights linked such sightings to natural phenomena, and the Air Force made 'misleading and deceptive statements to the public'.",
+   "source": "Haines 1997, Studies in Intelligence 1(1), CIA"
+  },
+  {
+   "fact": "The CIA-sponsored Robertson Panel met 14 to 17 January 1953 and recommended a policy to debunk UFO reports through mass media, advertising, business clubs, schools 'and even the Disney corporation'.",
+   "source": "Haines 1997, Studies in Intelligence 1(1), CIA"
+  },
+  {
+   "fact": "Remote viewing research began in 1972 at SRI with CIA money; the army and DIA units ran under the names Gondola Wish, Grill Flame, Center Lane, Sun Streak and Star Gate; about $20 million was spent over more than two decades; the 1995 AIR evaluation found the operational reports vague and ambiguous and that the information had never been used to guide intelligence operations; the programme ended in 1995.",
+   "source": "Mumford, Rose & Goslin 1995 (AIR); FAS Intelligence Resource Program, STAR GATE; the Short stargate-psychic"
+  },
+  {
+   "fact": "The New York Times revealed the Advanced Aerospace Threat Identification Program on 16 December 2017: about $22 million (late 2008 to 2011) within a programme run 2007 to 2012, requested by Senator Harry Reid, contracted largely to Bigelow Aerospace.",
+   "source": "Cooper, Blumenthal & Kean 2017, The New York Times, 16 December 2017"
+  },
+  {
+   "fact": "NASA's independent UAP study team computed that the GOFAST object was at about 13,000 feet (about 4,000 m) and moved about 390 m in 22 s, an average of about 40 mph (about 65 km/h), 'a typical wind speed at 13,000 feet'; the impression of speed is at least partly parallax from the fast-moving jet; the object is 'most likely drifting with the wind'. The team found no evidence that UAP are extraterrestrial and called for better, calibrated data.",
+   "source": "NASA 2023, UAP Independent Study Team Report (14 September 2023)"
+  },
+  {
+   "fact": "ODNI's preliminary assessment covered 144 reports from 2004 to 2021, mostly from Navy personnel; one was identified with high confidence as a large, deflating balloon; most remain unidentified 'due to limited data'.",
+   "source": "ODNI 2021, Preliminary Assessment: Unidentified Aerial Phenomena (25 June 2021)"
+  },
+  {
+   "fact": "Grusch, a retired Air Force intelligence officer detailed to the NRO, testified on 26 July 2023 that he 'was informed in the course of my official duties of a multi-decade UAP crash retrieval and reverse engineering program to which I was denied access', and that 'non-human' biologics came with some recoveries; the Pentagon (spokeswoman Sue Gough) said investigators had found no verifiable information to substantiate such claims. The other witnesses were the former Navy pilots David Fravor and Ryan Graves.",
+   "source": "US House hearing, 26 July 2023; AP report of 26 July 2023"
+  },
+  {
+   "fact": "AARO's historical report (8 March 2024) reviewed US government UAP efforts since 1945 and found no evidence that any investigation had confirmed that any UAP sighting represented extraterrestrial technology; it called the reverse-engineering claim 'in large part, the result of circular reporting from a group of individuals who believe this to be the case'.",
+   "source": "AARO 2024, Historical Record Report Vol. I; Pentagon statement of 8 March 2024"
+  },
+  {
+   "fact": "For decades until 2023, some Air Force officers were briefed, as a hazing ritual, into a fictitious programme ('Yankee Blue') said to involve alien technology; AARO found it and the Pentagon banned the practice; a Pentagon spokeswoman confirmed the 'pranks'.",
+   "source": "Schectman & Viswanatha 2025, The Wall Street Journal, 6 June 2025"
+  },
+  {
+   "fact": "On 19 February 2026 the president directed agencies to release files on UAP and UFOs; six releases followed on 8 May, 22 May, 12 June, 10 July, 7 August and 18 September 2026, described by the Pentagon as unresolved cases; none contained a craft, bodies or material for testing.",
+   "source": "NPR, 20 February 2026; Wikipedia 'United States UFO files'; EarthSky on the sixth release (18 September 2026); the Short uap-disclosure"
+  },
+  {
+   "fact": "FY2025 report: 319 reports received, 114 closed as 60 balloons, 44 satellites, 4 aircraft, 2 birds, 2 drones, 1 commercial rocket launch, 1 crewed jet pack; 191 to the archive for lack of data; a flare model closed 238 reports, older ones included; one maritime case off Virginia with about 100 airborne objects and two likely uncrewed surface craft.",
+   "source": "AARO FY2025 Consolidated Annual Report"
+  },
+  {
+   "fact": "Go Fast: about 13,000 feet high, 5 to 92 mph, wind about 69 mph; high confidence of no anomalous speed.",
+   "source": "AARO case resolution, 6 February 2025"
+  },
+  {
+   "fact": "Six objects brighten and fade at 7.1 to 7.9 beats a second, each on its own; most likely birds; the height is the weak point; preprint.",
+   "source": "arXiv:2610.08692"
+  },
+  {
+   "fact": "The 1952 files include a proposal to frighten the Soviet Union with flying saucers; the Air Force intelligence chief refused it.",
+   "source": "US Department of War, ninth release; CBS News"
+  },
+  {
+   "fact": "Fake briefings about an alien programme for new officers, stopped by a memo in spring 2023.",
+   "source": "Wall Street Journal, 6 June 2025"
+  }
+ ],
+ "names": [
+  {
+   "name": "Fravor",
+   "say": "FRAY-ver"
+  },
+  {
+   "name": "Roswell",
+   "say": "ROZ-well"
+  },
+  {
+   "name": "Mac Brazel",
+   "say": "MACK BRAY-zul (as most documentaries say it; please check)"
+  },
+  {
+   "name": "Jesse Marcel",
+   "say": "JESS-ee mar-SELL"
+  },
+  {
+   "name": "Mogul",
+   "say": "MOH-gul"
+  },
+  {
+   "name": "Hynek",
+   "say": "J. Allen HY-nek"
+  },
+  {
+   "name": "U-2",
+   "say": "written {U-2|U two}: 'you two'"
+  },
+  {
+   "name": "Gondola Wish, Grill Flame, Center Lane, Sun Streak, Star Gate",
+   "say": "plain English (gondola in LEX)"
+  },
+  {
+   "name": "Gimbal",
+   "say": "GIM-bul"
+  },
+  {
+   "name": "Grusch",
+   "say": "Grush (in LEX)"
+  },
+  {
+   "name": "UAP",
+   "say": "U.A.P (in LEX)"
+  },
+  {
+   "name": "Tic Tac",
+   "say": "TIK TAK"
+  }
+ ],
+ "say_as": {
+  "Grusch": "Grush",
+  "Fravor": "Fray-ver",
+  "Mogul": "Mo-gull",
+  "U-2": "U two",
+  "UFOs": "U F O's",
+  "UFO": "U F O",
+  "CIA": "C I A"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "What really fell at Roswell?"
+  },
+  {
+   "chapter": 2,
+   "question": "Why did spy planes look like UFOs?"
+  },
+  {
+   "chapter": 3,
+   "question": "What was over the White House in 1952?"
+  },
+  {
+   "chapter": 4,
+   "question": "How fast was Go Fast?"
+  },
+  {
+   "chapter": 5,
+   "question": "Why did the Air Force show officers a fake saucer?"
+  },
+  {
+   "chapter": 6,
+   "question": "What was the Tic Tac?"
+  }
+ ],
+ "words": 1648
+}
