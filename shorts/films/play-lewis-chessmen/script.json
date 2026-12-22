@@ -1,0 +1,75 @@
+{
+ "id": "play-lewis-chessmen",
+ "code": "22.97",
+ "series": "Play It",
+ "engine": "engine-quiz",
+ "title": "The Chess Piece That Sat in a Drawer",
+ "hook": "Bought for £5. Guess what it sold for.",
+ "claim": "Is a £5 bargain one of the missing Lewis chessmen?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This chess piece is so angry, he is biting his own shield."
+  },
+  {
+   "say": "He was carved from walrus tusk, in the {1100s|eleven hundreds}. And found on Lewis, a Scottish island, in {1831|eighteen thirty-one}."
+  },
+  {
+   "say": "He is a berserker, a warrior in a battle fury. And the queen? She has seen enough."
+  },
+  {
+   "say": "{78|Seventy-eight} chess pieces were found. But five were missing: one knight, and four of these soldiers."
+  },
+  {
+   "say": "In {1964|nineteen sixty-four}, a dealer in Edinburgh paid five pounds for a little ivory warrior. His daughter kept it in a drawer, wrapped in cloth."
+  },
+  {
+   "say": "In {2019|twenty nineteen}, it went to auction. The price? A, seven thousand pounds? B, seventy thousand? Or C, over seven hundred thousand?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. {£735,000|Seven hundred and thirty-five thousand pounds}."
+  },
+  {
+   "say": "Is he really one of the missing five? Plausible. He looks the part, right down to the worn skin. But a carbon date puts him over a century later."
+  },
+  {
+   "say": "If he is, one knight and three soldiers are still out there. When did you last check your drawers?"
+  }
+ ],
+ "caption": "Bought for £5 in 1964, kept in a drawer, sold for £735,000 in 2019 as a missing Lewis chessman. He looks the part, but his carbon date, 1328 to 1434, is later than expected. So one knight and three warders may still be out there. When did you last check your drawers?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#LewisChessmen #Chess #MedievalHistory #Scotland #WeighItYourself",
+ "sources": "Sotheby's 2019, lot text, Warder, Lewis chessmen workshop · ChessBase News 2019 · Lewis chessmen, Wikipedia, read December 2026",
+ "checks": [
+  {
+   "claim": "Walrus ivory, 12th century, found on the Isle of Lewis in 1831; 78 chess pieces in the hoard",
+   "source": "https://en.wikipedia.org/wiki/Lewis_chessmen",
+   "quote": "Almost all of the pieces in the collection are carved from walrus ivory / Discovered in 1831 on the Isle of Lewis in the Outer Hebrides of Scotland / 78 chess pieces, 14 tablemen"
+  },
+  {
+   "claim": "Some warders are berserkers biting their shields; one knight and four warders were missing",
+   "source": "https://en.wikipedia.org/wiki/Lewis_chessmen",
+   "quote": "four of the rooks are shown as wild-eyed berserkers biting their shields with battle fury / 1 knight and 4 warders were missing from the four sets"
+  },
+  {
+   "claim": "Bought by an Edinburgh dealer in 1964 for 5 pounds; his daughter kept it in a drawer in a cloth; sold for 735,000 pounds",
+   "source": "https://en.chessbase.com/post/lewis-chess-pieces-discovery-2019-auction-sothebys",
+   "quote": "an antique dealer in Edinburgh purchased a small figurine made of ivory, for 5 pounds / who placed it in a drawer, carefully wrapped in a cloth / It ultimately went for GBP £735,000"
+  },
+  {
+   "claim": "The type and the worn surface fit; the radiocarbon date is later than the 12th century",
+   "source": "https://en.chessbase.com/post/lewis-chess-pieces-discovery-2019-auction-sothebys",
+   "quote": "present warder is of the Lewis chessmen type / in sandy soils for a long period of time / between 1328 and 1434"
+  },
+  {
+   "claim": "Sotheby's own lot text: bought for 5 pounds in 1964, a logical candidate for one of the five gaps, but dated later than style suggests",
+   "source": "https://www.sothebys.com/en/buy/auction/2019/old-master-sculpture-works-of-art/attributed-to-the-lewis-chessmen-workshop-probably?locale=en",
+   "quote": "1964, purchased for £5 by an antiques dealer in Edinburgh / the exception of one knight and four warders / the walrus ivory dates between AD 1328 to AD 1434 (95% confidence interval) / a date later than is generally accepted on stylistic grounds for the Lewis hoard"
+  }
+ ],
+ "ask": "When did you last check your drawers?"
+}
