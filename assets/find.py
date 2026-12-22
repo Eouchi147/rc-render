@@ -6,10 +6,14 @@ Q, out = json.load(open(sys.argv[1])), sys.argv[2]
 def get(u, raw=False):
     for k in range(7):
         try:
-            with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r: b = r.read(); return b if raw else json.loads(b)
+            with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r: b = r.read()
+            if raw: return b
+            j = json.loads(b)
+            if 'error' in j: raise RuntimeError(str(j['error'])[:200])   # Commons can say no with a 200
+            return j
         except Exception as e:
             err = e; time.sleep(8 * (k + 1))
-    print('GIVE UP', u[:120], err); return None
+    print('GIVE UP', u[:300], err, flush=True); return None
 strip = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s or '')).strip()
 meta = {}
 ONLY = sys.argv[3:]
@@ -19,7 +23,7 @@ for topic, qs in Q['topics'].items():
     for q, kind in [(q, k) for q in qs for k in ('unrestricted', 'attribution')]:   # Commons can filter by licence itself
         j = get('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'format': 'json', 'generator': 'search', 'gsrnamespace': 6, 'gsrlimit': 30,
             'gsrsearch': q + ' filetype:bitmap haslicense:' + kind, 'prop': 'imageinfo', 'iiprop': 'url|size|extmetadata|mime', 'iiurlwidth': 1800})) or {}
-        got = 0
+        got = 0; print(q, kind, len((j.get('query') or {}).get('pages') or {}), 'found', '' if j.get('query') else str(j)[:300], flush=True)
         for p in sorted(((j.get('query') or {}).get('pages') or {}).values(), key=lambda p: p['index']):
             i = p['imageinfo'][0]; m = i['extmetadata']; lic = strip(m.get('LicenseShortName', {}).get('value'))
             if p['title'] in seen or i['width'] < 1400 or i['mime'] not in ('image/jpeg', 'image/png', 'image/tiff'): continue
@@ -32,7 +36,7 @@ for topic, qs in Q['topics'].items():
                                     'about': strip(m.get('ImageDescription', {}).get('value'))[:240], 'q': q}
             n += 1; got += 1; time.sleep(.4)
             if got >= Q.get('per', 4): break
-        time.sleep(3)
+        print('   kept', got, flush=True); time.sleep(3)
     subprocess.run(f"montage -label '%t' '{d}/*.jpg' -tile 6x -geometry 330x300+6+6 -background '#222' -fill white -quality 82 '{out}/sheet_{topic}.jpg'", shell=True)
     print(topic, n, flush=True)
 json.dump(meta, open(os.path.join(out, 'meta.json'), 'w'), indent=1, ensure_ascii=False)

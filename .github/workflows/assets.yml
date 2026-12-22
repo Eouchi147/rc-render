@@ -13,17 +13,20 @@ jobs:
         with: {fetch-depth: 2}
       - id: p
         run: |
+          # a merge brings in other branches' job files: they already ran there, so a merge commit starts nothing
+          if git rev-parse -q --verify HEAD^2 > /dev/null; then echo 'merge commit: nothing to run'; echo 'topics=[]' >> "$GITHUB_OUTPUT"; exit 0; fi
           f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- assets/jobs/ | grep '\.json$' | tail -1); echo "file=$f" >> "$GITHUB_OUTPUT"
           python3 -c "import json,sys;print('topics='+json.dumps(list(json.load(open(sys.argv[1]))['topics'])))" "$f" >> "$GITHUB_OUTPUT"
   fetch:
     needs: plan
+    if: needs.plan.outputs.topics != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     strategy: {fail-fast: false, max-parallel: 8, matrix: {topic: '${{ fromJSON(needs.plan.outputs.topics) }}'}}
     env: {T: '${{ matrix.topic }}', JOB: '${{ needs.plan.outputs.file }}', GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
     steps:
       - uses: actions/checkout@v4
-      - run: for k in 1 2 3; do timeout 150 sudo sh -c 'apt-get update -qq && apt-get install -y -qq imagemagick > /dev/null' && break; done
+      - run: bash shorts/tools/apt.sh imagemagick
       - run: python3 assets/find.py "$JOB" out "$T"
       - run: |
           mv out/meta.json "out/meta_$T.json"; tar czf "pics_$T.tgz" -C out .
