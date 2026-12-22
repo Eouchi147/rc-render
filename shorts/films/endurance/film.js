@@ -1,0 +1,90 @@
+// 18.13 Wreck Dive: Endurance. White ice, black water, signal orange. Own drawings: the stern with her name, the captain on the ice, the sonar sheet, the floes from above.
+function FILM() {
+  const w = WATER, A = ATLAS, L = w.layer, ICE = '#F4FAFC', ICE2 = '#BFD8E4', ICE3 = '#8FB4C7', LEAD = '#0A2536', INK = '#0B2A3D', HOT = '#FF5A2A', PALE = '#DCEBF2';
+  let U = 0;
+  // letters set round an arc, each its own element so that light can run along the name
+  const arc = (str, cx, cy, R, size, step, c, at, each = 0) => [...str].map((l, i) => { const g = (i - (str.length - 1) / 2) * step, r = g * Math.PI / 180;
+    return `<g transform="translate(${(cx + Math.sin(r) * R).toFixed(1)},${(cy - Math.cos(r) * R).toFixed(1)}) rotate(${g.toFixed(2)})">${T(l, 0, 0, size, c, at ? `fade ${at}~${(i * each).toFixed(2)} .22` : '', 'text-anchor="middle" style="font-weight:800;font-stretch:75%"')}</g>`; }).join('');
+  // her stern from behind: a wide counter, planks, the name under the rail, the star below it, the rudder post. (x, y) = middle of the rail
+  const HULL = 'M-372,30Q0,-58 372,30C396,150 352,300 214,400C128,470 66,600 44,840H-44C-66,600 -128,470 -214,400C-352,300 -396,150 -372,30Z';
+  const stern = (x, y, s, o = {}) => { const id = 'stn' + (++U), c = o.c || '#5B4A3C', d = o.d || '#2E241C', lt = o.lt || '#8A725B', nm = o.nm || '#F3E3B8'; let pl = '';
+    for (let i = 0; i < 17; i++) { const yy = 92 + i * 46; pl += P(`M-420,${yy}Q0,${yy - 92 + i * 3} 420,${yy}`, d, 4, '', 'opacity=".6"'); }
+    return `<g transform="translate(${x},${y}) scale(${s})"><clipPath id="${id}"><path d="${HULL}"/></clipPath>` + F(HULL, c) + `<g clip-path="url(#${id})">` + pl + F('M-420,-80H-150C-250,200 -190,420 -40,860H-420Z', '#000', '', 'opacity=".22"') + F('M120,-60C260,120 250,300 140,430L420,420V-60Z', lt, '', 'opacity=".28"') + '</g>' +
+      P('M-380,24Q0,-66 380,24', lt, 22) + P('M-372,-52Q0,-142 372,-52', lt, 12) + [-340, -250, -160, -70, 20, 110, 200, 290, 345].map(q => P(`M${q},${-58 - 44 * (1 - (q / 372) ** 2)}v78`, lt, 9)).join('') +
+      F('M-18,430H18V830H-18Z', d) + (o.name === false ? '' : arc('ENDURANCE', 0, 1010, 880, 104, 5.15, nm, o.at, .09)) +
+      (o.star === false ? '' : `<path d="M0,196l20,52l56,3l-44,35l15,54l-47,-31l-47,31l15,-54l-44,-35l56,-3z" fill="${nm}" ${o.at ? `data-a="fade ${o.at}~1 .4"` : ''}/>`) + '</g>'; };
+  const wheel = (x, y, r, c, a) => G(Array.from({ length: 10 }, (_, i) => { const g = i * Math.PI / 5; return P(`M${x + Math.cos(g) * r * .16},${y + Math.sin(g) * r * .16}L${x + Math.cos(g) * r * 1.26},${y + Math.sin(g) * r * 1.26}`, c, r * .1); }).join('') + `<circle cx="${x}" cy="${y}" r="${r}" fill="none" stroke="${c}" stroke-width="${r * .17}"/><circle cx="${x}" cy="${y}" r="${r * .7}" fill="none" stroke="${c}" stroke-width="${r * .07}"/>` + C(x, y, r * .2, c), a);
+  // the captain, seen from behind and half turned, writing in a notebook
+  const capt = (x, y, s) => `<g transform="translate(${x},${y}) scale(${s})">` + F('M-40,-150L-46,0H-12L-4,-120L6,0H42L34,-150Z', '#141B22') + F('M-58,-280Q0,-318 54,-280L70,-120H-70Z', '#23303B') + F('M10,-300Q54,-290 54,-280L70,-120H20Z', '#000', '', 'opacity=".25"') + C(2, -326, 33, '#23303B') + F('M-34,-338Q0,-384 38,-338L36,-322H-34Z', HOT) + P('M46,-262L78,-196L112,-214', '#2F3F4C', 26) + `<g transform="translate(122,-226) rotate(-14)">` + F('M-34,-28H34V28H-34Z', '#FFF9E8') + P('M-24,-12H22M-24,2H14', '#8C98A1', 4) + '</g>' + P('M128,-226L146,-262', '#141B22', 6) + '</g>';
+  // pack ice from above: a loose net of plates
+  const plates = (o = {}) => { seed(o.seed || 41); const n = 7, m = 13, g = Array.from({ length: m + 1 }, (_, j) => Array.from({ length: n + 1 }, (_, i) => [-90 + i * 182 + (rnd() - .5) * 104, -60 + j * 168 + (rnd() - .5) * 96])); let s = '';
+    for (let j = 0; j < m; j++) for (let i = 0; i < n; i++) { const q = [g[j][i], g[j][i + 1], g[j + 1][i + 1], g[j + 1][i]], cx = q.reduce((t, v) => t + v[0], 0) / 4, cy = q.reduce((t, v) => t + v[1], 0) / 4, k = .87 + rnd() * .08; s += F('M' + q.map(v => [(cx + (v[0] - cx) * k).toFixed(0), (cy + (v[1] - cy) * k).toFixed(0)]).join('L') + 'Z', rnd() > .7 ? '#E2EFF5' : ICE, '', `stroke="${rnd() > .7 ? '#E2EFF5' : ICE}" stroke-width="16" stroke-linejoin="round"`); } return s; };
+  const saber = (x, y, s, o = {}) => `<g transform="translate(${x},${y}) scale(${o.flip ? -s : s},${s})">` + F('M-170,-34H110C160,-34 178,-14 180,4C178,26 150,40 110,40H-170L-196,18V-12Z', '#F4B51E') + F('M-170,8H179C174,28 150,40 110,40H-170L-196,18Z', '#000', '', 'opacity=".2"') + F('M-190,-20L-226,-52H-196L-150,-30ZM-190,24L-226,56H-196L-150,36Z', '#1B2A34') + F('M-60,-34L-44,-62H20L36,-34Z', '#1B2A34') + C(150, 4, 17, '#FFFBE6') + C(60, 40, 10, '#FFFBE6') + '</g>';
+  const cross = (x, y, r, c, a) => G(P(`M${x - r},${y - r}L${x + r},${y + r}M${x + r},${y - r}L${x - r},${y + r}`, c, r * .42), a);
+  const her = { L: 44, B: 3.9, D: 6.4, sheer: 1.3, sheerA: 1.2, rake: 3, ent: 15, run: 13, tr: .55, ports: false, rust: false, rail: true, railTo: .98, railN: 24, nu: 26, masts: [{ x: 11, h: 5, w: .5, lean: 1 }, { x: 22, h: 2.6, w: .5 }, { x: 33, h: 6, w: .4, lean: -2 }], house: [[31, 38, 1.7, 1.7], [17, 20, 1.3, 1.6]], c: '#8A6E55' };
+
+  // 1. the hook: the ship going down through the ice, the man with the notebook
+  const s0 = { b: 0, bg: PALE, ink: INK, html: badge('Wreck Dive', '18.13', { at: '+-0.5', ink: '#fff' }) + tx(['How far off', 'was he?'], 50, 226, 226, { k: 'c', at: '+-0.6', lh: .86, c: INK }) +
+    svg(F('M0,760L220,742L430,764L700,738L900,756L1080,744V1920H0Z', ICE2) + F('M0,800L300,784L620,806L1080,782V1920H0Z', ICE) + [[40, 830, 120], [860, 822, 170], [930, 1010, 130]].map(q => F(`M${q[0]},${q[1]}l${q[2] * .3},-26l${q[2] * .4},8l${q[2] * .3},24z`, ICE2)).join('') +
+      F('M214,1000L330,930L560,950L760,916L960,968L1080,1000V1090L930,1120L700,1096L520,1140L330,1096Z', LEAD) + '<clipPath id="ic0"><rect x="0" y="0" width="1080" height="1030"/></clipPath><g clip-path="url(#ic0)">' + G(M.barquentine(660, 1030, 1.72, { at: 'wl', rot: 21, c: '#16202A', c3: '#26343F' }), 'move +0 5.5 20 56') + '</g>' +
+      F('M0,1010L190,1006L330,1072L520,1108L700,1062L900,1090L1080,1050V1920H0Z', ICE) + F('M190,1006L330,1072L520,1108L700,1062L900,1090L1080,1050V1078L900,1122L700,1094L520,1142L326,1104L186,1034Z', ICE3) + P('M700,1140L640,1230L720,1320M260,1120L330,1200', ICE2, 7) + capt(176, 1304, 1.02) ), ev: [['@sink', 'low']] };
+
+  // 2. a hundred and seven years, and the question drawn as a question
+  const s1 = { b: 0, at: '@107', tr: 'slab', bg: HOT, ink: '#fff', hot: INK, html: num(0, 107, 40, 176, 430, { at: '+0', d: 1.1, c: '#fff' }) + tx(['years', 'later'], 640, 232, 176, { k: 'c', at: '+0.15', c: INK, lh: .86 }) +
+    svg(cross(190, 800, 48, '#fff', 'pop +0.1 .3') + T('his mark', 104, 918, 54, '#fff', 'fade +0.2 .3', 'class="ni"') + P('M280,800H760', INK, 10, 'wr @learned 1', 'stroke-dasharray="4 30"') + `<g opacity=".95">${M.barquentine(880, 850, .72, { at: 'wl', c: INK, c3: INK, keelc: INK, rot: 8 })}</g>` + T('the ship', 800, 918, 54, '#fff', 'fade +0.2 .3', 'class="ni"') + T('?', 520, 780, 150, INK, 'pop @close .4', 'text-anchor="middle" class="wb"')) +
+    w.guessBox({ x: 120, y: 1060, w: 760, unit: 'miles', digits: 3, hot: '#fff', ink: '#fff' }), ev: [['@107', 'figure']] };
+
+  // 3. where
+  const m = wmap({ lat: -68.7, lon: -52.3, span: 62, at: [.55, .42], land: ICE, sea: '#0E4562', edge: '#9FC3D3', shelf: '#8FE0F0', rivers: false, lakes: false }), W0 = m.pt(-68.7, -52.3), AP = m.pt(-75.6, -28);
+  const s2 = { b: 1, tr: 'push', bg: '#0E4562', ink: '#fff', html: svg(m.svg + pin(W0[0], W0[1], 'Endurance', { size: 104, at: '+0.1', side: 'u', len: 40, c: HOT, ink: '#fff' }) + T('Weddell Sea', W0[0] + 60, W0[1] + 74, 60, '#BFE6F2', 'fade @weddell-0.2 .3', 'class="ni"') + F('M0,1700H1080V1920H0Z', ICE) + T('Antarctica', 40, 1120, 78, '#0E4562', 'fade +0.3 .3', 'class="wb"')) + tx('1915', 480, 160, 300, { k: 'c', at: '@1915-0.15', c: HOT }) };
+
+  // 4. the ice closes
+  const s3 = { b: 1, at: '@pack', tr: 'cut', bg: '#12354C', ink: '#fff', html: svg(F('M0,900H1080V1920H0Z', LEAD) + G(P('M540,700V440M440,520H640M410,610H670', '#7B93A1', 14) + P('M540,445L330,760M540,445L750,760', '#7B93A1', 4) + stern(540, 740, .74, { name: false, star: false, c: '#6B5646' }), 'turn @crushed .9 -9; hit @crushed .8') +
+      G(F('M-260,800L300,760L350,846L300,930L372,1010L330,1130L-260,1960Z', ICE) + F('M300,760L350,846L300,930L372,1010L330,1130L240,1090L262,940L236,850Z', ICE3) + F('M-260,1300L300,1160L360,1960H-260Z', ICE2), 'move +0 1.9 86 0') + G(F('M1340,780L790,748L738,850L786,940L712,1030L760,1150L1340,1960Z', ICE) + F('M790,748L738,850L786,940L712,1030L760,1150L846,1090L820,950L850,846Z', ICE3) + F('M1340,1290L780,1170L700,1960H1340Z', ICE2), 'move +0 1.9 -86 0') +
+      P('M440,900l40,50l-26,40l48,60M650,880l-46,60l30,44l-50,50', HOT, 9, 'draw @crushed-0.1 .5')) + tx('Crushed.', 52, 168, 250, { k: 'c', at: '@crushed-0.1', c: '#fff' }), ev: [['@crushed', 'thud']] };
+
+  // 5. all twenty-eight
+  const cols = [INK, '#23303B', '#3A5568'], s4 = { b: 1, at: '@All', tr: 'slab', bg: ICE, ink: INK, html: num(0, 28, 40, 180, 480, { at: '+0', d: .7, c: HOT }) + tx(['men.', 'All home.'], 560, 236, 164, { k: 'c', at: '@28', c: INK, lh: .88 }) +
+      svg(F('M0,1000L300,984L700,1004L1080,986V1920H0Z', '#E1EEF4') + F('M680,770L790,690L900,770Z', '#CFE0E9') + Array.from({ length: 28 }, (_, i) => { const r = i < 14 ? 0 : 1, k = i % 14; return A.figure(70 + k * 69 + (r ? 0 : 30), 950 + r * 280, r ? 250 : 200, cols[(i * 5) % 3], { a: `rise +0~${(i * .03).toFixed(2)} .3 40` }); }).join('')), ev: [['@28', 'figure']] };
+
+  // 6. down: the ship falls with us
+  const s5 = w.dive({ b: 2, look: 1, depth: 3008, px: 1.5, pal: { sky: PALE, hot: HOT }, stops: [{ at: '+0', m: 0, y: 700 }, { at: '@went', m: 0, y: 700 }, { at: '@3008', m: 1500, y: 800, d: 1.4 }, { at: '@metres', m: 3008, y: 1216, d: 1.5 }], bigMarks: [500, 1000, 1500, 2000, 2500], tapeNumbers: false,
+    readout: { size: 250, y: 178, a: 'fade @went-0.1 .3' },
+    surface: () => F('M-40,-34L180,-52L360,-40L372,16L330,70L-40,84Z', ICE) + F('M-40,52L330,40L330,70L-40,120Z', ICE3) + F('M1120,-40L930,-54L880,-36L868,20L900,76L1120,90Z', ICE) + F('M900,48L1120,56V126L900,76Z', ICE3) + G(cross(230, -120, 34, HOT, ''), 'pop @recorded-0.1 .4') + G(P('M230,-74V-46', HOT, 6), 'fade @recorded .2'),
+    bottom: () => '', hud: tx(['Frank Worsley', 'marks the spot.'], 150, 168, 104, { k: 'c', at: '+0', c: INK, out: '@went-0.3' }) + L(G(G(M.barquentine(630, 700, 1.5, { at: 'wl', c: '#4A3A2E', c2: '#CBBFA8', c3: '#7E8F99', keelc: '#6B4A38' }), 'turn @went 1.6 -13; turn @metres-0.7 .7 13'), 'move @went 1 0 150; move @metres-1.3 1.3 0 362') + G(M.bubbles(560, 800, 12, { w: 180, h: 420, c: '#CFEFF8' }), 'fade @went+0.3 .4; fadeo @metres-0.6 .5'), { z: 5 }) });
+
+  // 7. nine towers of it
+  const s6 = { b: 2, at: '@About', tr: 'cut', bg: '#020B14', html: w.column({ look: 1, pal: { sky: PALE, hot: HOT }, depth: 3008, unit: 330, n: 9, y0: 230, y1: 1240, x: 790, half: 120, at: '+0', each: .1, top: () => F('M-20,-26H1100V14L900,30L700,12L420,34L200,14L-20,26Z', ICE), bottom: y => M.barquentine(540, y + 4, .36, { at: 'wl', c: '#A98B70', c3: '#A98B70', keelc: '#A98B70' }) }) + tx('9', 40, 330, 640, { k: 'c', at: '@9-0.15', c: HOT }) + tx(['Eiffel', 'Towers'], 60, 930, 160, { k: 'c', at: '@eiffel-0.1', c: '#fff', lh: .86 }), ev: [['@9', 'thud']] };
+
+  // 8. 2022: a red ship in the ice, a yellow robot under it
+  const s7 = { b: 3, tr: 'push', bg: PALE, ink: INK, html: svg(F('M0,740H1080V1920H0Z', '#1B6E90') + F('M0,980H1080V1920H0Z', '#0F4A68') + F('M0,1200H1080V1920H0Z', '#082F47') + M.survey(600, 740, 1.95, { at: 'wl', c: '#C9341F', c2: '#FBFDFD', c3: '#33454F', trim: HOT }) + F('M-20,712L190,700L232,740L200,792L-20,810Z', ICE) + F('M-20,780L206,766L200,792L-20,830Z', ICE3) + F('M1100,704L1010,708L990,744L1020,792L1100,800Z', ICE) +
+      G(w.cone(700, 1010, 60, 620, 210, { c: '#EAF9FF', op: .6 }) + saber(560, 1000, 1.5), 'move +0 3.4 60 90')) + tx('2022', 52, 168, 330, { k: 'c', at: '+0', c: HOT }), ev: [['@2022', 'figure']] };
+
+  // 9. the sonar sheet: search lines, then a shape with a shadow
+  seed(63); let grain = ''; for (let y = 474; y < 1920; y += 9) grain += `<path d="M0,${y}H1080" stroke="#3A1A06" stroke-width="2" opacity=".22"/>`; for (let i = 0; i < 1500; i++) { const y = 470 + Math.floor(rnd() * 160) * 9, x = rnd() * 1080, l = 3 + rnd() * 26; grain += `<path d="M${x.toFixed(0)},${y.toFixed(0)}h${l.toFixed(0)}" stroke="${rnd() > .5 ? '#E9A24B' : '#2B1204'}" stroke-width="7" opacity="${(.08 + rnd() * .26).toFixed(2)}"/>`; }
+  const TRK = 'M130,1240V560H330V1240H530V560H730V1240H930V560';
+  const s8 = { b: 3, at: '@Underwater', tr: 'cut', bg: '#94531C', ink: '#FFF1D6', hot: '#FFD06A', html: svg(F('M0,0H1080V470H0Z', '#3A1A06') + grain + `<path id="endtrk" d="${TRK}" fill="none" stroke="#FFE3AE" stroke-width="7" stroke-dasharray="3 20" stroke-linecap="round" opacity=".75"/>` +
+      G(`<g transform="translate(640,930) rotate(-24)">` + F('M-150,30C-60,66 90,66 176,20L214,150C120,190 -60,190 -130,150Z', '#1C0B02') + F('M-190,0C-150,-48 60,-60 190,0C60,60 -150,48 -190,0Z', '#FFE9BE') + P('M-150,0H150M-70,-36V36M10,-42V42M84,-34V34', '#B86A22', 7) + '</g>', 'fade @5th-0.2 .5') + `<g id="endrob">${F('M-26,-52Q0,-78 26,-52V46L0,64L-26,46Z', '#FFFDF3', '', 'stroke="#3A1A06" stroke-width="6"')}</g>` + `<circle cx="640" cy="930" r="250" fill="none" stroke="#fff" stroke-width="9" data-a="pop @found .5"/>` + A.note('Sonar picture drawn for this film', { c: '#FFF1D6' })) +
+      tx(['Flying', 'search lines'], 56, 166, 140, { k: 'c', at: '+0', c: '#FFF1D6', out: '@On-0.1' }) + tx('5 March', 52, 170, 240, { k: 'c', at: '@5th-0.1', c: '#FFD06A' }),
+    tick(t, el, R) { const p = el.querySelector('#endtrk'), r = el.querySelector('#endrob'), n = p.getTotalLength(), e = R('@found'), k = cl(t / e) * .985, a = p.getPointAtLength(n * k), b = p.getPointAtLength(n * k + 4), g = Math.atan2(b.y - a.y, b.x - a.x) * 180 / Math.PI + 90; r.setAttribute('transform', `translate(${a.x},${a.y}) rotate(${g})`); }, ev: [['@found', 'verdict']] };
+
+  // 10. she stands
+  const deep = F('M0,0H1080V1920H0Z', '#03121D'), mud = y => F(`M-40,${y + 10}C200,${y - 26} 420,${y + 16} 640,${y}S960,${y - 20} 1120,${y + 6}V1960H-40Z`, '#2B3B44') + F(`M-40,${y + 110}Q360,${y + 60} 620,${y + 120}T1120,${y + 90}V1960H-40Z`, '#17232A');
+  const s9 = { b: 4, tr: 'cut', bg: '#03121D', ink: '#fff', html: svg(deep + w.cone(170, 470, 58, 1200, 520, { c: '#D9F3FF', op: .5 }) + w.hull3({ ...her, x: 580, y: 1180, s: 23, yaw: 34, pitch: 7 }).svg + mud(1150) + G(saber(190, 480, .95), '', 'data-l="bob 8 7 1.2"')) + tx('Upright.', 420, 176, 230, { k: 'c', at: '@upright-0.3', c: '#fff' }) };
+  // 11. the wheel, then the name
+  const s10 = { b: 4, at: '@wheel-0.3', tr: 'zoom', zx: 420, zy: 1000, bg: '#03121D', ink: '#fff', html: svg(deep + w.cone(540, -260, 90, 1500, 760, { c: '#D9F3FF', op: .5 }) + P('M448,470V340M632,470V340', '#4A3B30', 26) + wheel(540, 330, 108, '#6E5947', '') + wheel(540, 330, 108, HOT, 'fade @wheel-0.1 .3; fadeo @arced-0.2 .5') + stern(540, 520, 1.28, { at: '@arced', c: '#6A5644', lt: '#A98D70' }) + mud(1500)), ev: [['@name', 'verdict']] };
+
+  // 12. four miles
+  const s11 = { b: 5, tr: 'slab', bg: '#5E93AC', ink: INK, html: svg(`<g data-l="drift 46 -30">${plates()}</g>` + F('M0,0H1080V470L0,500Z', HOT)) + tx(['4 miles', ''], 50, 160, 340, { k: 'c', at: '@4-0.1', c: '#fff' }) + tx('And the captain?', 56, 220, 130, { k: 'c', at: '+0', c: '#fff', out: '@4-0.4' }) +
+      svg(cross(330, 690, 46, INK, 'pop +0.1 .3') + P('M330,770V1080', HOT, 14, 'draw @4-0.1 .7') + G(`<g transform="translate(330,1150) rotate(72)">${F('M-84,0C-60,-28 36,-32 88,0C36,32 -60,28 -84,0Z', HOT)}${P('M-54,0H54M-10,-18V18M28,-16V16', '#fff', 5)}</g>`, 'pop @4+0.5 .4') + A.compass(900, 1180, .6, { c: INK, hot: HOT }) + A.note('Not to scale', { c: INK })) +
+      chip('Worsley, 1915', 410, 664, { c: INK, ink: '#fff', size: 46, at: '+0.2' }) + chip('found, 2022', 440, 1124, { c: HOT, ink: '#fff', size: 46, at: '@4+0.6' }) + chip('about 4 miles', 366, 900, { c: '#fff', ink: INK, size: 46, at: '@miles' }), ev: [['@4', 'figure']] };
+
+  // 13. sealed
+  const s12 = { b: 6, tr: 'push', bg: '#0E4562', ink: '#fff', html: paper('rings', { c: '#8FE0F0', op: .12, x: 540, y: 960, step: 90 }) + svg(w.hull3({ ...her, x: 560, y: 1120, s: 19.5, yaw: 24, pitch: 10, c: '#2B7396', dark: '#0A2E42' }).svg + T('?', 540, 1090, 330, HOT, 'fade +0 .2', 'text-anchor="middle" class="wb" data-l="pulse 2.4"') + `<ellipse cx="540" cy="970" rx="466" ry="262" fill="none" stroke="#fff" stroke-width="10" stroke-dasharray="6 26" stroke-linecap="round" data-a="wr @antarctic .9"/>`) +
+      tx(['What is', 'inside?'], 52, 168, 210, { k: 'c', at: '+0', c: '#fff', lh: .86, out: '@antarctic-0.3' }) + tx(['Antarctic', 'Treaty'], 52, 168, 210, { k: 'c', at: '@antarctic-0.05', c: '#fff', lh: .86 }) + stamp(['Nothing may', 'be touched'], 380, 560, { at: '@nothing', size: 88, c: HOT, rot: -6, fill: '#0E4562' }), ev: [['@nothing', 'thud']] };
+
+  const s13 = { b: 7, tr: 'push', bg: ICE, ink: INK, hot: HOT, html: verdict('Established', { q: "Is this Shackleton's Endurance?", sub: ['Her name is', 'on the stern.'], sat: '@signed-0.1' }), ev: [['@established', 'verdict']] };
+  // 14. the name in the dark
+  const s14 = { b: 8, tr: 'cut', bg: '#03121D', ink: '#fff', html: svg(deep + w.cone(1010, 560, 128, 1150, 420, { c: '#FFE9C4', op: .55 }) + stern(560, 1010, 1.12, { c: '#5C4A3B', lt: '#9B8066' })) + tx('4 miles', 50, 158, 270, { k: 'c', at: '+0', c: HOT }) + ask(['How close was', 'your guess?'], { y: 440, size: 136, at: '@how', tag: 'Tell us', c: '#fff', tagink: '#fff', dot: '#fff' }) };
+  return { pal: { bg: '#03121D', ink: '#F1FAFF', hot: HOT, cap: '#04202F', capink: '#F1FAFF' }, scenes: [s0, s1, s2, s3, s4, { tr: 'cut', ...s5, ev: [['@went', 'low'], ['@3008', 'figure']] }, s6, s7, s8, s9, s10, s11, s12, s13, s14] };
+}
