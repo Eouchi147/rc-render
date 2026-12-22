@@ -1,0 +1,72 @@
+{
+ "id": "wr-eyam",
+ "code": "24.07",
+ "series": "What Remains",
+ "no": 7,
+ "title": "Seven Graves in Eight Days",
+ "hook": "She dug every grave herself.",
+ "claim": "Did the village of Eyam shut itself in to keep the plague from spreading?",
+ "verdict": "Mixed record",
+ "narrator": "d",
+ "mood": "tense",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "She digs the graves herself. No neighbour dares to come near. In eight days, Elizabeth Hancock buries her husband and six children."
+  },
+  {
+   "say": "Eyam, a village in Derbyshire, August {1666|sixteen sixty-six}. The plague has been here for eleven months."
+  },
+  {
+   "say": "It came, people say, in damp cloth from London. George Viccars hung it by the fire to dry. Days later, he was dead."
+  },
+  {
+   "say": "Families began to leave. Then two clergymen, William Mompesson and Thomas Stanley, asked for something terrible. Nobody goes."
+  },
+  {
+   "say": "So the village draws a line around itself. Food is left at the edge. The coins that pay for it are left in vinegar."
+  },
+  {
+   "say": "Inside, it gets worse. Mompesson has sent his children away. His wife Catherine stayed. She dies on the {25th|twenty-fifth} of August."
+  },
+  {
+   "say": "By November, {257|two hundred and fifty-seven} people are dead. More than a third of the village, perhaps far more. Nobody knows its true size."
+  },
+  {
+   "say": "A mixed record. The deaths are in the parish register. But the brave pact was mostly written up by later generations."
+  },
+  {
+   "say": "What remains? Six headstones and a tomb, walled in on the hillside. Elizabeth is not there. She lived."
+  }
+ ],
+ "shots": [
+  "Dawn, a bare hillside field above a stone farmhouse. One woman in silhouette digs. Six small mounds and one long one in a rough ring around her. No bodies.",
+  "Wide: a village in a fold of the moor, a church tower, no smoke from most chimneys. Words: Eyam, Derbyshire. August 1666.",
+  "Interior, one fire. A length of wet cloth hangs in front of it, steaming; a man smooths it with his hand. Map inset: a line from London to Eyam.",
+  "Evening outside the church, two men in black face a crowd with bundles on their backs. A bundle is set down.",
+  "From above, a ring of light draws itself round the village on a map. Then the edge of the moor: loaves on a flat stone, a hand drops coins into a hole filled with dark liquid.",
+  "Night, a rectory window with one candle. A woman's silhouette beside a bed. The candle goes out.",
+  "A register page by candlelight, line after line of names, a counter climbing to 257.",
+  "The page closes. Beside it, a newer printed book opens, dated 1793. Words: Mixed record.",
+  "Hillside at first light, a round stone wall, low stones inside it, a road leading away over the hill with one small figure on it. End on the real photograph of the Riley Graves."
+ ],
+ "remains": {
+  "what": "The Riley Graves: six headstones and a tomb",
+  "where": "Riley Lane, Eyam, Derbyshire, England",
+  "date": "August 1666"
+ },
+ "caption": "In the summer of 1666 a village in the English hills is said to have closed itself off so that the plague would go no further. One woman in it lost seven people in eight days.\n\nWould you have stayed inside the line?\n\nThe record: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Eyam #Plague #1666 #Derbyshire #WeighItYourself",
+ "sources": [
+  "Whittles, L. K. and Didelot, X. (2016), Epidemiological analysis of the Eyam plague outbreak of 1665 to 1666, Proceedings of the Royal Society B 283, doi:10.1098/rspb.2016.0618",
+  "Wallis, P. (2005), A dreadful heritage: interpreting epidemic disease at Eyam, 1666 to 2000, LSE Working Papers on The Nature of Evidence 02/05",
+  "Historic England, list entry 1109993, Riley Graves and Graveyard, grade II",
+  "Wood, W., The History and Antiquities of Eyam (1842), Memorials of the plague",
+  "Wellcome Collection, Wool, fleas and plague"
+ ],
+ "say_as": {
+  "Eyam": "Eem",
+  "Mompesson": "Mumpesson",
+  "Viccars": "Vickers"
+ }
+}

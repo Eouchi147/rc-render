@@ -1,0 +1,70 @@
+{
+ "id": "wr-lucy",
+ "code": "24.14",
+ "series": "What Remains",
+ "no": 14,
+ "title": "The Arm in the Gully",
+ "hook": "A piece of arm bone, lying in a gully.",
+ "claim": "Is Lucy one real skeleton, and did she walk upright?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "A piece of bone is lying in a gully. It comes from an arm. Two men stop walking."
+  },
+  {
+   "say": "Hadar, Ethiopia, November {1974|nineteen seventy-four}. Donald Johanson and Tom Gray are hunting fossils. This one is not alone."
+  },
+  {
+   "say": "That night the camp plays one Beatles song over and over. Lucy in the Sky with Diamonds. The name sticks."
+  },
+  {
+   "say": "Over weeks they find several hundred fragments, all from one body."
+  },
+  {
+   "say": "Slowly, someone appears. Forty percent of a skeleton. She stood about {1.1 metres|one point one metres} tall, no bigger than a child starting school."
+  },
+  {
+   "say": "Then they look at the hip, the knee, the ankle. She walked upright, like you. Her arms were still long and strong, good for climbing. She lived {3.2 million|three point two million} years ago."
+  },
+  {
+   "say": "The record? Established. How she died is not. One study reads her broken bones as a fall from a tree. Critics say they broke long after death."
+  },
+  {
+   "say": "What remains? Those fragments, in the National Museum of Ethiopia, Addis Ababa. There she is Dinkinesh. It means, you are marvellous."
+  },
+  {
+   "say": "All of it began with one small bone in the dirt. What did you walk past today?"
+  }
+ ],
+ "shots": [
+  "Close on pale gravel in hard sun: one small curved piece of bone among the stones. Two long shadows slide into the picture and stop.",
+  "Wide: dry layered badlands under a huge sky, two small figures bent over a slope. A map of Ethiopia marks HADAR. On screen: 24 NOVEMBER 1974.",
+  "Night camp: tents lit from inside, a tape player on a table, figures around a fire, a very clear field of stars above.",
+  "Low sun over the slope, a line of people on their knees with sieves, dust lit gold. Small pieces gather on a cloth, one by one.",
+  "A dark table under one lamp: bone fragments slide into place and the outline of a small body forms around them. On screen: 40% OF ONE SKELETON.",
+  "The outline stands up from the table and takes one step, then another, across a wooded grassland at dawn. Behind her, trees. On screen: 3.2 MILLION YEARS.",
+  "A single tall tree in evening light, very still. Then the lamp again, and a fine crack across one piece of bone.",
+  "A quiet museum vault, a drawer opening under one light. The word DINKINESH appears. Then the real photograph of the Lucy skeleton.",
+  "Hold on the photograph. The light narrows until only the piece of arm bone is lit."
+ ],
+ "remains": {
+  "what": "The skeleton called Lucy, or Dinkinesh",
+  "where": "National Museum of Ethiopia, Addis Ababa",
+  "date": "About 3.2 million years old"
+ },
+ "caption": "In November 1974 two men stopped for a small piece of bone in an Ethiopian gully. By that night she had a name, and the whole world still uses it.\n\nLucy or Dinkinesh: which name should we use?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Lucy #Dinkinesh #HumanOrigins #Ethiopia #WeighItYourself",
+ "sources": [
+  "Johanson and Taieb 1976, Plio-Pleistocene hominid discoveries in Hadar, Ethiopia, Nature 260, 293-297, doi:10.1038/260293a0",
+  "Kappelman et al. 2016, Perimortem fractures in Lucy suggest mortality from fall out of tall tree, Nature 537, 503-507, doi:10.1038/nature19332"
+ ],
+ "say_as": {
+  "Hadar": "Ha-dar",
+  "Johanson": "Joe-hanson",
+  "Dinkinesh": "Din-kin-esh",
+  "Addis Ababa": "Addis Ah-ba-ba"
+ }
+}

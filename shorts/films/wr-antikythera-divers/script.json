@@ -1,0 +1,75 @@
+{
+ "id": "wr-antikythera-divers",
+ "code": "24.06",
+ "series": "What Remains",
+ "no": 6,
+ "title": "Horses on the Seabed",
+ "hook": "He came up talking about bodies.",
+ "claim": "Did sponge divers raise the Antikythera wreck, and what did it cost them?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "The diver signals: pull me up. On deck he says there are dead bodies down there. Bodies, and horses."
+  },
+  {
+   "say": "Antikythera, Greece, spring {1900|nineteen hundred}. A storm has driven Captain Dimitrios Kontos and his sponge divers to this island. The diver is Elias Stadiatis."
+  },
+  {
+   "say": "Kontos goes down himself. He comes up with an arm. It is bronze. The bodies are statues."
+  },
+  {
+   "say": "In November the government sends them back, with the navy. It is so deep that each man gets about three minutes on the bottom."
+  },
+  {
+   "say": "Three minutes to rope a marble horse. Then up. And under that pressure, gas is building in their blood."
+  },
+  {
+   "say": "In April {1901|nineteen oh one}, Giorgos Kritikos dies. Two other divers are left paralysed. The work stops. A year later, in Athens, someone spots a gear in a lump of bronze: an ancient machine that followed sun and moon."
+  },
+  {
+   "say": "The record? Established. One detail wobbles. The first reports say thirty-five fathoms, deeper than the wreck is measured today."
+  },
+  {
+   "say": "What remains? The statues, and the broken machine, in the National Archaeological Museum in Athens."
+  },
+  {
+   "say": "Everyone knows the machine. Remember the diver. Giorgos Kritikos."
+  }
+ ],
+ "shots": [
+  "Underwater, dim blue: a diver in a suit and round helmet, one arm jerking the line. Behind him, pale shapes lie among the rocks. Cut to the deck, men leaning over him.",
+  "Storm light over a small rocky island, two sponge boats riding close under a cliff. A map draws the island between Kythera and Crete. On screen: ANTIKYTHERA, 1900.",
+  "The captain sinks through blue water towards the pale shapes. Then a hand breaks the surface holding another hand, green bronze, dripping.",
+  "A grey navy ship and small boats in rough winter sea. A line drops from the boat into the dark. On screen, a clock counts down from 3:00.",
+  "On the seabed: a diver's lamp, his hands knotting rope around the neck of a stone horse. He looks up along the line at a very small light.",
+  "Still sea at dusk, a diving helmet alone on an empty deck. Hold. Then a museum store, one lamp, a corroded green lump, and the toothed edge of a wheel.",
+  "A Greek newspaper page of 1900 under a lamp. Beside it a depth line is drawn: 35 fathoms, and above it a second mark, about 50 metres.",
+  "A dark gallery, a bronze figure in one shaft of light. Then the real photograph of the largest fragment of the Antikythera mechanism.",
+  "Hold on the photograph. On screen, small and quiet: Giorgos Kritikos, sponge diver, 1901."
+ ],
+ "remains": {
+  "what": "The bronzes and the mechanism from the Antikythera wreck",
+  "where": "National Archaeological Museum, Athens",
+  "date": "Ship sank in the 1st century BC; raised 1900 to 1901"
+ },
+ "caption": "Easter 1900. A sponge diver comes up from the seabed talking about dead bodies and horses. What his crew raised changed what we know of the ancient world, and it was not free.\n\nWould you have gone back down?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Antikythera #Shipwreck #AncientGreece #DivingHistory #WeighItYourself",
+ "sources": [
+  "Weinberg et al. 1965, The Antikythera Shipwreck Reconsidered, Transactions of the American Philosophical Society 55(3)",
+  "Proceedings of Science 170, 010, From Antikythera to the Square Kilometre Array, pos.sissa.it/170/010/pdf",
+  "Seiradakis, on the discovery of the Antikythera wreck, archive.nyu.edu/bitstream/2451/61288",
+  "National Geographic, Fragments of the Antikythera machine, nationalgeographic.com",
+  "Annual of the British School at Athens blog, The Statues from the Antikythera Shipwreck, 125 Years Later, cambridge.org"
+ ],
+ "say_as": {
+  "Antikythera": "Anti-kith-era",
+  "Dimitrios": "Dimeetrios",
+  "Kontos": "Kondoss",
+  "Stadiatis": "Stah-dee-ah-tiss",
+  "Giorgos": "Yorgos",
+  "Kritikos": "Kreetikoss"
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "id": "wr-flood-tablet",
+ "code": "24.02",
+ "series": "What Remains",
+ "no": 2,
+ "title": "He Read It and Ran",
+ "hook": "A ship comes to rest on a mountain.",
+ "claim": "Did George Smith find an ancient flood story on a clay tablet from Nineveh?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "A ship comes to rest on a mountain. A dove is sent out. George Smith stops, and reads the clay again."
+  },
+  {
+   "say": "The British Museum, {1872|eighteen seventy-two}. Smith trained as a banknote engraver. He learned cuneiform on his lunch breaks."
+  },
+  {
+   "say": "This tablet, from Nineveh, is caked in lime. The man who can clean it is away. He has to wait."
+  },
+  {
+   "say": "At last it is clean. It is the Flood. He rushes about the room, the story goes, and begins to undress."
+  },
+  {
+   "say": "In December he tells the world, with the prime minister in the audience. A newspaper offers a thousand guineas. Find the missing piece."
+  },
+  {
+   "say": "Nineveh, {7 May 1873|the seventh of May, eighteen seventy-three}. Smith starts to dig. Within a week, he is holding seventeen new lines of the Flood."
+  },
+  {
+   "say": "On his third journey, in {1876|eighteen seventy-six}, he falls ill and dies at Aleppo. He is thirty-six."
+  },
+  {
+   "say": "The record? Established. The tablet says what he said. Only the undressing is shaky. It was first told decades later."
+  },
+  {
+   "say": "What remains? The Flood Tablet, small enough to hold in one hand, in the British Museum. The dove is still there, in the third column."
+  }
+ ],
+ "shots": [
+  "Close on black water: an ark's dark shape grounds on a peak in cloud light, one bird leaves it. The scene hardens into rows of small wedges on clay, a man's eye above them.",
+  "The museum at night, one tall window, a young man alone at a table heaped with clay fragments, his lunch in paper beside him. On screen: British Museum, 1872.",
+  "Macro: a tablet, half its signs lost under a pale crust. Beside it an empty workbench. The window light moves across it from one day to the next.",
+  "Lamplight. The crust is gone and the wedges stand sharp. A silhouette leaps up and runs past the shelves, a coat flies through the air, other silhouettes turn. On screen: told decades later.",
+  "A full hall in silhouette, one figure at the desk, a tall old man in the front row. A newspaper opens: The Daily Telegraph. On screen: 1,000 guineas.",
+  "Map: a line from London to Nineveh. Then wide: a huge bare mound at dawn, a row of small figures digging. One stoops and lifts a piece into the light. On screen: 17 lines.",
+  "A desert road at dusk, a lone rider bent in the saddle, the lights of Aleppo far ahead. The light goes before he reaches them.",
+  "The study again, empty, the lamp still on over the clean tablet. A coat lies on the floor with a question mark of light beside it.",
+  "A gallery case, one light. The real photograph of the Flood Tablet, K.3375. A soft light runs down one column and stops on a single line."
+ ],
+ "remains": {
+  "what": "The Flood Tablet, Gilgamesh Tablet XI (K.3375)",
+  "where": "British Museum, London, Room 55",
+  "date": "7th century BC"
+ },
+ "caption": "He engraved banknotes for a living and taught himself a dead script on his lunch breaks. Then he read one line about a ship on a mountain, and could not keep still.\n\nWhat would you do if you were the first to read something in two thousand years?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Gilgamesh #Nineveh #BritishMuseum #Archaeology #WeighItYourself",
+ "sources": [
+  "British Museum, tablet K.3375, britishmuseum.org/collection/object/W_K-3375",
+  "British Museum, tablet DT.42, excavated by George Smith, britishmuseum.org/collection/object/W_DT-42",
+  "George Smith, The Chaldean Account of Genesis, 1876, chapter 1, archive.org/details/thechaldeanaccou00smituoft",
+  "E. A. Wallis Budge, The Rise and Progress of Assyriology, 1925",
+  "Smithsonian Magazine, Epic Hero, 2007, smithsonianmag.com/history/epic-hero-153362976"
+ ],
+ "say_as": {
+  "Nineveh": "Ninneva",
+  "cuneiform": "kew-nay-i-form"
+ }
+}

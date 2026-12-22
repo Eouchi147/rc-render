@@ -1,0 +1,71 @@
+{
+ "id": "wr-zhang-qian",
+ "code": "24.25",
+ "series": "What Remains",
+ "no": 25,
+ "title": "The Envoy Who Kept the Staff",
+ "hook": "He held on to one thing for ten years.",
+ "claim": "Did Zhang Qian return after thirteen years with one companion out of a hundred?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "tense",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "He has a wife here now, and a son. But for ten years the prisoner has kept one thing: his emperor's staff."
+  },
+  {
+   "say": "His name is Zhang Qian. About {138 BC|one thirty-eight BC}, the emperor of China sent him west with a hundred men, to find an ally."
+  },
+  {
+   "say": "In the way were the Xiongnu, lords of the steppe. They caught him, gave him a wife, and kept him."
+  },
+  {
+   "say": "Then the guard slackens, and he runs. Not home. West, to finish the job."
+  },
+  {
+   "say": "Beyond the mountains, he finds his ally at last. They are rich, safe and settled. They do not want his war."
+  },
+  {
+   "say": "In Bactria, today's Afghanistan, he sees something that should not be there. A bamboo cane, from China. It came through India, they say. So the world is joined up, and his emperor has no idea."
+  },
+  {
+   "say": "The Xiongnu catch him again. When he gets back, thirteen years have passed. Of the hundred, two return: Zhang Qian, and his archer."
+  },
+  {
+   "say": "The record? Strong evidence, from a historian of the same court."
+  },
+  {
+   "say": "What remains? His tomb, guarded by two stone tigers. And the roads he reported. We call them the Silk Road."
+  }
+ ],
+ "shots": [
+  "Dusk on the grassland, wind: a felt tent with a fire inside; a man sits at the door with a long staff across his knees, its tassel moving.",
+  "Map: Chang'an lit in the east, a route starting west along a dark corridor. Then a column of small riders leaving a walled city at dawn.",
+  "Riders on a ridge, in a line, black against a low sun. The column below stops. On the map the route stops too.",
+  "Night: a few small figures slip between tents, the staff on a shoulder; at the fork in the moonlit track they turn away from the east.",
+  "High pass, snow light, tiny travellers; then a green river valley with fields, a ruler on a carpet slowly shaking his head.",
+  "One object in a shaft of market light: a bamboo cane leaning among bales of cloth; his hand closes round it. Then thin lines of light run out from it across the map: south to India, east to China, west to Persia.",
+  "Dawn at the gate of Chang'an: the same road as the start, now with two figures, one with a bow, one with a staff worn to a stick.",
+  "Study with one light: a brush writes on bamboo slips, one column after another; beside it the envoy's staff, its tassel worn away.",
+  "Cypress trees, low sun, a grass mound with a stele; two worn stone beasts; hold, then the real photograph of the tomb of Zhang Qian."
+ ],
+ "remains": {
+  "what": "The tomb of Zhang Qian, with its Han stone tigers",
+  "where": "Chenggu, Hanzhong, Shaanxi, China",
+  "date": "2nd century BC"
+ },
+ "caption": "More than a hundred men rode out. He was caught, he was married, he was offered another life. What would make you go on after ten years?\n\nThe record: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #ZhangQian #SilkRoad #HanDynasty #China #WeighItYourself",
+ "sources": [
+  "Sima Qian, Shiji 123, the account of Dayuan (translated by F. Hirth, Journal of the American Oriental Society 37, 1917; also B. Watson, Records of the Grand Historian, Columbia University Press)",
+  "University of Washington, Silk Road Seattle: Selections from the Han Narrative Histories",
+  "UNESCO World Heritage List 1442, Silk Roads: the Routes Network of Chang'an-Tianshan Corridor",
+  "Government of Shaanxi Province, Tomb of Zhang Qian"
+ ],
+ "say_as": {
+  "Zhang Qian": "Jahng Chyen",
+  "Xiongnu": "Shyong-noo",
+  "Chang'an": "Chahng-ahn"
+ }
+}

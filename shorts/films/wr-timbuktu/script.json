@@ -1,0 +1,72 @@
+{
+ "id": "wr-timbuktu",
+ "code": "24.39",
+ "series": "What Remains",
+ "no": 39,
+ "title": "The Night Shift of Timbuktu",
+ "hook": "A librarian bought 2,500 metal trunks.",
+ "claim": "Did a librarian and his helpers smuggle most of Timbuktu's manuscripts out of the occupied city?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Quiet. The gunmen are asleep. A mule cart creaks through the dark streets of Timbuktu, loaded with metal trunks."
+  },
+  {
+   "say": "Mali, {2012|twenty twelve}. In April, armed groups seize the city. The librarian Abdel Kader Haidara fears for its old books, some from the thirteenth century."
+  },
+  {
+   "say": "He and his helpers buy trunks, nearly {2,500|two and a half thousand} in three months. By day, they pack. By night, they move."
+  },
+  {
+   "say": "Then south, by road and river, to the capital, Bamako. No boat carries more than fifteen trunks."
+  },
+  {
+   "say": "January {2013|twenty thirteen}. On the Niger, gunmen seize twenty boats for ransom. Haidara tells them: \"Trust me on this, we will get you your money.\" They let the boats go."
+  },
+  {
+   "say": "Five days later, a library in Timbuktu burns. About {4,200|four thousand two hundred} manuscripts are lost. Thousands more are already far away."
+  },
+  {
+   "say": "The record? Strong evidence. The rescue happened. But the famous number, about {350,000|three hundred and fifty thousand}, is Haidara's own. The real one may be smaller."
+  },
+  {
+   "say": "What remains? The manuscripts. In August {2025|twenty twenty-five}, crates of them flew home to Timbuktu."
+  },
+  {
+   "say": "If your city fell tonight, what would you carry out first?"
+  }
+ ],
+ "shots": [
+  "Night, mud brick walls, one mule cart passing in silhouette, two figures walking beside it, a dim lamp under a cloth. In a doorway, a sleeping man with a rifle.",
+  "Dawn over the Timbuktu skyline and its earthen towers, pickup trucks with raised dust on the horizon. On screen: April 2012.",
+  "A small courtyard room: hands lay leather-bound pages into a metal trunk, lid closing, another trunk, another. On screen: nearly 2,500 trunks.",
+  "A map of Mali draws itself: Timbuktu, the bend of the Niger, Djenne, Bamako. Wide: a long wooden boat with a row of trunks on brown water.",
+  "Dusk on a wide lake: boats held still in a line, armed silhouettes on the bank, one man far away holding a phone. The quotation on screen.",
+  "A library courtyard at night, orange light in one window, burnt pages turning in the air. On screen: about 4,200 lost.",
+  "A storeroom in Bamako, trunks stacked to the ceiling under one bulb. On screen: 350,000? with the question mark growing.",
+  "A cargo plane at sunrise on a desert airstrip, men carrying crates down the ramp. On screen: August 2025.",
+  "Real photograph: an open Timbuktu manuscript, or the manuscripts of the Ahmed Baba Institute."
+ ],
+ "remains": {
+  "what": "The manuscripts of Timbuktu",
+  "where": "Ahmed Baba Institute, Timbuktu; others in Bamako, Mali",
+  "date": "13th century onwards"
+ },
+ "say_as": {
+  "Timbuktu": "Tim-buck-TOO",
+  "Haidara": "HIGH-da-ra",
+  "Abdel Kader": "AHB-del KAH-der",
+  "Bamako": "BAH-ma-ko",
+  "Niger": "NIGH-jer"
+ },
+ "engine": "engine-remains",
+ "caption": "When armed groups took Timbuktu, a librarian started buying metal trunks. Then more trunks. Then boats. If your city fell tonight, what would you carry out first?\n\nThe record: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Timbuktu #Manuscripts #Mali #Libraries #WeighItYourself",
+ "sources": [
+  "Smithsonian Magazine: The Race to Save Mali's Priceless Artifacts, https://www.smithsonianmag.com/history/Race-Save-Mali-Artifacts-180947965/",
+  "D+C Development and Cooperation, review of Charlie English, The Book Smugglers of Timbuktu (2017), https://dandc.eu/en/article/how-timbuktus-ancient-manuscripts-were-rescued-islamist-destruction-adds-myths-shrouding",
+  "Associated Press on PBS NewsHour, 12 August 2025, https://www.pbs.org/newshour/world/timbuktus-famed-manuscripts-return-home-after-13-years-in-malis-capital"
+ ]
+}

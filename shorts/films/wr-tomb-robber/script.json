@@ -1,0 +1,72 @@
+{
+ "id": "wr-tomb-robber",
+ "code": "24.13",
+ "series": "What Remains",
+ "no": 13,
+ "title": "I Robbed the King",
+ "hook": "A tomb robber confesses, in his own words.",
+ "claim": "Did a stonemason named Amenpanufer rob the tomb of King Sobekemsaf?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "\"We found the god lying at the back of his burial place.\" The god is a dead king. The man speaking is his thief."
+  },
+  {
+   "say": "Thebes, Egypt, about {1110 BC|eleven ten BC}. Amenpanufer is a stonemason. He cuts stone for the temple of Amun. He also has a second trade."
+  },
+  {
+   "say": "With his gang, by candlelight, he enters the tomb of King Sobekemsaf, dead for more than four centuries."
+  },
+  {
+   "say": "They open the coffins. They strip the king and his queen of their gold. Then they burn the coffins."
+  },
+  {
+   "say": "Eight men split the gold. Twenty deben each, nearly two kilos. Then Amenpanufer is arrested. He hands his whole share to a harbour scribe, and walks free."
+  },
+  {
+   "say": "And he goes back. His partners give him a new share. He robs more tombs, until they catch him again."
+  },
+  {
+   "say": "The record? Strong evidence. His confession was written down in court. But suspects in these trials were beaten, so weigh every word."
+  },
+  {
+   "say": "What remains? That confession, in two halves. One is in New York. The other surfaced in {1935|nineteen thirty-five}, in Brussels, hidden inside a wooden statuette."
+  },
+  {
+   "say": "The gold is gone. The thief is still talking."
+  }
+ ],
+ "shots": [
+  "Black. A candle flame enters, then a low rock passage, then the edge of a gilded coffin at the far end. The quotation appears line by line.",
+  "Thebes at dusk, cliffs across the river, a row of mud brick houses. One man with a mallet and chisel walks home. On screen: about 1110 BC.",
+  "A line of eight small figures climbs a dark hillside, a candle passes from hand to hand and vanishes into the rock.",
+  "Close: hands lift a gold collar into candlelight. Cut wide: the passage glows orange from inside, smoke rolling along the ceiling. No bodies shown.",
+  "Eight equal heaps of gold on a cloth. Then a quay at night, a man passing a tied bundle to a seated scribe. On screen: 20 deben.",
+  "The same hillside, the same candle, moving up the slope once more.",
+  "A court under an awning: a scribe writing on a long papyrus, a kneeling man before him, a guard with a stick standing still. On screen: Year 16 of Ramesses IX.",
+  "A museum workshop, one lamp: a small wooden statuette on its side, a wisp of cloth showing under its feet, and a tight roll of papyrus drawn out. On screen: Brussels, 1935.",
+  "Real photograph: Papyrus Leopold II, Brussels, or the Amherst half, Morgan Library."
+ ],
+ "remains": {
+  "what": "His confession, on papyrus, in two halves",
+  "where": "Morgan Library, New York; Art & History Museum, Brussels",
+  "date": "Year 16 of Ramesses IX, about 1110 BC"
+ },
+ "say_as": {
+  "Amenpanufer": "Ah-men-pa-NOO-fer",
+  "Sobekemsaf": "So-bek-EM-saf",
+  "deben": "DEB-en",
+  "Thebes": "Theebz"
+ },
+ "engine": "engine-remains",
+ "caption": "Three thousand years ago a stonemason stood in court and explained exactly how to rob a king. The strangest part is what he did after his first arrest. Would you believe a confession like this one?\n\nThe record: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #AncientEgypt #TombRobbers #TrueCrime #Papyrus #WeighItYourself",
+ "sources": [
+  "Stephane Polis, Papyrus Leopold II-(Amherst): An Ancient Investigation into the Plundering of the Theban Necropolis, in Tutankhamun: Discovering the Forgotten Pharaoh (Presses Universitaires de Liege, 2020), 294 to 298, https://orbi.uliege.be/handle/2268/248652",
+  "J. Capart, A. H. Gardiner and B. van de Walle, New Light on the Ramesside Tomb-Robberies, Journal of Egyptian Archaeology 22 (1936), 169 to 193",
+  "The Morgan Library & Museum, Amherst Egyptian Papyrus 6.1, https://www.themorgan.org/manuscript/351045",
+  "World History Encyclopedia, Tomb Robbing in Ancient Egypt (confession quoted from J. E. Lewis, 2003), https://www.worldhistory.org/article/1095/tomb-robbing-in-ancient-egypt/"
+ ]
+}

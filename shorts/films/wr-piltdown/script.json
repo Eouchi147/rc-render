@@ -1,0 +1,68 @@
+{
+ "id": "wr-piltdown",
+ "code": "24.33",
+ "series": "What Remains",
+ "no": 33,
+ "title": "The English Orangutan",
+ "hook": "His life's great discovery was a fake.",
+ "claim": "Was Piltdown Man, \"the earliest Englishman\", a forgery?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "An old man, near death, dictates his last book. He calls it The Earliest Englishman. The man it describes never existed."
+  },
+  {
+   "say": "London, {18 December 1912|the eighteenth of December, nineteen twelve}. Arthur Smith Woodward, of the Natural History Museum, presents a skull. Human above, ape below, half a million years old, he says."
+  },
+  {
+   "say": "It comes from a gravel pit at Piltdown, in Sussex, through an amateur, Charles Dawson. More bones turn up. But only when Dawson is there."
+  },
+  {
+   "say": "In {1916|nineteen sixteen}, Dawson dies. The pit gives up nothing more. Woodward believes to the end."
+  },
+  {
+   "say": "{1953|Nineteen fifty-three}. Three scientists look hard at the teeth. They are flat in a way no chewing explains. Someone has ground them down."
+  },
+  {
+   "say": "The bones were stained, to match the gravel. The skull is human, perhaps medieval. The jaw is an orangutan's."
+  },
+  {
+   "say": "The record? Established: a forgery. In {2016|twenty sixteen}, scans found the same gravel and putty inside the pieces. It points to Dawson. Did he act alone? He died before anyone could ask."
+  },
+  {
+   "say": "What remains? The skull and the jaw, still in the museum they fooled for forty years."
+  },
+  {
+   "say": "If you were Woodward, would you want to know?"
+  }
+ ],
+ "shots": [
+  "A dim study: an old man in an armchair by one lamp, a second figure writing at the desk. The title page: The Earliest Englishman.",
+  "A lecture hall by gaslight, rows of silhouettes, one man holding a dark jawbone up to the light. On screen: 18 December 1912.",
+  "A shallow gravel pit under a wide Sussex sky, two men in hats digging, one of them holding something up. The other turns to look.",
+  "The same pit in winter rain, one man alone, kneeling. On screen: 1916, then 1944.",
+  "A laboratory bench, one hard light: a molar under a lens, fine scratches crossing its flat top. On screen: 1953.",
+  "The jaw turning slowly in a spotlight, the brown stain fading to pale bone. The skull and the jaw drift apart. Labels: human, orangutan.",
+  "A scan of a tooth in blue light, small pebbles glowing inside, a plug of putty. On screen: one hoaxer?",
+  "A museum storeroom, a drawer slides open under a lamp.",
+  "Real photograph: the Piltdown skull and jaw fragments, Natural History Museum, London."
+ ],
+ "remains": {
+  "what": "The Piltdown skull fragments and jaw",
+  "where": "Natural History Museum, London",
+  "date": "Presented 1912; exposed as a forgery 1953"
+ },
+ "say_as": {
+  "Piltdown": "PILT-down"
+ },
+ "engine": "engine-remains",
+ "caption": "In 1912 a museum in London introduced the world to the earliest Englishman. One man staked his name on him, and wrote a whole book about him. Would you want to know the truth, if it came too late to matter?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Piltdown #Hoax #Science #History #WeighItYourself",
+ "sources": [
+  "I. De Groote et al., New genetic and morphological evidence suggests a single hoaxer created Piltdown man, Royal Society Open Science 3 (2016), doi:10.1098/rsos.160328",
+  "Natural History Museum, London: Piltdown Man hoax, how fake fossils fooled the world, https://www.nhm.ac.uk/discover/piltdown-man-hoax.html",
+  "PBS, A Science Odyssey: Piltdown Man is revealed as fake, https://www.pbs.org/wgbh/aso/databank/entries/do53pi.html"
+ ]
+}

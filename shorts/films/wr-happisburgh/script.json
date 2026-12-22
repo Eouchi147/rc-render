@@ -1,0 +1,67 @@
+{
+ "id": "wr-happisburgh",
+ "code": "24.19",
+ "series": "What Remains",
+ "no": 19,
+ "title": "Seen for Two Weeks",
+ "hook": "The sea gave them two weeks.",
+ "claim": "Were the hollows on the beach at Happisburgh the oldest human footprints known outside Africa?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "warm",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "The computer is busy. So two brothers on a beach look down at the mud. It is full of hollows."
+  },
+  {
+   "say": "Happisburgh, Norfolk, May {2013|twenty thirteen}. The sea has just stripped the sand from the bed of a lost river. One of the brothers is Martin Bates."
+  },
+  {
+   "say": "The hollows look like feet. But every high tide fills them."
+  },
+  {
+   "say": "So the team comes back in the rain, washes the mud, and photographs it from every angle."
+  },
+  {
+   "say": "A computer joins the pictures together. And in one of the hollows, you can count four toes."
+  },
+  {
+   "say": "At least five people. The tallest is about {1.7 m|one metre seventy}. The smallest is a child of about {90 cm|ninety centimetres}. They are walking south, beside the river."
+  },
+  {
+   "say": "The mud is more than {800,000|eight hundred thousand} years old. Outside Africa, no older human footprints are known. By the end of May, they are gone."
+  },
+  {
+   "say": "The record? Strong evidence. The shapes fit human feet. But the hollows never drained, so nobody could measure their depth."
+  },
+  {
+   "say": "What remains? The photographs, and the model built from them. Five people by a river, hidden for most of a million years, seen for two weeks."
+  }
+ ],
+ "shots": [
+  "Grey morning beach under low cliffs. Two silhouettes by a survey box on a tripod; one turns and looks down. Close: dark laminated mud, dimpled with hollows full of water.",
+  "Map of eastern England, a point lights up on the Norfolk coast. Words: Happisburgh, May 2013. Then the shoreline, the last sand sliding off the dark mud.",
+  "A man kneels at one hollow. The tide comes in over his shoulder, white foam, sand pouring into the hollows.",
+  "Rain. Three figures with buckets and brushes wash the mud; one leans over with a camera, a flash.",
+  "Dark study: photographs overlap and fuse into a relief lit from the side. Slow close on one foot shape, four toe marks counted 1, 2, 3, 4.",
+  "The relief becomes the living mudflat at dawn long ago: five silhouettes, tall and small, walking away along a wide river. Two height marks: 1.7 m and 90 cm.",
+  "The five figures dissolve; the empty hollows remain; waves pass over them again and again, each time flatter, until the mud is smooth. Words: end of May 2013.",
+  "Single hollow brim full of rainwater, a measuring rod that cannot find the bottom. Words: Strong evidence.",
+  "A lit screen with the coloured depth model turning slowly in a dark room. End on the real photograph of the footprint surface at Happisburgh."
+ ],
+ "remains": {
+  "what": "The photographs and the 3D model made from them",
+  "where": "Published open access in PLOS ONE; nothing is left on the beach",
+  "date": "Prints more than 800,000 years old, recorded May 2013"
+ },
+ "caption": "In May 2013 the North Sea uncovered a patch of old river mud in Norfolk. A team had days to work out what the hollows in it were, in the rain, between tides.\n\nIf you had one hour with them before the tide came in, what would you do first?\n\nThe record: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Happisburgh #Footprints #Archaeology #Norfolk #WeighItYourself",
+ "sources": [
+  "Ashton, N. et al. (2014), Hominin Footprints from Early Pleistocene Deposits at Happisburgh, UK, PLOS ONE 9(2), e88329, doi:10.1371/journal.pone.0088329",
+  "Current Archaeology, First Impressions: discovering the earliest human footprints in Europe, archaeology.co.uk/articles/features/first-impressions-discovering-the-earliest-human-footprints-in-europe.htm"
+ ],
+ "say_as": {
+  "Happisburgh": "Haze-bruh"
+ }
+}

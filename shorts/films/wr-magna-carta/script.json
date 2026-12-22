@@ -1,0 +1,68 @@
+{
+ "id": "wr-magna-carta",
+ "code": "24.26",
+ "series": "What Remains",
+ "no": 26,
+ "title": "The $27.50 Magna Carta",
+ "hook": "They paid 27 dollars and 50 cents.",
+ "claim": "Is Harvard Law School's cheap 'copy' of Magna Carta really an original from 1300?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "Twenty-seven dollars and fifty cents. For that, Harvard Law School has just bought a stained old copy of Magna Carta."
+  },
+  {
+   "say": "{1946|Nineteen forty-six}. The London auction catalogue had called it a copy from {1327|thirteen twenty-seven}. The seller, a flying ace named Forster Maynard, got forty-two pounds."
+  },
+  {
+   "say": "Harvard files it as manuscript {172|one seventy-two}. And there it stays, for over seventy-five years."
+  },
+  {
+   "say": "Then David Carpenter, a historian in London, is at his screen, studying unofficial copies. He opens Harvard's."
+  },
+  {
+   "say": "He stops. A tall capital E. A whole first line in stretched, narrow letters. He has seen lettering like that before. On the originals."
+  },
+  {
+   "say": "With Nicholas Vincent, another historian, he compares it to the six known originals from {1300|thirteen hundred}. The size fits. Under ultraviolet light, they check the text. The words fit too."
+  },
+  {
+   "say": "The record? Established. This is an original, issued under King Edward the First. Less certain is where it was sent. Perhaps to Appleby, in northern England."
+  },
+  {
+   "say": "What remains? One sheet of parchment, over seven hundred years old, still at Harvard. One of seven known from that year."
+  },
+  {
+   "say": "What else is lying in a drawer, under the wrong label?"
+  }
+ ],
+ "shots": [
+  "Close, low light: a hand slides a few dollar bills and a fifty cent coin across a desk; a folded, stained parchment lies in the same pool of light. On screen: $27.50.",
+  "London, a saleroom in silhouette, one figure at the rostrum. A catalogue page with real words: copy, made in 1327. A small biplane crosses the window light. On screen: £42.",
+  "A library stack at night. A flat box slides onto a shelf, label: MS 172. The window light sweeps through day and night, year after year, over the same box.",
+  "Another dark study, London, one man at a glowing screen. Rows of small document pictures scroll past and reflect on the wall behind him.",
+  "Close on parchment: a tall capital E, then the light runs along a first line of stretched letters. The man at the screen leans in and does not move.",
+  "Two figures over a table. Six pale sheets appear side by side and a seventh slides into line, same size. The light turns violet and lines of writing glow through the stains.",
+  "The sheet in a spotlight, a wax-coloured glow under it. A map of England draws itself, one point of light in the north west with the word Appleby and a question mark.",
+  "A quiet library, one case lit from inside. The real photograph of Harvard Law School Library's MS 172. On screen: one of seven.",
+  "Hold on the photograph. Around it, faint outlines of hundreds of closed drawers, then only the sheet."
+ ],
+ "remains": {
+  "what": "Magna Carta of 1300, HLS MS 172",
+  "where": "Harvard Law School Library, Cambridge, Massachusetts",
+  "date": "Issued in 1300 by King Edward I"
+ },
+ "caption": "In 1946 a law library paid $27.50 for an old copy of Magna Carta and filed it away. Decades later a historian in London opened the scan at his desk and stopped at the first letter.\n\nHave you ever found something valuable under the wrong label?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #MagnaCarta #Harvard #MedievalHistory #Archives #WeighItYourself",
+ "sources": [
+  "Harvard Law School, Harvard Law School's 'copy' of Magna Carta revealed as original, May 2025, hls.harvard.edu/today/harvard-law-schools-copy-of-magna-carta-revealed-as-original",
+  "University of East Anglia, Harvard Law School's copy of Magna Carta revealed as original, May 2025, uea.ac.uk",
+  "King's College London, Harvard Law School's copy of Magna Carta revealed as original, May 2025, kcl.ac.uk"
+ ],
+ "say_as": {
+  "Appleby": "Apple-bee"
+ }
+}

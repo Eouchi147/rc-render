@@ -1,0 +1,67 @@
+{
+ "id": "wr-scurvy",
+ "code": "24.35",
+ "series": "What Remains",
+ "no": 35,
+ "title": "The Cure They Lost",
+ "hook": "They had the cure. Then lost it.",
+ "claim": "Did the Royal Navy find a cure for scurvy, and then lose it?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "Two sick sailors are handed oranges and lemons. Ten more get cider, or vinegar, or sea water. Now the surgeon waits."
+  },
+  {
+   "say": "May {1747|seventeen forty-seven}, aboard HMS Salisbury. The surgeon is James Lind. The disease is scurvy, and it rots men's gums at sea."
+  },
+  {
+   "say": "In six days, one of the fruit eaters is fit for duty. The other is well enough to nurse the rest."
+  },
+  {
+   "say": "The navy takes {48|forty-eight} years. In {1795|seventeen ninety-five}, it orders lemon juice for the fleet. Scurvy all but disappears."
+  },
+  {
+   "say": "Then comes one small change. Lemons give way to West Indian limes. It looks like the same cure. It has a quarter of the strength."
+  },
+  {
+   "say": "In {1875|eighteen seventy-five}, two navy ships sail for the Arctic with lime juice aboard. After one winter, scurvy is back. Some experts blame bad tinned food."
+  },
+  {
+   "say": "In {1918|nineteen eighteen}, four women scientists test the two juices. A monkey sickens on lime. The same dose of lemon cures it."
+  },
+  {
+   "say": "The record? Established. Though Lind himself never plainly said that citrus was the cure."
+  },
+  {
+   "say": "What remains? His book, printed in {1753|seventeen fifty-three}. The experiment starts on page {191|one hundred and ninety-one}."
+  }
+ ],
+ "shots": [
+  "Below deck, one swinging lantern. Two men in hammocks reach for oranges; behind them, a row of hands holds cups. A silhouette with a notebook stands still.",
+  "Wide: a square rigged warship on a grey swell. Words: HMS Salisbury, May 1747. Close: a surgeon's lamp lifted to a sick man's jaw, in shadow.",
+  "Morning light through a gunport. One sailor climbs the ladder to the deck. The other sits beside a hammock and holds a cup to a man's mouth. A day counter stops at 6.",
+  "A long desk, papers piling up as years flick past to 1795. Then a line of small glasses filled with pale yellow juice, and a fleet under sail.",
+  "Two glasses side by side in a spotlight, nearly the same. One label changes from lemon to lime. A level mark on the second drops to a quarter.",
+  "Arctic night, two ships locked in ice, one lit window. Inside, a full bottle of lime juice beside an empty bunk. Then a tin turning in the light. Words: 1875.",
+  "A laboratory at dusk. Four women in long coats at a bench, two rows of small glasses, lemon and lime. In silhouette a small monkey sits up and reaches for the lemon glass. Words: 1918.",
+  "Night study: Lind alone at a desk, pen lifted, not writing.",
+  "A dark library, one old book opens by itself, the pages turning and stopping. End on the real photograph of the page in A Treatise of the Scurvy."
+ ],
+ "remains": {
+  "what": "James Lind, A Treatise of the Scurvy",
+  "where": "Wellcome Collection, London (EPB/B/59763, closed stores)",
+  "date": "Printed 1753"
+ },
+ "caption": "A ship's surgeon ran a fair test on twelve sick men, and two of them got better fast. It should have ended there. It took another war, a monkey and four women in a laboratory to settle it.\n\nWhat else do you think we once knew, and lost?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Scurvy #HistoryOfMedicine #RoyalNavy #JamesLind #WeighItYourself",
+ "sources": [
+  "Lind, J. (1753), A Treatise of the Scurvy, pages 191 to 196, James Lind Library",
+  "Milne, I. (2012), Who was James Lind, and what exactly did he achieve, Journal of the Royal Society of Medicine 105(12), doi:10.1258/jrsm.2012.12k090",
+  "Sutton, G. (2003), Putrid gums and 'Dead Men's Cloaths': James Lind aboard the Salisbury, Journal of the Royal Society of Medicine 96(12), doi:10.1258/jrsm.96.12.605",
+  "Chick, H., Hume, E. M., Skelton, R. F. and Smith, A. H. (1918), The relative content of antiscorbutic principle in limes and lemons, The Lancet 192, 735 to 738",
+  "Understanding of scurvy during the heroic age of Antarctic exploration, Polar Record, doi:10.1017/S0032247411000428"
+ ]
+}

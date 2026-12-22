@@ -1,0 +1,73 @@
+{
+ "id": "wr-nebra-sting",
+ "code": "24.15",
+ "series": "What Remains",
+ "no": 15,
+ "title": "The Sky Under His Shirt",
+ "hook": "He thought it was a bucket lid.",
+ "claim": "Was the Nebra sky disc dug up by looters and won back in a police sting?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "An old bucket lid. That is what he takes it for, prising it from the dirt with a fireman's pickaxe."
+  },
+  {
+   "say": "The Mittelberg, a wooded hill near Nebra, Germany. July {1999|nineteen ninety-nine}. Two men with metal detectors, digging illegally."
+  },
+  {
+   "say": "Under the mud, the lid is bronze, with a gold moon and stars. The next day, a dealer offers {32,000|thirty-two thousand} marks."
+  },
+  {
+   "say": "But by state law, it already belongs to the public. No museum may buy it. So the sky goes from hand to hand, in secret."
+  },
+  {
+   "say": "February {2002|two thousand and two}. The Hilton hotel, Basel. Harald Meller, the state archaeologist, plays the buyer. Police wait nearby. The price is now {700,000|seven hundred thousand}."
+  },
+  {
+   "say": "Then the sellers lead him to the basement bar. His phone has no signal. He stalls. He must test it first."
+  },
+  {
+   "say": "The man reaches under his shirt, and brings out the sky. At last, a text gets through. Police walk in."
+  },
+  {
+   "say": "The record? Established. Diggers and dealers were convicted in court. A few scholars dispute its age."
+  },
+  {
+   "say": "What remains? The disc, buried about {3,600|three thousand six hundred} years ago, now in Halle. Would you have looked twice?"
+  }
+ ],
+ "shots": [
+  "Night forest, a head torch beam on wet earth: a kneeling silhouette swings a short pickaxe, metal rings. A dull round edge in the soil.",
+  "Wide: a wooded hill under a thin moon, two small figures with detectors sweeping the slope. On screen: Mittelberg, July 1999.",
+  "Close, a hand wipes mud from a dark disc and gold shows: a crescent, a few stars. Two swords beside it. On screen: 32,000 marks.",
+  "A map of Germany: a dotted route jumps from city to city, a small gold disc passing between gloved silhouettes. On screen: no museum may buy.",
+  "Basel at dusk, hotel windows glowing: one man with a briefcase crosses the lobby, two figures wait by a pillar. On screen: 23 February 2002.",
+  "A basement bar with one lamp: three silhouettes at a table, one looks at a phone. On screen: no signal.",
+  "The man at the table lifts his jumper, gold light spills onto three faces. The phone lights: sent. Shadows of police on the stairs.",
+  "A court file closes on a desk. On screen: Established. Beneath, smaller: age disputed by a few.",
+  "Real photograph: the Nebra sky disc, green bronze and gold, at the State Museum of Prehistory, Halle."
+ ],
+ "remains": {
+  "what": "The Nebra sky disc, bronze and gold",
+  "where": "State Museum of Prehistory, Halle, Germany",
+  "date": "Buried about 1600 BC"
+ },
+ "say_as": {
+  "Nebra": "NAY-bra",
+  "Mittelberg": "MIT-tel-berk",
+  "Meller": "MEL-ler",
+  "Halle": "HAH-luh",
+  "Basel": "BAH-zel"
+ },
+ "engine": "engine-remains",
+ "caption": "Two men with metal detectors pull something round out of a German hillside and take it for rubbish. Three years later an archaeologist walks into a hotel bar pretending to be rich. What would you have done with a bucket lid that turned out to be gold?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #NebraSkyDisc #BronzeAge #TrueCrime #Archaeology #WeighItYourself",
+ "sources": [
+  "emuseum Himmelswege (State Museum of Prehistory, Halle): The hunt for the sky disc, https://emuseum-himmelswege.de/en/archaeostories/the-hunt-for-the-sky-disc",
+  "Landesmuseum fuer Vorgeschichte Halle, inventory HK 2002:1649, object record at museum-digital, https://st.museum-digital.de/pdf/object/36885.pdf",
+  "SRF Wissen: Himmelsscheibe von Nebra, die Jagd nach der Bronzescheibe endet auf dem Klo, https://www.srf.ch/wissen/mensch/himmelsscheibe-von-nebra-die-jagd-nach-der-4000-jaehrigen-bronzescheibe-endet-auf-dem-klo",
+  "Austrian Academy of Sciences: The Nebra sky disc dates from the Early Bronze Age, https://www.oeaw.ac.at/en/news/the-nebra-sky-disc-dates-from-the-early-bronze-age"
+ ]
+}

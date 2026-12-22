@@ -1,0 +1,72 @@
+{
+ "id": "wr-warka-vase",
+ "code": "24.28",
+ "series": "What Remains",
+ "no": 28,
+ "title": "5,000 Years in a Red Toyota",
+ "hook": "Three men drove up with something stolen.",
+ "claim": "Was the looted Warka Vase handed back at the museum gate in June 2003?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "A red Toyota rolls up to a museum gate in Baghdad. The guards raise their weapons. In the boot, something lies under a blanket."
+  },
+  {
+   "say": "{12 June 2003|The twelfth of June, two thousand and three}. Two months earlier, as the city fell, looters broke into the Iraq Museum."
+  },
+  {
+   "say": "One of the things they took was a stone vase, a metre tall. They wrenched it from its case so hard that it snapped. The foot stayed behind."
+  },
+  {
+   "say": "It comes from Uruk, one of the first cities on Earth. Rows of carved pictures climb its sides. Water, crops, animals, then men in line, carrying gifts to a temple."
+  },
+  {
+   "say": "After the looting comes an offer. Bring things back, no questions asked. Weeks go by."
+  },
+  {
+   "say": "Now one of three young men peels back the blanket. Carved alabaster, in {14|fourteen} pieces."
+  },
+  {
+   "say": "The record? Established. But the three never gave their names. One early report even counts only two."
+  },
+  {
+   "say": "What remains? The Warka Vase, about five thousand years old, mended, and back in the Iraq Museum, Baghdad."
+  },
+  {
+   "say": "For five thousand years, men have walked around it, bringing gifts to a temple. That day, three more joined the line."
+  }
+ ],
+ "shots": [
+  "Hard noon light, dust: a red car stops before a tall arched gate, two soldiers in silhouette lift their rifles. The boot is half open, a blanket inside.",
+  "Night in the city, smoke on the skyline, torch beams moving behind museum windows. On screen: April 2003.",
+  "A dark gallery: hands rock a tall pale vase in its case, a crack, glass falling. Then only a broken stone foot, alone in the torchlight.",
+  "The vase whole, turning in a warm spotlight, the camera climbing its bands: water, ears of grain, sheep, a line of men with baskets.",
+  "A paper notice in Arabic and English on a wall, days and nights passing over it. On screen: no questions asked.",
+  "Close: the blanket is folded back and daylight falls on pale carved stone, piece after piece. On screen: 14 pieces.",
+  "The red car driving away into dust, its number plate unreadable. On screen: who were they?",
+  "A conservator's table, one lamp, two hands joining two pieces until the carved line of men runs unbroken.",
+  "Real photograph: the restored Warka Vase in the Iraq Museum, Baghdad."
+ ],
+ "remains": {
+  "what": "The Warka Vase, carved alabaster from Uruk",
+  "where": "Iraq Museum, Baghdad",
+  "date": "About 3300 to 2900 BC"
+ },
+ "say_as": {
+  "Warka": "WAR-kah",
+  "Uruk": "OO-rook",
+  "Toyota": "Toy-OH-ta"
+ },
+ "engine": "engine-remains",
+ "caption": "Baghdad, June 2003. A car stops at the museum gate, and nobody knows what is under the blanket. What would you have asked the three men in it?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #WarkaVase #Iraq #Uruk #Archaeology #WeighItYourself",
+ "sources": [
+  "Reuters, 18 September 2003, in Dawn: the state of the Iraq Museum and the Warka Vase, https://www.dawn.com/news/115861",
+  "The Art Newspaper: Details of National Museum of Iraq looting emerge (2003), https://www.theartnewspaper.com/archive/details-of-national-museum-of-iraq-looting-emerge",
+  "Simon Jenkins, The Guardian, 8 June 2007, https://www.theguardian.com/commentisfree/story/0,,2098272,00.html",
+  "The Morgan Library & Museum, She Who Wrote: Uruk Vase, https://www.themorgan.org/exhibitions/online/she-who-wrote/uruk-vase",
+  "M. Bogdanos, The Casualties of War: The Truth about the Iraq Museum, American Journal of Archaeology 109 (2005)"
+ ]
+}

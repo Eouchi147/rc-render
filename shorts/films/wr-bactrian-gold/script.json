@@ -1,0 +1,72 @@
+{
+ "id": "wr-bactrian-gold",
+ "code": "24.21",
+ "series": "What Remains",
+ "no": 21,
+ "title": "The Crown That Folds",
+ "hook": "The keys were gone. So was the gold?",
+ "claim": "Did the gold of Tillya Tepe survive Afghanistan's wars hidden in a bank vault?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Sparks fly in a vault in Kabul. The keys are lost. A man is cutting the safe open with a circular saw."
+  },
+  {
+   "say": "Go back to {1978|nineteen seventy-eight}. At Tillya Tepe, in northern Afghanistan, a worker clearing earth spots a small gold disc."
+  },
+  {
+   "say": "The archaeologist Viktor Sarianidi opens six graves. They hold {20,578|twenty thousand, five hundred and seventy-eight} objects. One young woman wears a gold crown that folds for travel."
+  },
+  {
+   "say": "Then war. In {1989|nineteen eighty-nine}, Omara Khan Masoudi of the museum helps hide it all in a bank vault at the presidential palace."
+  },
+  {
+   "say": "Governments fall. In {2001|two thousand and one}, the Taliban smash the museum's statues. Where is the gold? The few who know keep silent."
+  },
+  {
+   "say": "Now it is {2004|two thousand and four}. The saw takes {15|fifteen} minutes. The door swings open. All of it is there."
+  },
+  {
+   "say": "The record? Established. But the Taliban returned in {2021|twenty twenty-one}. The museum's director says he has seen the gold since, intact. We only have his word."
+  },
+  {
+   "say": "What remains? The crown, two thousand years old, last reported safe in Kabul. Made to be packed, and carried away."
+  },
+  {
+   "say": "Could you have kept that secret?"
+  }
+ ],
+ "shots": [
+  "A dark vault: a fan of orange sparks from a saw blade lights three silhouettes and a steel safe. On screen: Kabul.",
+  "A low mound on a wide winter steppe, a line of diggers with barrows. One bends down. A speck of gold in brown earth. On screen: Tillya Tepe, 1978.",
+  "Lamplight in an open grave: gold leaf trembling on a crown, then the crown coming apart into its flat pieces, one by one. On screen: 20,578 objects.",
+  "Night in Kabul, a truck with dimmed lights, men carrying tin boxes down a stair. A steel door closes. On screen: 1989.",
+  "A museum gallery with no roof, snow falling on empty plinths. Four men at a tea table, silent, one looking at his hands.",
+  "Back in the vault: the saw stops, dust settles, a torch beam enters the safe and comes back gold.",
+  "A map of Afghanistan with one point of light, Kabul. On screen: 2021, then 2023, 'intact', and the words: one witness.",
+  "The crown in a single spotlight, turning, its gold discs shivering.",
+  "Real photograph: the folding gold crown from Tillya Tepe, grave six."
+ ],
+ "remains": {
+  "what": "The folding gold crown of Tillya Tepe",
+  "where": "Kabul, Afghanistan (last reported intact there in 2023)",
+  "date": "About 2,000 years old"
+ },
+ "say_as": {
+  "Tillya Tepe": "TIL-ya TEH-peh",
+  "Sarianidi": "Sar-ee-ah-NEE-dee",
+  "Masoudi": "Ma-SOO-dee",
+  "Omara": "Oh-MAH-ra"
+ },
+ "engine": "engine-remains",
+ "caption": "Twenty thousand pieces of ancient gold vanish in the middle of a war. A handful of people know where they are, and say nothing for years. Could you have kept that secret?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Afghanistan #BactrianGold #TillyaTepe #History #WeighItYourself",
+ "sources": [
+  "Smithsonian Magazine: Lost and Found, https://www.smithsonianmag.com/arts-culture/lost-found-7605081/",
+  "National Endowment for the Humanities, Humanities magazine, July/August 2008: Now You See Them, https://www.neh.gov/humanities/2008/julyaugust/feature/now-you-see-them",
+  "Smithsonian National Museum of Asian Art, oral history of Omara Khan Masoudi, session of 8 December 2023, FSA.A2024.03, https://mads.si.edu/mads/id/FS-FSA.A2024.03_NMAOH_2023.12.08_English",
+  "Indian Defence Review, 14 July 2026 (statement of the museum director in 2023), https://indiandefencereview.com/one-of-worlds-greatest-treasures-disappeared-again/"
+ ]
+}

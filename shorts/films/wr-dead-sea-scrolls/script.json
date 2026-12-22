@@ -1,0 +1,72 @@
+{
+ "id": "wr-dead-sea-scrolls",
+ "code": "24.37",
+ "series": "What Remains",
+ "no": 37,
+ "title": "Scrolls in the Classifieds",
+ "hook": "He throws a stone. Something breaks.",
+ "claim": "Are the scrolls found near Qumran in the winter of 1946 to 1947 about two thousand years old?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "He throws a stone into the dark, and something breaks. Not rock. Pottery."
+  },
+  {
+   "say": "Cliffs above the Dead Sea, Palestine, the winter of {1946 to 1947|nineteen forty-six to forty-seven}. Muhammed edh-Dhib, a Bedouin shepherd, is looking for a stray animal."
+  },
+  {
+   "say": "Inside stand tall clay jars. Most are empty. A few still have their lids. In them lie old scrolls, some wrapped in linen."
+  },
+  {
+   "say": "They go to a Bethlehem shoemaker who deals in antiquities, known as Kando. Four of them reach an archbishop in Jerusalem. He takes them to America."
+  },
+  {
+   "say": "There, he struggles to sell them. So on {1 June 1954|the first of June, nineteen fifty-four}, a small advertisement appears in the Wall Street Journal."
+  },
+  {
+   "say": "The Four Dead Sea Scrolls. For sale. It calls them \"an ideal gift\". They go, through a middleman, for {$250,000|two hundred and fifty thousand dollars}."
+  },
+  {
+   "say": "The record? Established. Carbon dating agrees they are about two thousand years old. The weak point is the finding. Even its date is uncertain."
+  },
+  {
+   "say": "What remains? The longest of those four, the Great Isaiah Scroll. More than seven metres of it, in a museum in Jerusalem."
+  },
+  {
+   "say": "Two thousand years in the dark. Then the small ads."
+  }
+ ],
+ "shots": [
+  "Black. A small stone flies out of daylight into a cave mouth. A beat of dark, then a crack, and dust lifts through the one shaft of light.",
+  "Wide: bare cliffs over a flat bright sea, winter light. A small figure climbs towards a hole in the rock. On screen: near Qumran, Palestine, 1946 to 1947.",
+  "Inside, by one beam of sun: tall jars in a row. A silhouette kneels, lifts a lid and draws out a roll wrapped in cloth. Lines of ink catch the light.",
+  "Map, labelled Palestine: a line from the Dead Sea to Bethlehem, to Jerusalem, then out across the ocean to New Jersey. Over it, a workbench with shoes and four rolls under a hanging lamp.",
+  "A newspaper opens in the dark, columns of tiny advertisements. A light travels down the column and stops. On screen: The Wall Street Journal, June 1, 1954.",
+  "Close on the advertisement, its heading set in type: The Four Dead Sea Scrolls. A gloved hand slides an envelope across a table. On screen: $250,000.",
+  "A thread of old linen in a glass tube, a laboratory light. A time line runs back from today and stops two thousand years ago. Beside the cave, two dates flicker: 1946? 1947?",
+  "A round, dim gallery, one long curved case. The real photograph: columns of the Great Isaiah Scroll.",
+  "Hold on the photograph; the light travels slowly along the seams between the sheets."
+ ],
+ "remains": {
+  "what": "The Great Isaiah Scroll",
+  "where": "A museum in Jerusalem",
+  "date": "Over 2,000 years old, 7.34 metres long"
+ },
+ "caption": "A shepherd looking for a stray threw a stone into a cave above the Dead Sea. Seven years later, what he found was in the small ads of an American newspaper.\n\nIf you had seen that advertisement over breakfast, would you have believed it?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #DeadSeaScrolls #Palestine #Qumran #Archaeology #WeighItYourself",
+ "sources": [
+  "Leon Levy Dead Sea Scrolls Digital Library, Discovery and Publication, deadseascrolls.org.il",
+  "Lawrence H. Schiffman, Reclaiming the Dead Sea Scrolls, 1994, Discovery and Acquisition, cojs.org",
+  "Classified advertisement, The Wall Street Journal, 1 June 1954, cojs.org",
+  "Jull et al. 1995, Radiocarbon Dating of Scrolls and Linen Fragments from the Judean Desert, Radiocarbon 37(1), 11-19",
+  "The Great Isaiah Scroll, collection entry, Google Arts and Culture, artsandculture.google.com"
+ ],
+ "say_as": {
+  "edh-Dhib": "ed-Deeb",
+  "Kando": "Kahndo",
+  "Qumran": "Koom-rahn"
+ }
+}

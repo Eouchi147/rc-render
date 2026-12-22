@@ -1,0 +1,72 @@
+{
+ "id": "wr-lascaux",
+ "code": "24.40",
+ "series": "What Remains",
+ "no": 40,
+ "title": "The Boy Who Kept the Door",
+ "hook": "He crawled in at fifteen.",
+ "claim": "Did four boys find Lascaux, and did one of them become its guardian?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "warm",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "Four boys slide down a hole in a hillside, into the dark. They have one homemade lamp. One of them will become its guardian."
+  },
+  {
+   "say": "Montignac, France, September {1940|nineteen forty}. Marcel Ravidat, seventeen, goes first. Behind him come Georges, Simon, and Jacques Marsal. Jacques is fifteen."
+  },
+  {
+   "say": "They walk along a gallery. Then the light finds the wall. It is covered in animals."
+  },
+  {
+   "say": "Next day, by rope, Marcel goes down a shaft, eight metres deep. At the bottom, a painted man faces a bison."
+  },
+  {
+   "say": "That winter, Jacques and Marcel guard the entrance. In {1948|nineteen forty-eight} the cave opens to visitors, and they become its guides."
+  },
+  {
+   "say": "For ten years Jacques leads people in. Then he and Marcel notice green algae in the cave. In {1963|nineteen sixty-three} it closes. Now his job is to keep people out."
+  },
+  {
+   "say": "The record? Established. The paintings are usually dated between {17,000|seventeen thousand} and {22,000|twenty-two thousand} years ago. Only the boys' ages shift between accounts."
+  },
+  {
+   "say": "What remains? The painted animals of Lascaux, still inside their hill. The door is shut. They are in the dark again."
+  },
+  {
+   "say": "The boy who crawled in became the man who kept the door."
+  }
+ ],
+ "shots": [
+  "From below, looking up a narrow shaft: a ring of daylight, a boy's legs, falling pebbles. Then a small shaking flame, and four faces.",
+  "Wide: a wooded hill above a small town at the end of summer, four small figures climbing. A map marks MONTIGNAC. On screen: 12 SEPTEMBER 1940.",
+  "The lamp moves along bare pale rock. Then a horn, an eye, a red flank. The light rises and the whole wall is running with animals.",
+  "A rope drops into black. Marcel descends with the lamp. At the bottom the light opens on a stick-like man and a great bison.",
+  "Bare trees and snow, two boys by a small fire at the mouth of the hole. The snow melts, a door is built, and a line of visitors climbs the hill.",
+  "Close: a torch beam stops on a green stain near a painted horse. Then the last visitors walk down the hill, and one man turns a key in a heavy door. On screen: 1963.",
+  "A timeline in the rock: one small light at 1940, and very far away in the dark, another at 17,000 to 22,000 years.",
+  "Dusk on the wooded hill, one lit window going out. Inside, the light slides off the wall, animal by animal. Then the real photograph of the Lascaux bulls.",
+  "Hold on the photograph for a long moment. It fades slowly to black: the last image of the series."
+ ],
+ "remains": {
+  "what": "The painted animals of Lascaux",
+  "where": "Lascaux cave, Montignac, France (closed to the public)",
+  "date": "About 17,000 to 22,000 years old"
+ },
+ "caption": "In September 1940 four boys squeezed into a hole above a French town with a homemade lamp. One of them would spend years letting the world in, and then have to do the opposite.\n\nIf you had the key to Lascaux, would you open the door?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Lascaux #CaveArt #Prehistory #France #WeighItYourself",
+ "sources": [
+  "French Ministry of Culture, Lascaux: the four discoverers, archeologie.culture.gouv.fr/lascaux/en/four-discoverers",
+  "French Ministry of Culture, Lascaux: the discovery, archeologie.culture.gouv.fr/lascaux/en/discovery"
+ ],
+ "say_as": {
+  "Montignac": "Mon-teen-yack",
+  "Ravidat": "Ravi-dah",
+  "Marsal": "Mar-sahl",
+  "Jacques": "Zhahk",
+  "Georges": "Zhorzh",
+  "Lascaux": "Lass-coe"
+ }
+}

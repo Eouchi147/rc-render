@@ -1,0 +1,74 @@
+{
+ "id": "wr-nineveh",
+ "code": "24.32",
+ "series": "What Remains",
+ "no": 32,
+ "title": "The Fire That Saved a Library",
+ "hook": "They burned the library. That saved it.",
+ "claim": "Did the fire that destroyed Nineveh help preserve King Ashurbanipal's library?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "tense",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "The king's library is on fire. For most libraries, this would be the end."
+  },
+  {
+   "say": "Nineveh, capital of Assyria, {612 BC|six hundred and twelve B C}. Babylonians and Medes have broken in. The palaces are burning."
+  },
+  {
+   "say": "Decades earlier, King Ashurbanipal sent agents across his empire to gather writing. Omens. Medicine. The story of Gilgamesh."
+  },
+  {
+   "say": "Most kings could not read. He could, and he boasted of it. He had even studied, he said, inscriptions from before the flood."
+  },
+  {
+   "say": "Now invaders smash his library. The flames reach the pieces. A book of paper burns. But these books are clay, and clay bakes."
+  },
+  {
+   "say": "The palace falls in. For more than two thousand four hundred years, the library lies under a hill, broken, and baked hard."
+  },
+  {
+   "say": "In {1850|eighteen fifty} Austen Henry Layard's diggers hit rooms full of tablets. Soon Hormuzd Rassam finds a second palace, and more. Thousands of pieces."
+  },
+  {
+   "say": "The record? Strong evidence. The British Museum says the fire baked many tablets harder. How many were lost, nobody knows."
+  },
+  {
+   "say": "What remains? More than {30,000|thirty thousand} tablets and fragments, in London. They burned the king's library. That is why we can read it."
+  }
+ ],
+ "shots": [
+  "Night. Tall shelves in silhouette, a red light growing behind them. Sparks drift past rows of small clay tablets.",
+  "Wide: a walled city on a river plain at night, palaces burning on a high mound, small figures with torches streaming through a gate. On screen: Nineveh, 612 BC.",
+  "Map: lines of light run from cities across Mesopotamia towards Nineveh. Then a lamplit room, scribes kneeling, tablets passed from hand to hand and stacked.",
+  "A king in silhouette, alone, one lamp, a tablet held close to his face. Behind him on the wall, a faint flood of dark water rises and falls.",
+  "A figure sweeps a shelf to the floor. Clay breaks. Flames cross the pieces; one tablet, close, turns from grey to red to the colour of brick.",
+  "The roof falls in a wall of sparks. Black. Then seasons of light pass over a bare grass hill beside a river, with sheep on it.",
+  "Day. A pick breaks through; a shaft of sun falls into a room heaped with tablets. A second figure on the next rise waves. On screen: 1850.",
+  "A museum table, one lamp. Hundreds of fragments laid out, a few glow warm like coals, then cool. A hand fits two pieces together.",
+  "The real photograph: a tablet from Ashurbanipal's library, or the British Museum's wall of them. The light warms it to the colour of fire, then lets it cool."
+ ],
+ "remains": {
+  "what": "The clay tablets of Ashurbanipal's library",
+  "where": "British Museum, London",
+  "date": "7th century BC"
+ },
+ "caption": "In 612 BC an army broke into Nineveh and set its palaces on fire, with the king's library inside. It should have been the end of every book in it.\n\nIf your own shelves burned tonight, what would be left in two thousand years?\n\nThe record: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Nineveh #Ashurbanipal #Assyria #Archaeology #WeighItYourself",
+ "sources": [
+  "British Museum, A library fit for a king, britishmuseum.org/blog/library-fit-king",
+  "British Museum, Ashurbanipal Library Project, britishmuseum.org/research/research_projects/ashurbanipal_library_phase_1.aspx",
+  "British Museum, Who was Ashurbanipal?, britishmuseum.org/blog/who-was-ashurbanipal",
+  "National Geographic, This ancient Assyrian library, nationalgeographic.com/history/article/ancient-assyria-library-nineveh",
+  "Ashurbanipal, inscription L4, column i; Streck 1916, Assurbanipal, vol. 2, pp. 254-257"
+ ],
+ "say_as": {
+  "Ashurbanipal": "Ashoor-bah-nipal",
+  "Nineveh": "Ninneva",
+  "Medes": "Meeds",
+  "Layard": "Laird",
+  "Hormuzd Rassam": "Hormuzd Rassahm"
+ }
+}

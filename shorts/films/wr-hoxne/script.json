@@ -1,0 +1,71 @@
+{
+ "id": "wr-hoxne",
+ "code": "24.03",
+ "series": "What Remains",
+ "no": 3,
+ "title": "The Lost Hammer",
+ "hook": "He was only looking for a hammer.",
+ "claim": "Did a search for a lost hammer uncover the Hoxne treasure?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "A hammer is missing in a Suffolk field. The farmer wants it back, and he knows a man with a metal detector."
+  },
+  {
+   "say": "Hoxne, England, November {1992|nineteen ninety-two}. Farmer Peter Whatling asks Eric Lawes, a retired gardener. The detector was his retirement present."
+  },
+  {
+   "say": "A strong signal. Eric digs, and lifts out a few pieces of treasure. No hammer."
+  },
+  {
+   "say": "And then he does the hardest thing. He stops. He leaves the rest in the ground, and calls the police and the archaeologists."
+  },
+  {
+   "say": "They come the very next day, quietly. They lift the earth out in solid blocks, everything still packed inside."
+  },
+  {
+   "say": "In the lab, they count. {14,865|Fourteen thousand, eight hundred and sixty-five} Roman coins. Gold bracelets. Nearly a hundred silver spoons and ladles. The reward is {£1.75 million|one and three quarter million pounds}, and Eric shares it with the farmer."
+  },
+  {
+   "say": "The record? Established. The newest coins date to about {408|four hundred and eight}, as Rome was losing Britain. Who buried them, nobody knows."
+  },
+  {
+   "say": "What remains? The treasure, in the British Museum. And in its stores, with its own museum number, one modern iron hammer."
+  },
+  {
+   "say": "Eric found that too."
+  }
+ ],
+ "shots": [
+  "Wide: a flat ploughed field under a bright cold sky, one farmer standing in it with his hands on his hips, looking at the ground.",
+  "A map of England draws a line to Hoxne in Suffolk. Then Eric walks the furrows, sweeping the detector from side to side. On screen: 16 NOVEMBER 1992.",
+  "Close on the detector's disc over dark earth, a pulse of light at each beep. Hands in the soil, then a glint of metal in a palm.",
+  "Eric kneels beside a small dark hole with gold light in it. He puts down the spade, stands, and walks away across the field towards a farmhouse.",
+  "Early light, low mist: a few figures around a neat square pit, lifting out a block of soil on a board. The field around them is empty.",
+  "A lab table with one lamp: coins laid out in rows that keep growing, a gold bracelet, silver spoons. On screen: 14,865 COINS, then £1.75 MILLION.",
+  "Night, the same field long ago: two silhouettes lower a wooden chest into the ground by torchlight. They leave. The torchlight does not come back.",
+  "The real photograph of the Hoxne treasure. Then a dark museum store: a drawer slides open on a plain hammer with a small paper tag, 1994,0408.410.",
+  "Hold on the hammer in its drawer, one light on the iron head. End on the photograph."
+ ],
+ "remains": {
+  "what": "The Hoxne treasure, and the hammer that led to it",
+  "where": "British Museum, London",
+  "date": "Buried after about AD 408; found 1992"
+ },
+ "caption": "A farmer lost a hammer and asked a retired gardener to help him find it. What the detector found first had been waiting in the ground since the end of Roman Britain.\n\nHonest answer: would you have stopped digging?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #HoxneHoard #RomanBritain #Treasure #BritishMuseum #WeighItYourself",
+ "sources": [
+  "British Museum, collection online, hammer 1994,0408.410, britishmuseum.org/collection/object/H_1994-0408-410",
+  "Current Archaeology, The Hoxne Hoard, archaeology.co.uk/articles/news/hoxne.htm",
+  "Smithsonian Magazine, A Search for a Lost Hammer Led to the Largest Cache of Roman Treasure Ever Found in Britain, smithsonianmag.com",
+  "British Museum on Google Arts and Culture, How a Metal Detector Discovered Roman Treasure"
+ ],
+ "say_as": {
+  "Hoxne": "Hoxen",
+  "Whatling": "Wottling",
+  "Lawes": "Laws"
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "id": "wr-mansa-musa",
+ "code": "24.10",
+ "series": "What Remains",
+ "no": 10,
+ "title": "The King Who Broke Gold",
+ "hook": "He gave away so much gold it got cheap.",
+ "claim": "Did Mansa Musa's visit really bring down the price of gold in Cairo?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "bright",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "\"Kiss the ground!\" they tell him. The king has crossed a desert to stand in this room. He will not do it."
+  },
+  {
+   "say": "Cairo, {1324|thirteen twenty-four}. He is Mansa Musa, king of Mali, a land of gold, on his way to Mecca."
+  },
+  {
+   "say": "He never wanted this meeting. \"I came for the Pilgrimage and nothing else\", he had said. Now someone whispers in his ear."
+  },
+  {
+   "say": "\"I make obeisance to God who created me!\" he says, and bows. The sultan seats him at his side. Then Musa starts giving."
+  },
+  {
+   "say": "To every officer of the court, a load of gold. In the markets, traders make fortunes from his people."
+  },
+  {
+   "say": "So much gold that gold gets cheap. A coin's weight never cost under twenty-five silver dirhams. Now it brings twenty-two."
+  },
+  {
+   "say": "Twelve years on, a writer, al-Umari, asks around Cairo. The price has still not recovered."
+  },
+  {
+   "say": "The record? Strong evidence, from people who met him. But the richest man who ever lived? Nobody can weigh that."
+  },
+  {
+   "say": "What remains? His portrait, on an atlas from {1375|thirteen seventy-five}, now in Paris. He holds up a round piece of gold. Is he showing it off, or offering it?"
+  }
+ ],
+ "shots": [
+  "A vast throne hall in Cairo, one shaft of light: a line of courtiers, a man in pale robes standing alone while everyone around him bends.",
+  "Map: a route from the Niger river across the Sahara to Cairo, a line of small camels on it. Words on screen: Cairo, 1324.",
+  "Close: two profiles in the light, one leaning in to speak. Behind them, out of focus, the sultan waits on his seat.",
+  "He bows, facing the light and not the throne. Then two seated figures side by side, equal in height.",
+  "Cairo market, lanterns and awnings: hands exchange cloth for small bright pieces of gold; gold passes from hand to hand down a whole street.",
+  "One object: a pair of scales on a money changer's table. Gold in one pan, silver in the other; coins of silver are taken away one by one. On screen: 25, then 22.",
+  "Evening street: a man with a writing board listens to an old official on a bench, a lamp between them. On screen: twelve years later.",
+  "The scales again, empty now, still swinging a little.",
+  "Library, one light: a great painted map on folded panels; the light moves over the desert to a crowned king; hold, then the real photograph of Mansa Musa on the Catalan Atlas."
+ ],
+ "remains": {
+  "what": "Mansa Musa on the Catalan Atlas, Espagnol 30",
+  "where": "Bibliotheque nationale de France, Paris",
+  "date": "made in 1375"
+ },
+ "caption": "A king walked into the richest city he had ever passed through, and refused to kiss the ground. What he did next was still on the price of gold twelve years later. What would you do with too much gold?\n\nThe record: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #MansaMusa #Mali #Cairo #AfricanHistory #WeighItYourself",
+ "sources": [
+  "Al-Umari, Masalik al-absar, in N. Levtzion and J. F. P. Hopkins, Corpus of Early Arabic Sources for West African History (Cambridge, 1981), pp. 269 to 273",
+  "Catalan Atlas, Bibliotheque nationale de France, Ms. Espagnol 30",
+  "Block Museum of Art, Northwestern University, Caravans of Gold: Atlas of Maritime Charts (The Catalan Atlas), 1375"
+ ],
+ "say_as": {
+  "Umari": "Oomari",
+  "Mansa Musa": "Mansa Moosa"
+ }
+}

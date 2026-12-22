@@ -1,0 +1,64 @@
+{
+ "id": "wr-white-sands",
+ "code": "24.09",
+ "series": "What Remains",
+ "no": 9,
+ "title": "Out With a Child, Back Alone",
+ "hook": "Someone was in a hurry here.",
+ "claim": "Do these footprints record one person carrying a small child across the mud, then coming back without the child?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "warm",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "A bare foot slips in the mud, twists, and pushes on. The walker is in a hurry, and is carrying a child."
+  },
+  {
+   "say": "White Sands, New Mexico, more than {10,000|ten thousand} years ago. A muddy lakebed. The walker is a woman, or a teenager."
+  },
+  {
+   "say": "The trail runs one and a half kilometres. In three places, tiny prints appear beside it. Someone under three has been set down."
+  },
+  {
+   "say": "Then the child is up again, perhaps on the left hip. The left foot seems to slide more."
+  },
+  {
+   "say": "The walker goes out of sight. Hours pass. A mammoth steps straight across the trail."
+  },
+  {
+   "say": "Then a giant ground sloth. At the human prints it stops, and shuffles in a circle, perhaps rearing up on its hind legs."
+  },
+  {
+   "say": "And then the walker comes back, stepping across the mammoth's print. This time, there are no tiny footprints."
+  },
+  {
+   "say": "The record? Strong evidence. {427|Four hundred and twenty-seven} human prints. But mud cannot say where the walker went, or where the child stayed."
+  },
+  {
+   "say": "What remains? The trail itself, still in the ground at White Sands, visible only when the moisture is just right. Where do you think they were going?"
+  }
+ ],
+ "shots": [
+  "Close and low: a bare foot lands in wet grey mud at dusk, twists, leaves a skidded print that fills with light.",
+  "Wide desert basin, pale flats, a shallow lake at the edge, low mountains. One small walking figure with a child on the hip. Words: White Sands, New Mexico. More than 10,000 years ago.",
+  "From above: a long double line of prints draws itself across the flats, a counter reads 1.5 km. Beside it, a few tiny prints appear.",
+  "Side view silhouette: the figure bends, lifts the small child back to the hip, walks on. The left print smears.",
+  "The figure shrinks to nothing at the horizon. Light moves across the flats to show hours passing. A mammoth silhouette crosses the line of prints.",
+  "A giant ground sloth comes in from the right, stops at the prints, rises on its hind legs, turns; a ring of shuffled prints is left behind.",
+  "The single figure returns the other way, alone. Close: a human print pressed over the edge of a huge round mammoth print.",
+  "Night study of the ground: the prints outlined one by one in thin light, a counter stops at 427. Words: Strong evidence.",
+  "The flats today, empty, white dunes behind; the prints darken into view as the ground dampens. End on the real photograph of the excavated double trackway."
+ ],
+ "remains": {
+  "what": "The double trackway itself, still in the ground",
+  "where": "White Sands National Park, New Mexico, USA",
+  "date": "More than 10,000 years old"
+ },
+ "caption": "Somebody crossed this mud in a hurry with a toddler on the hip. Hours later the same feet came back. In between, two giants had crossed the trail, and one of them noticed.\n\nWhat errand would make you carry a small child across open mud with animals like these around?\n\nThe record: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #WhiteSands #FossilFootprints #IceAge #Archaeology #WeighItYourself",
+ "sources": [
+  "Bennett, M. R. et al. (2020), Walking in mud: Remarkable Pleistocene human trackways from White Sands National Park (New Mexico), Quaternary Science Reviews 249, 106610, doi:10.1016/j.quascirev.2020.106610",
+  "Cornell University (2020), Fossil footprints tell story of prehistoric parent's journey, news.cornell.edu/node/320244"
+ ]
+}

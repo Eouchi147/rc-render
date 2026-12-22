@@ -1,0 +1,71 @@
+{
+ "id": "wr-kober",
+ "code": "24.08",
+ "series": "What Remains",
+ "no": 8,
+ "title": "180,000 Slips of Paper",
+ "hook": "Those cigarette cartons held a lost language.",
+ "claim": "Did Alice Kober lay the groundwork for reading Linear B, before Michael Ventris?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "The cigarette cartons are full, but not of cigarettes. Paper slips, cut by hand, covered in signs nobody alive can read."
+  },
+  {
+   "say": "Brooklyn, the nineteen forties. By day Alice Kober teaches classics. At her dining table, she hunts a lost script from ancient Crete. Linear B."
+  },
+  {
+   "say": "Paper is scarce. She cuts up greeting cards, exam book covers, library slips. In time, {180,000|one hundred and eighty thousand} of them."
+  },
+  {
+   "say": "She does not guess at meanings. She counts. Which signs begin a word. Which end it. Which keep company."
+  },
+  {
+   "say": "Then, a pattern. Some words keep their beginning and change their ending, like Latin. Nobody knows the language, and she has found its grammar."
+  },
+  {
+   "say": "It lets her start a grid: signs that share a consonant, signs that share a vowel. She places ten. In {1950|nineteen fifty} she dies, aged forty-three."
+  },
+  {
+   "say": "Two years later an architect, Michael Ventris, reads it. It is Greek. The record? Established: her work opened the way. How far she would have got, nobody knows."
+  },
+  {
+   "say": "What remains? Her slips, many still in their cigarette cartons, now at the University of Cincinnati."
+  },
+  {
+   "say": "She found the grammar. She never heard the language."
+  }
+ ],
+ "shots": [
+  "Close, one lamp: a hand opens an old cigarette carton. Inside, tight rows of small paper slips. One lifts out into the light with three Linear B signs on it.",
+  "Night, a Brooklyn apartment window seen from the street, one light on. Inside, a woman at a dining table, a cigarette burning beside her. Map: a line from New York to Crete.",
+  "Scissors cut through a greeting card. The pieces fall and stack; cartons fill the table, then the shelf, then the wall. On screen: 180,000.",
+  "Slips laid out in rows on dark wood. A small light moves from one to the next; matching signs glow in the same colour, first the beginnings, then the endings.",
+  "Three slips slide together. The first signs line up and stay still; the last signs change. The woman leans back from the lamp. On screen: same word, new ending.",
+  "A grid draws itself in light on the wall and ten signs take their places. The rest stays dark. The lamp on the table goes out.",
+  "London, 1952, a man at a drawing board, a radio glowing. A grid fills in completely behind him, and Greek letters rise from the signs.",
+  "A quiet archive room, one carton on a table in a single light. Then the real photograph: Kober's slips and cartons, or a Linear B tablet from Knossos if no open photograph of them exists.",
+  "Hold on the photograph. The light narrows to one line of signs."
+ ],
+ "remains": {
+  "what": "Alice Kober's hand-cut slips and cartons",
+  "where": "Department of Classics, University of Cincinnati, Ohio",
+  "date": "Mostly 1940s"
+ },
+ "caption": "By day she taught classics in Brooklyn. By night she cut up greeting cards and filled cigarette cartons with signs nobody could read. She was closing in on one of the great puzzles of archaeology.\n\nWhat would you give your evenings to for ten years?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #LinearB #AliceKober #WomenInScience #Decipherment #WeighItYourself",
+ "sources": [
+  "Alice E. Kober Papers, finding aid, Program in Aegean Scripts and Prehistory, University of Texas at Austin, sites.utexas.edu/scripts",
+  "Kober 1945, Evidence of Inflection in the 'Chariot' Tablets from Knossos, American Journal of Archaeology 49(2), 143-151",
+  "Kober 1948, The Minoan Scripts: Fact and Theory, American Journal of Archaeology 52(1), 82-103",
+  "Margalit Fox, The Riddle of the Labyrinth, 2013; interview, NPR, 30 June 2013, npr.org/transcripts/196233019",
+  "University of Cincinnati, Archive tells of cracking ancient Greek language, 2024, eurekalert.org/news-releases/1060792"
+ ],
+ "say_as": {
+  "Kober": "Kohber",
+  "Ventris": "Ventriss"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "id": "wr-ur-death-pit",
+ "code": "24.17",
+ "series": "What Remains",
+ "no": 17,
+ "title": "The Ribbon She Never Wore",
+ "hook": "The ribbon was still rolled up.",
+ "claim": "Did the attendants in Ur's Great Death Pit die quietly, by poison?",
+ "verdict": "Mixed record",
+ "narrator": "f",
+ "mood": "tense",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "He takes it for a little box. He cleans it, beside a skeleton's waist, and it turns into a silver hair ribbon."
+  },
+  {
+   "say": "Ur, in southern Iraq, the winter of {1928|nineteen twenty-eight}. Leonard Woolley is digging a royal cemetery, about four and a half thousand years old."
+  },
+  {
+   "say": "In one pit lie {74|seventy-four} people. Sixty-eight are women, in rows, in gold and lapis. This one's ribbon is still rolled up."
+  },
+  {
+   "say": "Woolley makes a guess. She was late for the ceremony, he writes, and had not time to dress properly."
+  },
+  {
+   "say": "He sees no violence here. So he pictures them walking in, drinking something, and falling asleep."
+  },
+  {
+   "say": "Eighty years later, two crushed skulls from this cemetery go through a hospital scanner. A soldier was struck twice. A woman from this pit, once."
+  },
+  {
+   "say": "There are traces of mercury, too. The team thinks bodies were heated and preserved, then dressed and laid in rows."
+  },
+  {
+   "say": "So, a mixed record. The quiet story is in doubt. The violent one rests on two broken skulls."
+  },
+  {
+   "say": "What remains? Gold hair ribbons from the same pit, in Philadelphia. And Woolley's note on a woman who ran out of time."
+  }
+ ],
+ "shots": [
+  "Lamplight. Close on two hands and a soft brush: a small dull disc in dry earth. Dust falls away and the disc shows its layers, a coiled band of silver.",
+  "Wide desert plain, low sun, the stepped mass of the ziggurat, lines of workers with baskets. Words: Ur, southern Iraq. 1928.",
+  "From above, in one slow pull back: a square pit, rows of still, simple figures lying side by side, small glints of gold and blue at every head. A counter stops at 74. No bones in close view.",
+  "Woolley in silhouette at a table in a tent, one lamp, the coil in front of him. His words appear as he writes: late for the ceremony.",
+  "The pit as he imagined it: figures standing in torchlight, small cups in their hands, the torches going out one after another.",
+  "A dark hospital room, the ring of a scanner glowing. On a screen, two outlines in grey; fine lines spread from one point, then two. Words: 2007.",
+  "A low fire, smoke, a red mineral powder in a dish. Then a gold leaf headdress being set straight by careful hands.",
+  "Two lit cases in a dark room, and around them the dim outlines of seventy-two more. Words: Mixed record.",
+  "Bands of gold ribbon in a spotlight, then the small silver coil beside them. End on the real photograph of the gold hair ribbons from PG 1237 at Penn."
+ ],
+ "remains": {
+  "what": "Gold hair ribbons from the Great Death Pit",
+  "where": "Penn Museum, Philadelphia (30-12-684.7; in store)",
+  "date": "About 2600 to 2450 BC"
+ },
+ "caption": "An archaeologist in Iraq cleaned a small silver object and realised that somebody had meant to put it on. Around that person lay seventy-three others. He had a gentle explanation for all of them.\n\nWhose version do you believe, the digger's or the scanner's?\n\nThe record: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Ur #Mesopotamia #Archaeology #Iraq #WeighItYourself",
+ "sources": [
+  "Baadsgaard, A., Monge, J., Cox, S. and Zettler, R. L. (2011), Human sacrifice and intentional corpse preservation in the Royal Cemetery of Ur, Antiquity 85, doi:10.1017/S0003598X00067417",
+  "Vidale, M. (2011), PG 1237, Royal Cemetery of Ur: Patterns in Death, Cambridge Archaeological Journal 21",
+  "Maloigne, H. (2022), The Flapper of Ur: Archaeology and the Image of the Young Woman in Inter-War Britain, Twentieth Century British History 33(2)",
+  "Penn Museum press release, Two 4600-year-old skulls from famous excavations at Royal Tombs of Ur traveled to the Hospital of the University of Pennsylvania for CAT scans"
+ ],
+ "say_as": {
+  "Ur": "Oor",
+  "Woolley": "Wully",
+  "Woolley's": "Wullys",
+  "lapis": "lappis"
+ }
+}

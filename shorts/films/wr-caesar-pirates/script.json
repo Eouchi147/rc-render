@@ -1,0 +1,71 @@
+{
+ "id": "wr-caesar-pirates",
+ "code": "24.20",
+ "series": "What Remains",
+ "no": 20,
+ "title": "The Prisoner Who Raised His Price",
+ "hook": "He told his kidnappers to ask for more.",
+ "claim": "Was Julius Caesar held by pirates, and did he have them put to death?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Twenty talents, say the pirates. Their prisoner laughs at them. They have no idea who they have caught. He offers fifty."
+  },
+  {
+   "say": "The island of Pharmacusa, off what is now Turkey, around {75 BC|seventy-five BC}. The prisoner is about twenty-five. His name: Julius Caesar."
+  },
+  {
+   "say": "His men sail off to find the money. He stays, with one friend and two attendants. At bedtime, he orders the pirates to stop talking."
+  },
+  {
+   "say": "For {38|thirty-eight} days he joins their games. He reads them his poems. Anyone unimpressed is called an illiterate barbarian, to his face."
+  },
+  {
+   "say": "And often, laughing, he threatens to hang them all. The pirates are delighted. Just a boy, joking."
+  },
+  {
+   "say": "Then the ransom comes from Miletus. Free, he mans ships there and sails straight back. They are still at anchor."
+  },
+  {
+   "say": "The governor stalls, eyeing their money. So Caesar takes the men and crucifies them. One writer adds that he had their throats cut first."
+  },
+  {
+   "say": "The record? Strong evidence. Plutarch and Suetonius both tell it, more than a century later. One has him carefree. The other has him furious."
+  },
+  {
+   "say": "What remains? Those two books, and the island, now called Farmakonisi. They thought he was joking."
+  }
+ ],
+ "shots": [
+  "Dawn on the Aegean: pirate ships at anchor in a small cove, a ring of silhouettes on the beach around one standing figure who throws his head back. On screen: 20, struck through, then 50.",
+  "A map of the Aegean draws itself: the coast of Asia Minor, Miletus, and a small island marked Pharmacusa. On screen: about 75 BC.",
+  "Dusk on the island: a small boat rowing away, one man lying by a tent, an attendant walking across the sand to a loud campfire with a raised hand.",
+  "Night, firelight: the prisoner stands with a scroll and reads to a half circle of seated pirates. On screen: 38 days.",
+  "Close on the fire: the standing figure points at the men one after another, the seated figures rock with laughter.",
+  "Bright morning, Miletus harbour: oars drop, several ships turn out to sea, the map route draws itself back to the island where masts still stand at anchor.",
+  "Pergamum at dusk: a barred prison door opens, one man with a lamp in the doorway. Then an empty hill under a red sky. No bodies shown.",
+  "A study by lamplight: two scrolls side by side, the names Plutarch and Suetonius, the words 'great unconcern' and 'intense vexation' lifting from each.",
+  "Real photograph: Farmakonisi, low and bare in a blue sea, or an early manuscript or printed page of Plutarch's Lives."
+ ],
+ "remains": {
+  "what": "Two ancient accounts, and the island itself",
+  "where": "Farmakonisi, Dodecanese, Greece",
+  "date": "Seized about 75 BC; written down after AD 100"
+ },
+ "say_as": {
+  "Pharmacusa": "Farma-KOO-sa",
+  "Miletus": "My-LEE-tus",
+  "Farmakonisi": "Farma-ko-NEE-see",
+  "Suetonius": "Swee-TOH-nee-us",
+  "Plutarch": "PLOO-tark"
+ },
+ "engine": "engine-remains",
+ "caption": "Pirates seize a young Roman and name their price. He is insulted: it is far too low. Then he spends five weeks as the worst prisoner they have ever had. Would you have taken his threat seriously?\n\nThe record: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #JuliusCaesar #AncientRome #Pirates #History #WeighItYourself",
+ "sources": [
+  "Plutarch, Life of Caesar 1 to 2, translated by Bernadotte Perrin (Loeb Classical Library, 1919), Perseus Digital Library",
+  "Suetonius, The Deified Julius 4 and 74, translated by J. C. Rolfe (Loeb Classical Library, 1913)"
+ ]
+}

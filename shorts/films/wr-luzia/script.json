@@ -1,0 +1,75 @@
+{
+ "id": "wr-luzia",
+ "code": "24.36",
+ "series": "What Remains",
+ "no": 36,
+ "title": "The Woman in the Metal Box",
+ "hook": "The museum burned. She was inside.",
+ "claim": "Did the skull of Luzia survive the fire at the National Museum of Brazil?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "The museum is burning. Inside it, in a cabinet, in a metal box, lies a woman who died eleven thousand years ago."
+  },
+  {
+   "say": "Rio de Janeiro, the {2nd of September 2018|second of September, twenty eighteen}. This is Brazil's National Museum. And they call her Luzia."
+  },
+  {
+   "say": "She was found in {1975|nineteen seventy-five}, in a rock shelter called Lapa Vermelha, by a team under the French archaeologist Annette Laming-Emperaire. Few people this old have ever been found in the Americas."
+  },
+  {
+   "say": "Around her, twenty million objects. By morning, most of them are gone, and the old palace is a shell."
+  },
+  {
+   "say": "One thing stands in the ruins. The Bendego meteorite, five tonnes of iron. It has met fire before."
+  },
+  {
+   "say": "Weeks go by. Then, while the walls are being propped up, somebody finds the box."
+  },
+  {
+   "say": "The glue that held her skull has melted. She has come apart. But the pieces are there: about {80%|eighty per cent} of the skull."
+  },
+  {
+   "say": "The record? Established. Only her exact age is uncertain: it comes from charcoal beside her."
+  },
+  {
+   "say": "What remains? Luzia, in fragments, waiting to be mended. The museum hopes to open fully in {2029|twenty twenty-nine}. She is used to waiting."
+  }
+ ],
+ "shots": [
+  "Night. A long palace front with every window lit orange from inside, sparks rising. Push in through one window to a dark steel cabinet.",
+  "Wide over Rio at night, hills and one point of fire. Words: National Museum, Rio de Janeiro. 2 September 2018.",
+  "Dissolve to a limestone rock shelter in low sun, two small figures digging under string lines, one kneeling and brushing. Map inset: Lapa Vermelha, Minas Gerais.",
+  "Interior: shelves and cases in silhouette, then dawn through an open roof, bare walls, smoke.",
+  "The entrance hall, blackened. In the centre, on its plinth, the great pitted meteorite, one shaft of morning light on it.",
+  "Helmeted silhouettes set timber props against a high wall. A torch beam slides over rubble and stops on a scorched cabinet door.",
+  "Gloved hands under one lamp lay small dark fragments on white cloth, one by one, leaving gaps. A counter stops at 80%. No close view of a face.",
+  "A desk with a page of dates, one figure circled, a question mark beside it. Words: Established.",
+  "A quiet store room, a closed grey box on a shelf, light passing over it like days. Scaffolding on the palace outside. End on the real photograph of the recovered fragments, or of the museum front if rights fail."
+ ],
+ "remains": {
+  "what": "Luzia's skull, in fragments, about 80% recovered",
+  "where": "National Museum (UFRJ), Rio de Janeiro; in store, not on show",
+  "date": "More than 11,000 years old"
+ },
+ "caption": "On one night in 2018, Brazil lost most of what its National Museum held. Among the missing was a woman who had been dead for more than eleven thousand years. For weeks nobody knew if anything of her was left.\n\nWhich museum object would you run back in for?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Luzia #MuseuNacional #Brazil #Archaeology #WeighItYourself",
+ "sources": [
+  "Pesquisa FAPESP, 20 October 2018, Maior parte do cranio de Luzia e encontrada, revistapesquisa.fapesp.br/maior-parte-do-cranio-de-luzia-e-encontrada/",
+  "National Geographic Brasil, October 2018, Fragmentos do cranio de Luzia sao encontrados em escombros do Museu Nacional",
+  "Ciencia Hoje 423, August 2025, A nova vida do Museu Nacional (interview with director Alexander Kellner)",
+  "Estado de Minas, July 2026, Luzia revive nas cinzas do Museu Nacional",
+  "Fontugne, M. (2013), New Radiocarbon Ages of Luzia Woman, Lapa Vermelha IV Site, Lagoa Santa, Minas Gerais, Brazil, Radiocarbon"
+ ],
+ "say_as": {
+  "Luzia": "Loo-zee-ah",
+  "Bendego": "Ben-deh-go",
+  "Lapa": "Lah-pah",
+  "Vermelha": "Ver-mell-ya",
+  "Laming-Emperaire": "Lah-mang Om-per-air",
+  "Annette": "Ah-net"
+ }
+}

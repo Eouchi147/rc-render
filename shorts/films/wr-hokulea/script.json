@@ -1,0 +1,74 @@
+{
+ "id": "wr-hokulea",
+ "code": "24.12",
+ "series": "What Remains",
+ "no": 12,
+ "title": "No Compass on Board",
+ "hook": "There is no compass on this canoe.",
+ "claim": "Could a canoe sail from Hawaii to Tahiti with no instruments at all?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "There is no compass on this canoe. No instruments at all. One man watches the waves, and he is the map."
+  },
+  {
+   "say": "May {1976|nineteen seventy-six}. The canoe is Hokule'a, out of Hawaii, bound for Tahiti. The man is Mau Piailug."
+  },
+  {
+   "say": "He comes from Satawal, a Micronesian island a mile and a half long. When he was one, his grandfather took him to tide pools, to feel the water move."
+  },
+  {
+   "say": "Now he steers by the rising stars, the sun, the swell under the hull. For a week, the wind dies."
+  },
+  {
+   "say": "Then, a month out from Maui, land. An atoll called Mataiva, north of Tahiti."
+  },
+  {
+   "say": "In Papeete, more than {17,000|seventeen thousand} people are waiting. So many children climb aboard that the stern sinks."
+  },
+  {
+   "say": "By custom, this knowledge stays in the family. But later the canoe capsizes, and a man is lost. So Mau tells a young Hawaiian, Nainoa Thompson: \"I will train you to find Tahiti because I don't want you to die\"."
+  },
+  {
+   "say": "The record? Established. In {1980|nineteen eighty}, Nainoa finds it too."
+  },
+  {
+   "say": "What remains? Hokule'a herself, fifty years on, still sailing. Mau died in {2010|twenty ten}. The canoe still knows the way."
+  }
+ ],
+ "shots": [
+  "Night sea under a huge sky: a double-hulled canoe with two claw-shaped sails; at the rail one still figure, looking at the water, not the stars.",
+  "Map: Maui, a thin line starting south over an empty ocean, a speck of light at the far end. Words on screen: May 1976.",
+  "Golden morning on a reef: an old man lowers a very small child into a still pool; rings spread from his feet.",
+  "Night: stars lift off the horizon one after another in a curved line. Then a flat calm at noon, sails hanging, the canoe on its own reflection.",
+  "First light: a low dark thread on the horizon, palm tops, a few birds crossing toward it. The map line touches a point.",
+  "Harbour in full sun, the shore black with people, small boats everywhere; the back of the canoe dips under a crowd of tiny figures.",
+  "A hull upside down in a storm, brief and plain. Then two figures on a night beach, the older one pointing at a star low over the sea.",
+  "The same night sea as the opening, a younger man at the rail, watching the water.",
+  "The canoe sails away from us into a low sun; hold, then the real photograph of Hokule'a under sail."
+ ],
+ "remains": {
+  "what": "Hokule'a, the voyaging canoe, still sailing",
+  "where": "The Pacific; in Aotearoa New Zealand in late 2026",
+  "date": "launched in 1975"
+ },
+ "caption": "One man from a tiny island carried a whole ocean in his head, and he was supposed to keep it in the family. Was he right to give it away?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Hokulea #MauPiailug #Wayfinding #Polynesia #WeighItYourself",
+ "sources": [
+  "Polynesian Voyaging Society, 1976: Hawai'i to Tahiti and Back, by Ben Finney, archive.hokulea.com",
+  "Polynesian Voyaging Society, Mau Piailug, archive.hokulea.com; The Story of Hokule'a, hokulea.com/history",
+  "Smithsonian Ocean, Hokule'a is welcomed in Tahiti in 1976",
+  "JSTOR Daily, Pius Mau Piailug, Master Navigator of Micronesia"
+ ],
+ "say_as": {
+  "Hokule'a": "Hoh-koo-leh-ah",
+  "Piailug": "Pee-eye-lug",
+  "Nainoa": "Nye-no-ah",
+  "Papeete": "Pah-peh-eh-teh",
+  "Mataiva": "Mah-tie-vah",
+  "Satawal": "Sah-tah-wahl"
+ }
+}

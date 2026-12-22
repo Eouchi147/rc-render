@@ -1,0 +1,70 @@
+{
+ "id": "wr-lanse",
+ "code": "24.31",
+ "series": "What Remains",
+ "no": 31,
+ "title": "Some Bumps in the Grass",
+ "hook": "He pointed at some bumps in the grass.",
+ "claim": "Were the Norse in North America a thousand years ago?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "There is almost nothing to see. Some bumps in the grass, beside a cold bay. The villager points at them anyway."
+  },
+  {
+   "say": "Newfoundland, {1960|nineteen sixty}. The villager is George Decker. The stranger, Helge Ingstad, is hunting for Viking houses."
+  },
+  {
+   "say": "He comes back with someone who can read those bumps. Anne Stine Ingstad, archaeologist, and his wife."
+  },
+  {
+   "say": "For eight years, they peel back the turf. Underneath are eight buildings, walled with sod, as in Iceland."
+  },
+  {
+   "say": "But who lived here? The answer is small. A stone for spinning wool. And in a cooking pit, a bronze pin that once closed a cloak."
+  },
+  {
+   "say": "Norse, then, about the year {1000|one thousand}. But about is no date. For that, they need a storm on the sun."
+  },
+  {
+   "say": "In {993|nine ninety-three}, a burst of radiation marks one ring in the world's trees. In wood from this site, scientists find it, and count to the bark. Twenty-eight."
+  },
+  {
+   "say": "The record? Established. Metal blades cut that wood in {1021|ten twenty-one}. Not the first people here. The first Europeans we can date."
+  },
+  {
+   "say": "What remains? The bumps in the grass, now a World Heritage Site. Columbus was {471|four hundred and seventy-one} years late."
+  }
+ ],
+ "shots": [
+  "Flat grey evening, wide: a low green shore, a cold bay with ice far out. Two small figures; one lifts an arm toward long low ridges in the grass.",
+  "Map: Norway, Iceland, Greenland, then the tip of Newfoundland, a light at the end. Words on screen: L'Anse aux Meadows, 1960.",
+  "Morning: a woman kneels at a ridge and cuts a neat square of turf with a spade, a man carries a bucket behind her.",
+  "Time passes in one frame: the square grows into the outline of a long house, seasons and light sweep over it, small figures dig.",
+  "Close, one light: a hand opens; a small round spindle whorl. Then dark ash brushed away and a thin ringed pin catches the light.",
+  "Night over the bay: the sky brightens with a cold glow, a wave of light passes through a forest. On screen: AD 993.",
+  "A slice of wood fills the frame; one ring glows, then the count ticks outward ring by ring to the bark: 28.",
+  "A man with an axe among fir trees by the bay, seen from far off; on screen: AD 1021. In the distance, faint, the smoke of other people's fires.",
+  "The same grassy ridges at sunset, sheltered and quiet; hold, then the real photograph of the mounds at L'Anse aux Meadows."
+ ],
+ "remains": {
+  "what": "The low turf ridges of eight Norse buildings",
+  "where": "L'Anse aux Meadows National Historic Site, Newfoundland",
+  "date": "built about 1,000 years ago"
+ },
+ "caption": "A man from the village knew where the strange bumps were. It took an archaeologist, a cloak pin and a storm on the sun to say who made them, and in which year. What is the oldest thing in the ground near you?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Vikings #LAnseAuxMeadows #Archaeology #Newfoundland #WeighItYourself",
+ "sources": [
+  "M. Kuitems et al., Evidence for European presence in the Americas in AD 1021, Nature 601 (2022), doi:10.1038/s41586-021-03972-8",
+  "Parks Canada, L'Anse aux Meadows National Historic Site: Culture and history",
+  "The Canadian Encyclopedia, L'Anse aux Meadows"
+ ],
+ "say_as": {
+  "Helge": "Helgeh",
+  "Anne Stine": "Anna Steena",
+  "L'Anse aux Meadows": "Lance oh Meadows"
+ }
+}

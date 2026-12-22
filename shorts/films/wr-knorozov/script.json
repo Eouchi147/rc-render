@@ -1,0 +1,71 @@
+{
+ "id": "wr-knorozov",
+ "code": "24.18",
+ "series": "What Remains",
+ "no": 18,
+ "title": "The Cat Who Co-Wrote",
+ "hook": "He burned their books. He kept the key.",
+ "claim": "Did Yuri Knorozov show that Maya signs can be read by their sounds?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "A friar is burning books. It is {1562|fifteen sixty-two}, in Yucatán, and the books are Maya."
+  },
+  {
+   "say": "His name is Diego de Landa. A few years later, the same man writes down a Maya alphabet, a sign for every letter."
+  },
+  {
+   "say": "It never works. Try to read a Maya text with it, and you get nonsense."
+  },
+  {
+   "say": "Then, in the Soviet Union, a young man named Yuri Knorozov opens Landa's page. He has never seen a Maya city. He has a question. What if the friar misunderstood his own list?"
+  },
+  {
+   "say": "Landa asked for letters. His Maya informant answered with sounds. Not B, but beh. They are not letters. They are syllables."
+  },
+  {
+   "say": "He publishes in {1952|nineteen fifty-two}. Eric Thompson, the great man of the field, fights the idea for decades. Knorozov works on, and names his cat, Asya, co-author of a manuscript."
+  },
+  {
+   "say": "The record? Established. The signs can be read. But forget the tale that he saved a Maya book from burning Berlin. He denied it himself."
+  },
+  {
+   "say": "What remains? Landa's page of signs, in an old copy in Madrid. The man who burned the books left the key."
+  }
+ ],
+ "shots": [
+  "Night. A fire in front of a white church, small figures around it, sheets of folded bark paper curling in the flames. On screen: Yucatán, 1562.",
+  "One candle, a friar writing at a table, a Maya man seated across from him. On the page, strange round signs appear, each beside a letter: A, B, C.",
+  "A row of desks in different centuries, lamp after lamp. At each one a figure lays the alphabet over a carved stone, shakes his head, and the lamp goes out.",
+  "Snow at a tall window, a small room stacked with books. A young man at a desk, a cat's silhouette on the pile beside him. The map between him and Yucatán stretches half the world.",
+  "Close on the page. The letter B fades and a sound ripples out from the sign beside it: be. One by one the other signs answer. On screen: not letters, syllables.",
+  "A journal page with real words, 1952. A tall shadow with a pipe falls across it. The lamp in the small room stays lit; the cat walks across the manuscript and sits down on it.",
+  "Maya stone carvings in moonlight, dark. A light passes over them and sign after sign begins to glow, in order, like a sentence being read.",
+  "An archive table, one lamp, an old handwritten book opens. The real photograph: Landa's page of Maya signs."
+ ],
+ "remains": {
+  "what": "Landa's page of Maya signs",
+  "where": "Real Academia de la Historia, Madrid",
+  "date": "Written about 1566; the surviving copy may be of 1616"
+ },
+ "caption": "One man burned the books of the Maya. Four centuries later a Soviet scholar who had never seen a Maya city noticed what everyone had missed on that same man's page. And his cat got a credit.\n\nWho deserves a co-author line on your life's work?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Maya #Decipherment #Knorozov #CatsOfHistory #WeighItYourself",
+ "sources": [
+  "Knorozov 1952, Ancient Writing of Central America, Sovetskaya Etnografiya 3",
+  "Michael D. Coe, Breaking the Maya Code, 1992",
+  "Harri Kettunen, quoted in RFE/RL, Yuri Knorozov: The Maverick Scholar Who Cracked The Maya Code, 2022, rferl.org",
+  "Discovering Archaeology, on the reading of Maya signs, latinamericanstudies.org/maya/speak.htm",
+  "University of North Carolina Libraries, Maya decipherment exhibit, exhibits.lib.unc.edu/exhibits/show/maya",
+  "Real Academia de la Historia, Madrid, catalogue of Spanish American papers, 2024, rah.es",
+  "Diego de Landa, Yucatan Before and After the Conquest, translated by William Gates, 1937, gutenberg.org/ebooks/59539"
+ ],
+ "say_as": {
+  "Knorozov": "Kuh-nor-uh-zoff",
+  "Yucatán": "Yoo-ka-tan",
+  "Asya": "Ah-sya",
+  "Landa": "Lahnda"
+ }
+}

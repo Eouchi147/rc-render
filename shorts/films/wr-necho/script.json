@@ -1,0 +1,69 @@
+{
+ "id": "wr-necho",
+ "code": "24.04",
+ "series": "What Remains",
+ "no": 4,
+ "title": "The Sun on the Wrong Side",
+ "hook": "The sun was on the wrong side.",
+ "claim": "Did Phoenician sailors sail around Africa about 600 BC?",
+ "verdict": "Plausible",
+ "narrator": "f",
+ "mood": "warm",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "The sun is on the wrong side. Sailing west, it always stood to their left. Now, at noon, it stands to the right."
+  },
+  {
+   "say": "About {600 BC|six hundred BC}, the pharaoh Necho sends Phoenician sailors down the Red Sea. The order: come home by the Pillars of Heracles."
+  },
+  {
+   "say": "That is Gibraltar, on the far side of Africa. To get there, they must sail around everything."
+  },
+  {
+   "say": "Each autumn they land. They push seed into a stranger's soil, and wait for it to ripen."
+  },
+  {
+   "say": "Then they cut the grain and sail on. Two years pass. In the third, they reach Egypt."
+  },
+  {
+   "say": "They tell one odd story: going around Africa, the sun stood on their right. The historian Herodotus writes it down, and adds: \"what some may believe, though I do not\"."
+  },
+  {
+   "say": "He was wrong. Sail west past the bottom of Africa, and the noon sun stands in the north. On your right."
+  },
+  {
+   "say": "The record? Plausible. One paragraph, by one man, over a century later. No names. No wreck."
+  },
+  {
+   "say": "What remains? That paragraph, in a copy made a thousand years ago, now in Florence. He doubted the sun, and still wrote it down. Would you?"
+  }
+ ],
+ "shots": [
+  "Wide: a dark sea at noon, a small Phoenician sailing ship with one square sail heading left, the sun high on the far side; the ship's shadow falls the wrong way. A sailor at the rail lifts a hand against the light.",
+  "Dusk on a Red Sea shore: three ships drawn up, the small figure of a king on a dune pointing south. Words on screen: about 600 BC.",
+  "Map: the Red Sea, the whole outline of Africa in the dark, Gibraltar lit at the far corner. The route starts to draw itself down the east coast.",
+  "Close: a hand pressing grain into wet earth. Then wide: small figures sowing beside beached ships, green shoots rising as the light passes through a season.",
+  "Map again: the route rounds the southern cape, climbs the west coast, passes Gibraltar and runs along the Mediterranean to the Nile.",
+  "Study by one lamp: a Greek writer over a papyrus, his pen stops. On screen, word for word: what some may believe, though I do not.",
+  "A slow turn of the globe: the ship below the tip of Africa heading west, the noon sun to the north, one line of light joining them. Same frame as the opening, now it makes sense.",
+  "The dark sea again, empty now. The words on screen: one paragraph.",
+  "Library, one light: a thick parchment codex open on a stand; hold, then the real photograph of the manuscript of Herodotus in Florence."
+ ],
+ "remains": {
+  "what": "Herodotus, Histories: a parchment copy, Plut. 70.3",
+  "where": "Biblioteca Medicea Laurenziana, Florence",
+  "date": "copied in the 10th century"
+ },
+ "caption": "A pharaoh gave a crew of sailors an impossible order. They came home in the third year with a story about the sun that nobody could believe. Would you have written it down?\n\nThe record: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Herodotus #Phoenicians #AncientHistory #Africa #WeighItYourself",
+ "sources": [
+  "Herodotus, Histories 4.42 (translated by A. D. Godley, Loeb Classical Library, 1920)",
+  "Biblioteca Medicea Laurenziana, Florence, Plut. 70.3 (Herodotus, 10th century), record in Biblissima, iiif.biblissima.fr",
+  "Livius.org, Herodotus on the first circumnavigation of Africa (commentary)"
+ ],
+ "say_as": {
+  "Necho": "Neeko",
+  "Heracles": "Herakleez"
+ }
+}

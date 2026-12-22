@@ -1,0 +1,71 @@
+{
+ "id": "wr-mummy-brown",
+ "code": "24.30",
+ "series": "What Remains",
+ "no": 30,
+ "title": "The Paint That Got a Funeral",
+ "hook": "Then somebody told him the recipe.",
+ "claim": "Did European painters really use a brown made from ground Egyptian mummies?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "A painter hurries back from his studio with a tube of brown paint. He is about to bury it."
+  },
+  {
+   "say": "Victorian London, a garden, after lunch. He is Edward Burne-Jones, and a fellow painter has just told him what is in his paint."
+  },
+  {
+   "say": "The tube says Mummy Brown. Burne-Jones had always taken that for the name of a shade. It is the recipe."
+  },
+  {
+   "say": "Since the {1500s|fifteen hundreds}, colour makers in Europe have ground up bodies from Egyptian tombs and mixed them into paint."
+  },
+  {
+   "say": "So a hole is made in the grass, and the tube goes in. One of the girls plants a daisy on top."
+  },
+  {
+   "say": "A nephew helps. Decades later, as Rudyard Kipling, he writes: I could drive a spade within a foot of where that tube lies."
+  },
+  {
+   "say": "The shops go on selling it. In {1964|nineteen sixty-four}, the London firm Roberson runs out. We might have a few odd limbs lying around somewhere, says its head."
+  },
+  {
+   "say": "The record? Established. But not one label ever said who these people were."
+  },
+  {
+   "say": "What remains? Roberson's own mummy pigment, kept at Harvard. And somewhere under London, one tube that was given a decent burial."
+  }
+ ],
+ "shots": [
+  "Late summer garden, long light. A bearded man in silhouette strides from a studio door, one small paint tube held out in front of him.",
+  "Wide: a lunch table under orchard trees, guests turning in their chairs; two painters, one mid sentence, one stopped still. Words: Edward Burne-Jones, London.",
+  "Close: the tube turns in a spotlight; the label reads Mummy Brown. A brushstroke of warm brown dries on a palette.",
+  "Map: a line draws itself from Egypt to London. Then a colourman's shelf in lamplight: jars, a stone mortar, brown powder. No body shown.",
+  "A small hole in green grass, a circle of standing figures, heads bowed. A child's hand presses a daisy root into the soil.",
+  "Night study, an old man writing by one lamp. Through the window, the same garden, a spade standing in the grass.",
+  "A page of a news magazine, October 1964, headline The Passing of Mummy Brown. Empty shop shelves behind.",
+  "Dark museum storeroom, a row of plain labels, all of them blank. One light moves along the row.",
+  "The lawn at dusk, one daisy. Then the pigment store. End on the real photograph of the Roberson mummy pigment at Harvard."
+ ],
+ "remains": {
+  "what": "Roberson's mummy pigment, Forbes Pigment Collection",
+  "where": "Harvard Art Museums, Cambridge, Massachusetts, USA",
+  "date": "Made by C. Roberson and Co., London (undated)"
+ },
+ "caption": "A lunch party, a chance remark about a colour, and a painter who got up from the table and went to fetch his paint. The brown on his palette had once been somebody.\n\nIf you owned a painting made with it, would you keep it on the wall?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #MummyBrown #BurneJones #ArtHistory #AncientEgypt #WeighItYourself",
+ "sources": [
+  "Burne-Jones, G. (1904), Memorials of Edward Burne-Jones, vol. 2 (the funeral of a tube of mummy-paint)",
+  "Kipling, R. (1937), Something of Myself, chapter 1, Kipling Society text",
+  "Time magazine, 2 October 1964, Techniques: The Passing of Mummy Brown",
+  "Harvard Art Museums, Forbes Pigment Collection, Mummy, Straus.17"
+ ],
+ "say_as": {
+  "Burne-Jones": "Burn Jones",
+  "Roberson": "Robberson",
+  "Roberson's": "Robbersons"
+ }
+}

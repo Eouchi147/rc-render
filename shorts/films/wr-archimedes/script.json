@@ -1,0 +1,72 @@
+{
+ "id": "wr-archimedes",
+ "code": "24.24",
+ "series": "What Remains",
+ "no": 24,
+ "title": "Archimedes Under the Prayers",
+ "hook": "He needed paper. He erased Archimedes.",
+ "claim": "Does the Archimedes Palimpsest hold a work of Archimedes that survives nowhere else?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "A knife scrapes the ink from a page. The priest needs clean parchment, and this old book will do."
+  },
+  {
+   "say": "Jerusalem, {1229|twelve twenty-nine}. The priest is Johannes Myronas. The book is a Greek copy of Archimedes, already more than two centuries old."
+  },
+  {
+   "say": "He takes it apart, washes the pages, and writes prayers across the mathematics. Archimedes disappears."
+  },
+  {
+   "say": "Constantinople, {1906|nineteen oh six}. A Danish scholar, Johan Heiberg, looks past the prayers and sees faint lines underneath. He is reading The Method, a work the world had lost."
+  },
+  {
+   "say": "Then the book itself vanishes. When it comes up for auction in {1998|nineteen ninety-eight}, mould is eating it, and fake medieval pictures cover four pages."
+  },
+  {
+   "say": "A buyer who will not be named pays two million dollars, then lends it to scientists. At Stanford, X-rays find iron under the gold paint. Ink. Line by line, Archimedes comes back."
+  },
+  {
+   "say": "The record? Established. No other copy of The Method survives. Who forged the pictures is not certain."
+  },
+  {
+   "say": "What remains? One battered prayer book, with Archimedes underneath, owned by someone who has never given a name."
+  },
+  {
+   "say": "The prayers buried Archimedes. They also kept him safe."
+  }
+ ],
+ "shots": [
+  "Close, one candle: a blade moves across a page and brown Greek letters turn to dust. A geometric circle fades as we watch.",
+  "Wide: dawn over the roofs and domes of old Jerusalem, then a stone room with one window, a man bent at a sloping desk. On screen: 1229.",
+  "The loose leaves lie in water and light. One is laid down again, turned, and new lines of prayer write themselves across the faint circles.",
+  "A library in Constantinople, 1906, afternoon light through one window. A man leans over a small thick book; in the slanting light, triangles and letters show under the prayers.",
+  "The book on a shelf; the light goes out. When it returns, a bright saleroom, rows of dark heads. Pages spotted with purple mould, one covered by a gold painted saint with no face showing.",
+  "A dark laboratory. A thin beam sweeps across the gold page, line by line, and glowing letters rise from under it. On screen: $2,000,000.",
+  "One glowing leaf alone in black space, a diagram turning slowly beside it. The words The Method appear, set in type.",
+  "A plain archive box opens under one light. The real photograph: a leaf of the Archimedes Palimpsest.",
+  "Hold on the photograph: the prayers and the older writing, crossing on the same page."
+ ],
+ "remains": {
+  "what": "The Archimedes Palimpsest",
+  "where": "Private collection, owner unnamed; deposited at the Walters Art Museum, Baltimore, 1999",
+  "date": "Copied in the 10th century, overwritten in 1229"
+ },
+ "caption": "In 1229 a priest needed clean parchment, so he scraped an old book and wrote prayers over it. What he scraped away was Archimedes. Then the book itself went missing.\n\nWhat do you think is still hiding under other old pages?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Archimedes #Palimpsest #HistoryOfScience #Manuscripts #WeighItYourself",
+ "sources": [
+  "The Walters Art Museum, Lost and Found: The Secrets of Archimedes, thewalters.org/news/lost-and-found-the-secrets-of-archimedes",
+  "William Noel, The Archimedes Palimpsest, British Academy, thebritishacademy.ac.uk/documents/457/16-noel.pdf",
+  "Smithsonian Magazine, Reading Between the Lines, 2007, smithsonianmag.com/science-nature/reading-between-the-lines-148131057",
+  "Reviel Netz and William Noel, The Archimedes Codex, 2007",
+  "Exploratorium, Archimedes: about the palimpsest, annex.exploratorium.edu/archimedes/about.html"
+ ],
+ "say_as": {
+  "Johannes Myronas": "Yo-hannes Mirronas",
+  "Heiberg": "High-berg",
+  "Archimedes": "Arkimeedeez"
+ }
+}

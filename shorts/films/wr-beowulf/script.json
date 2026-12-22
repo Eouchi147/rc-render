@@ -1,0 +1,72 @@
+{
+ "id": "wr-beowulf",
+ "code": "24.11",
+ "series": "What Remains",
+ "no": 11,
+ "title": "One Poem, One Copy, One Fire",
+ "hook": "Books are flying out of the windows.",
+ "claim": "Did letters lost from the only Beowulf manuscript survive in copies made after the fire?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "Books are flying out of the windows. Inside, the shelves are on fire."
+  },
+  {
+   "say": "Westminster, London, {23 October 1731|the twenty-third of October, seventeen thirty-one}, about two in the morning. The house holds the Cotton library, one of the treasures of England."
+  },
+  {
+   "say": "Its keeper, Doctor Richard Bentley, gets out in his wig and nightgown, saving the great Codex Alexandrinus."
+  },
+  {
+   "say": "Behind him, in the smoke, is a poem about a man, a monster and a dragon. The only copy. It has never been printed."
+  },
+  {
+   "say": "Beowulf comes through. The list of damaged books does not even mention it. But its edges are scorched and brittle. Turn a page, and letters fall."
+  },
+  {
+   "say": "In the {1780s|seventeen eighties} an Icelander, Grímur Thorkelin, hires a scribe to copy the poem. Then he copies it himself. And the edges go on crumbling."
+  },
+  {
+   "say": "The record? Established. About two thousand letters are gone. Those two copies are how many of them came back. Who made the poem, no copy can say."
+  },
+  {
+   "say": "What remains? The scorched book itself, about a thousand years old, each leaf set in a paper frame, in the British Library."
+  },
+  {
+   "say": "One poem. One copy. One night."
+  }
+ ],
+ "shots": [
+  "Night, a tall old house, every window lit orange. Books fall through the light, pages open like birds. Small figures below reach up for them.",
+  "Wide: rooftops and the towers of Westminster Abbey against the glow. Smoke across the moon. On screen: 23 October 1731, 2 a.m.",
+  "A doorway full of light. An old man comes out in a long nightgown and a great wig, one huge book clamped under his arm. He does not look back.",
+  "Inside, close: a shelf of plain brown spines, smoke rolling along it. The light finds one small book. In the smoke behind it, for a moment, the outline of a dragon.",
+  "Morning, grey light. A hand opens the small book. The page edges are black and curved; flakes drop from them, each flake carrying one letter.",
+  "A reading room by a tall window, a man copying with a quill, a second man copying beside him. As their ink dries, letters on the old page fall away.",
+  "The burnt page in a spotlight. Letters fly back from the copies and settle, glowing, into the missing edge. On screen: about 2,000 letters.",
+  "A vault, one light. A leaf inside a clean paper frame is laid down. Then the real photograph: the first page of Beowulf, its burnt edge showing.",
+  "Hold on the photograph. The light moves along the burnt edge and stops."
+ ],
+ "remains": {
+  "what": "The Beowulf manuscript, Cotton MS Vitellius A XV",
+  "where": "British Library, London",
+  "date": "About AD 1000"
+ },
+ "caption": "In 1731 a fire tore through one of England's greatest libraries. People still tell the story of the famous Bible that was carried out. Almost no one noticed what else was in the smoke.\n\nWhich single book would you run back in for?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Beowulf #BritishLibrary #MedievalHistory #Manuscripts #WeighItYourself",
+ "sources": [
+  "A Report from the Committee Appointed to View the Cottonian Library, 1732, quoted in The Abbey Newsletter 25(4), cool.culturalheritage.org/byorg/abbey/an/an25/an25-4/an25-402.html",
+  "Andrew Prescott, Their Present Miserable State of Cremation: the Restoration of the Cotton Library, 1997, uky.edu/~kiernan/Bib10/ajp-pms.htm",
+  "Kevin Kiernan, Electronic Beowulf, The Thorkelin Transcripts, ebeowulf.uky.edu/ebeo4.0/CD/kportico/thork.htm",
+  "British Library, Beowulf Online, bl.uk/stories/blogs/posts/beowulf-online",
+  "History Today, The Burning of a British Library, historytoday.com/archive/months-past/burning-british-library"
+ ],
+ "say_as": {
+  "Beowulf": "Bay-oh-wolf",
+  "Grímur Thorkelin": "Greemur Thorkelin",
+  "Alexandrinus": "Alexan-dreenus"
+ }
+}

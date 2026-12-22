@@ -1,0 +1,72 @@
+{
+ "id": "wr-kon-tiki",
+ "code": "24.29",
+ "series": "What Remains",
+ "no": 29,
+ "title": "The Right Raft, the Wrong Idea",
+ "hook": "The raft worked. The theory did not.",
+ "claim": "Did ancient Americans and Polynesians ever meet?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "A sleeping bag blows off the raft. Herman Watzinger grabs for it, a wave hits, and he is in the sea."
+  },
+  {
+   "say": "It is July {1947|nineteen forty-seven}, mid Pacific. Six men and a parrot are drifting west from Peru on balsa logs."
+  },
+  {
+   "say": "The rope they throw snags on an oar. So Knut Haugland dives in with a lifebelt and swims. They haul both men back."
+  },
+  {
+   "say": "Their skipper is Thor Heyerdahl. He believes South Americans sailed rafts like this one, and settled Polynesia. Some experts gave it two weeks."
+  },
+  {
+   "say": "It lasts {101|a hundred and one} days, until a reef at Raroia stops it. The world falls in love with them."
+  },
+  {
+   "say": "But Heyerdahl was wrong. Polynesia was settled from the west, island by island, by its own navigators."
+  },
+  {
+   "say": "Then, in {2020|twenty twenty}, scientists read the DNA of {807|eight hundred and seven} people. Polynesians and Native Americans had met, around {AD 1200|the year twelve hundred}."
+  },
+  {
+   "say": "The record? Strong evidence. For a meeting, not for settlers. The researchers' best guess: Polynesians did the sailing."
+  },
+  {
+   "say": "What remains? The raft itself, in a museum in Oslo. It carried the wrong answer across an ocean. And a good question."
+  }
+ ],
+ "shots": [
+  "Bright windy morning, huge blue swell: a small raft with a square sail; a pale sleeping bag flies off the side and a figure topples after it.",
+  "Pull up and away: the raft is one speck on an empty ocean. Map: a line from Callao, Peru, creeping west. Words on screen: July 1947.",
+  "Close: a rope snags on a long oar. A second figure dives from the logs; then two heads on one line, being pulled in hand over hand.",
+  "Evening on the raft: a man writes in a logbook by a lamp, the painted face on the sail behind him, a parrot on the rope.",
+  "Surf, white and loud: the raft lifts and drops on a coral reef. Then six small figures wade to a palm island. The map line touches Raroia.",
+  "The map turns: from the other side of the ocean, many thin lines of canoes spread east, island to island, until they meet the raft's single line.",
+  "Study with one light: two strands of light, one from each shore of the map, cross at a single point in the eastern islands. On screen: about AD 1200.",
+  "Night sea: a double-hulled canoe runs in toward a dark American coast, one fire burning on the beach.",
+  "Museum, one light: the raft in the dark, its painted sail; hold, then the real photograph of the Kon-Tiki in Oslo."
+ ],
+ "remains": {
+  "what": "The Kon-Tiki, the original balsa raft",
+  "where": "The Kon-Tiki Museum, Oslo",
+  "date": "built in 1947"
+ },
+ "caption": "Six men, one parrot, a raft the experts gave two weeks. They crossed an ocean to back up a theory. Was it worth it if the theory was wrong?\n\nThe record: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #KonTiki #Heyerdahl #Polynesia #DNA #WeighItYourself",
+ "sources": [
+  "A. G. Ioannidis et al., Native American gene flow into Polynesia predating Easter Island settlement, Nature 583 (2020), doi:10.1038/s41586-020-2487-2",
+  "Stanford Medicine News Center, Polynesians and Native Americans made early contact, July 2020",
+  "The Kon-Tiki Museum, Oslo: Kon-Tiki, 1947, kon-tiki.no/en/heyerdahls-expeditions/kon-tiki",
+  "Klikk.no (Vi Menn), Mann over bord (the rescue of 21 July 1947)"
+ ],
+ "say_as": {
+  "Heyerdahl": "Hayerdahl",
+  "Haugland": "Howgland",
+  "Watzinger": "Vatsinger",
+  "Raroia": "Rahroya"
+ }
+}

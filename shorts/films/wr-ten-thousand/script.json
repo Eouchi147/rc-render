@@ -1,0 +1,69 @@
+{
+ "id": "wr-ten-thousand",
+ "code": "24.22",
+ "series": "What Remains",
+ "no": 22,
+ "title": "The Shout on the Mountain",
+ "hook": "A shout goes up on the mountain.",
+ "claim": "Did a stranded Greek army really fight its way from Babylonia to the Black Sea?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "A shout goes up on the mountain. At the back of the column, Xenophon hears it, and thinks they are under attack."
+  },
+  {
+   "say": "It began in {401 BC|four oh one BC}. Over ten thousand Greeks marched into Persia for a prince, Cyrus, who wanted his brother's throne."
+  },
+  {
+   "say": "Near Babylon, Cyrus spots the king, cries \"I see the man\", and charges. A javelin hits him under the eye."
+  },
+  {
+   "say": "Now the Greeks have no prince. The Persians invite five of their generals to talks. All are seized."
+  },
+  {
+   "say": "That night, few of them eat. Xenophon, not even an officer, asks himself: \"Why do I lie here?\" By dawn, he is a general."
+  },
+  {
+   "say": "They walk north, into an Armenian winter. Snow a fathom deep. Shoes freeze to their feet."
+  },
+  {
+   "say": "And now this shout. Xenophon jumps on a horse, rides for the top, and hears the words. \"The Sea! The Sea!\""
+  },
+  {
+   "say": "The record? Strong evidence, though the witness is also the hero. He counts {8,600|eight thousand six hundred} alive on the coast."
+  },
+  {
+   "say": "What remains? His book, the Anabasis, in a copy from {1320|thirteen twenty}, now in Paris. The sea was not home. It was the way home."
+  }
+ ],
+ "shots": [
+  "Storm light on a bare mountain: a long line of tiny soldiers climbing; at the crest they are waving. At the tail, one man turns his head.",
+  "Desert, dawn: a column of shields and spears crossing a flat plain, dust behind it. Words on screen: 401 BC. A map line runs from the Aegean coast to Babylonia.",
+  "Silhouettes of horsemen in low red dust; one rider breaks out of the line, spear level; cut to a riderless horse.",
+  "A lit tent on a dark plain, guards at the door; five figures walk in, the flap falls, the light goes out.",
+  "Night camp, few fires, men lying where they dropped. One figure sits up, then stands, and walks toward the others as the sky pales.",
+  "Mountains in a blizzard: small bent figures in a trench of snow higher than their shoulders. Close: raw oxhide straps, white with ice. The map line climbs north.",
+  "He gallops up past running men; the ridge opens and the whole Black Sea lies there in light. On screen: Thalatta! Thalatta!",
+  "Men embracing on the summit, others piling stones into a cairn, the sea behind them.",
+  "Library, one light: a Greek manuscript on a stand; hold, then the real photograph of the manuscript in Paris."
+ ],
+ "remains": {
+  "what": "Xenophon, Anabasis: a manuscript copy, Grec 1640",
+  "where": "Bibliotheque nationale de France, Paris",
+  "date": "copied in 1320"
+ },
+ "caption": "Their prince was dead, their generals were gone, and home was a thousand miles away. Then someone at the front of the line started shouting. What would you have shouted?\n\nThe record: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Xenophon #Anabasis #AncientGreece #AncientHistory #WeighItYourself",
+ "sources": [
+  "Xenophon, Anabasis 1.7.10, 1.8.26 to 27, 2.5.30 to 32, 3.1.3 to 47, 4.5.3 to 14, 4.7.20 to 27, 4.8.22, 5.3.3 (translated by C. L. Brownson, Loeb Classical Library)",
+  "Bibliotheque nationale de France, Grec 1640, dated 1320, record in Pinakes, IRHT, pinakes.irht.cnrs.fr",
+  "S. Brennan and C. Tuplin, Theches: an elusive mountain, Anatolian Studies 73 (2023), doi:10.1017/S0066154623000054"
+ ],
+ "say_as": {
+  "Xenophon": "Zenofon",
+  "Anabasis": "Anabbasis"
+ }
+}

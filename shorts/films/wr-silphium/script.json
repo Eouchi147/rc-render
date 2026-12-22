@@ -1,0 +1,68 @@
+{
+ "id": "wr-silphium",
+ "code": "24.38",
+ "series": "What Remains",
+ "no": 38,
+ "title": "The Last Stalk in Libya",
+ "hook": "One stalk, sent to an emperor.",
+ "claim": "Is a rare giant fennel in Turkey the lost silphium of Cyrene?",
+ "verdict": "Open question",
+ "narrator": "a",
+ "mood": "warm",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "A single plant stalk is on its way to Rome. It is for Emperor Nero. Nobody can find another."
+  },
+  {
+   "say": "It grew at Cyrene, on the coast of today's Libya, in the first century. Pliny the Elder writes it down."
+  },
+  {
+   "say": "The plant is silphium. People roast the stalk. The juice is medicine. And it sells, Pliny says, for its weight in silver."
+  },
+  {
+   "say": "He even knows how to spot it. A sheep that eats some falls asleep. A goat starts sneezing."
+  },
+  {
+   "say": "That is the trouble. The men who rent the land make more from sheep. The flocks strip it bare, and silphium drops out of sight."
+  },
+  {
+   "say": "{1983|Nineteen eighty-three}. In central Turkey, two village boys lead a scientist, Mahmut Miski, up a dirt road. Behind stone walls, where no flock can graze, stands a rare giant fennel."
+  },
+  {
+   "say": "Its branches grow in opposite pairs, like the plant on Cyrene's coins. The same plant? Open question. Nobody has a piece of ancient silphium to test it against."
+  },
+  {
+   "say": "What remains? The coins, with silphium standing on them in silver. And in Turkey, about {600|six hundred} plants that may be its last family. Would you taste one?"
+  }
+ ],
+ "shots": [
+  "Close: hands lay a single thick stalk in a long wooden box lined with cloth. Behind, a sail against dawn.",
+  "Map of the eastern Mediterranean: Cyrene lights up on the African coast, a line draws itself to Rome. Dissolve to a man writing by one oil lamp. Words: Pliny the Elder, Natural History, book 19.",
+  "A market table at dusk: slices of stalk over a brazier; a scale with a lump of dark resin on one side and silver coins on the other. The scale levels.",
+  "Green hillside at noon. A sheep silhouette folds down and sleeps. Beside it a goat jerks its head in a sneeze.",
+  "Same hillside, evening. More and more sheep cross it; the tall plants vanish one by one until only cropped grass is left.",
+  "Spring mountain light, Mount Hasan behind. Two small figures and one tall one climb a steep dirt road; over a fieldstone wall rises one tall yellow-topped plant. Words: 1983.",
+  "Dark study: the plant in one spotlight, the outline of a coin design slides over it and fits. In a second spotlight, an empty glass tube. Words: Open question.",
+  "The plant moves in the wind, then turns to silver on the face of a coin. End on the real photograph of a silver coin of Cyrene with silphium."
+ ],
+ "remains": {
+  "what": "A silver coin of Cyrene stamped with silphium",
+  "where": "British Museum, London (1872,0709.361; in store)",
+  "date": "435 to 375 BC"
+ },
+ "caption": "It was food, medicine and money, and it grew around one city. Then a Roman writer noted that only a single stalk had been found in living memory. Two thousand years later, two boys showed a scientist something behind a wall.\n\nWhich lost taste would you bring back first?\n\nThe record: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Silphium #AncientRome #Libya #Botany #WeighItYourself",
+ "sources": [
+  "Pliny the Elder, Natural History, book 19, chapter 15 (sections 38 to 45), tr. Bostock and Riley, Perseus Digital Library",
+  "Miski, M. (2021), Next Chapter in the Legend of Silphion, Plants 10(1), 102, doi:10.3390/plants10010102",
+  "National Geographic (2022), This miracle plant was eaten into extinction 2,000 years ago, or was it?",
+  "British Museum, coin 1872,0709.361, Cyrene, 435 to 375 BC"
+ ],
+ "say_as": {
+  "Miski": "Misky",
+  "Mahmut": "Mahmoot",
+  "Cyrene": "Sigh-ree-nee",
+  "Cyrene's": "Sigh-ree-neez"
+ }
+}

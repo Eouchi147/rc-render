@@ -1,0 +1,72 @@
+{
+ "id": "wr-pytheas",
+ "code": "24.16",
+ "series": "What Remains",
+ "no": 16,
+ "title": "They Called Him a Liar",
+ "hook": "He saw the ice. They called him a liar.",
+ "claim": "Did a Greek from Marseille sail to the far north about 325 BC?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "warm",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "The sea ahead stops being sea. Not land, not water, not air, but all three at once. No boat can cross it."
+  },
+  {
+   "say": "The man looking at it is Pytheas, about {325 BC|three twenty-five BC}. Home is Marseille, a Greek port on a warm blue sea."
+  },
+  {
+   "say": "He is no admiral. A critic sneers that he was a private man, and poor. Yet he writes that he crossed Britain on foot."
+  },
+  {
+   "say": "The tides there climb eighty cubits, he says. Too much. But he ties them to the moon, and he is right."
+  },
+  {
+   "say": "Then six days' sail north of Britain, to a land he calls Thule. There, at midsummer, the sun does not set."
+  },
+  {
+   "say": "He puts it all in a book, On the Ocean. Three centuries later, the geographer Strabo calls him an arch-falsifier. Nobody, he insists, could live that far north."
+  },
+  {
+   "say": "Then the book is lost. Every copy."
+  },
+  {
+   "say": "The record? Strong evidence. The sun and the moon do what he said. But where Thule was, Iceland or Norway, is still argued."
+  },
+  {
+   "say": "What remains? Only quotations. Many survive in Strabo, repeated to show how Pytheas lied. His enemy kept him alive."
+  }
+ ],
+ "shots": [
+  "Dawn, grey light: a small Greek boat stopped at the edge of a pale heaving slush, fog standing on it, no horizon. One man stands in the bow.",
+  "Hard cut to warm light: the harbour of Massalia at evening, sails, white walls. Words on screen: Massalia, about 325 BC.",
+  "Wide: a small figure with a staff walking a green moor under fast cloud, a line of coast behind him.",
+  "Night beach: a full moon over a strait, water climbing a rock face where Pytheas kneels and scratches a mark.",
+  "Map: a route from Marseille to Britain, then a dotted line north into empty sea. Then the sun rolling along the horizon and lifting again without setting.",
+  "Library by lamplight: a scroll unrolls, titled On the Ocean; a heavier hand, Strabo's, writes across the next desk. On screen: arch-falsifier.",
+  "The same library, the lamp sinks; the scroll's shelf is empty, dust in the light.",
+  "The midnight sun over a black headland; two faint coastlines glow on the map, Iceland and Norway, neither one chosen.",
+  "Library, one light: a large damaged Greek codex on a stand; hold, then the real photograph of the manuscript of Strabo in Paris."
+ ],
+ "remains": {
+  "what": "Strabo's Geography, which quotes the lost book, Grec 1397",
+  "where": "Bibliotheque nationale de France, Paris",
+  "date": "a medieval copy, more than 800 years old"
+ },
+ "caption": "A man from Marseille came home with a story about a sun that never sets and a sea that was not a sea. The experts had a word for him. Who gets called a liar today, and might be right?\n\nThe record: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Pytheas #Thule #AncientHistory #Exploration #WeighItYourself",
+ "sources": [
+  "Strabo, Geography 1.4.2 to 1.4.3, 2.4.1 to 2.4.2, 2.5.8, 3.2.11 (translated by H. C. Hamilton and W. Falconer, 1854 to 1857; H. L. Jones, Loeb, 1917)",
+  "Pliny the Elder, Natural History 2.77 and 2.99 (translated by J. Bostock and H. T. Riley)",
+  "Pseudo-Plutarch, Placita philosophorum 3.17 (translated by J. Dowell, ed. W. W. Goodwin)",
+  "Barry Cunliffe, The Extraordinary Voyage of Pytheas the Greek (2001)",
+  "T. Bilic, Pytheas and Hecataeus: Visions of the North in the Late Fourth Century B.C., Greek, Roman, and Byzantine Studies 60 (2020)"
+ ],
+ "say_as": {
+  "Pytheas": "Pithius",
+  "Thule": "Thoolee",
+  "Strabo": "Straybo"
+ }
+}

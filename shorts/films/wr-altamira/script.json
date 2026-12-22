@@ -1,0 +1,77 @@
+{
+ "id": "wr-altamira",
+ "code": "24.01",
+ "series": "What Remains",
+ "no": 1,
+ "title": "The Girl Who Looked Up",
+ "hook": "The experts refused to look. She looked.",
+ "claim": "Were the paintings of Altamira really made in the Ice Age?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "engine": "engine-remains",
+ "beats": [
+  {
+   "say": "A girl of eight crawls into a side chamber and looks up. The rock is crowded with animals."
+  },
+  {
+   "say": "Altamira, northern Spain, {1879|eighteen seventy-nine}. María's father, Marcelino de Sautuola, is an amateur, digging here for traces of ancient people."
+  },
+  {
+   "say": "She comes back out shouting. Look, Papa! Painted oxen!"
+  },
+  {
+   "say": "They are bison, in red and black. Marcelino believes Stone Age people made them. In {1880|eighteen eighty} he publishes, and argues it at a congress in Lisbon."
+  },
+  {
+   "say": "The experts laugh. They will not even go and look. He is accused of forgery. In {1888|eighteen eighty-eight} he dies, a broken man."
+  },
+  {
+   "say": "Then decorated caves turn up in France. In {1902|nineteen oh two} Émile Cartailhac, who led the doubters, prints his mea culpa. Marcelino has been dead for fourteen years."
+  },
+  {
+   "say": "The record? Established. One painted sign in that chamber is at least {35,600|thirty-five thousand, six hundred} years old. Only María's exact words change from telling to telling."
+  },
+  {
+   "say": "What remains? The painted ceiling, still in its cave at Santillana del Mar, closed to the public to protect it. Visitors see a copy."
+  },
+  {
+   "say": "The experts would not go and look. A child looked up."
+  }
+ ],
+ "shots": [
+  "Inside a cave, close: a small girl on hands and knees, a warm light beside her. She lifts her head and the light climbs onto a low rock ceiling, where red shapes begin to show.",
+  "Wide: green hills at late afternoon, a small dark cave mouth, the light of a lamp just inside. Then the father kneeling with a trowel. On screen: ALTAMIRA, 1879.",
+  "The girl runs out of the dark passage towards her father, pointing behind her. He stops digging and stands. Words on screen: Look, Papa! Painted oxen!",
+  "The light sweeps slowly along the ceiling: painted bison in red and black, a horse. Dissolve to a printed pamphlet dated 1880, then a map line from northern Spain to Lisbon.",
+  "A lecture hall in silhouette, rows of men turning away from one standing figure. Cut to a study with one lamp burning down over a drawing of a bison. The lamp goes out.",
+  "Two points of light open on a map of France. A journal page with real words: Mea culpa d'un sceptique, 1902. Then an empty chair in the dark study.",
+  "Macro of rock: a red club-shaped sign under a thin skin of white calcite, a fine light raking across it. On screen: at least 35,600 years.",
+  "Dusk over the hill, the cave door shut, one small light over it. Then the real photograph of a painted bison from the Altamira ceiling.",
+  "Hold on the photograph of the bison. The light fades from its edges until only the animal is left."
+ ],
+ "remains": {
+  "what": "The painted bison ceiling of Altamira",
+  "where": "Cave of Altamira, Santillana del Mar, Spain",
+  "date": "Oldest sign at least 35,600 years old"
+ },
+ "caption": "In 1879 a girl of eight looked up in a Spanish cave and shouted for her father. He believed what he saw. The experts did not, and it cost him his name.\n\nWho would you have believed in 1880, the child or the experts?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #Altamira #CaveArt #Archaeology #Prehistory #WeighItYourself",
+ "sources": [
+  "Pike et al. 2012, U-Series Dating of Paleolithic Art in 11 Caves in Spain, Science 336, 1409-1413, doi:10.1126/science.1219957",
+  "University of Bristol, Uranium-series dating reveals Iberian paintings are Europe's oldest cave art, 2012, bristol.ac.uk/news/2012/8560.html",
+  "Linda Hall Library, Marcelino Sanz de Sautuola, lindahall.org",
+  "Cartailhac 1902, Mea culpa d'un sceptique, L'Anthropologie 13",
+  "University of Cantabria, prehistoric art pages, grupos.unican.es/arte"
+ ],
+ "say_as": {
+  "María": "Maria",
+  "Marcelino": "Marsellino",
+  "Sautuola": "Sow-too-oh-la",
+  "Altamira": "Alta-meera",
+  "Cartailhac": "Car-tie-yack",
+  "Émile": "Ay-meel",
+  "sceptic": "Skeptic",
+  "Santillana del Mar": "Santee-yana del Mar"
+ }
+}
