@@ -1,0 +1,46 @@
+{
+ "id": "wabar-v2",
+ "code": "23.44",
+ "series": "Second Look",
+ "title": "He Looked for a City. He Found a Fallen Star.",
+ "hook": "A lost city, burned from the sky?",
+ "claim": "Was a lost city destroyed at Wabar?",
+ "verdict": "Ruled out",
+ "narrator": "f",
+ "mood": "warm",
+ "remake_of": "wabar",
+ "format": "an adventure",
+ "say_as": {
+  "Wabar": "Wah-bar"
+ },
+ "beats": [
+  {
+   "say": "He crossed the greatest sand sea on Earth to find a lost city. What he found had fallen from space."
+  },
+  {
+   "say": "It is {1932|nineteen thirty-two}. The explorer Philby rides into Arabia's Empty Quarter. His guides know a story: Wabar, a city burned by fire from heaven."
+  },
+  {
+   "say": "He climbs the last dune. There are no walls. Only black rims of burned glass, around a hole in the sand. A volcano, he thinks."
+  },
+  {
+   "say": "Then somebody finds a lump of iron. It was a meteorite."
+  },
+  {
+   "say": "It had melted the sand into glass, in a blink, and punched a crater {116|a hundred and sixteen} metres wide. The biggest piece weighs two tonnes. They call it the Camel's Hump."
+  },
+  {
+   "say": "And when? Sand keeps time. Great heat wipes its clock, and that clock says: about three hundred years ago. Far too late for an ancient city."
+  },
+  {
+   "say": "A city destroyed from the sky? Ruled out. The fire from the sky? Real."
+  },
+  {
+   "say": "Now the dunes are closing in. By {2008|two thousand and eight}, one crater had vanished. What else is lying under that sand?"
+  }
+ ],
+ "caption": "In 1932 Philby went into the Empty Quarter for a city burned by fire from heaven. He found glass, iron and a crater 116 metres wide, about three hundred years old. The city was a story. The fire was real. What else is under that sand?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Wabar #Meteorite #EmptyQuarter #Explorers #WeighItYourself",
+ "sources": "Philby 1933, The Empty Quarter · Prescott et al. 2004, Journal of Geophysical Research · Gnos et al. 2013, Meteoritics and Planetary Science",
+ "engine": "engine-second"
+}

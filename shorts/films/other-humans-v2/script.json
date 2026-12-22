@@ -1,0 +1,46 @@
+{
+ "id": "other-humans-v2",
+ "code": "23.39",
+ "series": "Second Look",
+ "title": "We Were Not the Only Humans",
+ "hook": "They even had dentists.",
+ "claim": "How many kinds of human shared the planet?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "bright",
+ "remake_of": "other-humans, lf-denisovans",
+ "format": "meet the family",
+ "say_as": {
+  "Luzon": "Loo-zon"
+ },
+ "beats": [
+  {
+   "say": "Not so long ago, you could have met another kind of human. Some of your ancestors did."
+  },
+  {
+   "say": "Go back {60,000|sixty thousand} years. There were at least five kinds of us, alive at the same time."
+  },
+  {
+   "say": "Neanderthals. In {2026|twenty twenty-six}, one of their teeth turned up with a hole drilled in it. {59,000|Fifty-nine thousand} years ago, somebody treated a toothache."
+  },
+  {
+   "say": "On the island of Flores, people one metre tall. On Luzon, another kind again."
+  },
+  {
+   "say": "And the Denisovans. For years, they were a finger bone and a string of DNA. Then, in {2025|twenty twenty-five}, an old skull from China gave them a face."
+  },
+  {
+   "say": "So where did they all go? Partly, into us. If your family comes from outside Africa, about two percent of your DNA is Neanderthal. In parts of the Pacific, there is Denisovan too."
+  },
+  {
+   "say": "A crowded planet? Strong evidence, from bones, proteins and DNA."
+  },
+  {
+   "say": "Now there is only one. If another kind of human knocked on your door tonight, what would you say first?"
+  }
+ ],
+ "caption": "Sixty thousand years ago at least five kinds of human were alive at once. One of them drilled a tooth to treat an ache. One stood a metre tall. And two of them are still in our DNA. If another kind knocked on your door tonight, what would you say?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Neanderthal #Denisovan #HumanEvolution #DNA #WeighItYourself",
+ "sources": "Zubova et al. 2026, PLOS ONE (Chagyrskaya molar) · Fu et al. 2025, Cell and Science (Harbin skull) · Détroit et al. 2019, Nature (Homo luzonensis) · Smithsonian Magazine, 2026 review",
+ "engine": "engine-second"
+}

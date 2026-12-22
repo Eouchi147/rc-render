@@ -1,0 +1,46 @@
+{
+ "id": "go-fast-v2",
+ "code": "23.43",
+ "series": "Second Look",
+ "title": "The UFO That Was Not Fast",
+ "hook": "Watch it race over the sea. Then do the maths.",
+ "claim": "Was the object in the Go Fast video moving at impossible speed?",
+ "verdict": "Ruled out",
+ "narrator": "d",
+ "mood": "tense",
+ "remake_of": "lf-ufo-files-c3, lf-ufo-files",
+ "format": "school triangles",
+ "beats": [
+  {
+   "say": "This is one of the most famous UFO videos ever. The thing races over the sea. Or does it?"
+  },
+  {
+   "say": "January {2015|twenty fifteen}. A US Navy jet films a small pale dot. The camera locks on, and the crew cheer."
+  },
+  {
+   "say": "Now, sit on a train. A cow shoots past your window. But the cow is standing still. You are moving."
+  },
+  {
+   "say": "The numbers are right there on the screen. The angle. The distance. The height of the jet. Draw the triangle, and you get the height of the dot."
+  },
+  {
+   "say": "It is not down by the water. It is about four kilometres up. Roughly halfway to the jet."
+  },
+  {
+   "say": "So the sea slides past behind it, like that field. And up there, the wind blew at about {110|a hundred and ten} kilometres an hour."
+  },
+  {
+   "say": "In {2025|twenty twenty-five}, the Pentagon's UFO office agreed: nothing strange about the speed."
+  },
+  {
+   "say": "Impossible speed? Ruled out. But what was it? A metre across, or less. They could not say."
+  },
+  {
+   "say": "So next time something flies past, ask one thing. Which of us is moving?"
+  }
+ ],
+ "caption": "The Go Fast video looks like an object racing over the sea. The numbers on the screen say it was about four kilometres up, where the wind alone blew at about 110 km/h. What it was, nobody could say. Have you ever been fooled by your own speed?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#UFO #UAP #GoFast #Physics #WeighItYourself",
+ "sources": "AARO, Go Fast case resolution, 6 February 2025 · NASA UAP independent study team report, September 2023",
+ "engine": "engine-second"
+}

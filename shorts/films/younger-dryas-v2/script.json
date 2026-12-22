@@ -1,0 +1,46 @@
+{
+ "id": "younger-dryas-v2",
+ "code": "23.45",
+ "series": "Second Look",
+ "title": "Did a Comet Bring Back the Ice Age?",
+ "hook": "The platinum arrived late.",
+ "claim": "Did a comet trigger the Younger Dryas cold?",
+ "verdict": "Awaiting discovery",
+ "narrator": "a",
+ "mood": "tense",
+ "remake_of": "lf-sky-fell",
+ "format": "the late suspect",
+ "say_as": {
+  "Dryas": "Dry-us"
+ },
+ "beats": [
+  {
+   "say": "The Ice Age was ending. Then, almost overnight, it came back."
+  },
+  {
+   "say": "About {12,900|twelve thousand nine hundred} years ago, the north froze again. Greenland lost some nine degrees. It lasted for twelve hundred years."
+  },
+  {
+   "say": "In {2007|two thousand and seven}, a team pointed at the sky. A comet, they said, broke up over North America. Fires. Floods. A new winter."
+  },
+  {
+   "say": "They had clues. A thin dark layer, with tiny beads of melted glass. And later, a jump of platinum in Greenland's ice. Space rocks are rich in it."
+  },
+  {
+   "say": "But ice has pages, and you can count them. In {2025|twenty twenty-five}, scientists did. The platinum lands about {45|forty-five} years after the cold began."
+  },
+  {
+   "say": "And it kept falling, for fourteen years. A comet is over in a flash. A volcano can go on and on. They suspect one in Iceland."
+  },
+  {
+   "say": "A comet that froze the world? Awaiting discovery. No crater of that age has been found."
+  },
+  {
+   "say": "Something did flip the climate, within one lifetime. If it wasn't the sky, what would you suspect?"
+  }
+ ],
+ "caption": "The platinum in Greenland's ice was the comet's best clue. In 2025 a team counted the layers again: it lands about 45 years after the cold began, and falls for 14 years. That looks more like a volcano. So what froze the world?\n\nVerdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#YoungerDryas #IceAge #Comet #Climate #WeighItYourself",
+ "sources": "Green et al. 2025, PLOS One (doi:10.1371/journal.pone.0331811) · Firestone et al. 2007, PNAS (doi:10.1073/pnas.0706977104) · Petaev et al. 2013, PNAS",
+ "engine": "engine-second"
+}

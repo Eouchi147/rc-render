@@ -1,0 +1,49 @@
+{
+ "id": "hypogeum-v2",
+ "code": "23.42",
+ "series": "Second Look",
+ "title": "The Room That Answers Back",
+ "hook": "Say one low word down here.",
+ "claim": "Was the Hypogeum of Malta built for sound?",
+ "verdict": "Open question",
+ "narrator": "a",
+ "mood": "tense",
+ "remake_of": "cymatic-temples, temple-acoustics",
+ "format": "a voice in the dark",
+ "say_as": {
+  "Hypogeum": "High-po-jee-um"
+ },
+ "beats": [
+  {
+   "say": "Say one low word in this room, and the rock keeps on saying it."
+  },
+  {
+   "say": "This is the Hypogeum, in Malta. Three floors, cut underground by hand, about five thousand years ago. It held the bones of some seven thousand people."
+  },
+  {
+   "say": "In one chamber, somebody carved a niche into the wall. And painted the ceiling with red spirals."
+  },
+  {
+   "say": "Put a deep voice in there, and the whole place wakes up. Sound engineers measured it: around {72|seventy-two} hertz, as low as a double bass. In places, the echo rolls for up to sixteen seconds."
+  },
+  {
+   "say": "So did ancient people do more with sound? Lift stones, even? The most that sound in air has held up is about half a gram."
+  },
+  {
+   "say": "But an echo that long is no small thing. Imagine it in the dark, with a fire, and all those bones."
+  },
+  {
+   "say": "Was it planned? Cut any big smooth cave, and you get an echo for free."
+  },
+  {
+   "say": "A room built for sound? Open question."
+  },
+  {
+   "say": "Lights out. Seven thousand dead. One low voice. Would you answer it?"
+  }
+ ],
+ "caption": "In an underground burial place in Malta, a low voice makes the rock ring, and the echo can roll for up to 16 seconds. The bones of some 7,000 people were found there. Built for sound, or a lucky cave? And would you answer?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Hypogeum #Malta #Sound #Mystery #WeighItYourself",
+ "sources": "Till 2017, Antiquity 91 (Hal Saflieni) · Debertolis et al. 2015, archaeoacoustic analysis · Zammit 1910",
+ "engine": "engine-second"
+}

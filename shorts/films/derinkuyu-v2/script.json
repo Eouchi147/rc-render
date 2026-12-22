@@ -1,0 +1,46 @@
+{
+ "id": "derinkuyu-v2",
+ "code": "23.48",
+ "series": "Second Look",
+ "title": "The City Behind the Basement Wall",
+ "hook": "He knocked down a wall. There was a city.",
+ "claim": "Was Derinkuyu first dug in the Ice Age?",
+ "verdict": "Awaiting discovery",
+ "narrator": "a",
+ "mood": "warm",
+ "remake_of": "derinkuyu, lf-derinkuyu",
+ "format": "down we go",
+ "say_as": {
+  "Derinkuyu": "Derrin-koo-yoo"
+ },
+ "beats": [
+  {
+   "say": "In {1963|nineteen sixty-three}, a man in Turkey knocked down a wall in his basement. Behind it was a city."
+  },
+  {
+   "say": "This is Derinkuyu. It goes down {85|eighty-five} metres. Stables, wells, kitchens, chapels. More than fifty shafts for air."
+  },
+  {
+   "say": "You do not build a city like this. You take away everything that is not a room. The rock is old volcanic ash, soft enough for a hand tool."
+  },
+  {
+   "say": "And it locks, from the inside. A great stone wheel rolls across the tunnel, and only the people behind it can roll it back."
+  },
+  {
+   "say": "Who were they hiding from? From the {700s|seven hundreds}, armies raided these plains again and again. Whole villages went under, with their animals."
+  },
+  {
+   "say": "But how old is the bottom? Some say the Ice Age. The trouble is, you cannot date a hole. Every time somebody widened a room, the old wall was gone."
+  },
+  {
+   "say": "Dug in the Ice Age? Awaiting discovery."
+  },
+  {
+   "say": "People still used it until {1923|nineteen twenty-three}. Forty years later, it was a surprise. So what is behind your wall?"
+  }
+ ],
+ "caption": "In 1963 a man in Turkey broke through a wall in his basement and found a city going down 85 metres, with stables, wells, chapels and doors that lock from the inside. It had been in use only forty years before. What is behind your wall?\n\nVerdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Derinkuyu #Cappadocia #Turkey #Underground #WeighItYourself",
+ "sources": "Bixio et al., Cappadocia underground surveys · UNESCO, Göreme National Park and the Rock Sites of Cappadocia",
+ "engine": "engine-second"
+}

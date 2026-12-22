@@ -1,0 +1,46 @@
+{
+ "id": "antikythera-v2",
+ "code": "23.47",
+ "series": "Second Look",
+ "title": "The Computer in the Shipwreck",
+ "hook": "This lump has gears in it.",
+ "claim": "Was the Antikythera mechanism an ancient Greek computer?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "remake_of": "lf-antikythera",
+ "format": "turn the handle",
+ "beats": [
+  {
+   "say": "This green lump came up from a shipwreck. It is two thousand years old. And it has gears."
+  },
+  {
+   "say": "Sponge divers found the wreck in {1900|nineteen hundred}, off a small Greek island. It was full of statues. At first, nobody cared about the lump."
+  },
+  {
+   "say": "X-rays found thirty gears inside, with teeth cut by hand. And a manual, in letters two millimetres tall."
+  },
+  {
+   "say": "Turn the handle, and the sky moves. The Sun. The Moon, as it grows and shrinks. It warns of eclipses, years ahead. It even tracks the Olympic Games."
+  },
+  {
+   "say": "Nothing this clever turns up again for more than a thousand years."
+  },
+  {
+   "say": "But did it work? In {2025|twenty twenty-five}, scientists rebuilt it inside a computer. It jammed after about four months."
+  },
+  {
+   "say": "They suspect the damage, not the maker. Two thousand years in the sea can bend any gear."
+  },
+  {
+   "say": "A Greek machine that computed the sky? Established. Who built it? Nobody signed."
+  },
+  {
+   "say": "Only one survived. Bronze was money, and old bronze was melted down. So how many more were there?"
+  }
+ ],
+ "caption": "A corroded lump from a Greek shipwreck holds thirty hand-cut gears that tracked the Sun, the Moon, eclipses and the Olympic Games. In 2025 a computer copy jammed after four months, and the damage is the main suspect. How many more were melted down?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Antikythera #AncientGreece #Computer #Engineering #WeighItYourself",
+ "sources": "Freeth et al. 2006, Nature (doi:10.1038/nature05357) · Freeth et al. 2021, Scientific Reports (doi:10.1038/s41598-021-84310-w) · arXiv:2504.00327 (2025)",
+ "engine": "engine-second"
+}

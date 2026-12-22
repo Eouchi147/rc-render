@@ -1,0 +1,46 @@
+{
+ "id": "orion-v2",
+ "code": "23.37",
+ "series": "Second Look",
+ "title": "Test the Orion Map Yourself Tonight",
+ "hook": "Three pyramids. Three stars. One test.",
+ "claim": "Is Giza a map of Orion from 10,500 BCE?",
+ "verdict": "Awaiting discovery",
+ "narrator": "d",
+ "mood": "warm",
+ "remake_of": "orion, lf-orion",
+ "format": "do it yourself",
+ "beats": [
+  {
+   "say": "Three pyramids. Three stars. The same pattern. And you can test it tonight."
+  },
+  {
+   "say": "Find Orion's Belt: three bright stars in a row. Look closely, and one end star steps a little out of line."
+  },
+  {
+   "say": "At Giza, the third pyramid does the same. It is smaller, and it steps aside. In {1989|nineteen eighty-nine}, Robert Bauval said: that is no accident. That is a map."
+  },
+  {
+   "say": "Then came the big claim. The sky turns slowly over the ages. Wind it back to {10,500|ten thousand five hundred} BCE, he said, and the match locks in."
+  },
+  {
+   "say": "Astronomers tried it. Test one: to lay the stars on the pyramids, you have to turn the sky almost upside down."
+  },
+  {
+   "say": "Test two: even in {10,500|ten thousand five hundred} BCE, the angle misses. By about ten degrees."
+  },
+  {
+   "say": "And three different kings built these tombs, one after another."
+  },
+  {
+   "say": "A map from the Ice Age? Awaiting discovery. But they did look up. Egypt's kings hoped to join Orion when they died."
+  },
+  {
+   "say": "So was it a map, or a wish? Go outside, look up, and tell us."
+  }
+ ],
+ "caption": "Find Orion's Belt tonight and look at the third star: it steps out of line, just like the third pyramid at Giza. But to lay one on the other you must turn the sky almost upside down, and the famous date misses by about ten degrees. Map or wish?\n\nVerdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Orion #Giza #Pyramids #Stargazing #WeighItYourself",
+ "sources": "Bauval 1989, Discussions in Egyptology 13 · Fairall 1999, Astronomy and Geophysics 40 · Krupp 1997, Sky and Telescope",
+ "engine": "engine-second"
+}

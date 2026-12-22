@@ -1,0 +1,49 @@
+{
+ "id": "garamantes-v2",
+ "code": "23.36",
+ "series": "Second Look",
+ "title": "The Kingdom That Drank the Ice Age",
+ "hook": "Towns, vineyards and pyramids. In the Sahara.",
+ "claim": "Did the Garamantes run out of fossil water?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "bright",
+ "remake_of": "garamantes",
+ "format": "the savings account",
+ "say_as": {
+  "Garamantes": "Garra-man-teez"
+ },
+ "beats": [
+  {
+   "say": "This kingdom sat in the middle of the Sahara, with towns, crops and pyramids. And it ran on rain that had fallen thousands of years before."
+  },
+  {
+   "say": "They were the Garamantes, in today's Libya. Rome called them barbarians."
+  },
+  {
+   "say": "Their trick was under the sand. They dug sloping tunnels, by hand, to where the old water lay. It ran out to the fields by itself. No pump."
+  },
+  {
+   "say": "Archaeologists have traced about {750|seven hundred and fifty} kilometres of them. That is like Paris to Marseille, underground, with a pick."
+  },
+  {
+   "say": "And they were lucky. In {2023|twenty twenty-three}, a water scientist called the rock beneath them a world-class aquifer."
+  },
+  {
+   "say": "But no new rain was filling it. With every harvest, the water sank a little. One by one, the tunnels ran dry. It was a savings account with no salary."
+  },
+  {
+   "say": "Trade moved away too. So the water may not be the only culprit."
+  },
+  {
+   "say": "A kingdom that drank itself dry? Plausible."
+  },
+  {
+   "say": "Today, whole countries pump water just as old. How long do you think our account will last?"
+  }
+ ],
+ "caption": "In the middle of the Sahara, the Garamantes dug about 750 kilometres of tunnels by hand to reach water from a wetter age. It kept towns and fields alive for centuries. Then the water sank. How long will our own account last?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Garamantes #Libya #Sahara #Water #WeighItYourself",
+ "sources": "Schwartz et al. 2023, Geological Society of America meeting · Wilson and Mattingly, The Archaeology of Fazzan · Live Science, October 2023",
+ "engine": "engine-second"
+}

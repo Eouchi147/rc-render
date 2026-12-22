@@ -1,0 +1,43 @@
+{
+ "id": "gobero-v2",
+ "code": "23.27",
+ "series": "Second Look",
+ "title": "Buried on Flowers in the Green Sahara",
+ "hook": "A mother? A sister? They were holding hands.",
+ "claim": "Were the two peoples of Gobero one family line, or two?",
+ "verdict": "Open question",
+ "narrator": "f",
+ "mood": "warm",
+ "remake_of": "gobero",
+ "format": "a quiet story",
+ "beats": [
+  {
+   "say": "A woman and two children were buried in the Sahara, holding each other. On a bed of flowers."
+  },
+  {
+   "say": "It was about {5,300|five thousand three hundred} years ago, at Gobero, in Niger. And it was no desert. There was a lake here, with fish, hippos and crocodiles."
+  },
+  {
+   "say": "In the year two thousand, a team looking for dinosaurs walked into its cemetery. About two hundred graves."
+  },
+  {
+   "say": "First came fishers, with harpoons, nearly ten thousand years ago. Then the lake dried up. For about a thousand years, nobody was buried here at all."
+  },
+  {
+   "say": "When the water came back, so did people, now with cattle. One girl wore a bracelet cut from hippo tusk."
+  },
+  {
+   "say": "How do we know about the flowers? Pollen. It was still under them, long after the petals had gone."
+  },
+  {
+   "say": "Were the fishers and the herders one people, or two? Their skulls said two. In {2026|twenty twenty-six}, their teeth said: hard to tell apart. Open question."
+  },
+  {
+   "say": "But somebody laid those flowers, and closed those hands. Who do you think they were to each other?"
+  }
+ ],
+ "caption": "In the Sahara, 5,300 years ago, a woman and two children were buried hand in hand on flowers. There was a lake then, with hippos in it. We know about the flowers because the pollen stayed. Who do you think they were to each other?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Gobero #GreenSahara #Niger #Archaeology #WeighItYourself",
+ "sources": "Sereno et al. 2008, PLOS ONE (doi:10.1371/journal.pone.0002995) · dental study of the Gobero burials, 2026",
+ "engine": "engine-second"
+}

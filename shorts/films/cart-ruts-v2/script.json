@@ -1,0 +1,46 @@
+{
+ "id": "cart-ruts-v2",
+ "code": "23.38",
+ "series": "Second Look",
+ "title": "Malta’s Stone Railway, Finally Mapped",
+ "hook": "2,628 tracks. No rails.",
+ "claim": "Were Malta’s cart ruts worn by carts in historic times?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "remake_of": "cart-ruts",
+ "format": "new this autumn",
+ "beats": [
+  {
+   "say": "Malta looks as if somebody ran a railway across it, and then took away the rails."
+  },
+  {
+   "say": "These are the cart ruts: pairs of grooves, deep in rock. They cross, they tangle, they run off cliffs."
+  },
+  {
+   "say": "The guesses went wild. Roads from the Ice Age. One geologist dated tracks like these to {12|twelve} million years ago. But he had dated the rock, not the road."
+  },
+  {
+   "say": "Then, in {2026|twenty twenty-six}, a researcher at the University of Malta put them all together. Drones, maps, {228|two hundred and twenty-eight} sites, {2,628|two thousand six hundred and twenty-eight} tracks."
+  },
+  {
+   "say": "Seen all at once, they go places. Quarries. Farms. Harbours."
+  },
+  {
+   "say": "And most seem far younger than people thought: from about {700|seven hundred} BCE to the end of the Byzantine age."
+  },
+  {
+   "say": "But how can a cart cut rock? Wet limestone softens. Each trip bites a little deeper. When the axle scrapes, you start a new line."
+  },
+  {
+   "say": "Old roads, made by carts? Strong evidence. An exact date for each one? Not yet."
+  },
+  {
+   "say": "So what will people make of our roads, in two thousand years?"
+  }
+ ],
+ "caption": "This autumn a researcher in Malta mapped 2,628 cart tracks at 228 sites. Seen together, they lead to quarries, farms and harbours, and most seem to be from Phoenician to Byzantine times, not the Stone Age. What will people make of our roads?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Malta #CartRuts #Archaeology #NewStudy #WeighItYourself",
+ "sources": "Grima 2026, Journal of Archaeological Science: Reports (doi:10.1016/j.jasrep.2026.106134) · University of Malta, November 2026 · Mottershead et al. 2008, Antiquity",
+ "engine": "engine-second"
+}

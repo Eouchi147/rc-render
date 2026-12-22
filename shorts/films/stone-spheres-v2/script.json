@@ -1,0 +1,46 @@
+{
+ "id": "stone-spheres-v2",
+ "code": "23.46",
+ "series": "Second Look",
+ "title": "Hundreds of Perfect Stone Balls",
+ "hook": "They were clearing jungle for bananas.",
+ "claim": "Do the stone spheres of Costa Rica point at the sky?",
+ "verdict": "Awaiting discovery",
+ "narrator": "d",
+ "mood": "warm",
+ "remake_of": "diquis-spheres",
+ "format": "a sentence, shuffled",
+ "say_as": {
+  "Diquís": "Dee-kees"
+ },
+ "beats": [
+  {
+   "say": "They were clearing the jungle to plant bananas. And they kept hitting stone balls."
+  },
+  {
+   "say": "Costa Rica, the {1930s|nineteen thirties}. Over three hundred are known today. Some are small as an orange. Some are taller than your door."
+  },
+  {
+   "say": "How do you make a perfect ball without metal? Slowly. Hit it with a harder stone. Check. Hit again. Rub it smooth."
+  },
+  {
+   "say": "The people of the Diquís valley did that for about nine hundred years. The big ones stood where the chiefs lived."
+  },
+  {
+   "say": "Rumour said there was gold inside. So treasure hunters blew some up. Inside, there was stone."
+  },
+  {
+   "say": "Others saw lines, pointing at the sunrise, or across the ocean. But almost every ball had been moved, to gardens and lawns, before anyone drew a map. It is a sentence with the words shuffled."
+  },
+  {
+   "say": "Stones that point at the sky? Awaiting discovery. A few still lie where they were left, and nobody has published the test."
+  },
+  {
+   "say": "Maybe they just said: look how much time I can spend on a ball. What would you put on your lawn?"
+  }
+ ],
+ "caption": "Workers clearing jungle for bananas in Costa Rica kept hitting stone balls. More than 300 are known, some taller than a door. Almost all were moved before anyone mapped them, so any message is a shuffled sentence. What do you think they were for?\n\nVerdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#CostaRica #StoneSpheres #Diquis #Mystery #WeighItYourself",
+ "sources": "UNESCO, Precolumbian Chiefdom Settlements with Stone Spheres of the Diquís · Hoopes, University of Kansas · Fernández and Quintanilla 2003",
+ "engine": "engine-second"
+}

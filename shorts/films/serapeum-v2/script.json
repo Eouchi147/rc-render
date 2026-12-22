@@ -1,0 +1,50 @@
+{
+ "id": "serapeum-v2",
+ "code": "23.31",
+ "series": "Second Look",
+ "title": "24 Giant Boxes for Dead Bulls",
+ "hook": "Sixty tonnes. For a bull.",
+ "claim": "Were the giant boxes of the Serapeum made for the Apis bulls?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "tense",
+ "remake_of": "serapeum",
+ "format": "three checks",
+ "say_as": {
+  "Serapeum": "Serra-pee-um",
+  "Khabash": "Kah-bash"
+ },
+ "beats": [
+  {
+   "say": "There are twenty-four giant stone boxes in a tunnel under Egypt. And each one, we are told, was for a dead bull."
+  },
+  {
+   "say": "This is the Serapeum, at Saqqara. The biggest box, with its lid, may weigh {62|sixty-two} tonnes. About ten elephants."
+  },
+  {
+   "say": "In {1851|eighteen fifty-one}, a French archaeologist got in. The big boxes had been robbed. So people ask: were they really for bulls? One engineer put a steel edge on the stone. Machine flat, he said."
+  },
+  {
+   "say": "Check one: names. Three boxes carry kings. Amasis, Cambyses, Khabash. Sixth to fourth century BCE."
+  },
+  {
+   "say": "Check two: bulls. In older tombs next door, untouched, lay the bulls themselves, with jars and gold."
+  },
+  {
+   "say": "Check three: flat stone. Rub two slabs together with wet sand, and the high spots vanish. Slow, but it works."
+  },
+  {
+   "say": "And one box never arrived. It is still parked in the corridor."
+  },
+  {
+   "say": "Made for the bulls? Strong evidence. How they turned that weight in there? Still argued."
+  },
+  {
+   "say": "Nobody has published a full scan of all twenty-four. What would you expect it to show?"
+  }
+ ],
+ "caption": "Twenty-four stone boxes, one of them about 62 tonnes with its lid, sit in a tunnel in Egypt. Three carry the names of kings. One was never delivered, and is still parked in the corridor. Bulls or lost machines: what would a full scan show?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Serapeum #Saqqara #AncientEgypt #Mystery #WeighItYourself",
+ "sources": "Mariette 1882, Le Sérapéum de Memphis · Serapeum of Saqqara, Greater Vaults inventory · Dunn 2010, Lost Technologies of Ancient Egypt (the claim)",
+ "engine": "engine-second"
+}

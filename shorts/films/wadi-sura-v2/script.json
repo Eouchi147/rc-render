@@ -1,0 +1,49 @@
+{
+ "id": "wadi-sura-v2",
+ "code": "23.28",
+ "series": "Second Look",
+ "title": "The Tiny Hands That Are Not Human",
+ "hook": "Look closely at these hands.",
+ "claim": "What do the swimmers of Wadi Sura show?",
+ "verdict": "Open question",
+ "narrator": "a",
+ "mood": "tense",
+ "remake_of": "wadi-sura",
+ "format": "look closer",
+ "say_as": {
+  "Sura": "Soora"
+ },
+ "beats": [
+  {
+   "say": "Look closely at these tiny hands on the wall of a cave. They are not human."
+  },
+  {
+   "say": "The cave is in the driest corner of Egypt. It was found in {2002|two thousand and two}, with more than five thousand painted figures inside."
+  },
+  {
+   "say": "Thirteen of the hands are smaller than a newborn's. In {2016|twenty sixteen}, researchers measured real babies to check. No match."
+  },
+  {
+   "say": "The best fit is a reptile. Perhaps the foot of a desert lizard, or of a young crocodile."
+  },
+  {
+   "say": "Not far away is the Cave of Swimmers. Little people, floating, arms out. In a place where it almost never rains."
+  },
+  {
+   "say": "One idea: there was water once, and they swam. The other idea is darker. These are the dead, drifting in the waters before the world began."
+  },
+  {
+   "say": "Egypt's tombs tell that story too, but thousands of years later. Can an idea live that long?"
+  },
+  {
+   "say": "Swimmers, or the dead? Open question."
+  },
+  {
+   "say": "And somebody held a reptile's foot to the rock, blew paint around it, and set it among human hands. What do you think it was for?"
+  }
+ ],
+ "caption": "Thirteen tiny hand stencils in an Egyptian cave are smaller than a newborn's. Researchers measured real babies to check, and the best match was a reptile's foot. Nearby, painted people float in a desert. Were they swimming, or dead?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WadiSura #RockArt #Egypt #Sahara #WeighItYourself",
+ "sources": "Honoré et al. 2016, Journal of Archaeological Science: Reports · Kuper 2013, Wadi Sura: The Cave of Beasts",
+ "engine": "engine-second"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "vinland-v2",
+ "code": "23.30",
+ "series": "Second Look",
+ "title": "The Viking Map Was Fake. The Vikings Were Not.",
+ "hook": "One of these was a forgery.",
+ "claim": "Did Norse people reach America before Columbus?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "remake_of": "vinland, lf-vinland",
+ "format": "fake or real",
+ "beats": [
+  {
+   "say": "The famous Viking map of America was a fake. The Viking stories were not."
+  },
+  {
+   "say": "In {1965|nineteen sixty-five}, Yale University showed the world a map. Medieval, it said. With a piece of America on it."
+  },
+  {
+   "say": "The ink gave it away. It holds a white pigment first made in the {1920s|nineteen twenties}. Like a plastic bottle in a Viking grave."
+  },
+  {
+   "say": "But five years earlier, a couple from Norway had tried something simpler. They read the old sagas, and went looking."
+  },
+  {
+   "say": "At the tip of Newfoundland, a local fisherman showed them some bumps in the grass. Under the grass: Viking halls, iron nails, and a bronze pin."
+  },
+  {
+   "say": "The year? {1021|ten twenty-one}. A storm on the Sun had marked every tree on Earth, and you just count the rings from there."
+  },
+  {
+   "say": "And butternuts. They do not grow that far north. So somebody sailed on, further south, and came back with nuts."
+  },
+  {
+   "say": "Vikings in America, centuries before Columbus? Established."
+  },
+  {
+   "say": "But the sagas speak of a land of grapes, and nobody has found it. Where would you look?"
+  }
+ ],
+ "caption": "Yale's medieval Viking map of America turned out to have 1920s ink on it. Meanwhile a Norwegian couple followed the sagas to Newfoundland, and a fisherman showed them some bumps in the grass. The date is now exact: 1021. So where was the land of grapes?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Vikings #Vinland #LAnseAuxMeadows #History #WeighItYourself",
+ "sources": "Kuitems et al. 2022, Nature (doi:10.1038/s41586-021-03972-8) · Yale University, Vinland Map analysis, 2021 · Parks Canada, L’Anse aux Meadows",
+ "engine": "engine-second"
+}

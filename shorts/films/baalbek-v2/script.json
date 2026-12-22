@@ -1,0 +1,49 @@
+{
+ "id": "baalbek-v2",
+ "code": "23.33",
+ "series": "Second Look",
+ "title": "The Stone They Never Moved",
+ "hook": "As heavy as 270 elephants.",
+ "claim": "Did Roman builders set the giant stones of Baalbek?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "bright",
+ "remake_of": "baalbek, lf-impossible-stones",
+ "format": "how would you move it",
+ "say_as": {
+  "Baalbek": "Bahl-bek"
+ },
+ "beats": [
+  {
+   "say": "Somebody cut a stone as heavy as {270|two hundred and seventy} elephants. And then they left it there."
+  },
+  {
+   "say": "This is Baalbek, in Lebanon. The block weighs about {1,650|sixteen hundred and fifty} tonnes, and it has never left the quarry."
+  },
+  {
+   "say": "Up the road, three of its little sisters made it. Eight hundred tonnes each, side by side in a temple wall."
+  },
+  {
+   "say": "No Roman writer boasts about them. So, are they older than Rome?"
+  },
+  {
+   "say": "Archaeologists looked. Below the temple is an older terrace, built of ordinary blocks. The giants wrap around the outside. So the giants came later."
+  },
+  {
+   "say": "And how do you move one? You don't lift. You pull. In {1977|nineteen seventy-seven}, an architect did the sums with Roman tools: a wooden track, ropes, six winches, {144|a hundred and forty-four} people."
+  },
+  {
+   "say": "Then somebody wanted a block twice that size. And that is where it stopped."
+  },
+  {
+   "say": "Romans did it? Strong evidence. Roman pottery under the three giants would settle it."
+  },
+  {
+   "say": "One of the biggest stones ever cut is still waiting for its ride. How would you move it?"
+  }
+ ],
+ "caption": "In a quarry in Lebanon lies a cut stone of about 1,650 tonnes. Three smaller ones, 800 tonnes each, did reach the temple. An architect worked out how: a track, ropes, six winches and 144 people. So how would you move the big one?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Baalbek #Lebanon #RomanEmpire #Engineering #WeighItYourself",
+ "sources": "Adam 1977, Syria 54 · German Archaeological Institute, Baalbek project, 2014 · Lohmann 2017, Das Jupiterheiligtum in Baalbek",
+ "engine": "engine-second"
+}

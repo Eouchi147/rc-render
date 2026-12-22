@@ -1,0 +1,43 @@
+{
+ "id": "nabta-playa-v2",
+ "code": "23.26",
+ "series": "Second Look",
+ "title": "The Stones That Caught the Sun in the Sahara",
+ "hook": "Older than Stonehenge. In the middle of the desert.",
+ "claim": "Was Nabta Playa the first observatory?",
+ "verdict": "Mixed record",
+ "narrator": "d",
+ "mood": "warm",
+ "remake_of": "nabta-playa",
+ "format": "look through the gap",
+ "beats": [
+  {
+   "say": "Before Stonehenge, before the pyramids, somebody in the Sahara set up stones to catch the Sun."
+  },
+  {
+   "say": "This is Nabta Playa, in southern Egypt. Bare desert, today. But about seven thousand years ago, summer rain filled a lake here, and herders came with their cattle."
+  },
+  {
+   "say": "They left a stone circle, only four metres wide. You could cross it in five steps."
+  },
+  {
+   "say": "Through one pair of gaps, you face north. Through the other, the midsummer sunrise. That was about when the rains came."
+  },
+  {
+   "say": "Nearby, they gave a cow its own tomb, in a chamber lined with clay."
+  },
+  {
+   "say": "Then the claims grew. Lines to bright stars. A map of Orion. But stars drift over the centuries. Those lines fit the sky of about fifteen hundred years before the stones went up."
+  },
+  {
+   "say": "The first observatory? Mixed record. The Sun lines hold up. The star maps do not."
+  },
+  {
+   "say": "No writing. No metal. Just patience, and a good look at the sunrise. If you had to mark one day a year in stone, which would it be?"
+  }
+ ],
+ "caption": "Seven thousand years ago, cattle herders in the Sahara built a stone circle you could cross in five steps. One gap points north. The other catches the midsummer sunrise. The star maps people add to it are another story. Which day of the year would you mark in stone?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#NabtaPlaya #Sahara #AncientEgypt #Astronomy #WeighItYourself",
+ "sources": "Malville et al. 1998, Nature 392 (doi:10.1038/33131) · Malville et al. 2007, African Skies · Wendorf and Schild 2001, Holocene Settlement of the Egyptian Sahara",
+ "engine": "engine-second"
+}

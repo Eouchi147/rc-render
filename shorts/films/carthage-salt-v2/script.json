@@ -1,0 +1,46 @@
+{
+ "id": "carthage-salt-v2",
+ "code": "23.35",
+ "series": "Second Look",
+ "title": "Rome Never Salted Carthage",
+ "hook": "Everybody knows it. Nobody wrote it.",
+ "claim": "Did Rome salt the earth of Carthage?",
+ "verdict": "Ruled out",
+ "narrator": "f",
+ "mood": "tense",
+ "remake_of": "carthage-salt, lf-carthage",
+ "format": "follow the rumour",
+ "beats": [
+  {
+   "say": "Rome burned Carthage, and salted the earth so nothing would ever grow. Everybody knows that. No ancient writer says it."
+  },
+  {
+   "say": "The city fell in {146|one forty-six} BCE. The ancient accounts have fire, slavery and ruin. And not one grain of salt."
+  },
+  {
+   "say": "So follow the rumour backwards. In {1930|nineteen thirty}, a famous history book has the salt."
+  },
+  {
+   "say": "In {1299|twelve ninety-nine}, a pope has it. He had just destroyed a town called Palestrina. He boasted that he had ploughed it, like Carthage of old, and sown it with salt."
+  },
+  {
+   "say": "Over the centuries, the two stories ran together."
+  },
+  {
+   "say": "The ground never agreed. Within about a century, Rome rebuilt Carthage, and it grew into one of the greatest cities of the empire."
+  },
+  {
+   "say": "What they did find is better. A round harbour, with sheds for about {170|a hundred and seventy} warships. The peace treaty allowed ten."
+  },
+  {
+   "say": "Salted earth? Ruled out."
+  },
+  {
+   "say": "So which story do you know by heart, that nobody ever wrote down?"
+  }
+ ],
+ "caption": "No ancient account of the fall of Carthage mentions salt. A pope boasted of ploughing and salting a town in 1299, and somewhere along the way the stories merged. The real find is a harbour with sheds for about 170 warships, when the treaty allowed ten. Which story do you know that nobody wrote down?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Carthage #Rome #Tunisia #HistoryMyths #WeighItYourself",
+ "sources": "Ridley 1986, Classical Philology 81 · Warmington 1988, Classical Philology 83 · Hurst 1994, Excavations at Carthage: The Circular Harbour",
+ "engine": "engine-second"
+}
