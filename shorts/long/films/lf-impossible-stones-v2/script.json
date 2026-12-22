@@ -1,0 +1,556 @@
+{
+ "id": "lf-impossible-stones-v2",
+ "code": "23.71",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "The heaviest thing you ever moved?",
+ "title": "One Item. It Is a Bit Heavy.",
+ "yt_title": "One Item. It Is a Bit Heavy. (Impossible Stones)",
+ "hook": "You called the moving company?",
+ "claim": "Did ancient builders need a lost machine to move giant stones?",
+ "verdict": "Ruled out",
+ "narrator": "f",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Hello! You called the moving company? Great. I have my clipboard, my belts, and a very good coffee. So, what do we have today? A piano? A big sofa? Just one item, you say. And it is a bit heavy.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Oh. That is not a piano. That is a stone. It is almost twenty metres long. And my little book says that it weighs about {1,650|one thousand six hundred and fifty} tonnes. That is more than a thousand cars. In one piece.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "OK. I will not say no. In my job, we never say no. But I have some questions. Who ordered this? How did they move the other ones? And why does everybody on television say that it was impossible?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The quote",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, the address. We are in Baalbek, in Lebanon. About two thousand years ago, this was a Roman town, with a really huge temple for Jupiter. And in the wall under that temple, there are three famous stones.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Each one is about nineteen metres long. That is almost two buses. The old books say eight hundred tonnes for each.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The German team that works here says, more like a thousand. And they are not on the ground. They are up in the wall, on top of other big stones.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And here in the quarry, less than one kilometre away, there are three more, and they are even bigger. The biggest one was only found in {2014|twenty fourteen}.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It was under the ground, next to its sister. Can you imagine? You lose your keys. They lost sixteen hundred tonnes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The sister has a funny name. She is the Stone of the Pregnant Woman. In one old story, a pregnant woman told the whole town, I know how to move this stone.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But first, you must feed me until the baby comes. So they did. And after that, she said, sorry, I have no idea. Honestly, she is the best business woman in this film.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Who ordered this?",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Now, my form says, name of the customer. And here people fight. The writer Graham Hancock asks a fair question. Are the giant stones older than the Roman temple on top?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The Romans did not use stones like this in other places. And no Roman that we know ever wrote, look what we did!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So let us look at the evidence. You cannot ask the stone how old it is. The rock is millions of years old.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is like asking me how old my truck is, and I tell you the age of the metal. You have to ask, what did the workers leave here?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The first thing. Inside the big platform, there is a smaller, older one, from normal stones. The big one goes around it. It is like a coat over a shirt. You do not put on the coat first.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Second, in the quarry, they found some broken pots. They are from early Roman times.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And third, the new giant, from {2014|twenty fourteen}, is just as long as the stones in the wall. It was for the next row. But nobody ever came to take it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Is that a perfect answer? No. We do not have a receipt. But everything that we have says the same name. Rome. And under those stones, nobody has found anything that says something else.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The real enemy",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Good. Now, how do we move it? I will tell you a secret from my job. The enemy is not the weight.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is the floor. Push a fridge over a carpet, and you will cry. Put the same fridge on wheels, and a child can do it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The Egyptians knew that. There is a picture in a tomb, and it is almost four thousand years old. A huge statue, about sixty tonnes, is on a sledge.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In front, there are a hundred and seventy-two men with ropes. And one man stands on the front, and he pours water on the sand.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Some people said, that is just a ceremony. But in {2014|twenty fourteen}, scientists tried it, with a small sledge and a box of sand.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "With a little water, the sand gets hard. And you need only half of the power. Half! That man with the water was doing the job of a hundred men.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Or you do not carry it at all. You let it walk. In Hawaii, eighteen people took a copy of an Easter Island statue.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It was more than four tonnes. They pulled it left, and right, and left. And it walked a hundred metres in forty minutes. I have moved sofas that were slower.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The biggest job ever",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "But sixty tonnes is not a thousand. I know. So the Romans had a better toy. It is a big wooden wheel that lies on its side.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "People walk around it, and it pulls the rope. In {1977|nineteen seventy-seven}, a French architect did the maths for Baalbek. Six of these machines, and a hundred and forty-four people. For eight hundred tonnes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is on paper. You want to see a real one? Then come to Russia. In {1770|seventeen seventy}, they moved a stone to Saint Petersburg.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It was more than a thousand tonnes. It went about six kilometres over the land. There was no engine. It was before trains.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They waited for winter, so the ground was hard. They put the stone on a sledge, and under the sledge there were balls of bronze, as big as a grapefruit.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Four hundred people worked for nine months. On a good day, it moved a hundred and fifty metres. And you can still see it today. There is a horse on it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And that stone was heavier than each of the stones in the wall at Baalbek. So, impossible? No. Slow, expensive, and very bad for your back.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What we do not know is the exact way at Baalbek. The quarry is a little higher than the temple, so that helps. In May {2026|twenty twenty-six}, a researcher had a new idea.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Maybe they cut round wheels out of the stone itself, and they rolled it. It is a nice idea. But he says it himself, nobody has tested it yet.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "A box full of parts",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "The next job is in Bolivia. It is almost four thousand metres high, so please breathe slowly. This is Puma Punku. And it looks like somebody opened a very big box of furniture, and then lost the instructions.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There are grey blocks like the letter H, with very sharp corners on the inside. The grey stone comes from the other side of a big lake, about ninety kilometres away.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "How do you do that? In {2002|two thousand and two}, a team made a boat from three thousand bundles of grass. They put a stone of nine tonnes on it. And it arrived.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "On television, they say that it is fifteen thousand years old. That number came from a man who looked at the walls and the sun.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But if you are wrong by a tiny bit, you are wrong by thousands of years. Later, they tested old material from the very bottom, in a laboratory. The answer was the sixth century.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the machines? They poured hot metal into the stones, to hold them together. We know that metal. It is from their own time.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But I will be honest with you. Those sharp corners on the inside? Nobody has found the tool. I looked under the sofa, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "No gap for a knife",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "The last address is in Peru, over the city of Cusco. The wall is as long as four football fields. Some stones are more than a hundred tonnes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They all have different shapes. And they fit so well that you cannot put a knife between them. My kitchen has bigger gaps.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Some people say, the big stones at the bottom are older, and the Incas only put small ones on top. But one Spanish writer asked the people there, about fifteen years after the Incas lost the city.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He wrote about twenty thousand workers. Four thousand cut the stones. Six thousand pulled them with ropes. They worked in turns.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And how did they make them fit? In the eighties, an architect took a round stone from an Inca quarry, like a hammer. In twenty minutes, one side of a small block was flat.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then he put one stone on the other, he looked where they touched, and he hit those places. Again, and again. And it fit.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He also found their road, up to eight metres wide. And next to it, there were about eighty big stones that never arrived. The people there call them tired stones. I love that. Me too, my friend. Me too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, here is my paper for you. Did they need a lost machine? Ruled out. We have seen a bigger stone move, with rope and people.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Are the giants of Baalbek older than Rome? Awaiting discovery. How did they get them up into the wall? Open question.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "How did they cut the corners at Puma Punku? Open question. And did the Incas make that perfect wall with round stones? Strong evidence. A man did it with his own hands.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? One pot under the big stones at Baalbek that is older than Rome. Or a tool.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "One old machine, or one workshop, or one broken drill. If they had all that power, they never forgot anything. And believe me, in my job, people always forget something.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And I think that is the best part. It was not magic, and it was not a machine that we lost. It was thousands of people who worked together, and nobody wrote down their names.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So, the last thing. What is the heaviest thing that you ever moved? Tell me. And this one here? It is still waiting. Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "They needed a lost machine",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "Baalbek's giants older than Rome",
+   "grade": "Awaiting discovery"
+  },
+  {
+   "claim": "How they got into the wall",
+   "grade": "Open question"
+  },
+  {
+   "claim": "How Puma Punku was cut",
+   "grade": "Open question"
+  },
+  {
+   "claim": "Round stones made the Inca wall",
+   "grade": "Strong evidence"
+  }
+ ],
+ "comment_prompt": "What is the heaviest thing you ever moved?",
+ "description": "Hello! You called the moving company? Just one item, you say, and it is a bit heavy. It is 1,650 tonnes. A mover with a clipboard visits the most impossible stones in the world: Baalbek in Lebanon, a tomb in Egypt, a frozen road in Russia, Puma Punku in Bolivia and the giant wall above Cusco. Who ordered these stones, how do you move them, and what do we still not know?\n\n{chapters}\n\nThe verdicts\nThey needed a lost machine: Ruled out\nBaalbek's giants are older than Rome: Awaiting discovery\nHow they got up into the wall: Open question\nHow Puma Punku was cut: Open question\nRound stones made the Inca wall: Strong evidence\n\nWhat would change our minds: something older than Rome from under the big stones at Baalbek, or one tool, one workshop or one broken drill from a lost technology.\n\nSources\nScavo, A. 2026, The Rolling Flange Hypothesis\nArchaeology magazine\nWikipedia, Baalbek Stones\nWikipedia, Bronze Horseman\nvan Ess, M. 2015, Baalbek, Libanon\nGerman Archaeological Institute\nLohmann, D. 2010, Giant Strides towards Monumentality\nAdam, J.-P. 1977, À propos du trilithon de Baalbek\nThe Short 'baalbek'\nWiegand, Th.\nHancock, G. 2015, Magicians of the Gods\nMottershead, D., Pearson, A. & Schaefer, M. 2008, The cart ruts of Malta\nNewberry, P. E. 1895, El Bersheh Part I\nHabachi, L. 1984, The Obelisks of Egypt\nDziedzic, article on ancient heavy transport, bibliotekanauki.pl article 1683708\nLive Science, 24 October 2012, Easter Island statues may have 'walked'\nNosonovsky, M., 'Carrying water by the house of eternity', or again about Djehutihotep's tomb painting of 'earliest water lubrication'\nFall et al. 2014, doi:10.1103/PhysRevLett.112.175502\nLipo et al. 2025, doi:10.1016/j.jas.2025.106383\nLipo et al. 2013, doi:10.1016/j.jas.2012.09.029\nCarburi, M. 1777, Monument élevé à la gloire de Pierre-le-Grand, ou relation des travaux et des moyens mécaniques qui ont été employés pour\nGuinness World Records, Largest stone moved by manpower alone\nVranich, A. 1999, Interpreting the meaning of ritual spaces\nVranich 2018, doi:10.1186/s40494-018-0231-0\nLechtman, H. 1998, Architectural cramps at Tiwanaku\nPonce Sanginés, C., Castaños Echazú, A., Ávila Salinas, W. & Urquidi Barrau, F. 1971, Procedencia de las areniscas utilizadas en el templo p\nProtzen, J.-P. & Nair, S. E. 1997, Who Taught the Inca Stonemasons Their Skills? A Comparison of Tiahuanaco and Inca Cut-Stone Masonry, Jour\nProtzen, J.-P. & Nair, S. E. 2013, The Stones of Tiahuanaco\nPosnansky, A. 1945, Tihuanacu\nHancock, G. 1995, Fingerprints of the Gods\nProtzen, J.-P. 1985, Inca Quarrying and Stonecutting, Journal of the Society of Architectural Historians 44\nProtzen, J.-P. 1986, Inca Stonemasonry, Scientific American 254\nCieza de León, P. de, c. 1553, El señorío de los Incas\nBauer, B. S. 2004, Ancient Cuzco\nHemming, J. & Ranney, E. 1982, Monuments of the Incas",
+ "caption": "You called the moving company? One item. A bit heavy. 1,650 tonnes. We asked how people moved the biggest stones on Earth: with water on the sand, with bronze balls as big as a grapefruit, with a boat made of grass, and with a statue that walks. Did they need a lost machine? What is the heaviest thing you ever moved? Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Baalbek #PumaPunku #AncientEngineering #Megaliths #History #WeighItYourself",
+ "sources": [
+  "Scavo, A. 2026, The Rolling Flange Hypothesis: A Mechanical Reinterpretation of Trilithon Block Movement at Baalbek, EXARC Journal 2026/2, 29 May 2026 (unreviewed; an idea, not yet tested)",
+  "Archaeology magazine (Archaeological Institute of America), Tiwanaku interactive dig, 2002, the reed boat experiment (about 3,000 bundles, a stone of about nine tonnes)",
+  "Wikipedia, Baalbek Stones (the stories behind the name Stone of the Pregnant Woman; the quarry lies a little higher than the temple)",
+  "Wikipedia, Bronze Horseman (the Thunder Stone: about 400 people, nine months, bronze balls of 13.5 cm, up to 150 m a day)",
+  "van Ess, M. 2015, Baalbek, Libanon: Forschungen im Steinbruch und die Aufarbeitung der Forschungen von 2001-2012, e-Forschungsberichte des Deutschen Archäologischen Instituts 2015 (trilithon blocks 19.6 m, about 1,000 t each; podium planned with three or four courses, two built; the 2014 block cut for the third course; early Roman imperial pottery in the quarry)",
+  "German Archaeological Institute (DAI), Orient Department, press release December 2014 (the 2014 block: 19.6 x 6 x at least 5.5 m, about 1,650 t; the Hajjar al-Hibla abandoned for poor stone quality at one edge), as reported by HeritageDaily and DigVentures, December 2014",
+  "Lohmann, D. 2010, Giant Strides towards Monumentality: The Architecture of the Jupiter Sanctuary in Baalbek/Heliopolis, Bollettino di Archeologia On Line, volume speciale (International Congress of Classical Archaeology, Rome 2008)",
+  "Adam, J.-P. 1977, À propos du trilithon de Baalbek: le transport et la mise en œuvre des mégalithes, Syria 54(1/2): 31-63 (six capstans, 144 men, about 78 t of pull, for a block of about 800 t)",
+  "The Short 'baalbek' (films/f06.py) and its sources: Adam 1977, Lohmann 2010, Abdul Massih 2015, van Ess 2008, Ruprechtsberger 1999 (the older terrace under the podium; the quarry blocks; the Roman silence)",
+  "Wiegand, Th. (ed.) 1921-1925, Baalbek: Ergebnisse der Ausgrabungen und Untersuchungen in den Jahren 1898 bis 1905 (de Gruyter, Berlin)",
+  "Hancock, G. 2015, Magicians of the Gods (Coronet, London)",
+  "Mottershead, D., Pearson, A. & Schaefer, M. 2008, The cart ruts of Malta: an applied geomorphology approach, Antiquity 82 (the Short 'cart-ruts': Koltypin's dating of the rock, not the groove)",
+  "Newberry, P. E. 1895, El Bersheh Part I: The Tomb of Tehuti-hetep, Archaeological Survey of Egypt (Egypt Exploration Fund, London)",
+  "Habachi, L. 1984, The Obelisks of Egypt: Skyscrapers of the Past (American University in Cairo Press), as cited by Dziedzic (statue about 60 t, 172 men, no rollers)",
+  "Dziedzic, article on ancient heavy transport, bibliotekanauki.pl article 1683708 (secondary, citing Habachi 1984)",
+  "Live Science, 24 October 2012, Easter Island statues may have 'walked' (the 2012 experiment at Kualoa Ranch, Hawaii: 4.35 t replica, 18 people, three hemp ropes, 100 m in under an hour)",
+  "Nosonovsky, M., 'Carrying water by the house of eternity', or again about Djehutihotep's tomb painting of 'earliest water lubrication' (University of Wisconsin-Milwaukee): the ritual reading (Newberry) against the engineers' lubrication reading",
+  "Fall, A., Weber, B., Pakpour, M., Lenoir, N., Shahidzadeh, N., Fiscina, J., Wagner, C. & Bonn, D. 2014, Sliding friction on wet and dry sand, Physical Review Letters 112: 175502, doi:10.1103/PhysRevLett.112.175502",
+  "Lipo, C. P. & Hunt, T. L. 2025, The walking moai hypothesis: archaeological evidence, experimental validation, and response to critics, Journal of Archaeological Science 183: 106383, doi:10.1016/j.jas.2025.106383",
+  "Lipo, C. P., Hunt, T. L. & Rapu Haoa, S. 2013, The 'walking' megalithic statues (moai) of Easter Island, Journal of Archaeological Science 40(6): 2859-2866, doi:10.1016/j.jas.2012.09.029",
+  "Carburi, M. 1777, Monument élevé à la gloire de Pierre-le-Grand, ou relation des travaux et des moyens mécaniques qui ont été employés pour transporter à Pétersbourg un rocher (Paris)",
+  "Guinness World Records, Largest stone moved by manpower alone (the Thunder Stone: about 1,500 t estimated, 400 men, about 6 km overland)",
+  "Vranich, A. 1999, Interpreting the meaning of ritual spaces: the temple complex of Pumapunku, Tiwanaku, Bolivia, PhD dissertation, University of Pennsylvania (radiocarbon AD 536-600 from the lowest fill)",
+  "Vranich, A. 2018, Reconstructing ancient architecture at Tiwanaku, Bolivia: the potential and promise of 3D printing, Heritage Science 6: 65, doi:10.1186/s40494-018-0231-0",
+  "Lechtman, H. 1998, Architectural cramps at Tiwanaku: copper-arsenic-nickel bronze, in T. Rehren, A. Hauptmann & J. D. Muhly (eds), Metallurgica Antiqua, Der Anschnitt Beiheft 8: 77-92",
+  "Ponce Sanginés, C., Castaños Echazú, A., Ávila Salinas, W. & Urquidi Barrau, F. 1971, Procedencia de las areniscas utilizadas en el templo precolombino de Pumapunku (Tiwanaku), Academia Nacional de Ciencias de Bolivia, Publicación 22 (sandstone about 10 km; andesite from the Copacabana peninsula, about 90 km)",
+  "Protzen, J.-P. & Nair, S. E. 1997, Who Taught the Inca Stonemasons Their Skills? A Comparison of Tiahuanaco and Inca Cut-Stone Masonry, Journal of the Society of Architectural Historians 56(2): 146-167",
+  "Protzen, J.-P. & Nair, S. E. 2013, The Stones of Tiahuanaco: A Study of Architecture and Construction (Cotsen Institute of Archaeology Press, Los Angeles)",
+  "Posnansky, A. 1945, Tihuanacu: The Cradle of American Man (J. J. Augustin, New York)",
+  "Hancock, G. 1995, Fingerprints of the Gods (Heinemann, London)",
+  "Protzen, J.-P. 1985, Inca Quarrying and Stonecutting, Journal of the Society of Architectural Historians 44(2): 161-182",
+  "Protzen, J.-P. 1986, Inca Stonemasonry, Scientific American 254(2): 94-105",
+  "Cieza de León, P. de, c. 1553, El señorío de los Incas (second part of the Crónica del Perú)",
+  "Bauer, B. S. 2004, Ancient Cuzco: Heartland of the Inca (University of Texas Press, Austin)",
+  "Hemming, J. & Ranney, E. 1982, Monuments of the Incas (Little, Brown, Boston)"
+ ],
+ "facts": [
+  {
+   "fact": "The trilithon blocks are about 19.6 m long and 4.35 m high and, by the German Archaeological Institute's reckoning, weigh about 1,000 t each; the classic estimate (Adam 1977 and most guides) is about 800 t. Sources disagree, and the film says so.",
+   "source": "van Ess 2015, e-Forschungsberichte des DAI; Adam 1977, Syria 54"
+  },
+  {
+   "fact": "The podium of the Temple of Jupiter was planned with three or four courses (13.45 m high); only two were built. The block found in 2014 has the trilithon's length and was cut for the third course.",
+   "source": "van Ess 2015, e-Forschungsberichte des DAI"
+  },
+  {
+   "fact": "Few but well-datable pottery fragments from the quarry point to quarrying in the early Roman imperial period.",
+   "source": "van Ess 2015, e-Forschungsberichte des DAI"
+  },
+  {
+   "fact": "The 2014 block measures 19.6 x 6 x at least 5.5 m and weighs about 1,650 t; it lies beside and partly beneath the Hajjar al-Hibla (Stone of the Pregnant Woman); it is the largest stone block known from antiquity.",
+   "source": "DAI press release, December 2014 (HeritageDaily; DigVentures); van Ess 2015"
+  },
+  {
+   "fact": "The Hajjar al-Hibla (about 1,000 t) was left in the quarry because of poor stone quality along one edge (karst cavities and cracks) that could have broken it in transport; it was never cut free of the bedrock.",
+   "source": "DAI press release, December 2014; van Ess 2015"
+  },
+  {
+   "fact": "The Roman platform of the Temple of Jupiter was raised over an earlier, pre-Roman base (a podium, staircase and foundation walls) that was incorporated into the Roman master plan.",
+   "source": "Lohmann 2010, Bollettino di Archeologia On Line"
+  },
+  {
+   "fact": "Systematic German excavation at Baalbek began in 1898 after the visit of Kaiser Wilhelm II (Otto Puchstein's expedition worked until 1904); the DAI and Lebanon's Directorate General of Antiquities have run a joint programme since 1997.",
+   "source": "Wiegand (ed.) 1921-1925, Baalbek: Ergebnisse der Ausgrabungen und Untersuchungen in den Jahren 1898 bis 1905; DAI Baalbek project (joint programme with the DGA since 1997)"
+  },
+  {
+   "fact": "The tomb painting of the nomarch Djehutihotep at Deir el-Bersha (about 1880 BCE, Middle Kingdom) shows a colossal statue of about 6.8 m, estimated at about 58 to 60 t, on a sledge hauled by 172 men, with a man pouring liquid in front of the sledge. Newberry read the pouring as a ceremonial act; engineers read it as lubrication.",
+   "source": "Newberry 1895; Habachi 1984, as cited by Dziedzic (bibliotekanauki.pl article 1683708: about 60 t, 172 men); Nosonovsky (UWM essay: the ritual and lubrication readings)"
+  },
+  {
+   "fact": "With the right amount of water, desert sand becomes about twice as stiff and the force needed to pull a sledge over it falls by about half (laboratory experiment with a model sledge).",
+   "source": "Fall et al. 2014, Physical Review Letters 112: 175502, doi:10.1103/PhysRevLett.112.175502"
+  },
+  {
+   "fact": "In 2012, at Kualoa Ranch in Hawaii, eighteen people with three hemp ropes rocked a 4.35-tonne concrete replica of an Easter Island moai from side to side and 'walked' it 100 m in about 40 minutes (under an hour).",
+   "source": "Lipo & Hunt 2025, Journal of Archaeological Science 183: 106383, doi:10.1016/j.jas.2025.106383; Lipo, Hunt & Rapu Haoa 2013, doi:10.1016/j.jas.2012.09.029; Live Science, 24 October 2012 (location and ropes)"
+  },
+  {
+   "fact": "The Thunder Stone, a granite boulder estimated at well over 1,000 t (estimates from about 1,250 to 1,500 t and more), was moved about 6 km overland in 1769-1770 by about 400 men, on a sledge running on bronze balls in grooved rails, pulled by capstans; it is the pedestal of the Bronze Horseman in Saint Petersburg.",
+   "source": "Carburi 1777; Guinness World Records (largest stone moved by manpower alone)"
+  },
+  {
+   "fact": "None of Pumapunku's roughly 150 surviving blocks is in its original position; the site was quarried and looted over centuries.",
+   "source": "Vranich 2018, Heritage Science 6: 65, doi:10.1186/s40494-018-0231-0"
+  },
+  {
+   "fact": "In Pumapunku's south canal the I-shaped cramps of copper-arsenic-nickel bronze were cast in place, poured into the sockets.",
+   "source": "Lechtman 1998, Metallurgica Antiqua (Der Anschnitt Beiheft 8)"
+  },
+  {
+   "fact": "Pumapunku's blocks fall into about eleven repeated designs (some in left- and right-handed versions), but blocks of the same design vary in size and are not interchangeable like a true kit; the Tiahuanaco masons' tools remain essentially unknown, except perhaps hammerstones, and the sharp 90-degree interior angles were most likely not made with hammerstones.",
+   "source": "Protzen & Nair 1997, Journal of the Society of Architectural Historians 56(2): 146-167; Protzen & Nair 2013"
+  },
+  {
+   "fact": "Posnansky dated Tiwanaku's Kalasasaya to about 15,000 BCE from the change in the Earth's tilt (obliquity) against the wall's solstice alignment.",
+   "source": "Posnansky 1945, Tihuanacu: The Cradle of American Man"
+  },
+  {
+   "fact": "At an Inca quarry Protzen found 68 hammerstones of 2 to 8 kg; with a 4 kg hammerstone he dressed one face of a small andesite block in about 20 minutes, and fitted blocks by repeated trial lowering, marking and pounding (about 90 minutes for one fit), with results comparable to Inca masonry.",
+   "source": "Protzen 1985, Journal of the Society of Architectural Historians 44(2): 161-182; Protzen 1986, Scientific American 254(2)"
+  },
+  {
+   "fact": "At Kachiqhata, the quarry for Ollantaytambo, Inca access ramps are 4 to 8 m wide, and about 80 abandoned blocks lie along the routes.",
+   "source": "Protzen 1985, Journal of the Society of Architectural Historians 44(2): 161-182"
+  },
+  {
+   "fact": "The hill of Sacsayhuamán was occupied from about 900 CE (the Killke period) before the Incas built the terraces.",
+   "source": "Bauer 2004, Ancient Cuzco"
+  },
+  {
+   "fact": "The rolling flange idea of May 2026: round flanges cut from the block itself; the author calls it speculative but testable, no experiment yet.",
+   "source": "Scavo 2026, EXARC Journal 2026/2 (unreviewed)"
+  },
+  {
+   "fact": "In August and September 2002 a reed boat of about 14 m, made from about 3,000 bundles of totora, carried a stone of about nine tonnes on Lake Titicaca; the project called it a success.",
+   "source": "Archaeology magazine, Tiwanaku interactive dig, 2002"
+  },
+  {
+   "fact": "In one of three stories about the name, a pregnant woman told the people of Baalbek that she could move the stone if they fed her until she gave birth.",
+   "source": "Wikipedia, Baalbek Stones"
+  },
+  {
+   "fact": "The Thunder Stone was moved over frozen ground by about 400 people in nine months, up to 150 m a day, on bronze balls of about 13.5 cm; about 1,250 tonnes when it moved.",
+   "source": "Wikipedia, Bronze Horseman; Carburi 1777"
+  }
+ ],
+ "names": [
+  {
+   "name": "Baalbek",
+   "say": "BAHL-bek (in LEX)"
+  },
+  {
+   "name": "Beqaa",
+   "say": "beh-KAH (in LEX)"
+  },
+  {
+   "name": "Heliopolis",
+   "say": "hee-lee-OP-oh-lis (in LEX)"
+  },
+  {
+   "name": "trilithon",
+   "say": "try-LITH-on (in LEX)"
+  },
+  {
+   "name": "Graham Hancock",
+   "say": "HAN-cock (in LEX)"
+  },
+  {
+   "name": "Djehutihotep",
+   "say": "jeh-HOO-tee-HOH-tep"
+  },
+  {
+   "name": "Jean-Pierre Adam",
+   "say": "zhahn-PYAIR ah-DAHM (Jean-Pierre in LEX; Adam said the French way)"
+  },
+  {
+   "name": "Easter Island",
+   "say": "plain English"
+  },
+  {
+   "name": "Saint Petersburg",
+   "say": "saint PEE-terz-burg"
+  },
+  {
+   "name": "Puma Punku",
+   "say": "POO-mah POON-koo (punku in LEX)"
+  },
+  {
+   "name": "Tiwanaku",
+   "say": "tee-wah-NAH-koo (in LEX)"
+  },
+  {
+   "name": "Titicaca",
+   "say": "tee-tee-KAH-kah (in LEX)"
+  },
+  {
+   "name": "andesite",
+   "say": "AN-deh-zite (in LEX)"
+  },
+  {
+   "name": "Arthur Posnansky",
+   "say": "poz-NAN-skee (in LEX)"
+  },
+  {
+   "name": "Cusco",
+   "say": "KOOS-koh (in LEX)"
+  },
+  {
+   "name": "Sacsayhuamán",
+   "say": "sak-sai-wah-MAHN (in LEX)"
+  },
+  {
+   "name": "Pedro Cieza de León",
+   "say": "PEH-droh see-EH-sah deh leh-OHN (Cieza and León in LEX)"
+  },
+  {
+   "name": "Jean-Pierre Protzen",
+   "say": "zhahn-PYAIR PROT-sen (in LEX)"
+  },
+  {
+   "name": "Ollantaytambo",
+   "say": "oh-yahn-tie-TAHM-boh"
+  }
+ ],
+ "say_as": {
+  "Baalbek": "Bahl-beck",
+  "Cusco": "Koos-koh"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "How do you lose a 1,650 tonne stone?"
+  },
+  {
+   "chapter": 2,
+   "question": "Are the giants older than Rome?"
+  },
+  {
+   "chapter": 3,
+   "question": "Why pour water on the sand?"
+  },
+  {
+   "chapter": 4,
+   "question": "What is the heaviest stone ever moved by hand?"
+  },
+  {
+   "chapter": 5,
+   "question": "Were these stones cut by machines?"
+  },
+  {
+   "chapter": 6,
+   "question": "How did the Incas make them fit?"
+  }
+ ],
+ "words": 1622
+}
