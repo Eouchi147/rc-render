@@ -1,0 +1,38 @@
+{
+ "id": "viking-horns",
+ "code": "21.86",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Did Vikings Wear Horned Helmets?",
+ "hook": "Who put the horns on?",
+ "claim": "Did Vikings wear horned helmets in battle?",
+ "verdict": "Ruled out",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Vikings charged into battle with horns on their helmets. True, or not? Place your bet."
+  },
+  {
+   "say": "Only two nearly complete Viking helmets are known. The one from Norway has eye guards, like glasses. No horns."
+  },
+  {
+   "say": "But horned helmets are real. In {1942|nineteen forty-two}, a worker cutting peat in Denmark found two."
+  },
+  {
+   "say": "They date to around {900|nine hundred} BCE. Some seventeen hundred years too early for a Viking."
+  },
+  {
+   "say": "So who added the horns? Partly, an opera. In {1875|eighteen seventy-five}, Wagner's costume designer, Carl Emil Doepler, put horned helmets on some of the cast. By {1900|nineteen hundred}, horns were the Viking trademark."
+  },
+  {
+   "say": "Horns as Viking battle gear? Ruled out. Horns for ceremony? A tapestry from a Viking burial keeps that open."
+  },
+  {
+   "say": "They got their horns about eight hundred years late, from the costume department."
+  }
+ ],
+ "caption": "Only two nearly complete Viking helmets are known, and the famous one from Norway has eye guards and no horns. The horned helmets found in a Danish bog are real, but about 1,700 years too old. The look we all know owes a lot to an opera costume designer in 1875. Where did you first see a Viking with horns: a cartoon, a football crowd, or a school book?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Vikings #Wagner #BronzeAge #HistoryMyths #WeighItYourself",
+ "sources": "Frank, The Invention of the Viking Horned Helmet · Vandkilde et al. 2022, Praehistorische Zeitschrift (doi:10.1515/pz-2021-2012) · National Museum of Denmark, Helmets · Smithsonian Magazine 2020"
+}

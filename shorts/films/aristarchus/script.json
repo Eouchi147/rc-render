@@ -1,0 +1,44 @@
+{
+ "id": "aristarchus",
+ "code": "21.27",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "The Sun at the Centre, 1,800 Years Early",
+ "hook": "The Sun, in the middle. Too early.",
+ "claim": "Did a Greek astronomer put the Sun at the centre 1,800 years before Copernicus?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Eighteen centuries before Copernicus, a Greek astronomer put the Sun in the middle, with the Earth going round it."
+  },
+  {
+   "say": "{Aristarchus|Arris-tar-kus} of Samos, third century BCE. His book on it is lost. Archimedes described it."
+  },
+  {
+   "say": "One work survives. It uses the half Moon. Just then, Earth, Moon and Sun make a triangle, with a square corner at the Moon."
+  },
+  {
+   "say": "He needed one more angle: how far apart Moon and Sun stand in the sky. He took {87|eighty-seven} degrees."
+  },
+  {
+   "say": "That puts the Sun about nineteen times further than the Moon, and makes it far bigger than the Earth."
+  },
+  {
+   "say": "The geometry is right. But the real angle is almost ninety, and the Sun is about four hundred times further."
+  },
+  {
+   "say": "Few followed him. If the Earth moves, the stars should seem to shift. They do, but so slightly that it was first measured in {1838|eighteen thirty-eight}."
+  },
+  {
+   "say": "Did he put the Sun at the centre? Established. What convinced him is lost with his book."
+  },
+  {
+   "say": "Copernicus mentioned him in his draft. The line was cut before printing."
+  }
+ ],
+ "caption": "In the third century BCE, Aristarchus of Samos put the Sun at the centre and the Earth in orbit. Copernicus named him in his handwritten draft, and the line was cut before printing. Should Copernicus have kept it in, yes or no?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Aristarchus #Copernicus #Astronomy #AncientGreece #WeighItYourself",
+ "sources": "Archimedes, The Sand-Reckoner · Aristarchus of Samos, Dictionary of Scientific Biography · MacTutor, University of St Andrews · Reid & Menten 2020 (arXiv:2009.11913)"
+}

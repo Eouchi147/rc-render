@@ -1,0 +1,35 @@
+{
+ "id": "sharks-trees",
+ "code": "21.25",
+ "series": "Time Twist",
+ "engine": "engine-sky",
+ "title": "The Shark Family Is Older Than Trees",
+ "hook": "Fins first. Forests later.",
+ "claim": "Did the shark family appear before the first trees?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "The shark family is older than trees."
+  },
+  {
+   "say": "Its oldest known trace is about {450|four hundred and fifty} million years old. Tiny scales, shaped like teeth."
+  },
+  {
+   "say": "The oldest forest we know grew about {390|three hundred and ninety} million years ago, in what is now Somerset, England. Thin trunks, with crowns like parasols."
+  },
+  {
+   "say": "The gap is about sixty million years. The last big dinosaurs are {66|sixty-six} million years behind us."
+  },
+  {
+   "say": "It feels wrong because sharks look modern. And the modern kinds are. They turn up about {195|a hundred and ninety-five} million years ago, long after trees."
+  },
+  {
+   "say": "So, did the family come first? Established. It has come through five mass extinctions. Trees were the new idea."
+  }
+ ],
+ "caption": "The oldest known shark scales are about 450 million years old. The oldest known forest is about 390 million. The sharks we would recognise today came much later, about 195 million years ago, so the family is older than trees and its modern members are not. Which living thing do you think has changed the least?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Sharks #Fossils #DeepTime #Evolution #WeighItYourself",
+ "sources": "Australian Museum, Ancient survivors · Live Science, Are sharks really older than trees? · Natural History Museum, London 2024, Earliest fossilised forest discovered in Somerset"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "twenty-four-hours",
+ "code": "21.29",
+ "series": "Why Is It Like That",
+ "engine": "engine-sky",
+ "title": "Why a Day Has 24 Hours",
+ "hook": "It starts inside a coffin.",
+ "claim": "Why is a day divided into 24 hours?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "A day has {24|twenty-four} hours, and nothing in the sky says it should."
+  },
+  {
+   "say": "The trail starts in Egypt, about {4,000|four thousand} years ago, inside a coffin. Painted under the lid is a table of stars."
+  },
+  {
+   "say": "Each column is a ten-day week. Each has twelve rows, one star after another. It is the earliest twelve-part night we know."
+  },
+  {
+   "say": "Daylight got twelve parts too. This sundial from the Valley of the Kings is over three thousand years old. Count the slices."
+  },
+  {
+   "say": "But those hours stretched. A daylight hour was longer in summer. The Greek astronomer {Hipparchus|Hip-ar-kus} proposed equal ones. They became common only with mechanical clocks, from the fourteenth century."
+  },
+  {
+   "say": "Then France tried ten. In {1793|seventeen ninety-three}, the Revolution decreed a ten-hour day. In {1795|seventeen ninety-five}, it was postponed indefinitely."
+  },
+  {
+   "say": "So, do our hours go back to Egypt? Established. Why they chose twelve is still argued."
+  },
+  {
+   "say": "Most clock faces still stop at twelve. So did the coffin lid."
+  }
+ ],
+ "caption": "The 24-hour day goes back to Egypt, where star tables painted inside coffin lids about 4,000 years ago split the night into twelve. In 1793 France decreed a ten-hour day instead, and by 1795 it was postponed indefinitely. If your day had ten long hours, which one would you give to sleep first?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Time #AncientEgypt #Clocks #Astronomy #WeighItYourself",
+ "sources": "McMaster University, Brighter World, The first hour · Scientific American, Decoding the Star Charts of Ancient Egypt · University of Basel 2013 · Dudzik 2024, Acta Polytechnica 64(3)"
+}

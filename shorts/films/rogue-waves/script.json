@@ -1,0 +1,44 @@
+{
+ "id": "rogue-waves",
+ "code": "21.13",
+ "series": "Laughed At",
+ "engine": "engine-sky",
+ "title": "Sailors Were Right About the Giant Waves",
+ "hook": "The day a laser caught one.",
+ "claim": "Can one giant wave rise out of a much smaller sea?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A French explorer reported waves more than {30|thirty} metres high. A leading scientist ridiculed him in public."
+  },
+  {
+   "say": "The explorer was {Dumont d'Urville|Doo-mon Dur-veel}. The scientist was {François Arago|Fran-swah Ah-rah-go}. For a long time, giant waves were filed under sailors' myths."
+  },
+  {
+   "say": "By the usual statistics, such a wave should come about once in {10,000|ten thousand} years."
+  },
+  {
+   "say": "Then, New Year's Day, {1995|nineteen ninety-five}. On the {Draupner|Drowp-ner} gas platform in the North Sea, a laser points down at the water."
+  },
+  {
+   "say": "At three in the afternoon, it measures a wave of {25.6|twenty-five point six} metres. The big waves around it were about twelve."
+  },
+  {
+   "say": "One could be luck. So a European team searched three weeks of radar images from space. They reported more than ten waves over {25|twenty-five} metres."
+  },
+  {
+   "say": "So, can a giant rise from a smaller sea? Established. Why each one forms is still being worked out."
+  },
+  {
+   "say": "Researchers later rebuilt the {Draupner|Drowp-ner} wave in a tank. It took two sets of waves, crossing at a wide angle."
+  },
+  {
+   "say": "And it looked uncannily like {Hokusai's|Hoh-koo-sighs} Great Wave."
+  }
+ ],
+ "caption": "On New Year's Day 1995 a laser on a North Sea gas platform measured a wave of 25.6 metres, in a sea where the big waves were about 12. Models had said to expect one like that about once in 10,000 years. Sailors had been describing them for generations. What is the biggest wave you have ever seen with your own eyes?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#RogueWave #Ocean #Sailing #NorthSea #WeighItYourself",
+ "sources": "ECMWF Newsletter 2016, What conditions led to the Draupner freak wave? · ESA 2004, Ship-sinking monster waves · APS News, January 2018 · University of Oxford 2019, Freak wave recreated in laboratory"
+}

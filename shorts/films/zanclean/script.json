@@ -1,0 +1,44 @@
+{
+ "id": "zanclean",
+ "code": "21.22",
+ "series": "Earth's Receipts",
+ "engine": "engine-sky",
+ "title": "When the Atlantic Came Back",
+ "hook": "A sea, refilled at a run.",
+ "claim": "Did a giant flood from the Atlantic refill the Mediterranean?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "A channel {200|two hundred} kilometres long lies buried under the Strait of Gibraltar. It may be where the Atlantic broke back in."
+  },
+  {
+   "say": "About six million years ago, the Mediterranean was being cut off from the ocean. It began to dry out."
+  },
+  {
+   "say": "It trapped some seven to ten per cent of the oceans' salt. How far the sea fell is disputed. Hundreds of metres, at least."
+  },
+  {
+   "say": "Then, {5.33|five point three three} million years ago, the ocean returned. Drilling and seismic surveys found its channel, more than {250|two hundred and fifty} metres deep."
+  },
+  {
+   "say": "In {2009|two thousand and nine}, a team modelled a flood that could carve it. In their model, the sea rises ten metres a day at the peak."
+  },
+  {
+   "say": "Nine tenths of the water arrives within two years."
+  },
+  {
+   "say": "Near Sicily lies a second receipt. More than {300|three hundred} ridges, shaped as if by rushing water."
+  },
+  {
+   "say": "So, did a flood refill the sea? Strong evidence. How sudden? Some geologists argue for two slower steps."
+  },
+  {
+   "say": "The calmest beach there may have had a very loud beginning."
+  }
+ ],
+ "caption": "The Mediterranean once lost its link to the ocean and began to dry out. Then, 5.33 million years ago, the Atlantic came back. One model has the sea rising more than ten metres a day at the peak, and most of the water arriving within two years. Which Mediterranean beach would you have wanted to watch it from, at a safe height?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Mediterranean #Gibraltar #Geology #Megaflood #WeighItYourself",
+ "sources": "Garcia-Castellanos et al. 2009, Nature (doi:10.1038/nature08555) · Krijgsman et al. 2024, Nature Reviews Earth & Environment · Roveri et al. 2025, Annual Review of Marine Science · University of Southampton 2025"
+}

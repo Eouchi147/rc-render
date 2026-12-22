@@ -1,0 +1,38 @@
+{
+ "id": "napoleon-short",
+ "code": "21.88",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Was Napoleon Short?",
+ "hook": "Taller than average, actually.",
+ "claim": "Was Napoleon shorter than the average man of his time?",
+ "verdict": "Ruled out",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Napoleon was a tiny, furious man with a very big empire. True, or not? Make your call."
+  },
+  {
+   "say": "When he died, his doctor measured him from head to heel. Five feet, two inches, and a bit."
+  },
+  {
+   "say": "But those were French inches, longer than English ones. In English, he was about five foot six. In metres, about {1.69|one point six nine}."
+  },
+  {
+   "say": "And the average Frenchman of his day? About {1.65|one point six five}. Napoleon was slightly taller."
+  },
+  {
+   "say": "So who shrank him? Largely a British cartoonist, James Gillray. In {1798|seventeen ninety-eight}, he drew Napoleon ordinary size. In {1803|eighteen oh three}, with Britain fearing invasion, he drew him small enough to stand on the king's hand."
+  },
+  {
+   "say": "Shorter than average? Ruled out. Tall guards may have helped him look it."
+  },
+  {
+   "say": "Gillray never saw Napoleon in person. We are still looking at his drawing."
+  }
+ ],
+ "caption": "Napoleon was measured after his death at five feet two inches, in French units. That is about 1.69 metres, a few centimetres above the average Frenchman of his day. The tiny, furious Napoleon owes a lot to a London cartoonist who never saw him in person. How tall did you think he was before this?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Napoleon #Gillray #FrenchHistory #HistoryMyths #WeighItYourself",
+ "sources": "Dunan 1963, La taille de Napoléon (napoleon.org) · Komlos 2003, An Anthropometric History of Early Modern France · Walker, Little Boney, Public Domain Review · National Geographic, Napoleon complex"
+}

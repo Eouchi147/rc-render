@@ -1,0 +1,44 @@
+{
+ "id": "scurvy",
+ "code": "21.38",
+ "series": "Laughed At",
+ "engine": "engine-sky",
+ "title": "The Cure We Found, Then Lost",
+ "hook": "Lemons worked. Then came limes.",
+ "claim": "Was a working cure for scurvy found, and then lost?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "In {1747|seventeen forty-seven}, a ship's surgeon found a cure for scurvy. By {1900|nineteen hundred}, doctors were blaming tinned food."
+  },
+  {
+   "say": "James Lind split twelve sick sailors into pairs. Cider. Vinegar. Sea water. And for one pair, two oranges and a lemon a day each."
+  },
+  {
+   "say": "The fruit ran out in six days. By then, one of that pair was fit for duty."
+  },
+  {
+   "say": "In {1795|seventeen ninety-five}, lemon juice became regular navy issue. Scurvy nearly vanished."
+  },
+  {
+   "say": "Later, the navy switched to West Indian limes. It had been calling lemon juice lime juice all along."
+  },
+  {
+   "say": "In {1875|eighteen seventy-five}, two ships took lime juice to the Arctic. The first winter ended in severe scurvy. Was it a poison in the tins?"
+  },
+  {
+   "say": "In {1918|nineteen eighteen}, Harriette Chick's team tested both. Fresh lime had about a quarter of lemon's power. Preserved lime juice was useless."
+  },
+  {
+   "say": "Found, then lost? Established. The reason, vitamin C, was isolated in {1932|nineteen thirty-two}."
+  },
+  {
+   "say": "The cure was not hidden. It just shared a label with a weaker juice."
+  }
+ ],
+ "caption": "Lind's 1747 trial put twelve sailors with scurvy on six different treatments, and the pair on oranges and lemons recovered fastest. A century later the navy swapped lemons for limes, and by 1900 many doctors blamed tinned food instead. What did your grandparents swear by that turned out to be right?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Scurvy #RoyalNavy #JamesLind #HistoryOfMedicine #WeighItYourself",
+ "sources": "Lind 1753, Treatise of the Scurvy · Chick et al. 1918, Lancet (doi:10.1016/S0140-6736(00)59026-6) · Guly 2013, Polar Record (doi:10.1017/S0032247411000428) · Allan 2021, Naval History"
+}

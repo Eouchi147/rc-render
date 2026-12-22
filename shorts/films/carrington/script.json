@@ -1,0 +1,44 @@
+{
+ "id": "carrington",
+ "code": "21.26",
+ "series": "The Day",
+ "engine": "engine-sky",
+ "title": "The Telegraph That Ran on the Aurora",
+ "hook": "No battery. Just the aurora.",
+ "claim": "Did a storm from the Sun really power a telegraph line in 1859?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "On {2 September 1859|the second of September, eighteen fifty-nine}, two telegraph clerks disconnected their batteries, and kept talking."
+  },
+  {
+   "say": "It began the day before. At {11:18|eleven eighteen} in the morning, Richard Carrington saw two patches of fierce white light break out on the Sun."
+  },
+  {
+   "say": "In five minutes, they crossed some {56,000|fifty-six thousand} kilometres. More than four Earths, side by side. Then they were gone."
+  },
+  {
+   "say": "About eighteen hours later, the storm reached us. The aurora was seen from Rome, Havana and Chile. You could read a newspaper by it."
+  },
+  {
+   "say": "Many lines were useless for eight hours or more. But Boston asked Portland, in Maine, to cut its battery and try the aurora's current alone."
+  },
+  {
+   "say": "It worked, on and off, for more than two hours."
+  },
+  {
+   "say": "Carrington suspected his flare. But one swallow, he warned, does not make a summer."
+  },
+  {
+   "say": "So, did a storm from the Sun run the telegraph? Established. Its exact strength is still argued."
+  },
+  {
+   "say": "In July {2012|twenty twelve}, another giant crossed Earth's orbit. One week earlier, we would have been in the way."
+  }
+ ],
+ "caption": "On 2 September 1859 the telegraph clerks in Boston and Portland disconnected their batteries and went on sending messages for more than two hours, on the current of a solar storm. In July 2012 a storm of comparable strength crossed Earth's orbit, and Earth was not there. If the power went out for a week, what would you miss first?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#CarringtonEvent #SolarStorm #Aurora #SpaceWeather #WeighItYourself",
+ "sources": "National Academies 2002, Storms from the Sun · Green & Boardsen, Duration and Extent of the Great Auroral Storm of 1859 (NASA NTRS) · NASA Science 2014, Near Miss: The Solar Superstorm of July 2012"
+}
