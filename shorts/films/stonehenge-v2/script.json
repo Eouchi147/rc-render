@@ -3,43 +3,41 @@
  "code": "23.14",
  "series": "Second Look",
  "title": "The Stonehenge Stone With No Home",
- "hook": "Six tonnes. Most of Britain. No return address.",
- "claim": "Was the six-tonne Altar Stone carried to Stonehenge by people, from far to the north?",
+ "hook": "Six tonnes. Heart of Stonehenge. No known home.",
+ "claim": "Was the six-tonne Altar Stone brought to Stonehenge by people, not ice?",
  "verdict": "Strong evidence",
  "narrator": "a",
  "mood": "bright",
  "remake_of": "lf-stonehenge-teaser",
  "format": "manhunt on a map: the suspects crossed off one by one",
- "say_as": {
-  "Moray": "Murray"
- },
+ "say_as": {},
  "beats": [
   {
-   "say": "Six tonnes of stone crossed most of Britain. And nobody can find where it started."
+   "say": "There is a six-tonne stone at the heart of Stonehenge. And nobody can find where it came from."
   },
   {
-   "say": "It is the Altar Stone, at the heart of Stonehenge. For a hundred years, the books said it came from Wales."
+   "say": "It is called the Altar Stone. For a hundred years, the books said Wales."
   },
   {
-   "say": "Then, in {2024|twenty twenty-four}, geologists dated tiny crystals inside it. Each keeps the age of the rock it was born in, like a date stamp. The match: the far north of Scotland, about {750|seven hundred and fifty} kilometres away."
+   "say": "Then, in {2024|twenty twenty-four}, geologists dated tiny crystals inside it. Each keeps the age of the rock it was born in, like a date stamp. The closest match: the far north of Scotland, about {750|seven hundred and fifty} kilometres away."
   },
   {
    "say": "So the hunt began. Orkney, land of great stone circles? Tested. No match."
   },
   {
-   "say": "Did a glacier carry it? Early in {2026|twenty twenty-six}, the team sifted river sand near Stonehenge for the grit ice leaves behind. They found none."
+   "say": "Did a glacier carry it south? Early in {2026|twenty twenty-six}, a team sifted river sand near Stonehenge for the grit ice leaves behind. They found none."
   },
   {
-   "say": "Then, that November, the fullest study yet checked the stone's whole recipe against the best suspects left. Caithness. The Moray Firth. Nothing fits."
+   "say": "Then, that November, a wider study checked the stone's whole recipe. Caithness, the best suspect, failed. So did Wales, again. No place tested so far fits."
   },
   {
-   "say": "So, carried by people, from far to the north? Strong evidence. From exactly where? Open question."
+   "say": "Moved by people, not ice? Strong evidence. From where? Open question."
   },
   {
-   "say": "Somewhere up there may be a hillside with a hole in it, six tonnes short. Where would you look first?"
+   "say": "Somewhere there may be a hillside with a hole in it, six tonnes short. Where would you look first?"
   }
  ],
- "caption": "In 2024 the six-tonne stone at the heart of Stonehenge was traced to the far north of Scotland, about 750 km away. In 2026 the grit a glacier would have left turned out to be missing, and then the leading quarry suspects all failed the fullest test yet. Where would you look for the hole it left?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "caption": "In 2024 crystals inside the six-tonne stone at the heart of Stonehenge pointed to the far north of Scotland, about 750 km away. In 2026 the grit a glacier would leave turned out to be missing, and then every quarry area tested so far failed to match. Where would you look for the hole it left?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#Stonehenge #AltarStone #Archaeology #Geology #WeighItYourself",
  "sources": "Clarke et al. 2024, Nature (doi:10.1038/s41586-024-07652-1) · Bevins et al. 2024, J. Archaeological Science: Reports (doi:10.1016/j.jasrep.2024.104738) · Clarke & Kirkland 2026, Communications Earth & Environment (doi:10.1038/s43247-025-03105-3) · Clarke et al. 2026, J. Quaternary Science (doi:10.1002/jqs.70080) · Pirrie et al. 2026, J. Geological Society (doi:10.1144/jgs2026-090)"
 }
