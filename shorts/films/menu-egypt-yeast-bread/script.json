@@ -1,0 +1,80 @@
+{
+ "id": "menu-egypt-yeast-bread",
+ "code": "22.70",
+ "series": "On the Menu",
+ "engine": "engine-quiz",
+ "title": "Bread From 4,500-Year-Old Yeast?",
+ "hook": "How old is this bread, really?",
+ "claim": "Was the yeast in the famous Egyptian loaf really 4,500 years old?",
+ "verdict": "Open question",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This loaf was raised with yeast from an ancient Egyptian pot. Or was it?"
+  },
+  {
+   "say": "In {2019|twenty nineteen}, Seamus Blackley, one of the creators of the Xbox, went to two museums with an archaeologist, a biologist and a syringe."
+  },
+  {
+   "say": "They pumped in food for yeast, through sterile cotton, to wake anything asleep in the clay. Then they drew it back out."
+  },
+  {
+   "say": "He kept one sample and baked with it, using barley and einkorn, an early wheat. Light and airy, he said, and much sweeter than sourdough."
+  },
+  {
+   "say": "The headlines said the yeast was {4,500|four thousand five hundred} years old. Was it? A, yes? B, no? Or C, nobody knows?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Nobody knows. Modern yeast could have drifted in from the museum air. Blackley himself suspected it had, and called that loaf practice."
+  },
+  {
+   "say": "Only the genes can tell. In {2021|twenty twenty-one}, the test was still waiting, and we found no published answer since. So: open question."
+  },
+  {
+   "say": "The bread was real. The birthday is not proven. Would you eat a slice?"
+  }
+ ],
+ "caption": "In 2019 a loaf made the news: raised, the headlines said, with 4,500-year-old yeast from Egyptian pots. The baker himself suspected modern yeast had crept in, and the gene test was still waiting in 2021. Would you eat a slice?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientEgypt #Sourdough #Bread #Archaeology #WeighItYourself",
+ "sources": "Archaeology Magazine, Nov/Dec 2019, Proof Positive · Smithsonian Magazine, August 2019 · Tufts Now, 18 March 2021",
+ "checks": [
+  {
+   "claim": "Seamus Blackley, archaeologist Serena Love and biologist Richard Bowman sampled Egyptian ceramics at the Museum of Fine Arts, Boston, and Harvard's Peabody Museum; Bowman says it could be contamination from the museum air",
+   "source": "https://archaeology.org/issues/november-december-2019/digs-discoveries/trenches-egypt-ancient-yeast/",
+   "quote": "Nothing lives forever, except maybe yeast, which can go dormant and hibernate, perhaps indefinitely. / (page summary: Bowman acknowledges the yeast could be modern contamination from the museums' air)"
+  },
+  {
+   "claim": "The method: fluid pumped in with a syringe and sterile cotton; one sample kept for baking; barley and einkorn; sweeter and richer than sourdough, light and airy",
+   "source": "https://www.smithsonianmag.com/smart-news/bread-was-made-using-4500-year-old-egyptian-yeast-180972842/",
+   "quote": "You pump a fluid in carefully with a syringe and some sterile cotton in contact with the ceramics. / It's much sweeter and more rich than the sourdough we are used to. / is light and airy"
+  },
+  {
+   "claim": "The age is not confirmed; Blackley called the loaf practice and suspected modern yeast in the sample",
+   "source": "https://www.smithsonianmag.com/smart-news/bread-was-made-using-4500-year-old-egyptian-yeast-180972842/",
+   "quote": "Genomic sequencing will conclude whether the ancient yeast is the real deal or contaminated with modern microbes. / was just for practice"
+  },
+  {
+   "claim": "In March 2021 the genome test was still waiting",
+   "source": "https://now.tufts.edu/2021/03/18/bake-egyptian",
+   "quote": "That analysis is still pending."
+  },
+  {
+   "claim": "No peer-reviewed result by 2026 (a hobby database, used only to back the words: we found no published answer)",
+   "source": "https://sourdoughdatabase.com/starters/blackley-ancient-egyptian.html",
+   "quote": "the precise age of the yeast cannot be 100% verified / have not been formally published in a peer-reviewed journal as of 2026"
+  },
+  {
+   "claim": "Blackley is one of the creators of the Xbox (search extract)",
+   "source": "https://vice.com/en/article/xbox-co-creator-says-bread-he-baked-from-4500-year-old-yeast-is-delicious",
+   "quote": "xbox co creator says bread he baked from 4500 year old yeast is delicious"
+  }
+ ],
+ "say_as": {
+  "einkorn": "ine korn"
+ },
+ "ask": "Would you eat a slice?"
+}
