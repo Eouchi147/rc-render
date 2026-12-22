@@ -1,0 +1,101 @@
+{
+ "id": "cure-sushruta-nose",
+ "code": "22.57",
+ "series": "Would It Work?",
+ "engine": "engine-quiz",
+ "title": "A New Nose, Made From a Forehead",
+ "hook": "His nose used to be his forehead.",
+ "claim": "Did Indian surgeons really rebuild noses with skin from the face?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This man has a new nose. It used to be his forehead."
+  },
+  {
+   "say": "Cowasjee drove bullocks for the British Army in India. Then Tipu Sultan's soldiers caught him, and cut off his nose."
+  },
+  {
+   "say": "A year later, he went to a man from the potters' caste, who made noses."
+  },
+  {
+   "say": "How do you get the shape right? A, a drawing? B, a nose of wax? Or C, a brick mould?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Wax. He shaped it on the face, pressed it flat, and laid it on the forehead."
+  },
+  {
+   "say": "Then he cut round it, left one strip attached, and turned the skin down over the gap."
+  },
+  {
+   "say": "The idea is ancient. The Sushruta Samhita, an old Indian surgery book, measures the nose with a leaf, and borrows skin from the cheek."
+  },
+  {
+   "say": "In {1814|eighteen fourteen}, Joseph Carpue tried it in London. No anaesthetic. The bandage came off. A friend cried: My God, there is a nose!"
+  },
+  {
+   "say": "Would it work? Established. Surgeons still do it today. Would you trust a potter with your face?"
+  }
+ ],
+ "caption": "In India in the 1790s, a surgeon from the potters' caste rebuilt a cut-off nose with skin from the forehead. A London magazine printed the story, and surgeons there learned it. Nobody wrote down his name. Would you trust a potter with your face?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#India #HistoryOfMedicine #Surgery #History #WeighItYourself",
+ "sources": "B. L., Gentleman's Magazine, October 1794, 891-2 · British Library, Britain's first nose job · Royal College of Physicians Museum, A Singular Operation · review, PMC8270507",
+ "checks": [
+  {
+   "claim": "Cowasjee, a bullock driver for the British Army in the Third Anglo-Mysore War, had his nose (and one hand) cut off by the forces of Tipu Sultan; restored after twelve months",
+   "source": "https://history.rcp.ac.uk/blog/singular-operation-history-indian-rhinoplastic-surgical-technique",
+   "quote": "a bullock driver who worked for the British Army / Cowasjee had his nose and one of his hands amputated / after twelve months of living without a nose"
+  },
+  {
+   "claim": "The surgeon belonged to the potters' caste; his name is unknown",
+   "source": "https://history.rcp.ac.uk/blog/singular-operation-history-indian-rhinoplastic-surgical-technique",
+   "quote": "a person from the caste or community historically associated with pottery"
+  },
+  {
+   "claim": "A caste of potters and bricklayers did this surgery",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270507",
+   "quote": "They were among a caste of potters and bricklayers."
+  },
+  {
+   "claim": "The wax pattern: shaped on the face, flattened, laid on the forehead",
+   "source": "https://history.rcp.ac.uk/blog/singular-operation-history-indian-rhinoplastic-surgical-technique",
+   "quote": "A thin plate of wax is fitted to the stump of the nose, so as to make a nose of a good appearance / it is then flattened and laid on the forehead"
+  },
+  {
+   "claim": "One strip stays attached between the eyes",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270507",
+   "quote": "leaving undivided a small slit between the eyes"
+  },
+  {
+   "claim": "Sushruta measures the nose with a leaf and cuts the skin from the cheek; the page dates the passage to about 600 BC",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270507",
+   "quote": "First the leaf of a creeper, long and broad enough to fully cover the whole of the severed or clipped off part"
+  },
+  {
+   "claim": "Sushruta: cheek, not forehead",
+   "source": "https://history.rcp.ac.uk/blog/singular-operation-history-indian-rhinoplastic-surgical-technique",
+   "quote": "sources the flap of skin from the cheek as opposed to the forehead"
+  },
+  {
+   "claim": "Carpue, London, 22 October 1814, an army officer, fifteen minutes, no anaesthetic; the friend's cry when the dressing came off three days later",
+   "source": "https://www.bl.uk/stories/blogs/posts/britains-first-nose-job",
+   "quote": "The operation lasted fifteen minutes, with no anaesthetic. / Three days later, the patient's dressing was removed / My God, there is a nose!"
+  },
+  {
+   "claim": "The forehead flap is still used",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8270507",
+   "quote": "Its use has been a fundamental component of nasal reconstruction to this day."
+  }
+ ],
+ "say_as": {
+  "Cowasjee": "Kah wahs jee",
+  "Sushruta": "Soo-shroota",
+  "Samhita": "Sum-heeta",
+  "Carpue": "Car-pew"
+ },
+ "ask": "Would you trust a potter with your face?"
+}
