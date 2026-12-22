@@ -1,0 +1,46 @@
+{
+ "id": "oldest-needle",
+ "code": "19.95",
+ "series": "What Is It?",
+ "title": "The Oldest Needle Was Not Made by Us",
+ "hook": "It still works. After 50,000 years.",
+ "claim": "Was the world's oldest eyed needle made by Denisovans?",
+ "verdict": "Plausible",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Look at this needle. You could sew on a button with it. It is fifty thousand years old. And it was probably not made by our kind of human."
+  },
+  {
+   "say": "It was found in {2016|twenty sixteen}, in Denisova Cave, in the mountains of Siberia."
+  },
+  {
+   "say": "It is about seven centimetres long, made from the bone of a large bird. And at the end: a tiny, perfect hole."
+  },
+  {
+   "say": "Think about that hole. You need a sharp stone, a steady hand, and an idea. Thread."
+  },
+  {
+   "say": "And why sew? A fur over your shoulders lets the wind in. A sewn coat does not. With this, you can live in the cold."
+  },
+  {
+   "say": "It lay in the same layer as bones of Denisovans, a lost kind of human. We knew them first from one finger bone."
+  },
+  {
+   "say": "So did they make it? Plausible. But Neanderthals and our own ancestors used that cave too, and layers can mix."
+  },
+  {
+   "say": "Some people today still carry a little Denisovan in their blood. Who taught whom to sew?"
+  }
+ ],
+ "caption": "A bone needle, about 7 cm long, with a perfect eye, and about 50,000 years old. It was found in a Siberian cave, in a layer with Denisovan bones: a lost kind of human. You could still sew a button with it. So who taught whom to sew?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Denisovans #Siberia #IceAge #Archaeology #WeighItYourself",
+ "sources": "Shunkov, Institute of Archaeology and Ethnography, Novosibirsk 2016 · Archaeology Magazine, 23 August 2016",
+ "engine": "engine-19",
+ "say_as": {
+  "Denisova": "Den-ee-soh-vah",
+  "Denisovans": "Den-ee-soh-vuns",
+  "Denisovan": "Den-ee-soh-vun"
+ }
+}

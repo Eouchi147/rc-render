@@ -1,0 +1,45 @@
+{
+ "id": "platinum-trick",
+ "code": "19.93",
+ "series": "Lost Recipe",
+ "title": "The Metal They Could Not Melt, but Used",
+ "hook": "Too hot for any fire. So they cheated.",
+ "claim": "Did metalworkers in ancient Ecuador shape platinum without melting it?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Platinum melts at almost eighteen hundred degrees. No fire in ancient America could do that. So how is there platinum in this mask?"
+  },
+  {
+   "say": "It was made on the coast of Ecuador, by the people of La Tolita, around two thousand years ago."
+  },
+  {
+   "say": "In the rivers there, tiny grey grains lie among the gold dust. Gold melts. The grey grains do not. Most people would throw them away."
+  },
+  {
+   "say": "They did not. One. Mix the grey grains with a little gold."
+  },
+  {
+   "say": "Two. Heat it. The gold melts, and runs between the grains, like glue."
+  },
+  {
+   "say": "Three. Hammer. Heat. Hammer again. In the end it is one smooth, white metal, that never rusts."
+  },
+  {
+   "say": "Today we call that sintering. It is how we make drill tips, and it is close to how some printers print metal."
+  },
+  {
+   "say": "Did they really do it? Established. When the Spanish found platinum, they called it little silver, and thought it was a nuisance. In Europe it took until the seventeen hundreds. What are we throwing away today?"
+  }
+ ],
+ "caption": "Platinum melts at almost 1,800 degrees. No ancient fire could do it, so metalworkers in Ecuador cheated: they mixed the grains with a little gold and hammered them together. Europe needed until the 1700s. What are we throwing away today that is worth a fortune?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Ecuador #Platinum #Metallurgy #LostRecipe #WeighItYourself",
+ "sources": "Bergsøe 1937, The Metallurgy and Technology of Gold and Platinum · Scott & Bray 1980, Platinum Metals Review 24",
+ "engine": "engine-19",
+ "say_as": {
+  "Tolita": "Toh-lee-tah",
+  "sintering": "sin-ter-ing"
+ }
+}

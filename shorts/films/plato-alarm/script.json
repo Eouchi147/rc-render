@@ -1,0 +1,45 @@
+{
+ "id": "plato-alarm",
+ "code": "19.85",
+ "series": "Myth Check",
+ "title": "Did Plato Invent the Alarm Clock?",
+ "hook": "His students kept oversleeping.",
+ "claim": "Did the philosopher Plato build an alarm clock that ran on water?",
+ "verdict": "Mixed record",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "It is still dark in Athens. Everybody is asleep. Then, from Plato's school, comes a scream. It is his alarm clock."
+  },
+  {
+   "say": "That is the story. The great philosopher wanted his students up at dawn. So he built a clock out of water and air."
+  },
+  {
+   "say": "One. All night long, water drips into a jar. Drop by drop."
+  },
+  {
+   "say": "Two. Inside the jar is a bent pipe, a siphon. When the water reaches the top of the bend, the whole jar empties at once."
+  },
+  {
+   "say": "Three. The water crashes into a closed jar below. The air has only one way out: through a whistle."
+  },
+  {
+   "say": "People have built it, and it works. It is loud."
+  },
+  {
+   "say": "But was it Plato's? Mixed record. We have one short line, from a writer five hundred years later. He says Plato made a night clock, like a water organ. He gives no plan. The rest is clever guessing."
+  },
+  {
+   "say": "So the first man to ring an alarm may have been a philosopher. Would you thank him, or throw a sandal at it?"
+  }
+ ],
+ "caption": "A jar fills all night, drop by drop. At dawn it empties at once, and the air screams through a whistle. It works, and people have built it. But was it really Plato's? One short line, 500 years later, says he made a night clock. Would you thank him, or throw a sandal at it?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Plato #Greece #AlarmClock #MythCheck #WeighItYourself",
+ "sources": "Athenaeus, Deipnosophistae 4.174c · Kotsanas Museum of Ancient Greek Technology",
+ "engine": "engine-19",
+ "say_as": {
+  "Plato's": "Play-toes",
+  "Plato": "Play-toe"
+ }
+}

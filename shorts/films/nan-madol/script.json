@@ -1,0 +1,47 @@
+{
+ "id": "nan-madol",
+ "code": "19.91",
+ "series": "What Is It?",
+ "title": "The City Built on Water, From Stone Logs",
+ "hook": "92 islands. All made by hand.",
+ "claim": "Do we know how the stones of Nan Madol were moved?",
+ "verdict": "Awaiting discovery",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "In the middle of the Pacific, there is a city with canals for streets. It stands on a coral reef. And it looks like it is made of logs. Stone logs."
+  },
+  {
+   "say": "Nan Madol, on the island of Pohnpei. {92|ninety-two} little islands, every one of them made by people."
+  },
+  {
+   "say": "The logs are basalt. Nobody carved them. When thick lava cools slowly, it cracks into long columns, all by itself."
+  },
+  {
+   "say": "They stacked them like a log cabin. One row this way, one row that way. Some walls are more than seven metres high."
+  },
+  {
+   "say": "It began about {1180|eleven eighty}, says a study of the coral inside the walls. A royal family lived here. Nothing grew, so food came by boat."
+  },
+  {
+   "say": "Now the problem. The rock comes from the other side of the island. How did it get here?"
+  },
+  {
+   "say": "On rafts, perhaps. Nobody has shown it with the heaviest ones. So this one is still awaiting discovery."
+  },
+  {
+   "say": "The old story says two brothers made the stones fly, with a dragon. Have you got a better idea?"
+  }
+ ],
+ "caption": "92 islands made by hand on a coral reef, with canals for streets and walls stacked from stone logs. The rock came from the other side of the island, and nobody knows for sure how. The old story says two brothers made it fly with a dragon. Have you got a better idea?\n\nVerdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#NanMadol #Pacific #Micronesia #Mystery #WeighItYourself",
+ "sources": "McCoy et al. 2016, Quaternary Research 86 · UNESCO World Heritage List 1503",
+ "engine": "engine-19",
+ "say_as": {
+  "Nan": "Nahn",
+  "Madol": "Mah-doll",
+  "Pohnpei": "Pone-pay",
+  "basalt": "bah-salt"
+ }
+}

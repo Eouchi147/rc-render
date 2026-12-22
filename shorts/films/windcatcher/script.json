@@ -1,0 +1,45 @@
+{
+ "id": "windcatcher",
+ "code": "19.97",
+ "series": "How It Worked",
+ "title": "Air Conditioning Without Electricity",
+ "hook": "40 degrees outside. Cool inside.",
+ "claim": "Can a Persian wind tower really cool a house without power?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "It is over forty degrees in the shade. This house has no electricity. And inside, it is cool."
+  },
+  {
+   "say": "Yazd, in the desert of Iran. The city has about seven hundred of these towers. In Persian they are called badgir: wind catcher."
+  },
+  {
+   "say": "One. High above the roof, the wind is faster, and cleaner. Tall slots catch it."
+  },
+  {
+   "say": "Two. Walls inside the tower send the wind down, into the rooms. It pushes the hot air up, and out of the other side."
+  },
+  {
+   "say": "Three. The clever part. Let the air pass over cool water, from a tunnel under the desert. The water evaporates, and takes the heat with it."
+  },
+  {
+   "say": "No wind today? The tower still works like a chimney, and pulls the hot air out."
+  },
+  {
+   "say": "Does it really cool? Established. By up to ten degrees, engineers say. The tallest here is {33|thirty-three} metres."
+  },
+  {
+   "say": "Today, architects are copying it, from London to Abu Dhabi. No plug. No bill. No noise. Why did we stop building them?"
+  }
+ ],
+ "caption": "Over 40 degrees outside, cool inside, and no electricity. The wind towers of Yazd in Iran catch the breeze above the roofs, send it down over cool water and push the hot air out. No plug, no bill, no noise. Why did we stop building them?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Iran #Yazd #Architecture #Climate #WeighItYourself",
+ "sources": "UNESCO World Heritage List 1544, Historic City of Yazd · Bahadori 1978, Scientific American 238",
+ "engine": "engine-19",
+ "say_as": {
+  "Yazd": "Yahzd",
+  "badgir": "bahd-geer"
+ }
+}

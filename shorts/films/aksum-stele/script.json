@@ -1,0 +1,45 @@
+{
+ "id": "aksum-stele",
+ "code": "19.87",
+ "series": "What Is It?",
+ "title": "The Giant That Fell 1,600 Years Ago",
+ "hook": "520 tonnes. Did it ever stand?",
+ "claim": "Did the largest stele of Aksum ever stand upright?",
+ "verdict": "Open question",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "It is as long as a building of ten floors, and it is one single stone. It lies broken on the ground. It may have fallen on the very first day."
+  },
+  {
+   "say": "Aksum, in Ethiopia, about {1,700|seventeen hundred} years ago. One of the great powers of its time."
+  },
+  {
+   "say": "Its kings marked their tombs with towers of solid granite. Look closely: they are carved like buildings. A door that does not open. Windows on every floor."
+  },
+  {
+   "say": "The largest: {33|thirty-three} metres. About {520|five hundred and twenty} tonnes. It came from a hill four kilometres away."
+  },
+  {
+   "say": "Perhaps they pulled it up. Perhaps, for one moment, it stood. Then it went over, and smashed the roof of a tomb."
+  },
+  {
+   "say": "Its smaller brother stands {24|twenty-four} metres tall. Italy took it in {1937|nineteen thirty-seven}, and Rome kept it for almost seventy years."
+  },
+  {
+   "say": "In {2005|two thousand and five}, it flew home, in three pieces. Now it stands again."
+  },
+  {
+   "say": "Did the giant ever stand? It is an open question. Would you put it back up?"
+  }
+ ],
+ "caption": "33 metres, about 520 tonnes, one single stone, carved like a tower with a door that never opens. The largest stele of Aksum in Ethiopia lies broken where it fell, and nobody knows if it ever stood. Would you put it back up?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Ethiopia #Aksum #Africa #Archaeology #WeighItYourself",
+ "sources": "Phillipson 2012, Foundations of an African Civilisation · UNESCO World Heritage List 15 · German Archaeological Institute",
+ "engine": "engine-19",
+ "say_as": {
+  "Aksum": "Ahk-soom",
+  "stele": "stee-lee"
+ }
+}

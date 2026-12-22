@@ -1,0 +1,902 @@
+[
+{
+"code": "19.01",
+"id": "hero-vending",
+"title": "The 2,000-Year-Old Vending Machine",
+"series": "How It Worked",
+"verdict": "Plausible",
+"mood": "bright",
+"narrator": "a"
+},
+{
+"code": "19.02",
+"id": "lycurgus-cup",
+"title": "The Roman Cup That Changes Colour",
+"series": "Lost Recipe",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "d"
+},
+{
+"code": "19.03",
+"id": "khufu-ship",
+"title": "The Pharaoh's Flat-Pack Ship",
+"series": "Built to Last",
+"verdict": "Open question",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.04",
+"id": "archimedes-death-ray",
+"title": "Archimedes' Death Ray, Put to the Test",
+"series": "Myth Check",
+"verdict": "Mixed record",
+"mood": "bright",
+"narrator": "a"
+},
+{
+"code": "19.05",
+"id": "yakhchal",
+"title": "The Desert Freezer Made of Mud",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "d"
+},
+{
+"code": "19.06",
+"id": "kleroterion",
+"title": "Athens Trusted This Stone Over Elections",
+"series": "What Is It?",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.07",
+"id": "tut-dagger",
+"title": "Tutankhamun's Dagger Fell From the Sky",
+"series": "Lost Recipe",
+"verdict": "Established",
+"mood": "warm",
+"narrator": "a"
+},
+{
+"code": "19.08",
+"id": "zhang-seismoscope",
+"title": "The Earthquake Alarm of 132 CE",
+"series": "How It Worked",
+"verdict": "Mixed record",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.09",
+"id": "damascus-steel",
+"title": "Why Damascus Steel Stopped Working",
+"series": "Lost Recipe",
+"verdict": "Strong evidence",
+"mood": "tense",
+"narrator": "f"
+},
+{
+"code": "19.10",
+"id": "colossi-memnon",
+"title": "The Statue That Sang at Sunrise",
+"series": "Myth Check",
+"verdict": "Strong evidence",
+"mood": "warm",
+"narrator": "a"
+},
+{
+"code": "19.11",
+"id": "colosseum-lifts",
+"title": "The Colosseum Had Lifts for Lions",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.12",
+"id": "sabu-disk",
+"title": "Propeller, Lamp or Bowl? The Sabu Disc",
+"series": "What Is It?",
+"verdict": "Open question",
+"mood": "tense",
+"narrator": "f"
+},
+{
+"code": "19.13",
+"id": "dujiangyan",
+"title": "The 2,280-Year-Old River Machine",
+"series": "Built to Last",
+"verdict": "Established",
+"mood": "warm",
+"narrator": "a"
+},
+{
+"code": "19.14",
+"id": "greek-fire",
+"title": "Greek Fire: The Weapon Nobody Could Copy",
+"series": "Lost Recipe",
+"verdict": "Plausible",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.15",
+"id": "abydos-helicopter",
+"title": "The Helicopter in the Egyptian Temple",
+"series": "Myth Check",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.16",
+"id": "magic-mirror",
+"title": "The Solid Mirror That Shows a Buddha",
+"series": "What Is It?",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "a"
+},
+{
+"code": "19.17",
+"id": "obelisk-unfinished",
+"title": "The Giant Obelisk That Cracked",
+"series": "Built to Last",
+"verdict": "Strong evidence",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.18",
+"id": "maya-rubber",
+"title": "The 3,600-Year-Old Rubber Ball",
+"series": "Lost Recipe",
+"verdict": "Mixed record",
+"mood": "warm",
+"narrator": "f"
+},
+{
+"code": "19.19",
+"id": "pythagoras-cup",
+"title": "The Cup That Punishes Greedy Drinkers",
+"series": "What Is It?",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "a"
+},
+{
+"code": "19.20",
+"id": "djoser-hydraulic",
+"title": "Was the First Pyramid Built by Water?",
+"series": "Myth Check",
+"verdict": "Awaiting discovery",
+"mood": "bright",
+"narrator": "d"
+},
+{
+"code": "19.21",
+"id": "goujian-sword",
+"title": "The 2,500-Year-Old Sword Still Sharp",
+"series": "Lost Recipe",
+"verdict": "Strong evidence",
+"mood": "tense",
+"narrator": "f"
+},
+{
+"code": "19.22",
+"id": "kailasa",
+"title": "The Temple Carved From the Roof Down",
+"series": "Built to Last",
+"verdict": "Established",
+"mood": "warm",
+"narrator": "a"
+},
+{
+"code": "19.23",
+"id": "aeolipile",
+"title": "The Steam Engine Rome Never Used",
+"series": "How It Worked",
+"verdict": "Mixed record",
+"mood": "bright",
+"narrator": "d"
+},
+{
+"code": "19.24",
+"id": "dendra-armor",
+"title": "They Tested 3,500-Year-Old Armour on Marines",
+"series": "Myth Check",
+"verdict": "Strong evidence",
+"mood": "tense",
+"narrator": "f"
+},
+{
+"code": "19.25",
+"id": "saqqara-bird",
+"title": "The Wooden Bird Some Call a Plane",
+"series": "What Is It?",
+"verdict": "Plausible",
+"mood": "bright",
+"narrator": "a"
+},
+{
+"code": "19.26",
+"id": "delhi-iron-pillar",
+"title": "The Pillar Protected by Its Own Rust",
+"series": "Lost Recipe",
+"verdict": "Strong evidence",
+"mood": "warm",
+"narrator": "d"
+},
+{
+"code": "19.27",
+"id": "epidaurus-whisper",
+"title": "Can You Hear a Whisper at Epidaurus?",
+"series": "Myth Check",
+"verdict": "Mixed record",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.28",
+"id": "nimrud-lens",
+"title": "The 2,700-Year-Old Crystal Lens",
+"series": "What Is It?",
+"verdict": "Awaiting discovery",
+"mood": "tense",
+"narrator": "a"
+},
+{
+"code": "19.29",
+"id": "visby-lenses",
+"title": "The Viking Lenses Shaped Too Well",
+"series": "Lost Recipe",
+"verdict": "Strong evidence",
+"mood": "warm",
+"narrator": "d"
+},
+{
+"code": "19.30",
+"id": "tikal-filter",
+"title": "The Maya Water Filter in the Jungle",
+"series": "How It Worked",
+"verdict": "Plausible",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.31",
+"id": "neanderthal-glue",
+"title": "The Glue Neanderthals Cooked Underground",
+"series": "Lost Recipe",
+"verdict": "Strong evidence",
+"mood": "warm",
+"narrator": "a"
+},
+{
+"code": "19.32",
+"id": "eupalinos-tunnel",
+"title": "Two Teams, One Mountain, No Map",
+"series": "Built to Last",
+"verdict": "Established",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.33",
+"id": "sticky-rice",
+"title": "The City Walls Stuck With Rice",
+"series": "Lost Recipe",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.34",
+"id": "barbegal-mill",
+"title": "The Roman Factory With 16 Wheels",
+"series": "How It Worked",
+"verdict": "Strong evidence",
+"mood": "bright",
+"narrator": "a"
+},
+{
+"code": "19.35",
+"id": "macuahuitl",
+"title": "The Glass Sword That Stopped a Horse",
+"series": "Myth Check",
+"verdict": "Plausible",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.36",
+"id": "linothorax",
+"title": "The Armour Made of Cloth",
+"series": "Myth Check",
+"verdict": "Mixed record",
+"mood": "warm",
+"narrator": "f"
+},
+{
+"code": "19.37",
+"id": "polybolos",
+"title": "The Machine Gun of Ancient Greece",
+"series": "How It Worked",
+"verdict": "Plausible",
+"mood": "tense",
+"narrator": "a"
+},
+{
+"code": "19.38",
+"id": "archimedes-claw",
+"title": "The Claw That Lifted Warships",
+"series": "Myth Check",
+"verdict": "Plausible",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.39",
+"id": "colossus-rhodes",
+"title": "The Colossus Never Stood Like That",
+"series": "Myth Check",
+"verdict": "Strong evidence",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.40",
+"id": "alexander-causeway",
+"title": "Alexander Turned an Island Into Land",
+"series": "Built to Last",
+"verdict": "Established",
+"mood": "tense",
+"narrator": "a"
+},
+{
+"code": "19.41",
+"id": "trajan-bridge",
+"title": "The Roman Bridge Nobody Beat for 1,000 Years",
+"series": "Built to Last",
+"verdict": "Established",
+"mood": "warm",
+"narrator": "d"
+},
+{
+"code": "19.42",
+"id": "tower-winds",
+"title": "The Clock Tower That Watched the Wind",
+"series": "How It Worked",
+"verdict": "Strong evidence",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.43",
+"id": "water-organ",
+"title": "The First Keyboard Ran on Water",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "a"
+},
+{
+"code": "19.44",
+"id": "elephant-clock",
+"title": "The Elephant That Told the Time",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "d"
+},
+{
+"code": "19.45",
+"id": "south-chariot",
+"title": "The Chariot That Always Points South",
+"series": "Myth Check",
+"verdict": "Mixed record",
+"mood": "warm",
+"narrator": "f"
+},
+{
+"code": "19.46",
+"id": "han-caliper",
+"title": "The 2,000-Year-Old Tool in Your Toolbox",
+"series": "What Is It?",
+"verdict": "Strong evidence",
+"mood": "warm",
+"narrator": "a"
+},
+{
+"code": "19.47",
+"id": "marquis-bells",
+"title": "One Bell, Two Notes",
+"series": "Lost Recipe",
+"verdict": "Established",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.48",
+"id": "pagoda-earthquake",
+"title": "Why Pagodas Survive Earthquakes",
+"series": "Built to Last",
+"verdict": "Plausible",
+"mood": "warm",
+"narrator": "f"
+},
+{
+"code": "19.49",
+"id": "fake-ulfberht",
+"title": "The Viking Sword With a Spelling Mistake",
+"series": "Myth Check",
+"verdict": "Strong evidence",
+"mood": "tense",
+"narrator": "a"
+},
+{
+"code": "19.50",
+"id": "viking-sunstone",
+"title": "The Viking Crystal That Finds the Sun",
+"series": "Myth Check",
+"verdict": "Awaiting discovery",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.51",
+"id": "berlin-gold-hat",
+"title": "The Wizard Hat Made of Real Gold",
+"series": "What Is It?",
+"verdict": "Plausible",
+"mood": "warm",
+"narrator": "f"
+},
+{
+"code": "19.52",
+"id": "mexico-wheels",
+"title": "They Had Wheels. Only on the Toys.",
+"series": "Myth Check",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "a"
+},
+{
+"code": "19.53",
+"id": "grass-bridge",
+"title": "The Bridge They Weave From Grass Every Year",
+"series": "Built to Last",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "d"
+},
+{
+"code": "19.54",
+"id": "moai-hats",
+"title": "How Do You Put a 12-Tonne Hat on a Statue?",
+"series": "How It Worked",
+"verdict": "Plausible",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.55",
+"id": "maya-blue",
+"title": "The Blue That Nothing Can Destroy",
+"series": "Lost Recipe",
+"verdict": "Strong evidence",
+"mood": "tense",
+"narrator": "a"
+},
+{
+"code": "19.56",
+"id": "parthenon-blue",
+"title": "The Parthenon Glows. You Just Can't See It.",
+"series": "What Is It?",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "d"
+},
+{
+"code": "19.57",
+"id": "flexible-glass",
+"title": "The Glass That Would Not Break",
+"series": "Myth Check",
+"verdict": "Open question",
+"mood": "tense",
+"narrator": "f"
+},
+{
+"code": "19.58",
+"id": "roman-odometer",
+"title": "The Cart That Counted Its Own Miles",
+"series": "How It Worked",
+"verdict": "Plausible",
+"mood": "bright",
+"narrator": "a"
+},
+{
+"code": "19.59",
+"id": "lalibela",
+"title": "The Church They Carved From the Roof Down",
+"series": "Built to Last",
+"verdict": "Established",
+"mood": "warm",
+"narrator": "d"
+},
+{
+"code": "19.60",
+"id": "benin-walls",
+"title": "Longer Than the Great Wall of China?",
+"series": "Myth Check",
+"verdict": "Mixed record",
+"mood": "tense",
+"narrator": "f"
+},
+{
+"code": "19.61",
+"id": "chand-baori",
+"title": "The Well With 3,500 Steps",
+"series": "Built to Last",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "a"
+},
+{
+"code": "19.62",
+"id": "sigiriya-fountains",
+"title": "The 1,500-Year-Old Fountains That Still Work",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "warm",
+"narrator": "d"
+},
+{
+"code": "19.63",
+"id": "diolkos",
+"title": "The Greeks Dragged Ships Across Land",
+"series": "How It Worked",
+"verdict": "Strong evidence",
+"mood": "tense",
+"narrator": "f"
+},
+{
+"code": "19.64",
+"id": "hagia-sophia-dome",
+"title": "The Dome That Fell, and Rose Higher",
+"series": "Built to Last",
+"verdict": "Established",
+"mood": "warm",
+"narrator": "a"
+},
+{
+"code": "19.65",
+"id": "schoningen-spears",
+"title": "The Oldest Spears Are Not Ours",
+"series": "What Is It?",
+"verdict": "Strong evidence",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.66",
+"id": "ice-age-boomerang",
+"title": "The 40,000-Year-Old Boomerang From Poland",
+"series": "What Is It?",
+"verdict": "Strong evidence",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.67",
+"id": "hierapolis-saw",
+"title": "The Machine Carved on a Roman Tomb",
+"series": "How It Worked",
+"verdict": "Strong evidence",
+"mood": "bright",
+"narrator": "a"
+},
+{
+"code": "19.68",
+"id": "las-medulas",
+"title": "The Romans Blew Up a Mountain With Water",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.69",
+"id": "caesar-bridge",
+"title": "He Built a Bridge Just to Scare Them",
+"series": "How It Worked",
+"verdict": "Strong evidence",
+"mood": "tense",
+"narrator": "f"
+},
+{
+"code": "19.70",
+"id": "hero-cart",
+"title": "The Robot You Program With String",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "a"
+},
+{
+"code": "19.71",
+"id": "su-song-clock",
+"title": "The Clock as Tall as a House",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "d"
+},
+{
+"code": "19.72",
+"id": "bamboo-drill",
+"title": "They Drilled 1,000 Metres With Bamboo",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "warm",
+"narrator": "f"
+},
+{
+"code": "19.73",
+"id": "carnac-rows",
+"title": "3,000 Stones in Rows. Nobody Knows Why.",
+"series": "What Is It?",
+"verdict": "Open question",
+"mood": "tense",
+"narrator": "a"
+},
+{
+"code": "19.74",
+"id": "qanat",
+"title": "The River They Hid Under the Desert",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "warm",
+"narrator": "d"
+},
+{
+"code": "19.75",
+"id": "nazca-puquios",
+"title": "The Spiral Wells of Nazca",
+"series": "How It Worked",
+"verdict": "Strong evidence",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.76",
+"id": "liangzhu-dams",
+"title": "The 5,000-Year-Old Dams Made of Mud Parcels",
+"series": "Built to Last",
+"verdict": "Established",
+"mood": "warm",
+"narrator": "a"
+},
+{
+"code": "19.77",
+"id": "olmec-heads",
+"title": "Who Are These Giant Stone Faces?",
+"series": "What Is It?",
+"verdict": "Strong evidence",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.78",
+"id": "ollantaytambo",
+"title": "The Tired Stones of the Incas",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "tense",
+"narrator": "f"
+},
+{
+"code": "19.79",
+"id": "pharos",
+"title": "They Just Lifted a Wonder Out of the Sea",
+"series": "Built to Last",
+"verdict": "Strong evidence",
+"mood": "warm",
+"narrator": "a"
+},
+{
+"code": "19.80",
+"id": "hanging-gardens",
+"title": "Were the Hanging Gardens in the Wrong City?",
+"series": "Myth Check",
+"verdict": "Plausible",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.81",
+"id": "plimpton-322",
+"title": "The Clay Tablet That Beat Pythagoras",
+"series": "What Is It?",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.82",
+"id": "flying-throne",
+"title": "The Throne That Flew to the Ceiling",
+"series": "Myth Check",
+"verdict": "Plausible",
+"mood": "tense",
+"narrator": "a"
+},
+{
+"code": "19.83",
+"id": "philo-servant",
+"title": "The Robot Waitress of Ancient Greece",
+"series": "How It Worked",
+"verdict": "Strong evidence",
+"mood": "bright",
+"narrator": "d"
+},
+{
+"code": "19.84",
+"id": "temple-doors",
+"title": "The Temple That Opened When You Lit a Fire",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "tense",
+"narrator": "f"
+},
+{
+"code": "19.85",
+"id": "plato-alarm",
+"title": "Did Plato Invent the Alarm Clock?",
+"series": "Myth Check",
+"verdict": "Mixed record",
+"mood": "bright",
+"narrator": "a"
+},
+{
+"code": "19.86",
+"id": "atreus-tomb",
+"title": "The Dome Nobody Beat for 1,000 Years",
+"series": "Built to Last",
+"verdict": "Strong evidence",
+"mood": "warm",
+"narrator": "d"
+},
+{
+"code": "19.87",
+"id": "aksum-stele",
+"title": "The Giant That Fell 1,600 Years Ago",
+"series": "What Is It?",
+"verdict": "Open question",
+"mood": "tense",
+"narrator": "f"
+},
+{
+"code": "19.88",
+"id": "vatican-obelisk",
+"title": "One Word, and They Would Hang You",
+"series": "Myth Check",
+"verdict": "Mixed record",
+"mood": "tense",
+"narrator": "a"
+},
+{
+"code": "19.89",
+"id": "repeating-crossbow",
+"title": "The Crossbow That Never Stops",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.90",
+"id": "treadwheel-crane",
+"title": "The Human Hamster Wheel",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.91",
+"id": "nan-madol",
+"title": "The City Built on Water, From Stone Logs",
+"series": "What Is It?",
+"verdict": "Awaiting discovery",
+"mood": "warm",
+"narrator": "a"
+},
+{
+"code": "19.92",
+"id": "haya-steel",
+"title": "The Steel Africa Made 1,500 Years Ago",
+"series": "Lost Recipe",
+"verdict": "Strong evidence",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.93",
+"id": "platinum-trick",
+"title": "The Metal They Could Not Melt, but Used",
+"series": "Lost Recipe",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.94",
+"id": "dholavira",
+"title": "The Desert City That Collected the Rain",
+"series": "Built to Last",
+"verdict": "Strong evidence",
+"mood": "warm",
+"narrator": "a"
+},
+{
+"code": "19.95",
+"id": "oldest-needle",
+"title": "The Oldest Needle Was Not Made by Us",
+"series": "What Is It?",
+"verdict": "Plausible",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.96",
+"id": "trajan-column",
+"title": "There Is a Staircase Inside This Column",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.97",
+"id": "windcatcher",
+"title": "Air Conditioning Without Electricity",
+"series": "How It Worked",
+"verdict": "Established",
+"mood": "warm",
+"narrator": "a"
+},
+{
+"code": "19.98",
+"id": "ife-heads",
+"title": "They Said Atlantis. It Was Africa.",
+"series": "Myth Check",
+"verdict": "Established",
+"mood": "tense",
+"narrator": "d"
+},
+{
+"code": "19.99",
+"id": "baghdad-flute",
+"title": "The First Music Player Is 1,170 Years Old",
+"series": "How It Worked",
+"verdict": "Strong evidence",
+"mood": "bright",
+"narrator": "f"
+},
+{
+"code": "19.100",
+"id": "pont-du-gard",
+"title": "It Drops 2.5 Centimetres. On Purpose.",
+"series": "Built to Last",
+"verdict": "Established",
+"mood": "warm",
+"narrator": "a"
+}
+]

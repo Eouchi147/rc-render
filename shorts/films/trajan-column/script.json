@@ -1,0 +1,45 @@
+{
+ "id": "trajan-column",
+ "code": "19.96",
+ "series": "How It Worked",
+ "title": "There Is a Staircase Inside This Column",
+ "hook": "2,600 people. And a hidden door.",
+ "claim": "Was a staircase carved inside the marble blocks of Trajan's Column?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Tourists walk around this column in Rome and take a photo. Most of them never find out that you can walk up inside it."
+  },
+  {
+   "say": "Trajan's Column. Finished in {113|the year one hundred and thirteen}. Thirty metres of marble, with a war story winding around it like a comic strip."
+  },
+  {
+   "say": "More than two thousand six hundred people are carved on it. The emperor alone appears {58|fifty-eight} times."
+  },
+  {
+   "say": "Now, the inside. The column is a stack of giant round blocks. Each one weighs about thirty tonnes."
+  },
+  {
+   "say": "And into each block, they cut a piece of a spiral staircase. A hundred and eighty-five steps, that had to meet perfectly when the blocks were stacked."
+  },
+  {
+   "say": "{43|forty-three} small slits let in the light. From below, you would never notice them."
+  },
+  {
+   "say": "The top block weighs more than fifty tonnes. No normal crane could reach that high. So they probably built a tower around it."
+  },
+  {
+   "say": "Carved inside solid marble? Established. It is still there, and it is almost always locked. Would you go up, if I had the key?"
+  }
+ ],
+ "caption": "Millions of people photograph Trajan's Column in Rome. Few know there are 185 steps inside, cut into the solid marble before the blocks were stacked. It is almost always locked. Would you go up, if somebody gave you the key?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Rome #Trajan #Architecture #HiddenPlaces #WeighItYourself",
+ "sources": "Jones 1993, Journal of Roman Archaeology 6 · Lancaster 1999, American Journal of Archaeology 103",
+ "engine": "engine-19",
+ "say_as": {
+  "Trajan": "Tray-jun",
+  "Trajan's": "Tray-juns"
+ }
+}

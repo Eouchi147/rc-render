@@ -1,0 +1,45 @@
+{
+ "id": "haya-steel",
+ "code": "19.92",
+ "series": "Lost Recipe",
+ "title": "The Steel Africa Made 1,500 Years Ago",
+ "hook": "Mud, reeds, charcoal. Steel.",
+ "claim": "Did people by Lake Victoria make steel about 1,500 years ago?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "In the nineteen seventies, a few old men in Tanzania built a furnace out of mud. They were about to change the history of steel."
+  },
+  {
+   "say": "They were Haya, from the shore of Lake Victoria. As young men, they had seen steel being made. Then cheap metal arrived from Europe, and everybody stopped."
+  },
+  {
+   "say": "An archaeologist, Peter Schmidt, asked them: can you do it again?"
+  },
+  {
+   "say": "One. Dig a pit, and fill it with burned swamp reeds. That is the carbon."
+  },
+  {
+   "say": "Two. Build a cone of clay, as tall as a person. Fill it with charcoal and iron ore."
+  },
+  {
+   "say": "Three. Push clay pipes deep into the fire, and pump. The air heats up inside the pipes, before it touches the coals. So the fire gets far hotter."
+  },
+  {
+   "say": "It took them five tries. The fifth gave good steel."
+  },
+  {
+   "say": "Then they dug, and found thirteen old furnaces just like it, about fifteen hundred years old or more. Steel, that early? Strong evidence. What else did we forget to ask our grandparents?"
+  }
+ ],
+ "caption": "A few old men in Tanzania remembered how their people made steel. It took five tries. Then archaeologists found 13 furnaces just like theirs, about 1,500 years old or more. What else did we forget to ask our grandparents?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Tanzania #Africa #Steel #LostRecipe #WeighItYourself",
+ "sources": "Schmidt & Avery 1978, Science 201 · TIME, 25 September 1978",
+ "engine": "engine-19",
+ "say_as": {
+  "Haya": "Hah-yah",
+  "Tanzania": "Tan-zuh-nee-uh"
+ }
+}

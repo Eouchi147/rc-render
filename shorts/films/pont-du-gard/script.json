@@ -1,0 +1,46 @@
+{
+ "id": "pont-du-gard",
+ "code": "19.100",
+ "series": "Built to Last",
+ "title": "It Drops 2.5 Centimetres. On Purpose.",
+ "hook": "50 km of water. 17 metres of slope.",
+ "claim": "Did Roman builders bring water 50 km with a total drop of only 17 metres?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "This bridge is as tall as a building of sixteen floors. From one end to the other, it goes down by the width of your thumb. On purpose."
+  },
+  {
+   "say": "The Pont du Gard, in the south of France. It carried no cars and no people. It carried a river, to the city of Nîmes."
+  },
+  {
+   "say": "The spring is only {17|seventeen} metres higher than the city. And the way there, around the hills, is {50|fifty} kilometres."
+  },
+  {
+   "say": "Imagine a table fifty kilometres long. Now tilt it, so slightly that no eye can see it. A little too much, and the water breaks the channel. Too little, and it stops."
+  },
+  {
+   "say": "They had no lasers. They had a wooden table with a groove of water in it, some string, and a lot of patience."
+  },
+  {
+   "say": "Three rows of arches. Blocks of up to six tonnes, held by their own weight. Almost no mortar."
+  },
+  {
+   "say": "Every day, about forty thousand cubic metres of water. Fountains, baths, clean streets."
+  },
+  {
+   "say": "Really that exact? Established. We have measured it. When did you last get something right to the centimetre?"
+  }
+ ],
+ "caption": "50 km of channel, only 17 metres of drop, and a bridge 49 metres tall that slopes by just 2.5 cm. The Romans brought a river to Nîmes with string, wood and patience. When did you last get something right to the centimetre?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#PontDuGard #Rome #France #Engineering #WeighItYourself",
+ "sources": "Fabre, Fiches & Paillet 1991, L'aqueduc de Nîmes et le Pont du Gard · UNESCO World Heritage List 344",
+ "engine": "engine-19",
+ "say_as": {
+  "Pont": "Pawn",
+  "Gard": "Gahr",
+  "Nîmes": "Neem"
+ }
+}

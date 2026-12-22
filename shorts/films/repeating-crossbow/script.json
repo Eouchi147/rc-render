@@ -1,0 +1,45 @@
+{
+ "id": "repeating-crossbow",
+ "code": "19.89",
+ "series": "How It Worked",
+ "title": "The Crossbow That Never Stops",
+ "hook": "Ten arrows. Fifteen seconds.",
+ "claim": "Did ancient China have a crossbow that reloads itself?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "A normal crossbow: two shots a minute. This one: ten shots in about fifteen seconds. And you only move one hand."
+  },
+  {
+   "say": "It is Chinese, and it is old. The first one we know was in a grave from the fourth century BCE."
+  },
+  {
+   "say": "One. The box on top is full of bolts. No feathers, so they slide, and never get stuck."
+  },
+  {
+   "say": "Two. Push the lever forward. The box moves over the string and catches it. A bolt drops into place."
+  },
+  {
+   "say": "Three. Pull the lever back. The bow bends, and at the very end, the string jumps free. Shot. And again."
+  },
+  {
+   "say": "There is a price. It is weak. Beyond about seventy metres, forget it. So they often put poison on the tips."
+  },
+  {
+   "say": "The internet says the famous general Zhuge Liang invented it. He was born about five hundred years too late."
+  },
+  {
+   "say": "Did it reload itself? Established. It was still used in a war in the eighteen nineties. Fast and weak, or slow and strong: which would you take?"
+  }
+ ],
+ "caption": "Ten bolts in about 15 seconds, with one hand: the Chinese repeating crossbow reloads itself. The oldest known one lay in a grave from the 4th century BCE. The price: it was weak, so they used poison. Fast and weak, or slow and strong: which would you take?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#China #Crossbow #Weapons #HowItWorked #WeighItYourself",
+ "sources": "Lin 1993, Chinese Science 11 · Needham & Yates 1994, Science and Civilisation in China 5.6",
+ "engine": "engine-19",
+ "say_as": {
+  "Zhuge": "Joo-guh",
+  "Liang": "Lee-ahng"
+ }
+}
