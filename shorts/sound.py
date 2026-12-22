@@ -2,7 +2,7 @@
 real recorded instruments only (VSCO-2 CE, CC0), under the narration, mastered to -14 LUFS. Two changes: the closing chord
 lands on the lockup just after the last word, and the events come from the film itself (events.json, written by render.mjs).
 
-Usage: python3 sound.py <story dir> <mood: warm|tense|bright> [--out mix.wav] [--voice voice.wav]
+Usage: python3 sound.py <story dir> <mood: warm|tense|bright, or cine-warm|cine-tense|cine-bright (slow film score, for What Remains)> [--out mix.wav] [--voice voice.wav]
 
 Why (Sam, 7 Dec 2026): the old mix (lib/mix.py) made its music and effects from sine waves and noise; he heard
 "midi gameboy sounds, which is not professional, especially the swoosh" and asked for top notch sound design.
@@ -115,14 +115,29 @@ KEYS = {  # four chords, each a voicing: bass root, then chord tones low to high
     'warm':   [[38, 54, 57, 62, 66, 69], [35, 54, 59, 62, 66, 71], [31, 55, 59, 62, 66, 71], [33, 52, 57, 61, 64, 69]],   # D Bm G A
     'tense':  [[33, 52, 57, 60, 64, 71], [29, 53, 57, 60, 64, 67], [36, 52, 55, 60, 64, 67], [31, 50, 55, 59, 62, 67]],   # Am F C G
 }
-PROG = KEYS.get(mood, KEYS['warm']); TONIC = PROG[0]
-BPM = {'bright': 94, 'warm': 86, 'tense': 82}.get(mood, 88)
+CINE = mood.startswith('cine-'); TREM = {}
+KEYS.update({  # the slow film score: one chord a bar, eight bars, and a five note theme (THEME) that opens and closes every film
+    'cine-tense':  [[38, 53, 57, 62, 65, 69], [34, 53, 58, 62, 65, 70], [31, 50, 55, 58, 62, 67], [33, 52, 57, 61, 64, 69],
+                    [38, 53, 57, 62, 65, 69], [29, 53, 57, 60, 65, 69], [31, 50, 55, 58, 62, 67], [33, 52, 57, 61, 64, 69]],   # Dm Bb Gm A, Dm F Gm A
+    'cine-warm':   [[40, 55, 59, 64, 67, 71], [36, 55, 60, 64, 67, 72], [31, 50, 55, 59, 62, 67], [38, 54, 57, 62, 66, 69],
+                    [40, 55, 59, 64, 67, 71], [36, 55, 60, 64, 67, 72], [33, 52, 57, 60, 64, 69], [38, 54, 57, 62, 66, 69]],   # Em C G D, Em C Am D
+    'cine-bright': [[33, 52, 57, 60, 64, 69], [29, 53, 57, 60, 65, 69], [36, 55, 60, 64, 67, 72], [31, 50, 55, 59, 62, 67],
+                    [33, 52, 57, 60, 64, 69], [29, 53, 57, 60, 65, 69], [38, 53, 57, 62, 65, 69], [31, 50, 55, 59, 62, 67]],   # Am F C G, Am F Dm G
+})
+PROG = KEYS.get(mood, KEYS['warm'])
+TONIC = {'cine-tense': [38, 54, 57, 62, 66, 69], 'cine-warm': [31, 55, 59, 62, 67, 71], 'cine-bright': [36, 55, 60, 64, 67, 72]}.get(mood, PROG[0])   # they all end in the major
+BPM = {'bright': 94, 'warm': 86, 'tense': 82, 'cine-tense': 62, 'cine-warm': 66, 'cine-bright': 72}.get(mood, 88)
 BEAT = 60 / BPM; BAR = 4 * BEAT; BARS = int(np.ceil(DUR / BAR)) + 2
 words = TL['words']; beats = TL['beats']
 nrm = lambda s: re.sub(r"[^a-z0-9%']", '', s.lower().replace('’', "'"))
 T_LOCK = words[-1]['end'] + .6   # kit.js, lockT
-def chord_at(t):  # two bars per chord; from the lockup word on, the tonic
+opens = lambda i: ' '.join(nrm(w['w']) for w in words if w['beat'] == i)
+B_REC = next((i for i in range(len(beats)) if opens(i).startswith('the record')), len(beats) - 2)     # cine: where the verdict is said
+B_END = next((i for i in range(len(beats)) if opens(i).startswith('what remains')), len(beats) - 1)   # cine: where the photograph comes
+T_END = np.ceil(beats[B_END]['start'] / BAR - .35) * BAR                                             # its first full bar: the theme comes back here
+def chord_at(t):  # two bars per chord (one in the film score); from the lockup word on, the tonic
     b = int(t // BAR)
+    if CINE: return TONIC if t >= T_LOCK - 0.12 else PROG[int(round((t - T_END) // BAR if t >= T_END else b)) % len(PROG)]
     return TONIC if t >= T_LOCK - 0.12 else PROG[(b // 2) % 4]
 def section(t):
     nb = len(beats)
@@ -150,7 +165,55 @@ for i, m in enumerate([ch[2] + 12, ch[3] + 12, ch[4] + 12, ch[5] + 12]):
 for b_, m, g, pn in ((CELLO, ch[0] + 12, -10, -0.4), (VIOLA, ch[2], -12, 0.2), (VIOLIN, ch[5], -15, 0.45)):
     put(music, note(b_, m), tl, g, pan=pn, fi=0.3, fo=1.8, length=DUR - tl + 1)
 put(music, load(BDRUM), tl, -7)
-for bar in range(BARS):
+def cine():   # the film score: a theme on the piano, long strings that grow with the story, silence at the verdict, the theme again on strings
+    trem = bank('Strings/Violin Section/Trem', r'.*_v1\.wav$'); calibrate([q for fs in trem.values() for q in fs], mid(trem)[0])
+    st = lambda b, m: note(b, m - 12)   # the string samples sound an octave above the name in their file
+    kind = mood[5:]; TH = {'tense': [69, 74, 72, 69, 65], 'warm': [71, 76, 74, 71, 67], 'bright': [76, 81, 79, 76, 72]}[kind]; TT = [0, 1, 2.5, 3, 4]
+    def theme(t0, b, g, pan, tr=0, strings=False):
+        for i, (m, u) in enumerate(zip(TH, TT)):
+            L = ((TT[i + 1] if i < 4 else 7) - u) * BEAT
+            if strings: mput(st(b, m + tr), t0 + u * BEAT - .06, g + (1.5 if i == 1 else 0), pan=pan, fi=.18, fo=.5, length=min(L + .45, CUT - t0 - u * BEAT + .5))
+            else: mput(note(b, m + tr), t0 + u * BEAT + hum(.012), g + (1.5 if i == 1 else 0), pan=pan, length=L + 1.4, fo=1.2)
+    t_rec, t_end = beats[B_REC]['start'], beats[B_END]['start']; t_body = beats[1]['start']
+    theme(.25, PIANO[1], -8, .12)
+    if t_rec > t_body + 6 * BAR: theme(np.ceil((t_body + (t_rec - t_body) * .45) / BAR) * BAR, PIANO[1], -13, .3, 12 if kind != 'bright' else 0)
+    theme(T_END, VIOLIN, -11, .35, strings=True); theme(T_END, PIANO[2], -11, -.05); theme(T_END, CELLO, -15, -.35, -12, strings=True)
+    for bar in range(BARS):
+        t0 = bar * BAR
+        if t0 >= CUT: break
+        ch = chord_at(t0 + .01); mid_ = t0 + BAR * .4; end = t0 >= T_END - .01; rec = not end and mid_ >= t_rec; hook = mid_ < t_body
+        I = 1 if end else 0 if hook else cl_((t0 - t_body) / max(8, t_rec - t_body)); low = ch[0] + (12 if ch[0] < 36 else 0); L = min(BAR + 1.0, CUT - t0 + .6)
+        if L < .6: continue
+        # the floor: cellos, one long note a bar, slow in and out, so it breathes
+        mput(st(CELLO, low), t0 - .1, (-17 if hook or rec else -16 + 4 * I), pan=-.4, fi=1.0, fo=1.0, length=L)
+        if not hook and not rec and I > .15:
+            mput(st(VIOLA, ch[3]), t0, -23 + 5 * I, pan=.15, fi=1.2, fo=1.0, length=L)
+            mput(st(VIOLA, ch[1] if ch[1] >= 50 else ch[2]), t0 + .05, -24 + 5 * I, pan=.3, fi=1.2, fo=1.0, length=L)
+        # piano: a low note, then two answers, never busy
+        mput(note(PIANO[1], ch[0] + (0 if end and ch[0] > 30 else 12)), t0 + hum(), -10 if not rec else -12, pan=-.25, length=BAR + 1.2, fo=1.0)
+        if end: mput(note(PIANO[1], ch[0] + 12), t0 + hum(), -12, pan=-.15, length=BAR + 1, fo=1.0)
+        if not hook and not rec:
+            for u, k in ((1.5, 4), (2.5, 3)) if bar % 2 else ((1, 3), (2, 5), (3, 4)):
+                mput(note(PIANO[1], ch[k]), t0 + u * BEAT + hum(.014), -17 + 2 * I + rng.uniform(-1, .5), pan=.05 * k, length=BEAT * 2.4, fo=.6)
+        # harp: a slow wave that starts a third of the way in
+        if (I > .34 and not rec) or end:
+            for e in range(8):
+                k = [1, 2, 3, 4, 5, 4, 3, 2][e]; mput(note(HARP, ch[k]), t0 + e * BEAT / 2 + hum(.01), (-25 if kind == 'tense' else -22) + 3 * I + (0 if e % 4 else 1.5), pan=.42, length=BEAT * 1.8, fo=.5)
+        if kind == 'tense' and not rec and not end and not hook:
+            if I > .3: mput(st(trem, ch[5]), t0, -35 + 9 * I, pan=.5, fi=1.0, fo=.9, length=L)
+            mput(load(BDRUM), t0 - .02, -15 + 5 * I); mput(load(BDRUM), t0 + BEAT * .55, -20 + 5 * I)
+        if kind == 'bright' and I > .2 and not rec:
+            mput(note(GLOCK, ch[5]), t0 + BEAT * (1 if bar % 2 else 3) + hum(.01), -29, pan=.35)
+            for bt in (0, 2): mput(note(PIZZ, ch[0] + (12 if ch[0] < 31 else 0)), t0 + bt * BEAT + hum(.006), -12 - bt)
+        if kind == 'warm' and I > .5 and not rec and not end: mput(st(VIOLIN, ch[5]), t0, -26 + 4 * I, pan=.45, fi=1.3, fo=1.0, length=L)
+        if end:
+            mput(load(BDRUM), t0 - .02, -11)
+            if t0 >= T_END + 2 * BAR - .01: mput(st(VIOLIN, ch[5]), t0, -14, pan=.4, fi=.8, fo=.9, length=L); mput(st(VIOLIN, ch[4]), t0, -18, pan=.5, fi=.9, fo=.9, length=L)
+    # a cymbal breath into the photograph
+    x = load(CYMROLL); n = min(len(x), int(3.2 * SR)); mput(x[len(x) - n:] if len(x) > n else x, T_END - n / SR + .08, -23, fi=1.6, fo=.12)
+cl_ = lambda x: max(0.0, min(1.0, float(x)))
+if CINE: cine()
+for bar in range(0 if CINE else BARS):
     t0 = bar * BAR
     if t0 >= CUT: break
     sec = section(t0 + 0.01); ch = chord_at(t0 + 0.01)

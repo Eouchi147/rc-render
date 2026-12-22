@@ -19,7 +19,7 @@ for i in sys.argv[1:]:
     if s.get('engine') != 'engine-remains': E.append('engine must be "engine-remains"')
     if s.get('verdict') not in LADDER: E.append('verdict not on the ladder')
     if s.get('narrator') not in ('a', 'd', 'f'): E.append('narrator must be a, d or f')
-    if s.get('mood') not in ('warm', 'tense', 'bright'): E.append('mood must be warm, tense or bright')
+    if s.get('mood') not in ('cine-warm', 'cine-tense', 'cine-bright'): E.append('mood must be cine-warm, cine-tense or cine-bright')
     B = [b['say'] for b in s.get('beats', [])]; txt = ' '.join(spoken(b) for b in B); n = len(txt.split())
     if not 8 <= len(B) <= 9: E.append(f'{len(B)} beats (8 or 9)')
     if not 170 <= n <= 200: E.append(f'{n} spoken words (170 to 200)')
