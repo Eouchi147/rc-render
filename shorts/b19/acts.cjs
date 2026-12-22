@@ -1,3 +1,3 @@
 const fs=require('fs');const src=['maps.js'].map(f=>fs.readFileSync('engine/'+f,'utf8')).join('\n')+fs.readFileSync('engine-19/world.js','utf8')+'\n'+fs.readFileSync('engine-19/kit.js','utf8')+'\n'+fs.readFileSync('engine-19/props.js','utf8')+'\n'+fs.readFileSync(`films/${process.argv[2]}/film.js`,'utf8')+`
 const f=FILM();f.scenes.forEach((s,i)=>{for(const m of s.html.matchAll(/<(\\w+)[^>]*data-a="([^"]*)"[^>]*>/g))for(const a of m[2].split(';').map(x=>x.trim()).filter(Boolean)){const q=a.split(/\\s+/);if(!q[1]||!/^[+@^]/.test(q[1]))console.log(i,'BAD ACT',a,m[0].slice(0,160))};if(/undefined|NaN/.test(s.html))console.log(i,'UNDEF',s.html.match(/.{80}(undefined|NaN).{40}/)?.[0])})`;
-new Function('document','window',src)({},{});
+const CR=new Proxy({},{get:()=>({credit:'x'})});new Function('document','window',src)({},{CRED:CR,PICS:'pics'});
