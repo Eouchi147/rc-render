@@ -1,0 +1,90 @@
+{
+ "id": "cure-trepanation",
+ "code": "22.23",
+ "series": "Would It Work?",
+ "engine": "engine-quiz",
+ "title": "Skull Surgery Before Anaesthetic",
+ "hook": "A hole in the skull. How many lived?",
+ "claim": "Did patients survive skull surgery in ancient Peru?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Someone cut a hole in this skull while its owner was alive. And the owner lived on."
+  },
+  {
+   "say": "Ancient Peru left more than {800|eight hundred} skulls like it: more than the rest of the world put together."
+  },
+  {
+   "say": "The surgeons scraped, drilled or cut, mostly with stone tools. Often right beside a fracture, from a club or a sling stone."
+  },
+  {
+   "say": "So guess. How many Inca patients lived? Is it A, one in ten? B, half? Or C, about eight in ten?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. About eight in ten. The bone tells us. If the patient lived, the cut edge healed smooth. If not, it stayed sharp."
+  },
+  {
+   "say": "It took practice. In the oldest skulls, about {40|forty} per cent lived. Later, {53|fifty-three}. Under the Inca, {75|seventy-five} to {83|eighty-three}."
+  },
+  {
+   "say": "In the American Civil War, about half of such patients died. Not a fair race: gunshots, filthy tools. But still."
+  },
+  {
+   "say": "Would it work? Strong evidence that most survived it. What it cured, bone cannot say."
+  },
+  {
+   "say": "One person had it done seven times. Seven. Would you go back for a second?"
+  }
+ ],
+ "caption": "More than 800 skulls from ancient Peru have holes cut by surgeons, and healed bone shows who lived. In Inca times it was about eight in ten. We do not know what they used for the pain. Would you go back for a second hole?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Inca #Peru #HistoryOfMedicine #Archaeology #WeighItYourself",
+ "sources": "Kushner, Verano & Titelbaum 2018, World Neurosurgery (doi:10.1016/j.wneu.2018.03.143) · Verano, Tulane University",
+ "checks": [
+  {
+   "claim": "More than 800 trepanned prehistoric skulls from Peru, more than the rest of the world combined; at least one and up to seven holes",
+   "source": "https://www.eurekalert.org/news-releases/820243",
+   "quote": "More than 800 prehistoric skulls with evidence of trepanation / That's more than the combined total number of prehistoric trepanned skulls found in the rest of the world / at least one but as many as seven telltale holes"
+  },
+  {
+   "claim": "Survival read from healed edges",
+   "source": "https://www.eurekalert.org/news-releases/820243",
+   "quote": "If the margins of the trepanation openings showed extensive remodeling, they considered the operation successful"
+  },
+  {
+   "claim": "Survival: about 40 per cent of 59 skulls (400 to 200 BCE), 53 per cent of 421 (1000 to 1400 CE), 75 to 83 per cent of 160 (Inca period)",
+   "source": "https://www.smithsonianmag.com/smart-news/inca-head-crackers-had-better-success-rates-civil-war-surgeons-180969324/",
+   "quote": "Of the 59 skulls dated between 400 B.C.E. to 200 B.C.E only about 40 percent / increased to 53 percent in the analysis of 421 skulls / 75 percent to 83 percent of the 160 skulls examined showed signs of survival"
+  },
+  {
+   "claim": "American Civil War cranial surgery: 46 to 56 per cent died; unsterilised tools; gunshot wounds infected",
+   "source": "https://news.med.miami.edu/holes-in-the-head/",
+   "quote": "during the Civil War, it was between 46 and 56 percent / Civil War surgeons often used unsterilized medical tools / nearly every Civil War soldier with a gunshot wound subsequently suffered from infection"
+  },
+  {
+   "claim": "Scraping, drilling or cutting, mostly with stone tools, often beside a fracture",
+   "source": "https://liberalarts.tulane.edu/news-events/news-from-the-field/verano-feb-2014",
+   "quote": "a hole is made in the skull by scraping, drilling or cutting / with what were in most cases simple stone tools / Many trepanations are located adjacent to skull fractures"
+  },
+  {
+   "claim": "The weapons were sling stones and clubs",
+   "source": "https://www.nationalgeographic.com/history/article/what-is-trepanation-skull-surgery-peru-inca-archaeology-science",
+   "quote": "The weapons they used in war were primarily sling stones and bashing clubs"
+  },
+  {
+   "claim": "One individual had the operation seven times",
+   "source": "https://www.nationalgeographic.com/science/article/news-trepanation-inca-medicine-archaeology",
+   "quote": "including one individual who had undergone the operation seven times"
+  },
+  {
+   "claim": "What dulled the pain is not known",
+   "source": "https://www.eurekalert.org/news-releases/820243",
+   "quote": "they must have used something--possibly coca leaves"
+  }
+ ],
+ "ask": "Would you go back for a second?"
+}
