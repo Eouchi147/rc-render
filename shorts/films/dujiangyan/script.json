@@ -1,0 +1,46 @@
+{
+ "id": "dujiangyan",
+ "code": "19.13",
+ "series": "Built to Last",
+ "title": "The 2,280-Year-Old River Machine",
+ "hook": "No dam. No gates. Still working.",
+ "claim": "Does the Dujiangyan river system, begun around 256 BCE, still water the plain today?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "This machine is about {2,280|two thousand two hundred and eighty} years old. It is made of a river. And it is still running."
+  },
+  {
+   "say": "Dujiangyan, in Sichuan, China. Around {256|two fifty-six} BCE, a governor called Li Bing had a river that flooded one side of a hill, and left the other dry."
+  },
+  {
+   "say": "He built no dam. He built an island, shaped like a fish's mouth. It splits the river in two."
+  },
+  {
+   "say": "The inner channel is narrow and deep. In dry months, most of the water runs there, to the farms. In a flood, most spills into the wide outer channel."
+  },
+  {
+   "say": "Next, a low weir on a bend. The current throws sand and stones over it, and out."
+  },
+  {
+   "say": "Last, a gap cut through the hill. It lets in only so much. They lit fires on the rock, then threw on water, until it cracked."
+  },
+  {
+   "say": "Does it still work? Established. It waters more than {600,000|six hundred thousand} hectares."
+  },
+  {
+   "say": "It has been repaired many times. The idea was never replaced. What have we built that will run for {2,000|two thousand} years?"
+  }
+ ],
+ "caption": "Around 256 BCE a Chinese governor tamed a river without a dam: an island to split it, a weir to throw out the sand, and a gap in a hill to limit the flow. Dujiangyan still waters more than 600,000 hectares. What have we built that will still run in 2,000 years?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#China #Engineering #Dujiangyan #Rivers #WeighItYourself",
+ "sources": "UNESCO World Heritage Centre, no. 1001 · Asian Development Bank, Regional Knowledge Sharing Initiative",
+ "engine": "engine-19",
+ "say_as": {
+  "Dujiangyan": "Doo-jyang-yen",
+  "Chengdu": "Chung-doo",
+  "Li Bing": "Lee Bing"
+ }
+}

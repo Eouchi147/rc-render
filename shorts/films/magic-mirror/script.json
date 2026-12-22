@@ -1,0 +1,41 @@
+{
+ "id": "magic-mirror",
+ "code": "19.16",
+ "series": "What Is It?",
+ "title": "The Solid Mirror That Shows a Buddha",
+ "hook": "Solid bronze. Yet light goes through?",
+ "claim": "Does the hidden picture in a magic mirror come from tiny bumps on its polished face?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This is a solid bronze mirror. Shine a light on its face, and a Buddha appears on the wall."
+  },
+  {
+   "say": "The face is polished and plain. You could check your hair in it. So where does the Buddha come from?"
+  },
+  {
+   "say": "Is it A, an engraving too fine to see? B, light passing through the bronze? Or C, a surface that is not quite flat? Choose."
+  },
+  {
+   "say": "The Chinese called them mirrors that let light through. That is B. Lovely, and wrong."
+  },
+  {
+   "say": "It is C. There is a raised design at the back. Scraping and polishing leave the face very slightly warped, following that design."
+  },
+  {
+   "say": "You cannot see it. But each tiny dip gathers light, and each bump spreads it. On the wall, that draws a picture."
+  },
+  {
+   "say": "The trick may be two thousand years old. In {2021|twenty twenty-one}, a curator in Cincinnati shone a light on an old mirror from the store. Out came a Buddha."
+  },
+  {
+   "say": "So, a picture made by bumps too small to see? Established. It had sat there since {1961|nineteen sixty-one}. What else is in the storeroom?"
+  }
+ ],
+ "caption": "A solid bronze mirror with a plain polished face, and yet it throws a Buddha onto the wall. The secret is a surface that is not quite flat. In 2021 a curator in Cincinnati found one that had been in the museum since 1961. Did you pick A, B or C?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#MagicMirror #China #Optics #MuseumFinds #WeighItYourself",
+ "sources": "Berry 2006, European Journal of Physics 27, 109 · Cincinnati Art Museum, 13 Jul 2022",
+ "engine": "engine-19"
+}

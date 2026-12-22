@@ -1,0 +1,45 @@
+{
+ "id": "zhang-seismoscope",
+ "code": "19.08",
+ "series": "How It Worked",
+ "title": "The Earthquake Alarm of 132 CE",
+ "hook": "A ball drops. The earth has moved.",
+ "claim": "Could Zhang Heng's bronze machine really detect a distant earthquake?",
+ "verdict": "Mixed record",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "A bronze ball drops into the mouth of a toad. That was an earthquake alarm, in the year {132|one hundred and thirty-two}."
+  },
+  {
+   "say": "Zhang Heng, a scholar at the Chinese court, built it. A great bronze jar, recorded as eight feet across."
+  },
+  {
+   "say": "Around it, eight dragons, one for each direction. Each held a ball in its jaws. Below each one, a toad, mouth open."
+  },
+  {
+   "say": "Inside hung a kind of pendulum. When the ground shook, it leaned, and knocked one lever. One dragon opened its jaws."
+  },
+  {
+   "say": "Then only that dragon let go. The clang told you when. The dragon told you which way."
+  },
+  {
+   "say": "One day a ball dropped, and nobody at court had felt a thing. They laughed. Days later, a messenger rode in. There had been an earthquake in Longxi, hundreds of kilometres away."
+  },
+  {
+   "say": "So did it work? Mixed record. One old history tells the story. The machine is lost, and no copy yet has matched what it says."
+  },
+  {
+   "say": "Eighteen centuries later, we are still trying to rebuild it. Would you have believed the toad?"
+  }
+ ],
+ "caption": "In 132 CE the scholar Zhang Heng showed the Chinese court a bronze jar with eight dragons and eight toads. When the ground shook far away, one dragon dropped its ball. The machine is lost, and no modern copy has matched the old account. Would you have believed the toad?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#China #Earthquake #AncientInventions #HanDynasty #WeighItYourself",
+ "sources": "Book of the Later Han, biography of Zhang Heng · Yan 2007, Reconstruction Designs of Lost Ancient Chinese Machinery · Engadget, 28 Sep 2018",
+ "engine": "engine-19",
+ "say_as": {
+  "Zhang Heng": "Jahng Hung",
+  "Longxi": "Loong-shee"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "id": "goujian-sword",
+ "code": "19.21",
+ "series": "Lost Recipe",
+ "title": "The 2,500-Year-Old Sword Still Sharp",
+ "hook": "2,500 years in a wet tomb. Still sharp.",
+ "claim": "Is this really the sword of King Goujian, kept bright by its scabbard and its metal?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "This sword lay in a flooded tomb for nearly {2,500|two thousand five hundred} years. It came out shining. And still sharp."
+  },
+  {
+   "say": "Central China, {1965|nineteen sixty-five}. In a coffin at Wangshan lay a black lacquered scabbard. Inside, a sword just over half a metre long."
+  },
+  {
+   "say": "Eight characters on it, in a script shaped like birds. Six were read first: King of Yue, made for his own use."
+  },
+  {
+   "say": "Which king? The last two signs took over two months of argument. Goujian. A king who lost his war, and came back to win it."
+  },
+  {
+   "say": "Why no rust? Bronze does not rust like iron. And the scabbard fits so tightly that hardly any air got in."
+  },
+  {
+   "say": "The metal is clever too. A softer spine, so it does not snap. More tin in the edges, so they stay hard."
+  },
+  {
+   "say": "Plated with chrome? For the Terracotta Army's weapons, that idea was tested in {2019|twenty nineteen}, and dropped."
+  },
+  {
+   "say": "His sword, saved by its scabbard and its metal? Strong evidence. A magic coating? No."
+  },
+  {
+   "say": "His kingdom is gone. His name is still on the blade. What will still carry yours?"
+  }
+ ],
+ "caption": "Found in 1965 in a waterlogged tomb in China, still sharp after about 2,500 years: the sword of King Goujian of Yue. Not magic, and not chrome plating. A scabbard that fits so tightly that hardly any air got in, and a very clever bronze. What will still carry your name in 2,500 years?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#China #Sword #BronzeAge #Archaeology #WeighItYourself",
+ "sources": "Xie et al. 2022, Materials 15, 2491 · Martinón-Torres et al. 2019, Scientific Reports (doi:10.1038/s41598-019-40613-7) · Hubei Provincial Museum",
+ "engine": "engine-19",
+ "say_as": {
+  "Goujian": "Go-jyen",
+  "Yue": "Yweh",
+  "Wangshan": "Wahng-shahn"
+ }
+}
