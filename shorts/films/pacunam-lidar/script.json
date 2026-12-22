@@ -1,0 +1,100 @@
+{
+ "id": "pacunam-lidar",
+ "code": "18.99",
+ "series": "By the Numbers",
+ "format": "CT",
+ "engine": "engine-lw",
+ "title": "61,480 Maya Buildings Hiding in Plain Forest",
+ "hook": "61,480 buildings under the trees.",
+ "claim": "Did millions of people really live in the Maya lowlands?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "{61,480|Sixty-one thousand, four hundred and eighty} buildings. All of them under trees. Here is the Maya world by the numbers."
+  },
+  {
+   "say": "{33.5 billion|Thirty-three and a half billion} laser pulses, fired from a plane over northern Guatemala. A few slip between the leaves, touch the ground, and draw it."
+  },
+  {
+   "say": "{2,144|Two thousand, one hundred and forty-four} square kilometres mapped. On average, {29|twenty-nine} ancient buildings in every single one."
+  },
+  {
+   "say": "{106|A hundred and six} kilometres of raised roads. Some run inside the cities. Some run from one city to the next."
+  },
+  {
+   "say": "{362|Three hundred and sixty-two} square kilometres of farmland, reshaped by hand. Terraces cut into slopes. Channels to carry water. That is how you feed a crowd."
+  },
+  {
+   "say": "And the big one. {7 to 11 million|Seven to eleven million} people across the central Maya lowlands, some {1,300|thirteen hundred} years ago."
+  },
+  {
+   "say": "So, did millions really live here? Plausible. The buildings were counted. The people were calculated, and nobody knows how many homes stood empty."
+  },
+  {
+   "say": "From the air, it still looks like untouched forest. It was a crowded land. Which number surprised you most?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail and most striking image: endless green canopy from above; a bright line sweeps across and behind it the trees are gone, leaving a pale relief map covered in small rectangles, roads and a stepped pyramid. Counter 0 to 61,480. Text '61,480 buildings under the trees.' Badge 'By the Numbers'.",
+  "A small plane at 650 m over the forest, a fan of laser lines below it; most stop on leaves, a few thread through to the ground and leave bright dots that join into a surface. Number '33.5 billion', unit 'laser pulses'. Small locator map: northern Guatemala, label 'Peten'.",
+  "Counter to '2,144 sq km' as twelve separate map blocks light up; then one square kilometre fills the screen with 29 small house platforms, one of them a pyramid. Label '29 per sq km'.",
+  "A broad white causeway runs from a cluster of pyramids over low ground to the next cluster. Counter '106 km'. Tiny walkers for scale.",
+  "Split hillside: stone-edged terraces stepping down a slope, and below it flat fields cut by straight water channels, with maize between them. Counter '362 sq km'.",
+  "Map of the central lowlands (Guatemala, Belize, southern Mexico) filling with small points of light; range bar '7 to 11 million', label 'about 650 to 800 CE', small line '95,000 sq km'.",
+  "Verdict ladder: Plausible. Question: 'Did millions live here?' Two columns: 'Counted: buildings' and 'Calculated: people'. A row of house outlines, some with a lit window, some dark with a question mark.",
+  "The canopy closes over the map again until only green is left. Closing question card: 'Which number surprised you most?' with the numbers 61,480 · 106 km · 362 sq km · 7 to 11 million."
+ ],
+ "geo": {
+  "lat": 17.3,
+  "lon": -89.6,
+  "label": "Maya Biosphere Reserve",
+  "region": "northern Guatemala"
+ },
+ "data": {
+  "numbers": [
+   {
+    "value": 61480,
+    "unit": "buildings",
+    "meaning": "ancient structures counted in the scan"
+   },
+   {
+    "value": "33.5 billion",
+    "unit": "laser pulses",
+    "meaning": "fired from a plane at 650 m"
+   },
+   {
+    "value": 2144,
+    "unit": "sq km",
+    "meaning": "mapped, in 12 survey blocks; 29 structures per sq km on average"
+   },
+   {
+    "value": 106,
+    "unit": "km",
+    "meaning": "causeways inside and between cities"
+   },
+   {
+    "value": 362,
+    "unit": "sq km",
+    "meaning": "terraces and channelled fields"
+   },
+   {
+    "value": "7 to 11 million",
+    "unit": "people",
+    "meaning": "estimate for the central lowlands, 95,000 sq km, 650 to 800 CE"
+   }
+  ],
+  "flight_height_m": 650,
+  "density_people_per_km2": [
+   80,
+   120
+  ],
+  "region_km2": 95000,
+  "peak_years": "650 to 800 CE",
+  "published": "Science, 28 September 2018"
+ },
+ "caption": "A plane fired 33.5 billion laser pulses at the forest of northern Guatemala and found 61,480 ancient Maya buildings, plus roads, terraces and channels. The team's estimate: 7 to 11 million people lived in the central lowlands. Which number surprised you most?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Maya #Lidar #Guatemala #Archaeology #WeighItYourself",
+ "sources": "Canuto et al. 2018, Science, Ancient lowland Maya complexity · Tulane University release, 2018"
+}

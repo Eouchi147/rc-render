@@ -1,0 +1,71 @@
+{
+ "id": "yinxu",
+ "code": "18.92",
+ "series": "Found by Accident",
+ "format": "AC",
+ "engine": "engine-lw",
+ "title": "People Were Eating the First Chinese Writing",
+ "hook": "Ground up as medicine.",
+ "claim": "Did medicine bones lead scholars to the last Shang capital?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "For years, people in China swallowed a lost king's private questions. Ground up, as medicine."
+  },
+  {
+   "say": "Chemists sold old bones as dragon bones. In {1899|eighteen ninety-nine}, the story goes, a scholar called Wang Yirong looked closer, and saw writing."
+  },
+  {
+   "say": "It was the oldest body of Chinese writing ever found. Others hunted for the source. The trail led to a village at Anyang."
+  },
+  {
+   "say": "Under the fields lay a capital city. Yin, the last seat of the Shang kings, more than {3,000|three thousand} years old. Palaces, royal tombs, chariots."
+  },
+  {
+   "say": "Digging began in {1928|nineteen twenty-eight}. In {1936|nineteen thirty-six}, one single pit gave up {17,000|seventeen thousand} pieces of inscribed shell and bone."
+  },
+  {
+   "say": "They were questions to the gods. About weather. About crops. One asks if a dead ancestor gave the king toothache. Heat cracked the bone, and the crack was the answer."
+  },
+  {
+   "say": "A royal archive, found through the medicine trade? Established. But how Wang really got his first bones, nobody knows."
+  },
+  {
+   "say": "How many of the king's questions were swallowed? Nobody counted. What is the best thing you ever found by accident?"
+  }
+ ],
+ "shots": [
+  "HOOK and thumbnail: a pharmacist's stone mortar; a piece of bone carved with ancient signs is about to be crushed; the signs glow. Huge text 'Ground up as medicine.'",
+  "A wall of wooden medicine drawers with a scale. A man in a Qing scholar's robe holds a bone chip to the lamp; tiny scratched signs show. Labels 'dragon bones' and 'Wang Yirong, 1899'. Small tag 'as the story goes'.",
+  "One sign drawn large, then its modern form beside it: moon, sun, horse (clear pairs). Then a map: pin 'Anyang, Henan, China', dotted trail from Beijing.",
+  "The field turns to glass: palace foundations, a cross-shaped royal tomb with long ramps, a chariot with two horses drawn as plain outlines. Label 'Yinxu, the ruins of Yin, about 1250 to 1046 BCE'.",
+  "Date stamp '1928'. Then a round pit packed with turtle shells, counter to 17,000, date '1936', label 'pit YH127'.",
+  "A turtle shell from below; a hot metal rod touches it, a crack shoots across. Three question cards beside it: 'Weather?', 'Crops?', 'Who gave the king toothache?' with a crowned head holding its cheek (light humour).",
+  "Verdict ladder at 'Established'. Two lines: 'The city and the archive: certain' and 'How Wang got the first bones: unknown'.",
+  "The mortar again: fine white dust, one last sign fading in it. Question card: 'Best thing you ever found by accident?'"
+ ],
+ "geo": {
+  "lat": 36.1267,
+  "lon": 114.3139,
+  "label": "Yinxu, Anyang",
+  "region": "Henan, China"
+ },
+ "data": {
+  "year_noticed": 1899,
+  "dig_from": 1928,
+  "pit": "YH127",
+  "pit_year": 1936,
+  "pit_pieces": 17000
+ },
+ "caption": "In China, old bones were ground up and swallowed as medicine, until people noticed that some were covered in writing. The trail led to Yinxu, the last capital of the Shang kings, and to the oldest known Chinese writing. What is the best thing you ever found by accident?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#OracleBones #China #Anyang #Archaeology #WeighItYourself",
+ "sources": "UNESCO World Heritage List 1114, Yin Xu",
+ "say_as": {
+  "Yinxu": "Yin-shoo",
+  "Wang Yirong": "Wahng Ee-rong",
+  "Anyang": "Ahn-yahng",
+  "Shang": "Shahng"
+ }
+}

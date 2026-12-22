@@ -1,0 +1,84 @@
+{
+ "id": "pesse-canoe",
+ "code": "18.60",
+ "series": "Pick One",
+ "format": "VS",
+ "engine": "engine-lw",
+ "title": "Which Is Older: The Great Pyramid or This Little Canoe?",
+ "hook": "Pyramid or canoe? Pick now.",
+ "claim": "Is the Pesse canoe older than the Great Pyramid of Giza?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "The Great Pyramid, or a little canoe from a Dutch bog. Which is older? Pick now."
+  },
+  {
+   "say": "The pyramid. A tomb for King Khufu of Egypt, in huge blocks of stone, and still standing."
+  },
+  {
+   "say": "The canoe. One pine log, hollowed out by hand, three metres long. Some critics called it a feeding trough for cows."
+  },
+  {
+   "say": "Locked in? Three. Two. One."
+  },
+  {
+   "say": "The canoe. By a mile. The pyramid is about {4,600|four thousand six hundred} years old. The canoe is about {10,000|ten thousand}."
+  },
+  {
+   "say": "In {1955|nineteen fifty-five}, diggers were cutting a motorway near the village of Pesse. They dumped an odd log. A farmer, Hendrik Wanders, wheeled it home in a wheelbarrow. Dating did the rest."
+  },
+  {
+   "say": "So the canoe is older? Established. And the trough idea? In {2001|two thousand and one}, a team put an exact copy on a pond. It floated, did a lap, and came back."
+  },
+  {
+   "say": "When someone climbed into it, the Great Pyramid was about five thousand years away. Did you get it? Be honest."
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail: split screen. Left: the Great Pyramid in warm sand light, huge. Right: a small dark dugout canoe on black peat water, tiny. A big 'OR' between them. Hook text huge: 'Pyramid or canoe? Pick now.' Badge 'Pick One'. No dates yet.",
+  "Option A card: the Great Pyramid with a person at its foot for scale, label 'A · Great Pyramid, Egypt'. No date.",
+  "Option B card: the canoe from above and from the side, dimension lines '2.98 m' and '44 cm'; a person lying beside it for scale; label 'B · Pesse canoe, Netherlands'. Then a cow puts its head in it, label 'just a trough?'. No date.",
+  "Both cards side by side, countdown ring on Three, Two, One.",
+  "THE REVEAL, the most striking image: one long time line from today (right) back to 8000 BCE (left). The pyramid's marker drops at '2560 BCE'; the line keeps scrolling left, past nothing, past nothing, until the canoe lands at 'about 8000 BCE'. Counters: 4,600 and 10,000 'years old'. Card B lights up as winner.",
+  "1955: a cutting for a road through peat, a digger, a dark log lying 2 m down in the peat; then a farmer pushing the log in a wheelbarrow to his garden; label 'Hendrik Wanders, farmer'. Small map: pin at 52.77 N, 6.46 E, label 'Pesse, Netherlands'. Then a dial settles on '8040 to 7510 BCE', label 'carbon date'.",
+  "Verdict ladder: question 'The canoe is older?', answer Established. Beside it a paddler kneeling in the copy of the canoe on a small pond, a dotted circle for the lap, label '11 April 2001: an exact copy floats'.",
+  "The canoe with one paddler on a misty lake; far on the horizon a dotted, not yet built pyramid outline, label 'about 5,000 years later'. Closing question card: 'Did you get it? Be honest.'"
+ ],
+ "geo": {
+  "lat": 52.77,
+  "lon": 6.46,
+  "label": "Pesse",
+  "region": "Drenthe, Netherlands"
+ },
+ "data": {
+  "options": [
+   {
+    "name": "Great Pyramid",
+    "value": 4600,
+    "unit": "years old"
+   },
+   {
+    "name": "Pesse canoe",
+    "value": 10000,
+    "unit": "years old"
+   }
+  ],
+  "winner": "Pesse canoe",
+  "canoe_date": "8040 to 7510 BCE",
+  "pyramid_date": "about 2560 BCE",
+  "length_cm": 298,
+  "width_cm": 44,
+  "found": 1955,
+  "depth_m": "2 to 2.5",
+  "replica": "11 April 2001",
+  "museum": "Drents Museum, Assen"
+ },
+ "caption": "One is the most famous building on Earth. The other is a three metre pine log that a Dutch farmer took home in a wheelbarrow in 1955. Which is older: the Great Pyramid or the canoe? Did you get it? Be honest.\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Pyramids #OldestBoat #Netherlands #HistoryQuiz #WeighItYourself",
+ "sources": "Drents Museum, Assen · Wanders 2011, De boot van Pesse · World History Encyclopedia, Great Pyramid of Giza",
+ "say_as": {
+  "Pesse": "Pess-uh"
+ }
+}

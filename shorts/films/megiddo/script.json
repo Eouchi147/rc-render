@@ -1,0 +1,98 @@
+{
+ "id": "megiddo",
+ "code": "18.69",
+ "series": "What's Under",
+ "format": "DD",
+ "engine": "engine-lw",
+ "title": "20 Cities on One Hill, and You Know Its Name",
+ "hook": "20 cities. One hill.",
+ "claim": "Is the Armageddon of the Bible named after a real hill?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "This hill in Palestine is made of cities. At least {20|twenty} of them, stacked. You already know its name. Armageddon."
+  },
+  {
+   "say": "The ruins pile {21|twenty-one} metres high. On top today: grass and visitors. Nobody has lived here since about {350|three fifty} BCE."
+  },
+  {
+   "say": "Dig down. Iron Age palaces, about {2,800|two thousand eight hundred} years old, and long halls that may have been stables."
+  },
+  {
+   "say": "Deeper. A Bronze Age palace, with carvings in hippopotamus ivory. Around {3,500|thirty-five hundred} years ago, the pharaoh Thutmose the Third took this city."
+  },
+  {
+   "say": "Deeper still. A temple about {5,000|five thousand} years old, the grandest building of its time yet found in this region. People may have come here {9,000|nine thousand} years ago."
+  },
+  {
+   "say": "Archaeologists have dug here since {1903|nineteen oh three}. But the locals dug first: a shaft {35|thirty-five} metres straight down, to reach hidden water."
+  },
+  {
+   "say": "Is this where the Bible's Armageddon gets its name? Strong evidence. In Hebrew, Har Megiddo means Mount Megiddo."
+  },
+  {
+   "say": "The Book of Revelation sets its last battle here. Yet after every ending, people built again. What is under your street?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail and most striking image: a green flat-topped hill cut open like a layer cake, twenty coloured bands inside, each with tiny walls and roofs. Counter to 20. Text '20 cities. One hill.' Label 'Palestine'. Badge 'What's Under'.",
+  "The top: dry grass, low stone foundations, two visitors with hats for scale, the wide green plain beyond. Label 'today'. Locator map: pin at 32.585 N, 35.184 E, map label 'Palestine' only. Chip 'empty since about 350 BCE'. Height line on the side of the hill: 'more than 21 m of ruins'.",
+  "Camera drops one level: stone palace walls; a long hall with two rows of pillars and stone troughs. Label 'Iron Age, about 2,800 years ago'. Small question mark on the word 'stables'.",
+  "Down again: painted palace rooms; a small ivory plaque glows, a hippo tusk beside it. Then a line of chariots at the gate, label 'Thutmose III, 15th century BCE'.",
+  "Down again: a huge temple with thick walls and a round stone altar about chest high behind it; label 'about 3000 BCE'. Under it bare rock with a small hearth, label 'about 7000 BCE?'.",
+  "Side cut: a square shaft falls 35 m through all the layers, stairs around its walls, then a tunnel of about 100 m to a pool of blue water. Counter to 35 m. A tiny figure with a jar. Chip 'digs since 1903'.",
+  "Verdict ladder: Strong evidence. Question: 'A real hill behind Armageddon?' The words morph: 'Har Megiddo' into 'Armageddon'. Sub line: 'Mount Megiddo'.",
+  "The whole hill cut open again, every layer lit by one small window. Then a modern street with a dashed line going down. Closing question card: 'What is under your street?'"
+ ],
+ "geo": {
+  "lat": 32.5853,
+  "lon": 35.1844,
+  "label": "Megiddo",
+  "region": "Palestine"
+ },
+ "data": {
+  "layers": [
+   {
+    "depth_m": null,
+    "date": "today",
+    "label": "grass and ruins; empty since about 350 BCE"
+   },
+   {
+    "depth_m": null,
+    "date": "about 2,800 years ago",
+    "label": "Iron Age palaces; pillared halls, perhaps stables"
+   },
+   {
+    "depth_m": null,
+    "date": "about 1500 to 1150 BCE",
+    "label": "Bronze Age palace, ivories; taken by Thutmose III"
+   },
+   {
+    "depth_m": null,
+    "date": "about 3000 BCE",
+    "label": "Great Temple, round stone altar"
+   },
+   {
+    "depth_m": null,
+    "date": "about 7000 BCE",
+    "label": "first people on the hill (proposed)"
+   }
+  ],
+  "depth_note": "No page read gives a depth for each layer: draw the order, not a scale in metres. The only true depth is the water shaft.",
+  "mound_height_m": 21,
+  "shaft_depth_m": 35,
+  "tunnel_length_m": 100,
+  "strata": 20,
+  "top_area_acres": 25,
+  "digs": [
+   "1903 to 1905, Schumacher",
+   "1925 to 1939, University of Chicago",
+   "since 1992, Tel Aviv University and partners"
+  ]
+ },
+ "caption": "One hill in Palestine is made of at least 20 cities, stacked on top of each other over 5,000 years. The Bible's Armageddon most likely takes its name from it: Har Megiddo, Mount Megiddo. What is under your street?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Megiddo #Palestine #Armageddon #Archaeology #WeighItYourself",
+ "sources": "Cline, digging Megiddo (The Bible and Interpretation) · Megiddo Expedition, Tel Aviv University · Wikipedia, Tel Megiddo"
+}

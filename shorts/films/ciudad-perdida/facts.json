@@ -1,65 +1,89 @@
 {
  "checked": "2026-12-22",
- "verified": false,
  "facts": [
   {
-   "claim": "treasure looters were drawn to the Lost City (beat 5, in outline)",
-   "source": "National Geographic History magazine, Nov/Dec 2019 (headline only, article not opened)",
+   "claim": "1,200 stone steps through the jungle",
+   "source": "Wikipedia, Ciudad Perdida",
+   "url": "https://en.wikipedia.org/wiki/Ciudad_Perdida",
+   "quote": "The entrance can be accessed only by climbing up 1,200 stone steps through dense jungle."
+  },
+  {
+   "claim": "Believed founded about 800; about 650 years older than Machu Picchu",
+   "source": "Wikipedia, Ciudad Perdida",
+   "url": "https://en.wikipedia.org/wiki/Ciudad_Perdida",
+   "quote": "This city is believed to have been founded about 800 AD. ... If so, Ciudad Perdida predates Machu Picchu by about 650 years."
+  },
+  {
+   "claim": "Built in the ninth century by the Tairona (second source)",
+   "source": "National Geographic History",
    "url": "https://www.nationalgeographic.com/history/history-magazine/article/ancient-lost-city-colombia-teyuna",
-   "quote": "Tales of ancient treasures lured looters to Colombia's 'Lost City'"
-  }
- ],
- "unverified": [
-  {
-   "claim": "about 1,200 stone steps up from the Buritaca river",
-   "basis": "memory; the figure is given almost everywhere",
-   "check_at": "https://www.wikipedia.org/wiki/Teyuna"
+   "quote": "Archaeologists believe the Tairona built Teyuna in the ninth century."
   },
   {
-   "claim": "founded about 800 CE by the Tairona, some 650 years before Machu Picchu (about 1450)",
-   "basis": "memory of ICANH and Global Heritage Fund wording",
-   "check_at": "https://www.wikipedia.org/wiki/Teyuna and ICANH"
+   "claim": "169 terraces",
+   "source": "Wikipedia, Ciudad Perdida",
+   "url": "https://en.wikipedia.org/wiki/Ciudad_Perdida",
+   "quote": "a series of 169 terraces carved into the mountainside"
   },
   {
-   "claim": "169 terraces, tiled or stone paths, small circular plazas",
-   "basis": "memory",
-   "check_at": "https://www.wikipedia.org/wiki/Teyuna"
+   "claim": "Several thousand people",
+   "source": "National Geographic History",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/ancient-lost-city-colombia-teyuna",
+   "quote": "between 2,000 to 8,000 inhabitants"
   },
   {
-   "claim": "a few thousand inhabitants (2,000 to 8,000)",
-   "basis": "memory",
-   "check_at": "https://www.wikipedia.org/wiki/Teyuna"
+   "claim": "The Tairona fled after years of trade and conflict",
+   "source": "Wikipedia, Ciudad Perdida",
+   "url": "https://en.wikipedia.org/wiki/Ciudad_Perdida",
+   "quote": "The Tairona people were forced to flee from La Ciudad Perdida sometime in the 16th century, after years of trade and conflict."
   },
   {
-   "claim": "abandoned in the Spanish conquest period",
-   "basis": "memory",
-   "check_at": "ICANH"
+   "claim": "Looters found it in the 1970s",
+   "source": "Wikipedia, Ciudad Perdida",
+   "url": "https://en.wikipedia.org/wiki/Ciudad_Perdida",
+   "quote": "Ciudad Perdida was discovered in 1972 by Los Sepúlvedas, a group of local treasure looters."
   },
   {
-   "claim": "found in 1972 by treasure looters who followed the steps; gold figurines and ceramic urns appeared on the black market; archaeologists of the Colombian Institute of Anthropology reached it in 1976",
-   "basis": "memory",
-   "check_at": "https://www.nationalgeographic.com/history/history-magazine/article/ancient-lost-city-colombia-teyuna"
+   "claim": "Objects on the black market",
+   "source": "National Geographic History",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/ancient-lost-city-colombia-teyuna",
+   "quote": "Items from the site had already begun appearing on the antiquities black market."
   },
   {
-   "claim": "Kogi, Wiwa and Arhuaco people say they visited the site regularly before 1972 and kept quiet; they call it Teyuna",
-   "basis": "memory",
-   "check_at": "https://www.wikipedia.org/wiki/Teyuna and https://theculturetrip.com/articles/was-colombias-lost-city-ever-really-lost"
+   "claim": "Archaeologists went in, in 1976",
+   "source": "National Geographic History",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/ancient-lost-city-colombia-teyuna",
+   "quote": "In 1976 a group of Colombian archaeologists and their guides embarked on a grueling mission."
   },
   {
-   "claim": "no road: reached only by a trek of several days",
-   "basis": "memory (about 44 km round trip, four to six days)",
-   "check_at": "https://colombia.travel/es/node/4237"
+   "claim": "The Kogi say they visited regularly before",
+   "source": "Wikipedia, Ciudad Perdida",
+   "url": "https://en.wikipedia.org/wiki/Ciudad_Perdida",
+   "quote": "have stated that they visited the site of Ciudad Perdida regularly before it was widely reported."
   },
   {
-   "claim": "geo 11.038, -73.925",
-   "basis": "memory",
-   "check_at": "https://www.wikipedia.org/wiki/Teyuna"
+   "claim": "Kogi, Wiwa and Arhuaco descend from the Tairona; the name Teyuna",
+   "source": "National Geographic History",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/ancient-lost-city-colombia-teyuna",
+   "quote": "the living descendants of the Tairona, so they could help us understand the site."
+  },
+  {
+   "claim": "Still several days on foot",
+   "source": "National Geographic History",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/ancient-lost-city-colombia-teyuna",
+   "quote": "still need to hike for several days."
+  },
+  {
+   "claim": "Coordinates",
+   "source": "Wikipedia, Ciudad Perdida",
+   "url": "https://en.wikipedia.org/wiki/Ciudad_Perdida",
+   "quote": "11°2′16.79″N 73°55′30.69″W"
   }
  ],
  "unsure": [
-  "Recent work (Santiago Giraldo) dates the first settlement earlier (about 650 CE) and the main stone building to 1100 to 1200; 'founded around 800' is the usual institutional line. Check which ICANH uses now.",
-  "A fourth descendant people, the Kankuamo, is often listed too; I named three.",
-  "Changed the working title (it promised the steps and the age, which the hook now carries): the new one is the film's real claim."
+  "The year the looters found it: 1972 (Wikipedia) or 1975 (National Geographic); the script says 'the 1970s'.",
+  "When it emptied: 16th century or the 1600s; the script gives no date.",
+  "Newer work puts the first settlement earlier and most stone building later than 800; not opened today, so the script says 'are thought to have'."
  ],
  "overlap": "none"
 }

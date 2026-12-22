@@ -1,5 +1,5 @@
 // world.js (batch 18, Lost Worlds): real locator maps from Natural Earth (public domain; data in world.data.js).
-// wmap({lat, lon, span, x, y, w, h, at, land, sea, edge, shelf, river, rivers, lakes, grat, round, a}) -> { svg, pt(lat, lon), inv(x, y), km(n), bar(x, y, km, o), box, k }
+// wmap({lat, lon, span, x, y, w, h, at, land, sea, edge, shelf, river, rivers, lakes, grat, round, smooth (rounds the corners of the coastline; on by itself under 2 degrees), a}) -> { svg, pt(lat, lon), inv(x, y), km(n), bar(x, y, km, o), box, k }
 //   span = degrees of longitude across the box width (0.3 = a bay, 360 = the world). Box defaults to the full frame.
 //   at: [fx, fy] where in the box the centre lat/lon sits (default [.5, .5]) so the place can sit off-centre.
 //   svg is a string of SVG elements (use inside svg(...)); pt projects any lat/lon to frame pixels for pins, routes, labels.
@@ -26,7 +26,10 @@ const { wmap, pin, route, locate } = (() => {
         for (const off of [0, -360, 360]) { if (r.x1 + off < lo0 || r.x0 + off > lo1) continue; if ((r.x1 - r.x0) * kx < Math.max(1.2, minpx) && (r.y1 - r.y0) * ky < Math.max(1.2, minpx)) continue;
           let px = r.xs, py = r.ys, n = px.length; if (off) { px = Array.from(px, v => v + off); }
           if (r.x0 + off < lo0 || r.x1 + off > lo1 || r.y0 < la0 || r.y1 > la1) { [px, py, n] = clipEdge(px, py, n, 0, lo0, false); if (n > 2) [px, py, n] = clipEdge(px, py, n, 0, lo1, true); if (n > 2) [px, py, n] = clipEdge(px, py, n, 1, la0, false); if (n > 2) [px, py, n] = clipEdge(px, py, n, 1, la1, true); }
-          if (n < 3) continue; let lx = -1e9, ly = -1e9, s = '', k = 0;
+          if (n < 3) continue; if (o.smooth ?? span < 2) { const q = []; let ax = -1e9, ay = -1e9; for (let i = 0; i < n; i++) { const X = cx + (px[i] - lon0) * kx, Y = cy - (py[i] - lat0) * ky; if (Math.abs(X - ax) + Math.abs(Y - ay) < 3) continue; q.push([X, Y]); ax = X; ay = Y; } if (q.length < 3) continue; // round every corner through the midpoints
+            const tow = (p, q2) => { const L = Math.hypot(q2[0] - p[0], q2[1] - p[1]) || 1, k = Math.min(L / 2, 42) / L; return `${(p[0] + (q2[0] - p[0]) * k).toFixed(1)},${(p[1] + (q2[1] - p[1]) * k).toFixed(1)}`; };
+            d += q.map((v, i) => `${i ? 'L' : 'M'}${tow(v, q[(i + q.length - 1) % q.length])}Q${v[0].toFixed(1)},${v[1].toFixed(1)} ${tow(v, q[(i + 1) % q.length])}`).join('') + 'Z'; continue; }
+          let lx = -1e9, ly = -1e9, s = '', k = 0;
           for (let i = 0; i < n; i++) { const X = cx + (px[i] - lon0) * kx, Y = cy - (py[i] - lat0) * ky; if (Math.abs(X - lx) + Math.abs(Y - ly) < .9 && i < n - 1) continue; s += (k++ ? 'L' : 'M') + X.toFixed(1) + ',' + Y.toFixed(1); lx = X; ly = Y; }
           if (k > 2) d += s + 'Z'; } } return d; };
     const lines = (key, maxrank) => { const out = {}; for (const r of rings(key)) { if (r.rank > maxrank || r.y1 < la0 || r.y0 > la1) continue;

@@ -1,0 +1,78 @@
+{
+ "id": "xanadu-clues",
+ "code": "18.54",
+ "series": "Three Clues",
+ "format": "TC",
+ "engine": "engine-lw",
+ "title": "Three Clues: The City a Poem Made Famous",
+ "hook": "Three clues. One lost city.",
+ "claim": "Was the dream city of the poem a real place?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Name this lost city. You get three clues. Count how many you use."
+  },
+  {
+   "say": "Clue one. Astronomers gave its name to a bright region on Titan, a moon of Saturn."
+  },
+  {
+   "say": "Clue two. An emperor spent his summers here. Marco Polo wrote of a palace that could be taken to pieces and moved wherever he liked."
+  },
+  {
+   "say": "Clue three. In {1797|seventeen ninety-seven}, an English poet said he dreamed of it, on opium: a stately pleasure dome."
+  },
+  {
+   "say": "Got it? Three. Two. One. Xanadu. On the map it is Shangdu, the summer capital of Kublai Khan."
+  },
+  {
+   "say": "What most people miss: it is still being dug. In {2025|twenty twenty-five}, archaeologists reopened a temple there and found glazed green tiles, with dragons."
+  },
+  {
+   "say": "So, was the dream city real? Established. Once, more than {100,000|a hundred thousand} people lived there. Ming troops sacked it in {1369|thirteen sixty-nine}."
+  },
+  {
+   "say": "Now it is grass, sky, and low walls. Be honest: how many clues did you need?"
+  }
+ ],
+ "shots": [
+  "HOOK: a dark sky full of stars over an empty grass plain; a city outline drawn in thin gold light flickers and vanishes. Huge text 'Three clues. One lost city.' Clue counter '0 / 3' in the corner. Never show the name.",
+  "Saturn with rings, then Titan in orange haze; a bright patch on it gets a label with the name blacked out: '█████'. Clue counter '1 / 3', label 'HARD'.",
+  "A round palace of cane with a gold roof comes apart into neat bundles, travels across the grass on carts, and stands up again. Label 'after Marco Polo'. Clue counter '2 / 3', label 'MEDIUM'.",
+  "A sleeping man at a desk, an open book under his hand; above him a pale dome floats in smoke. Handwritten line: 'A stately pleasure-dome decree'. Clue counter '3 / 3', label 'EASY'. Do not write the poem's first line.",
+  "Countdown 3, 2, 1 as big numerals, then the name 'XANADU' fills the frame, with 'Shangdu' under it. Map of China and Mongolia: pin in Inner Mongolia, Beijing marked to the south, label 'Kublai Khan's summer capital'.",
+  "The dig: an I-shaped stone platform seen from above in a square courtyard, five bays by three. Then green glazed roof tiles rise from the rubble, a dragon on each. Label 'temple site, north-east corner of the imperial city, dig of 2025'.",
+  "Verdict ladder at 'Established'. The gold outline of the city fills up with lights, counter to 100,000 +; then the lights go out at the date '1369'. Today: low earth walls in green grass.",
+  "Wide view of the grassland with the square outline of the walls visible under a big sky. Question card with a counter to tap: 'Clues needed: 1 · 2 · 3'."
+ ],
+ "geo": {
+  "lat": 42.3581,
+  "lon": 116.1853,
+  "label": "Shangdu (Xanadu)",
+  "region": "Inner Mongolia, China"
+ },
+ "data": {
+  "clues": [
+   "A region on Saturn's moon Titan carries its name",
+   "An emperor's summer city, with a palace that could be packed up and moved",
+   "A poem of 1797: a stately pleasure dome"
+  ],
+  "answer": "Xanadu",
+  "real_name": "Shangdu",
+  "founded": "1252 to 1256, by Liu Bingzhong for Kublai Khan",
+  "palace_m": 550,
+  "population": 100000,
+  "sacked": 1369,
+  "unesco": 2012,
+  "titan_named": 2006
+ },
+ "caption": "Can you name this lost city from three clues? One is on a moon of Saturn, one is a palace that could be packed up and moved, and one is a poem. Archaeologists were still digging there in 2025. How many clues did you need?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#LostCity #HistoryQuiz #KublaiKhan #China #WeighItYourself",
+ "sources": "Xinhua, 17 Dec 2025 (Inner Mongolia Institute of Cultural Relics and Archaeology) · Wikipedia, Shangdu · UNESCO World Heritage List 1389",
+ "say_as": {
+  "Shangdu": "Shahng-doo",
+  "Xanadu": "Zan-a-doo",
+  "Kublai": "Koob-lie"
+ }
+}

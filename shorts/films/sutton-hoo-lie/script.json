@@ -1,0 +1,73 @@
+{
+ "id": "sutton-hoo-lie",
+ "code": "18.63",
+ "series": "Two Truths, One Lie",
+ "format": "TL",
+ "engine": "engine-lw",
+ "title": "Sutton Hoo: Two Truths and a Lie",
+ "hook": "One of these is a lie.",
+ "claim": "Can you see the original Sutton Hoo ship today?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Three facts about Sutton Hoo, England's most famous ship burial. One is false. Spot it."
+  },
+  {
+   "say": "Fact one. The great helmet came out of the ground as hundreds of rusty fragments. Experts put it together, then took it apart and built it again."
+  },
+  {
+   "say": "Fact two. The treasure was found on the land of Edith Pretty. She gave it away, to the British Museum."
+  },
+  {
+   "say": "Fact three. The ship itself, over {24|twenty-four} metres long, was lifted out, and you can see it in the museum too."
+  },
+  {
+   "say": "Which is the lie? Three. Two. One."
+  },
+  {
+   "say": "The ship. The acid soil had eaten the wood. What the diggers uncovered was a ghost: rows of iron rivets, and the shape of a hull pressed into the sand."
+  },
+  {
+   "say": "The helmet and the gift are true, and the ghost ship is in the dig records of {1939|nineteen thirty-nine}. Established."
+  },
+  {
+   "say": "A whole ship, and only its shadow was left. Did the lie fool you?"
+  }
+ ],
+ "shots": [
+  "HOOK: the Sutton Hoo helmet, front view, half in shadow, warm light on the eyebrows and nose; three numbered cards slide in below it. Text 'One of these is a lie.' Badge 'Two Truths, One Lie'.",
+  "Card 1: hundreds of rusty fragments on dark cloth fly together into a helmet, tag '1945 to 1946'; it comes apart and joins again, a little different, tag '1970 to 1971'.",
+  "Card 2: grassy mounds with a country house behind, name tag 'Edith Pretty, landowner'; a gold buckle and shoulder clasps slide from her side of the picture onto a museum plinth tagged 'British Museum'.",
+  "Card 3: a great wooden ship on stands inside a museum hall with tall columns, tiny visitors for scale; length bar 'over 24 m, two city buses'. Draw it with full confidence: it is the lie.",
+  "Countdown ring on 'Three. Two. One.' over the three cards; a red cross lands on card 3 only after 'One'.",
+  "The striking image of the film: an open trench in golden sand, seen from above at an angle: the perfect hollow of a ship, ribs as soft ridges, rows of dark rivet dots, no wood at all. Ghost planks glow for a second and fade. One digger with a trowel for scale. Tag 'no timber left'.",
+  "Cards 1 and 2 turn green with ticks. Verdict ladder on 'Established'. Question: 'Is the wooden ship gone?' Sub line: 'Only rivets and a print in the sand, 1939'.",
+  "Dusk over the burial mounds; the outline of the hull glows faintly in the ground and goes out. Question card: 'Did it fool you?'"
+ ],
+ "geo": {
+  "lat": 52.089,
+  "lon": 1.338,
+  "label": "Sutton Hoo",
+  "region": "Suffolk, England"
+ },
+ "data": {
+  "statements": [
+   "The helmet was found as hundreds of fragments and rebuilt twice",
+   "Edith Pretty gave the treasure to the British Museum",
+   "The original ship is in the museum too"
+  ],
+  "lie_index": 2,
+  "lie_index_base": 0,
+  "ship_length_m": "over 24 (more than 80 feet)",
+  "dug": 1939,
+  "rebuilds": [
+   "1945 to 1946",
+   "1970 to 1971"
+  ]
+ },
+ "caption": "England's most famous ship burial has no ship. The wood at Sutton Hoo rotted away, and in 1939 the diggers uncovered only iron rivets and a hull-shaped print in the sand. So no, you cannot see the original ship in a museum: that one is the lie. Did it fool you?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#SuttonHoo #AngloSaxon #TwoTruthsAndALie #Archaeology #WeighItYourself",
+ "sources": "National Trust, History of archaeology at Sutton Hoo · National Geographic History · Sutton Hoo helmet, overview"
+}

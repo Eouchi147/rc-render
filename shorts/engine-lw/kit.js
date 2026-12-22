@@ -66,8 +66,9 @@ let paperN = 0; const paper = (kind, o = {}) => { const c = o.c || 'var(--ink)',
   return `<svg viewBox="0 0 1080 1920" style="${st({ 'z-index': o.z ?? 0, opacity: op })}"${A(o.a)}>${s}</svg>`; };
 // ---- timing
 let TL, SC, DUR, WORDS, caps, SRC = '';
-const nz = s => s.toLowerCase().replace(/’/g, "'").replace(/[^a-z0-9ö']/g, '').replace(/'s$/, '');
+const nz = s => s.toLowerCase().replace(/’/g, "'").replace(/[^a-z0-9ö']/g, '').replace(/'s?$/, '');
 function ref(r, sc) {
+  if (r.split('~').length > 2) { const q = r.split('~'); r = q[0] + '~' + q.slice(1).reduce((t, v) => t + (+v || 0), 0).toFixed(3); } // several ~offsets add up
   let [m, a, off, plus] = r.match(/^(.+?)([+-]\d*\.?\d+)?(?:~(\d*\.?\d+))?$/); let extra = (+off || 0) + (+plus || 0);
   if (r[0] === '+') return sc.t0 + parseFloat(r.slice(1)) + (+plus || 0);
   if (r[0] === '^') return sc.t1 + parseFloat(r.slice(1)) + (+plus || 0);

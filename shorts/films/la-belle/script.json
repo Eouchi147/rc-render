@@ -1,0 +1,75 @@
+{
+ "id": "la-belle",
+ "code": "18.45",
+ "series": "Wreck Dive",
+ "format": "WD",
+ "engine": "engine-lw",
+ "title": "They Built a Dry Hole in the Sea to Dig a Ship",
+ "hook": "A dry hole in the sea.",
+ "claim": "Is the wreck in Matagorda Bay really La Salle's ship La Belle?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "To dig up this shipwreck, they pumped the sea away. First, guess how deep she lay."
+  },
+  {
+   "say": "The French explorer La Salle was aiming for the Mississippi. He missed, and landed in Texas. In {1686|sixteen eighty-six}, his ship La Belle was blown aground and lost."
+  },
+  {
+   "say": "Now go down. {12|Twelve} feet. That is two people tall. Yet finding her took {17|seventeen} years."
+  },
+  {
+   "say": "In {1995|nineteen ninety-five}, divers felt their way to a bronze cannon. Its handles were shaped like leaping dolphins."
+  },
+  {
+   "say": "Then the bold part. They drove {2|two} rings of steel into the bay, packed sand between them, and pumped out the water."
+  },
+  {
+   "say": "Inside: more than a million objects. Hundreds of brass bells. Glass beads. And in the bow, one sailor, lying in a coil of rope."
+  },
+  {
+   "say": "So, really La Salle's ship? Established. The marks on the cannon match a record from the French royal foundry."
+  },
+  {
+   "say": "{40|Forty} per cent of her hull survived. It stands in a museum in Austin. Would you walk down there, with the sea held back by a steel wall?"
+  }
+ ],
+ "shots": [
+  "HOOK and the most striking image: seen from above, a round steel wall standing in open green water; inside it, dry mud and a ship's ribs with people walking about. Huge text 'A dry hole in the sea.' Then a depth gauge with a question mark.",
+  "Map of the Gulf coast: dotted route aimed at 'Mississippi mouth', landing instead at 'Matagorda Bay, Texas' (roughly 650 km further west). A small ship, about 16.5 m long, on a sand bar in the wind. Year '1686'.",
+  "Depth gauge runs from 0 to 3.7 m and stops almost at once: '12 ft / 3.7 m'. Two standing figures, one on the other's shoulders, reach the surface. Counter '17 years of searching'.",
+  "Murky green water, a torch beam finds a bronze cannon: two lifting handles in the form of leaping dolphins, drawn large and clean. Label 'July 1995'. Small inset: a boat towing a metal detector (magnetometer).",
+  "Cross-section, step by step: 1 outer steel ring and inner steel ring go down into the bay floor ('about 40 ft into the mud'), 2 sand fills the gap, 3 pumps empty the middle, the ship's ribs appear at the bottom. Sea level line stays high outside.",
+  "Objects rise one by one from the open hold: hawk bells, coloured glass beads, a barrel, a cannon. Counter to '1,000,000 +'. Last: a coil of rope in the bow with a simple outline of a resting figure, very quiet, no bones.",
+  "Verdict ladder at 'Established'. Beside it: the mark on the cannon and a line in an old ledger light up together, joined by a line. Label 'Royal foundry inventory'.",
+  "The lower hull on display, '40% of the hull', label 'Bullock Museum, Austin'. Then back to the steel ring with waves outside and one tiny person on the ladder. Question card: 'Would you go down?'"
+ ],
+ "geo": {
+  "lat": 28.51,
+  "lon": -96.32,
+  "label": "Matagorda Bay",
+  "region": "Texas, USA"
+ },
+ "data": {
+  "depth_m": 3.7,
+  "depth_ft": 12,
+  "year_lost": 1686,
+  "year_found": 1995,
+  "length_m": 16.56,
+  "beam_m": 4.5,
+  "search_years": 17,
+  "found_by": "Texas Historical Commission divers, magnetometer survey",
+  "cofferdam": "two rings of interlocking steel piles about 57 ft long, driven about 40 ft into the bay floor, sand between",
+  "dig": "from September 1996, nearly 8 months",
+  "artefacts": "more than 1,000,000",
+  "hull_pct": 40
+ },
+ "caption": "To dig up this shipwreck in Texas, archaeologists built a steel wall in the bay and pumped the sea out. Inside was La Belle, lost in 1686, with more than a million objects and one sailor still lying in the bow. Would you walk down there with the sea held back by a steel wall?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#LaBelle #Shipwreck #Texas #Archaeology #WeighItYourself",
+ "sources": "Texas Beyond History, University of Texas · Conservation Research Laboratory, Texas A&M · Texas Historical Commission",
+ "say_as": {
+  "La Salle": "La Sahl"
+ }
+}

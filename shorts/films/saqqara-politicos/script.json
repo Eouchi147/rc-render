@@ -1,0 +1,80 @@
+{
+ "id": "saqqara-politicos",
+ "code": "18.76",
+ "series": "Just In",
+ "format": "JI",
+ "engine": "engine-lw",
+ "title": "The Man Who Married a Pharaoh's Daughter",
+ "hook": "Talent, or family?",
+ "claim": "Did one father and son help turn high office in Egypt into a family business?",
+ "verdict": "Plausible",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Announced in {2026|twenty twenty-six}: the lost tombs of a father and son. They are being called the first known lobbyists in history."
+  },
+  {
+   "say": "Saqqara, Egypt, about {4,400|four thousand four hundred} years ago. Sabu and his son Ptahshepses serve the pharaohs as priests."
+  },
+  {
+   "say": "A French scholar dug here around {1860|eighteen sixty}. Then the sand took it all back. Satellite images and old maps led a Czech team to the son's tomb."
+  },
+  {
+   "say": "It is {42|forty-two} metres long. And beside the father's tomb, a surprise: a chapel nobody had recorded, for his wife, Ikhetnefert."
+  },
+  {
+   "say": "Why it matters: the son was the first official, not born royal, to marry a pharaoh's daughter. Her name was Khamaat."
+  },
+  {
+   "say": "Now the caution. Robbers got into the burial chamber long ago. And one family is a small sample for a big idea."
+  },
+  {
+   "say": "Did top jobs start passing from father to son right here? Plausible. The tombs are real. The big idea still needs testing."
+  },
+  {
+   "say": "He lived to about {80|eighty}. So what takes you to the top: talent, or family?"
+  }
+ ],
+ "shots": [
+  "HOOK and the most striking image: a sand dune at Saqqara slides away like a curtain and two huge stone tombs stand side by side in the ground, painted relief glowing on their inner walls. Huge text 'Talent, or family?' Badge 'Just In · 2026'.",
+  "Map of the Nile, pin 'Saqqara', Cairo marked just north. Two standing men in profile in the flat Egyptian relief style, the older one larger: 'Sabu, the father', 'Ptahshepses, the son'. Label '5th Dynasty'.",
+  "Three frames in one move: 1860 sketch of a tomb with a spade; sand flows over it, year counter runs 1860 to 2022; a satellite square slides over an old hand-drawn map until two outlines match. Label 'Czech Institute of Egyptology, Charles University'.",
+  "Plan view: rectangle '42 m x 22 m' (the son's tomb) with a tennis court outline (24 m) for scale. Then the father's tomb and a new small room lights up gold: 'Ikhetnefert, wife of Sabu, chapel unknown until now'. Relief: family members and a procession.",
+  "Wedding shown as a relief: a man and a princess hand in hand, a royal cartouche above her, none above him. Labels 'Ptahshepses' and 'Princess Khamaat, daughter of Userkaf'.",
+  "The burial chamber with a robbers' hole in the wall and a scattered row of jars. Then a family tree with only two names lit and many blank boxes: 'one family'.",
+  "Verdict ladder at 'Plausible'. Two lines: 'The tombs: found and recorded' and 'The start of family rule in office: the team's reading'.",
+  "The son's stone sarcophagus in low light, age counter to 'about 80'. Question card with two choices: 'Talent' and 'Family'."
+ ],
+ "geo": {
+  "lat": 29.871,
+  "lon": 31.216,
+  "label": "Saqqara",
+  "region": "Egypt"
+ },
+ "data": {
+  "announced": "October to December 2026 (father's tomb and the chapel); the son's tomb was rediscovered in 2022 and presented in 2023",
+  "by": "Czech Institute of Egyptology, Charles University, led by Miroslav Bárta",
+  "published": "press releases and Archaeology magazine; no peer reviewed paper opened",
+  "tomb_m": [
+   42,
+   22
+  ],
+  "height_m": 4,
+  "first_dug": "1858 to 1860, Auguste Mariette",
+  "rediscovered": 2022,
+  "age": 80,
+  "dynasty": "5th Dynasty, about 2465 to 2323 BCE"
+ },
+ "caption": "A Czech team at Saqqara in Egypt has the tombs of a father and son back from the sand, and with them a chapel nobody had recorded. The son was the first official not born royal to marry a pharaoh's daughter, and he lived to about 80. So what takes you to the top: talent, or family?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientEgypt #Saqqara #Egyptology #Archaeology #WeighItYourself",
+ "sources": "Czech Institute of Egyptology, Charles University · Archaeology magazine, Top 10 Discoveries of 2026 · Ahram Online, 9 Dec 2026",
+ "say_as": {
+  "Saqqara": "Sakkara",
+  "Ptahshepses": "P-tah-shep-sess",
+  "Ikhetnefert": "Ee-ket-nefert",
+  "Ptah": "P-tah",
+  "Khamaat": "Kah-maht",
+  "Sabu": "Sah-boo"
+ }
+}

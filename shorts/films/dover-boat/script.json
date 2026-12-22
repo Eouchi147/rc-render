@@ -1,0 +1,71 @@
+{
+ "id": "dover-boat",
+ "code": "18.96",
+ "series": "Found by Accident",
+ "format": "AC",
+ "engine": "engine-lw",
+ "title": "Roadworks Hit a 3,500-Year-Old Boat",
+ "hook": "Stop the digger.",
+ "claim": "Did roadworks in Dover really uncover a Bronze Age boat?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Road builders were digging in Dover. {6|Six} metres down, they hit a boat {3,500|three thousand five hundred} years old."
+  },
+  {
+   "say": "Dover, England, {28 September 1992|the twenty-eighth of September, nineteen ninety-two}. Builders and archaeologists are at work in the same pit. Then old planks show in the wet clay."
+  },
+  {
+   "say": "The planks were not nailed. They were stitched together with twisted branches of yew. Like a shoe."
+  },
+  {
+   "say": "She was built around {1550|fifteen fifty} BCE. That is about two centuries before Tutankhamun."
+  },
+  {
+   "say": "They had about a month, with the road waiting. So they cut the boat into pieces, lifted her out, and put her back together over years."
+  },
+  {
+   "say": "Could she cross to France? Many think so. Nobody can prove it. But she shows what Bronze Age boatbuilders could do."
+  },
+  {
+   "say": "A Bronze Age boat, found by roadworks? Established. {9.5|Nine and a half} metres of her stand in a museum in Dover."
+  },
+  {
+   "say": "The rest was left down there. Digging on, so close to the buildings, was too dangerous. What is the best thing you ever found by accident?"
+  }
+ ],
+ "shots": [
+  "HOOK and thumbnail: a yellow digger's bucket stopped in mid-air over a trench; below it, in black mud, the curved planks of a long narrow boat. Huge text 'Stop the digger.' Depth ruler '6 m'.",
+  "Map: pin 'Dover', the Channel, France marked 33 km away. Then the pit between steel walls, a person in a hard hat crouching at a plank. Date stamp.",
+  "Close view of two thick planks; a twist of yew threads through holes like a shoelace and pulls tight. Label 'yew stitches'. A shoe with its lace flashes beside it at the same angle.",
+  "Timeline: 'Dover boat about 1550 BCE', 'Tutankhamun about 1330 BCE', 'today'. The boat glides along the line past the pharaoh's mask.",
+  "Top view of the boat with clean cut lines; the sections are numbered and lifted by crane one after another. Then they come together again, date '1998'.",
+  "The boat under paddles on a grey-green Channel, white cliffs behind, the French coast faint ahead; dotted line with a question mark. Label '33 km'.",
+  "Verdict ladder at 'Established'. The boat in her long glass case, dimension line '9.5 m', a person beside it.",
+  "Cross-section of the road today: cars above, and at 6 m the dark end of the boat still in the clay, glowing. Question card: 'Best thing you ever found by accident?'"
+ ],
+ "geo": {
+  "lat": 51.1256,
+  "lon": 1.3158,
+  "label": "Dover",
+  "region": "Kent, England"
+ },
+ "data": {
+  "depth_m": 6,
+  "date_found": "28 September 1992",
+  "age": 3500,
+  "date_built": "about 1550 BCE",
+  "reassembled": 1998,
+  "built_range": "1575 to 1520 BCE",
+  "share_of_whole": "up to two thirds",
+  "length_m": 9.5
+ },
+ "caption": "In 1992 road builders in Dover hit a boat about 3,500 years old, stitched together with twisted branches. Part of her is in the museum, and the rest was left in the ground. What is the best thing you ever found by accident?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Dover #BronzeAge #Boat #Archaeology #WeighItYourself",
+ "sources": "Dover Museum · Canterbury Archaeological Trust",
+ "say_as": {
+  "Tutankhamun": "Toot-an-kah-moon"
+ }
+}

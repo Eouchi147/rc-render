@@ -1,0 +1,82 @@
+{
+ "id": "mohenjo-daro-clues",
+ "code": "18.52",
+ "series": "Three Clues",
+ "format": "TC",
+ "engine": "engine-lw",
+ "title": "Three Clues: The Great City With No Palace",
+ "hook": "No king. No palace. Name it.",
+ "claim": "Did Mohenjo-daro become more equal as it grew richer?",
+ "verdict": "Plausible",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "One of the first great cities on Earth, and nobody can find its king. Name it. Three clues."
+  },
+  {
+   "say": "Clue one. No palace. No golden tomb. Not one statue of a ruler. After a century of digging, we still cannot say who was in charge."
+  },
+  {
+   "say": "Clue two. It had more than {700|seven hundred} wells, and covered drains along its main streets. More than {4,000|four thousand} years ago."
+  },
+  {
+   "say": "Clue three. It stands in Pakistan. It has a brick pool called the Great Bath, and a script nobody alive can read."
+  },
+  {
+   "say": "Got it? Three. Two. One. Mohenjo-daro."
+  },
+  {
+   "say": "Now the new part. In {2026|twenty twenty-six}, archaeologists compared the sizes of its houses, century by century. The gap between big and small homes shrank."
+  },
+  {
+   "say": "In one district, the inequality score fell from {0.39|point three nine} to {0.23|point two three}. So, richer and fairer at once? Plausible. House size is only a rough measure of wealth."
+  },
+  {
+   "say": "A city of drains, and no throne. How many clues did you need?"
+  }
+ ],
+ "shots": [
+  "Hook, thumbnail: an empty plinth in a brick city square with a question mark where a king's statue should stand. Text huge: 'No king. No palace. Name it.' Badge 'Three Clues'. Three empty clue slots below. Do not show the Great Bath or the stupa mound yet.",
+  "Clue card 1 (hard): three outlines crossed out one by one as they are said: 'palace', 'golden tomb', 'statue of a ruler'. Then a small throne with '?' above it.",
+  "Clue card 2 (medium): cutaway of a brick street: a round brick well shaft at the left, a covered brick drain running under the street, houses either side with a small pipe leading into the drain. Count 0 to 700, unit line 'wells (more than)'. Tag 'over 4,000 years ago'.",
+  "Clue card 3 (easy): outline map of Pakistan, no pin yet. Then the brick pool with two flights of steps, dimension lines '12 m', '7 m', '2.4 m deep' and a person for scale. Then a small square stone seal with a one-horned animal and five invented signs above it, label 'nobody can read it'.",
+  "Countdown ring on Three, Two, One. The name MOHENJO-DARO fills the screen. Pin at 27.329 N, 68.139 E, label 'Mohenjo-daro, Pakistan'. Small line under it: 'the name is read as Mound of the Dead'.",
+  "Two rows of house plans seen from above. Row 1, 'about 2500 BCE': one very large house beside tiny ones. Row 2, 'about 2100 BCE': houses much closer in size. The rows morph from one to the other on 'shrank'. The film's most striking image. Source tag 'Green 2026, Antiquity'.",
+  "A falling line on a simple gauge: 0.39 at 'about 2500 BCE' down to 0.23 at 'about 2100 BCE'; end labels '0 = everyone equal' and '1 = one owner has it all'. Then the verdict ladder: question 'Richer and fairer at once?', answer Plausible, sub line 'House size is a rough measure.'",
+  "The brick city at dusk, water running in a drain, the empty plinth again. Closing question card: 'How many clues did you need? 1, 2 or 3'."
+ ],
+ "geo": {
+  "lat": 27.3292,
+  "lon": 68.1389,
+  "label": "Mohenjo-daro",
+  "region": "Sindh, Pakistan"
+ },
+ "data": {
+  "clues": [
+   "No palace, no golden tomb, no statue of a ruler",
+   "More than 700 wells and covered street drains, over 4,000 years ago",
+   "In Pakistan; the Great Bath; an unread script"
+  ],
+  "answer": "Mohenjo-daro",
+  "wells": 700,
+  "bath_m": [
+   12,
+   7,
+   2.4
+  ],
+  "gini_start": 0.39,
+  "gini_start_date": "about 2500 BCE",
+  "gini_end": 0.23,
+  "gini_end_date": "about 2100 BCE",
+  "gini_area": "DK-G South district",
+  "population": "at least 40,000 (a weak estimate)",
+  "study": "Green 2026, Antiquity"
+ },
+ "caption": "One of the first great cities on Earth has no palace, no golden tomb and no statue of a ruler. It has drains instead. A 2026 study of its houses says the gap between big and small homes shrank as the city went on. How many clues did you need?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#LostCity #HistoryQuiz #Pakistan #Archaeology #WeighItYourself",
+ "sources": "Green 2026, Antiquity, 'Inequality declined in the Bronze Age city of Mohenjo-daro' · University of York, 18 May 2026",
+ "say_as": {
+  "Mohenjo-daro": "Mo-hen-jo dah-ro"
+ }
+}

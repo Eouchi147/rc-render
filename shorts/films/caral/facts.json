@@ -1,0 +1,59 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "Radiocarbon dates of about 2627 to 1977 BCE",
+   "source": "Shady, Haas & Creamer 2001, Science (abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11326098/",
+   "quote": "between about 4090 and 3640 years before present (roughly 2627 to 1977 B.C. calibrated) (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "Central zone 65 hectares, 23 km from the sea (data)",
+   "source": "Shady, Haas & Creamer 2001, Science (abstract)",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11326098/",
+   "quote": "located 23 kilometers inland from the Pacific coast and contains a central zone"
+  },
+  {
+   "claim": "Six mounds",
+   "source": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/history/first-city-in-the-new-world-66643778/",
+   "quote": "Six earth-and-rock mounds rise out of the windswept desert"
+  },
+  {
+   "claim": "The largest is 60 ft (18 m) tall, nearly four football fields",
+   "source": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/history/first-city-in-the-new-world-66643778/",
+   "quote": "is 60 feet tall ... an area nearly the size of four football fields"
+  },
+  {
+   "claim": "Stones carried in reed bags (shicras), left in the walls; reeds dated",
+   "source": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/history/first-city-in-the-new-world-66643778/",
+   "quote": "reeds woven into bags, known as shicras"
+  },
+  {
+   "claim": "At the same time as Egypt's pyramids; north of Lima",
+   "source": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/history/first-city-in-the-new-world-66643778/",
+   "quote": "was a thriving metropolis as Egypt's great pyramids were being built ... 120 miles north of Peru's capital city of Lima"
+  },
+  {
+   "claim": "32 flutes of pelican and condor bone",
+   "source": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/history/first-city-in-the-new-world-66643778/",
+   "quote": "Inside the amphitheater, Shady's team found 32 flutes made of pelican and condor bones."
+  },
+  {
+   "claim": "Great Pyramid: tomb of Khufu, about 2560 BCE; tallest structure for over 3,000 years",
+   "source": "World History Encyclopedia",
+   "url": "https://www.worldhistory.org/Great_Pyramid_of_Giza",
+   "quote": "c. 2560 BCE ... the tallest structure made by human hands in the world ... for over 3,000 years."
+  }
+ ],
+ "unsure": [
+  "The gap is about 67 years, smaller than the uncertainty of early radiocarbon dates: hence Plausible.",
+  "Later work at Caral and its neighbours claims dates near 3000 BCE; not opened, so not used.",
+  "No walls or weapons found: often said, not confirmed on the pages read, so left out."
+ ],
+ "overlap": "none; sudan-pyramids is also a pyramid Pick One but about numbers, not age"
+}

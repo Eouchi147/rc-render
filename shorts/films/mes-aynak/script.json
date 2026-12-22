@@ -1,0 +1,88 @@
+{
+ "id": "mes-aynak",
+ "code": "18.81",
+ "series": "Your Call",
+ "format": "FK",
+ "engine": "engine-lw",
+ "title": "A Buddhist City on Top of a Copper Fortune",
+ "hook": "Dig the copper, or the city?",
+ "claim": "Is there an ancient Buddhist city on top of the Mes Aynak copper deposit?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Under this hill in Afghanistan lies a fortune in copper. On top of it stands a Buddhist city."
+  },
+  {
+   "say": "Mes Aynak, about {40|forty} kilometres from Kabul. Monasteries, and more than {400|four hundred} statues of the Buddha. Its best days were about {1,400|fourteen hundred} years ago."
+  },
+  {
+   "say": "Side one: mine it. It is the largest known copper deposit in Afghanistan, perhaps {6 million|six million} tonnes or more. A poor country could use the money."
+  },
+  {
+   "say": "Side two: save it. Below the city, diggers have begun to find an older site, from the Bronze Age. Blast it, and nobody will ever read it."
+  },
+  {
+   "say": "Side three: try both. Tunnel underneath, and leave the city standing. In {2024|twenty twenty-four} the government promised this. But old walls may not survive the shaking."
+  },
+  {
+   "say": "Where is it now? A Chinese company won the rights in {2007|two thousand and seven}. By {2025|twenty twenty-five} it hoped to start soon."
+  },
+  {
+   "say": "Is the city real, and right on top of the copper? Established. What happens next is not."
+  },
+  {
+   "say": "One: mine it. Two: save it. Three: try both. Your call. Which number?"
+  }
+ ],
+ "shots": [
+  "HOOK, signature image: a bare brown mountain in cross-section: on its top, stone walls, small domed stupas and a seated statue; inside it, a huge glowing copper-green and orange ore body. Text 'Dig the copper, or the city?' Badge 'Your Call'.",
+  "Map pin 'Mes Aynak, Logar Province', distance line to 'Kabul 40 km'. Then a slow pan over monastery walls, a round stupa, a row of seated statues; counter 0 to '400+ Buddha statues'; date tag '5th to 7th centuries CE'.",
+  "Card 1 'MINE IT': the ore body lights up, tag '6 to 12 million tonnes of copper (reported)'; then coins, a school and a road drawn in outline.",
+  "Card 2 'SAVE IT': layers in section: the Buddhist city on top ('5th to 7th centuries CE'), below it a darker layer with a few round-house walls tagged 'Bronze Age, about 5,000 years old, only just found'; a brush clears its first corner.",
+  "Card 3 'TRY BOTH': the mountain in section again, a sloping tunnel enters the ore from the side while the city stays on top; rings of vibration rise towards the old walls with a question mark. Tag '2024: government promises underground mining'.",
+  "Timeline: '2007 rights won, 30 years, 3 billion dollars', 'July 2024 road begins', 'Aug 2025 company hopes to start'; a yellow excavator on a gravel road pointed at the hill; the hill itself still untouched.",
+  "Verdict ladder on 'Established'. Question: 'A city on top of the copper?' Sub line: 'Its future: not decided on this card.'",
+  "The three cards with big numbers 1, 2, 3; behind them the statue looks out over the valley at dusk. Question card: 'Your call: 1, 2 or 3?'"
+ ],
+ "geo": {
+  "lat": 34.2708,
+  "lon": 69.3069,
+  "label": "Mes Aynak",
+  "region": "Logar Province, Afghanistan"
+ },
+ "data": {
+  "sides": [
+   {
+    "n": 1,
+    "name": "Mine it",
+    "case": "Afghanistan's largest known copper deposit; a poor country could use the money"
+   },
+   {
+    "n": 2,
+    "name": "Save it",
+    "case": "A Buddhist city, and an older Bronze Age one below it, not yet read"
+   },
+   {
+    "n": 3,
+    "name": "Try both",
+    "case": "Mine from underneath, as the government promised in 2024; vibration is the risk"
+   }
+  ],
+  "copper_mt": "5.52 (ministry); 6 to 12 reported",
+  "statues": "over 400",
+  "site_ha": 40,
+  "km_from_kabul": 40,
+  "peak": "5th to 7th centuries CE",
+  "rights_won": 2007,
+  "road_started": "24 July 2024",
+  "older_layer_years": 5000
+ },
+ "caption": "On top of Afghanistan's largest known copper deposit stands a Buddhist city with more than 400 statues, and an older city below that. The mine is getting closer. Mine it, save it, or try both? Your call: 1, 2 or 3.\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#MesAynak #Afghanistan #Buddhism #YourCall #WeighItYourself",
+ "sources": "The Art Newspaper, 9 Oct 2024 · South China Morning Post, 6 Aug 2025 · Mes Aynak, overview",
+ "say_as": {
+  "Mes Aynak": "Mess Eye-nack"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "id": "persepolis-clues",
+ "code": "18.56",
+ "series": "Three Clues",
+ "format": "TC",
+ "engine": "engine-lw",
+ "title": "Three Clues: The Palace That Kept the Payslips",
+ "hook": "Its payslips survived. Name it.",
+ "claim": "Did some women at Persepolis out-earn the men they worked with?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A palace burned. Its payslips did not. Name the place. Three clues."
+  },
+  {
+   "say": "Clue one. Its clerks wrote on wet clay. Grain, wine, workers, who got what. About {30,000|thirty thousand} tablets and pieces."
+  },
+  {
+   "say": "Clue two. The orders came in the name of a Persian king, Darius, around {500|five hundred} BCE."
+  },
+  {
+   "say": "Clue three. It stands in Iran. And in {330|three thirty} BCE, the army of Alexander the Great set it on fire."
+  },
+  {
+   "say": "Got it? Three. Two. One. Persepolis."
+  },
+  {
+   "say": "People say the fire baked those tablets and saved them. Not the big archive. It lay in two rooms in the outer wall, and the fire never reached it."
+  },
+  {
+   "say": "The payslips show it. Unskilled women got a third less than men. Skilled women, the same. Did any woman out-earn the men? Strong evidence. The top ration went to a female boss."
+  },
+  {
+   "say": "The palace fell. The wage list is still here. How many clues did you need?"
+  }
+ ],
+ "shots": [
+  "Hook, thumbnail: a palace in flames as a dark silhouette (blurred, no famous columns or winged bulls yet); in front, bright and sharp, one small clay tablet the size of a palm with rows of wedge marks. Text huge: 'Its payslips survived. Name it.' Badge 'Three Clues'. Three empty clue slots.",
+  "Clue card 1 (hard): a hand presses a reed into a small clay tablet; three small icons drop onto it as they are said: a grain sack, a wine jar, a worker. Count 0 to 30,000, unit line 'tablets and pieces'.",
+  "Clue card 2 (medium): a crowned bearded king in profile (relief style), label 'Darius'. Date tag 'about 500 BCE'.",
+  "Clue card 3 (easy): outline map of Iran, no pin yet. Then a torch and the date '330 BCE', label 'Alexander the Great'.",
+  "Countdown ring on Three, Two, One. The name PERSEPOLIS fills the screen over tall fluted columns and a double stairway. Pin at 29.935 N, 52.891 E, label 'Persepolis, Iran'.",
+  "The terrace seen from above as a simple plan: palaces in the middle glow orange with fire; at the north east corner, in the outer wall, two small rooms stay cool blue, label 'the archive: two rooms in the wall'. A stamp over the phrase 'baked by the fire' reads 'not this archive'. Small tag 'found March 1933'.",
+  "One tablet opens into a modern-looking wage list: rows with small figures, half women, half men, and a bar of grain beside each; row pairs appear as they are said: unskilled woman's bar a third shorter than the man's; skilled woman and man equal; then the team leader, a woman, with clearly the longest bar, label 'the boss: top ration'. Then the verdict ladder: Strong evidence. The film's most striking image is the wage list with the longest bar on a woman's row.",
+  "A single tablet on a dark table, columns broken behind it. Closing question card: 'How many clues did you need? 1, 2 or 3'."
+ ],
+ "geo": {
+  "lat": 29.935,
+  "lon": 52.891,
+  "label": "Persepolis",
+  "region": "Fars, Iran"
+ },
+ "data": {
+  "clues": [
+   "Clerks wrote rations on clay: about 30,000 tablets and pieces",
+   "King Darius, about 500 BCE",
+   "In Iran; burned by Alexander in 330 BCE"
+  ],
+  "answer": "Persepolis",
+  "tablets": 30000,
+  "archive_years": "509 to 493 BCE",
+  "rations": {
+   "unskilled_women": "one third less than men",
+   "skilled": "equal",
+   "female_supervisor": "highest in the workforce",
+   "new_mothers": "extra"
+  },
+  "burned_bce": 330,
+  "found": "March 1933",
+  "rooms": 2,
+  "archive": "Persepolis Fortification Archive"
+ },
+ "caption": "A palace burned in 330 BCE, but its payslips survived: about 30,000 clay tablets and pieces. Unskilled women got a third less than men, skilled women the same, and the top ration went to a female boss. How many clues did you need?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#LostCity #HistoryQuiz #Persia #WomensHistory #WeighItYourself",
+ "sources": "Encyclopaedia Iranica: Persepolis Administrative Archives; Women in Pre-Islamic Persia (Brosius)",
+ "say_as": {
+  "Persepolis": "Per-sep-oh-liss"
+ }
+}

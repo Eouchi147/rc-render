@@ -1,0 +1,87 @@
+{
+ "id": "titanic-radio",
+ "code": "18.86",
+ "series": "Your Call",
+ "format": "FK",
+ "engine": "engine-lw",
+ "title": "Should We Cut Open the Titanic for Its Radio?",
+ "hook": "Cut her open? You vote.",
+ "claim": "Is the radio that called for help still inside the Titanic?",
+ "verdict": "Plausible",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "The radio that called for help may still be inside the Titanic. A company wanted to cut her open and take it."
+  },
+  {
+   "say": "{1912|Nineteen twelve}. Two Marconi men tap out distress calls as the ship goes down. About {700|seven hundred} people live."
+  },
+  {
+   "say": "Side one: raise it. The roof above is badly corroded. Save the radio, and tell the story of the men who used it."
+  },
+  {
+   "say": "Side two: leave it. The US ocean agency says it probably lies among the remains of more than {1,500|fifteen hundred} people. This is their grave."
+  },
+  {
+   "say": "Side three: film it. Record everything, touch nothing. The dead are left in peace, but the radio is lost in the end."
+  },
+  {
+   "say": "In {2020|twenty twenty}, a judge said yes. Then came the pandemic and a government lawsuit. In {2025|twenty twenty-five}, the company said it had no plans to go back."
+  },
+  {
+   "say": "Is the radio even still there? Plausible. It is believed to be in a deck house near the grand staircase."
+  },
+  {
+   "say": "The roof is still rusting. Your call. {1|One}, raise it. {2|Two}, leave it. {3|Three}, film it?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail and most striking image: the Titanic's deck in dark blue water seen from above; a cutaway square in the rusted roof shows a small warm-lit wireless room with a table, coils and a telegraph key. Dotted scissors or a saw line around the square. Hook text huge: 'Cut her open? You vote.' Badge 'Your Call'.",
+  "The same room in 1912, lights on: an operator in headphones, his hand on the key; rings of radio waves go out over a night sea; Morse dots and dashes run along the bottom. Label 'Marconi wireless'. Then a row of small people icons: count 2,208 'aboard', and about 700 of them stay lit, label 'about 700 lived'.",
+  "Card '1 · Raise it'. Side view of the deck house: rust eats holes in the roof; a small robot lowers a cable; the radio in a museum case with a visitor in front. Tag 'the company: RMS Titanic Inc.'",
+  "Card '2 · Leave it'. The dark wreck, still water, one white wreath sinking slowly. Tag 'NOAA, the US ocean agency'. No human remains shown.",
+  "Card '3 · Film it'. A robot with two lamps and a camera hovers outside a skylight; the room appears on a screen as a model of points and lines. Then the screen stays, while the real roof behind it sags.",
+  "Time line with four stops lighting up: 'May 2020: judge says yes', '2020: pandemic, trip delayed', '2023: US government goes to court', 'January 2025: no plans to go back'. Small last stop in grey: 'August 2026: same judge blocks a sale of over 360 Titanic objects'.",
+  "Verdict ladder. Question: 'Is the radio still there?' Answer: Plausible. Beside it a simple deck plan with a marker, label 'deck house near the grand staircase (believed)'.",
+  "The deck house alone in the dark, rust flakes drifting down through the light. Closing question card: 'Your call: 1, 2 or 3' with '1 Raise it · 2 Leave it · 3 Film it'."
+ ],
+ "geo": {
+  "lat": 41.7256,
+  "lon": -49.9469,
+  "label": "Titanic wreck",
+  "region": "North Atlantic, off Newfoundland"
+ },
+ "data": {
+  "sides": [
+   {
+    "n": 1,
+    "name": "Raise it",
+    "case": "The roof is corroding: save it, show it, tell the operators' story"
+   },
+   {
+    "n": 2,
+    "name": "Leave it",
+    "case": "It lies among the remains of more than 1,500 people: a grave"
+   },
+   {
+    "n": 3,
+    "name": "Film it",
+    "case": "Cameras only: record everything, touch nothing"
+   }
+  ],
+  "aboard": 2208,
+  "survived_about": 700,
+  "died": "more than 1,500",
+  "judge_yes": "May 2020",
+  "company_no_plans": "January 2025",
+  "sale_blocked": "August 2026, over 360 items",
+  "company": "R.M.S. Titanic, Inc."
+ },
+ "caption": "The radio that called for help in 1912 may still be inside the Titanic. In 2020 a judge said a company could cut the roof to reach it, and it still has not happened. Your call: 1, raise it. 2, leave it. 3, film it and touch nothing?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Titanic #Marconi #Shipwreck #YourCall #WeighItYourself",
+ "sources": "CBS News, 20 May 2020 · Associated Press, January 2025 · Courthouse News, 24 Aug 2026",
+ "say_as": {
+  "Marconi": "Mar-koh-nee"
+ }
+}

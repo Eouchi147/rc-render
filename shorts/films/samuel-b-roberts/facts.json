@@ -1,0 +1,98 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "Deepest shipwreck found; 6,865 m; first reported as 6,895 m and corrected; found 22 June 2022 by Victor Vescovo and Jeremie Morizet in Limiting Factor",
+   "source": "Guinness World Records",
+   "url": "https://www.guinnessworldrecords.com/world-records/deepest-shipwreck",
+   "quote": "6,865 m (22,523 ft), off Samar Island in the Philippine Sea. Initial reports gave 6,895 m, later revised after recalibrating the sonar data (as given by the fetch tool)"
+  },
+  {
+   "claim": "Exact position withheld because she is a war grave; 89 of 224 lost",
+   "source": "Guinness World Records",
+   "url": "https://www.guinnessworldrecords.com/world-records/deepest-shipwreck",
+   "quote": "Exact coordinates are withheld because the ship is a war grave, with an estimated 89 of its 224 crew lost (as given by the fetch tool)"
+  },
+  {
+   "claim": "USS Johnston at 6,468.6 m, same battle",
+   "source": "Guinness World Records",
+   "url": "https://www.guinnessworldrecords.com/world-records/deepest-shipwreck",
+   "quote": "USS Johnston (DD-557), at 6,468.6 m (21,222 ft)"
+  },
+  {
+   "claim": "The captain told the crew they could not expect to survive",
+   "source": "NHHC, DANFS",
+   "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/s/samuel-b-roberts-de-413-i.html",
+   "quote": "a fight against overwhelming odds from which survival could not be expected"
+  },
+  {
+   "claim": "608 of 650 shells fired",
+   "source": "NHHC, DANFS",
+   "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/s/samuel-b-roberts-de-413-i.html",
+   "quote": "The gun captains fired 608 of 650 shells, the entire capacity of the destroyer escorts' magazine."
+  },
+  {
+   "claim": "Sank at 10:07, stern first",
+   "source": "NHHC, DANFS",
+   "url": "https://www.history.navy.mil/research/histories/ship-histories/danfs/s/samuel-b-roberts-de-413-i.html",
+   "quote": "At 1007, Samuel B. Roberts sank stern first."
+  },
+  {
+   "claim": "89 of 224 killed",
+   "source": "Divernet 2022",
+   "url": "https://divernet.com/scuba-news/vescovo-dives-worlds-deepest-shipwreck-sammy-b/",
+   "quote": "Eighty-nine of the 224 crew were killed."
+  },
+  {
+   "claim": "War grave",
+   "source": "Stars and Stripes, quoting Rear Adm. Sam Cox (ret.), NHHC",
+   "url": "https://www.stripes.com/branches/navy/2022-06-25/worlds-deepest-shipwreck-discovered-uss-sammyb-6459038.html",
+   "quote": "This site is a hallowed war grave."
+  },
+  {
+   "claim": "Hull in two pieces, mast fallen",
+   "source": "Divernet 2022; Stars and Stripes 2022",
+   "url": "https://divernet.com/scuba-news/vescovo-dives-worlds-deepest-shipwreck-sammy-b/",
+   "quote": "had broken into two sections that lay about 10m apart."
+  },
+  {
+   "claim": "Paul H. Carr died at the rear gun",
+   "source": "Divernet 2022",
+   "url": "https://divernet.com/scuba-news/vescovo-dives-worlds-deepest-shipwreck-sammy-b/",
+   "quote": "the aft gun-turret where, as Vescovo describes it, 'the brave and mortally wounded Gunner's Mate Paul H Carr died trying to place a final round'"
+  },
+  {
+   "claim": "Gambier Bay searched for below 7 km and not found",
+   "source": "Divernet 2022",
+   "url": "https://divernet.com/scuba-news/vescovo-dives-worlds-deepest-shipwreck-sammy-b/",
+   "quote": "two dedicated dives at more than 7km failed to reveal the latter"
+  },
+  {
+   "claim": "Length about 93 m",
+   "source": "Wikipedia, USS Samuel B. Roberts (DE-413)",
+   "url": "https://en.wikipedia.org/wiki/USS_Samuel_B._Roberts_(DE-413)",
+   "quote": "About 306 ft (93 m) long"
+  },
+  {
+   "claim": "Titanic lies at about 3,800 m",
+   "source": "NOAA (row checked for film titanic-depth)",
+   "url": "https://oceanexplorer.noaa.gov/multimedia/daily-image/media/20210415.html",
+   "quote": "the depth of the Titanic is 3,800 meters (12,467 feet)."
+  },
+  {
+   "claim": "Eiffel Tower 330 m: 6,865 / 330 = 20.8",
+   "source": "Eiffel Tower official site (row checked for film titanic-depth)",
+   "url": "https://www.toureiffel.paris/en/the-monument/key-figures",
+   "quote": "Main figures: current height 1,083 feet"
+  }
+ ],
+ "unsure": [
+  "Depth: most news pages still say 6,895 m; the Guinness record page says this was revised to 6,865 m, so the film uses 6,865.",
+  "The gap between the hull pieces is given as 5 m and 10 m by different reports; not spoken.",
+  "Dead: 89 (Guinness, Divernet) against 90 (NHHC); wounded men who died later make some totals higher. The film says 89.",
+  "Time in the water (18 or over 50 hours) disagrees within the NHHC page, so it is left out.",
+  "Navy press release page would not open; the NHHC quote comes through Stars and Stripes.",
+  "Geo is the general area off Samar only, by design."
+ ],
+ "overlap": "titanic-depth (depth of the Titanic) and any Johnston mention; this film owns the deepest wreck and the 1944 battle"
+}

@@ -1,0 +1,90 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "almost 17,000 gold flakes, 25 grams in all",
+   "source": "Queen Anne's Revenge Project, gold dust",
+   "url": "https://www.qaronline.org/conservation/artifacts/personal-possessions/gold-dust",
+   "quote": "Almost 17,000 flakes (25 grams) of gold in its natural form have been recovered from across the shipwreck site."
+  },
+  {
+   "claim": "a urethral syringe for venereal disease",
+   "source": "Wikipedia, Queen Anne's Revenge",
+   "url": "https://en.wikipedia.org/wiki/Queen_Anne%27s_Revenge",
+   "quote": "a urethral syringe for treating venereal diseases"
+  },
+  {
+   "claim": "16 paper fragments in a cannon chamber",
+   "source": "NC Department of Natural and Cultural Resources, 4 Jan 2018",
+   "url": "https://www.dncr.nc.gov/news/press-releases/2018/01/04%20/fragments-pirate-paper-discovered-and-conserved-queen-anne%E2%80%99s-revenge",
+   "quote": "16 tiny fragments of paper were discovered in a mass of wet sludge removed from the chamber for a breech-loading cannon."
+  },
+  {
+   "claim": "from a book first printed in 1712",
+   "source": "NC Department of Natural and Cultural Resources, 4 Jan 2018",
+   "url": "https://www.dncr.nc.gov/news/press-releases/2018/01/04%20/fragments-pirate-paper-discovered-and-conserved-queen-anne%E2%80%99s-revenge",
+   "quote": "the fragments were determined to be from a 1712 first edition"
+  },
+  {
+   "claim": "the book is a voyage round the world",
+   "source": "NC Department of Natural and Cultural Resources, 4 Jan 2018",
+   "url": "https://www.dncr.nc.gov/news/press-releases/2018/01/04%20/fragments-pirate-paper-discovered-and-conserved-queen-anne%E2%80%99s-revenge",
+   "quote": "A Voyage to the South Sea, and Round the World, Perform'd in the Years 1708, 1709, 1710 and 1711"
+  },
+  {
+   "claim": "formerly La Concorde",
+   "source": "Queen Anne's Revenge Project",
+   "url": "https://www.qaronline.org/history",
+   "quote": "Prior to its capture by pirates, the ship was called La Concorde."
+  },
+  {
+   "claim": "carried 1,265 enslaved Africans",
+   "source": "Queen Anne's Revenge Project",
+   "url": "https://www.qaronline.org/history",
+   "quote": "used to transport 1,265 African men, women, and children from West Africa to the New World."
+  },
+  {
+   "claim": "Blackbeard, Edward Teach",
+   "source": "Queen Anne's Revenge Project",
+   "url": "https://www.qaronline.org/history",
+   "quote": "Edward Teach, also known as"
+  },
+  {
+   "claim": "ran aground 1718",
+   "source": "Queen Anne's Revenge Project",
+   "url": "https://www.qaronline.org/history",
+   "quote": "since the vessel ran aground in 1718."
+  },
+  {
+   "claim": "found 1996",
+   "source": "Queen Anne's Revenge Project",
+   "url": "https://www.qaronline.org/history",
+   "quote": "The shipwreck was located in 1996 by Intersal, Inc. of Florida Operations Director Mike Daniel."
+  },
+  {
+   "claim": "8.5 m of water; coordinates",
+   "source": "Wikipedia, Queen Anne's Revenge",
+   "url": "https://en.wikipedia.org/wiki/Queen_Anne%27s_Revenge",
+   "quote": "The shipwreck lies in 28 feet (8.5 m) of water"
+  },
+  {
+   "claim": "mercury injected for the great pox",
+   "source": "Archaeology magazine, May/June 2015",
+   "url": "https://archaeology.org/issues/may-june-2015/digs-discoveries/trenches-north-carolina-blackbeards-surgeons/",
+   "quote": "For syphilis, or the 'great pox,' mercury was injected into the urethra."
+  },
+  {
+   "claim": "syringe found at the wreck",
+   "source": "Archaeology magazine, May/June 2015",
+   "url": "https://archaeology.org/issues/may-june-2015/digs-discoveries/trenches-north-carolina-blackbeards-surgeons/",
+   "quote": "A urethral syringe, clyster pump, mortar and pestle, needle, and scissors found at the wreck site"
+  }
+ ],
+ "unsure": [
+  "Traces of mercury inside the syringe are reported in the press but were not on a page opened, so the script speaks of the treatment only.",
+  "25 grams = five sheets of A4 at 5 g each is our comparison.",
+  "Gold coins: the pages opened mention only natural gold flakes; other small finds may exist.",
+  "1,265 is the figure on the project's page for the ship's slave trading use, not a single crossing: the script says 'across the ocean' without 'in one trip'."
+ ],
+ "overlap": "none"
+}

@@ -1,21 +1,82 @@
 {
- "checked": null,
- "status": "DRAFT, NOT FACT CHECKED ON LIVE PAGES. The session's web fetch budget (100 an hour, shared by all workers) ran out at about 16:01 UTC. Every row in to_check is from the writer's memory and must be confirmed before the film is voiced.",
- "facts": [],
- "to_check": [
-  {"claim": "Built in the 8th and 9th centuries CE (about 1,200 years ago) on Java", "url": "https://whc.unesco.org/en/list/592", "source": "UNESCO World Heritage Centre"},
-  {"claim": "About two million blocks of andesite (volcanic stone), laid without mortar", "url": "https://en.wikipedia.org/wiki/Borobudur", "source": "to find: Borobudur Conservation Office; UNESCO gives the stone volume as about 55,000 cubic metres"},
-  {"claim": "72 perforated stupas on the three circular terraces, each with a seated Buddha inside", "url": "https://whc.unesco.org/en/list/592", "source": "UNESCO World Heritage Centre"},
-  {"claim": "Abandoned and covered by volcanic ash and jungle; brought to notice in 1814 under Thomas Stamford Raffles, who sent H. C. Cornelius to clear it", "url": "https://en.wikipedia.org/wiki/Borobudur", "source": "to find"},
-  {"claim": "The largest Buddhist monument (temple) in the world", "url": "https://whc.unesco.org/en/list/592", "source": "UNESCO: 'one of the greatest Buddhist monuments in the world'; Guinness World Records: largest Buddhist temple"},
-  {"claim": "160 relief panels (the Karmawibhangga) on the original foot were covered by an added stone encasement by the builders", "url": "https://en.wikipedia.org/wiki/Borobudur", "source": "to find: Borobudur Conservation Office"},
-  {"claim": "The hidden foot was found in 1885 (J. W. IJzerman), photographed in 1890 to 1891 (Kassian Cephas) and covered again, apart from one corner left open", "url": "https://en.wikipedia.org/wiki/Borobudur", "source": "to find"},
-  {"claim": "The leading explanation for the encasement is structural (to stop the base spreading); a religious reason has also been proposed", "url": "https://en.wikipedia.org/wiki/Borobudur", "source": "to find"}
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "72 openwork domes, each with a statue of the Buddha inside; 8th and 9th centuries",
+   "source": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/ES/list/592",
+   "quote": "Around the circular platforms are 72 openwork stupas, each containing a statue of the Buddha."
+  },
+  {
+   "claim": "Over one million stones",
+   "source": "Wikipedia, Borobudur",
+   "url": "https://en.wikipedia.org/wiki/Borobudur",
+   "quote": "Over one million stones."
+  },
+  {
+   "claim": "No mortar",
+   "source": "Wikipedia, Borobudur",
+   "url": "https://en.wikipedia.org/wiki/Borobudur",
+   "quote": "The stone was cut to size, transported to the site and laid without mortar."
+  },
+  {
+   "claim": "Built about 780 to 833 CE, so about 1,200 years ago",
+   "source": "Wikipedia, Borobudur",
+   "url": "https://en.wikipedia.org/wiki/Borobudur",
+   "quote": "c. 780 [cut] c. 833 (dates of Dumarcay's building stages, as given by the fetch tool)"
+  },
+  {
+   "claim": "72 small stupas around the great central one",
+   "source": "Wikipedia, Borobudur",
+   "url": "https://en.wikipedia.org/wiki/Borobudur",
+   "quote": "The upper platform contains seventy-two small stupas surrounding one large central stupa."
+  },
+  {
+   "claim": "Hidden under ash and jungle for centuries",
+   "source": "Wikipedia, Borobudur",
+   "url": "https://en.wikipedia.org/wiki/Borobudur",
+   "quote": "Borobudur lay hidden for centuries under layers of volcanic ash and jungle growth."
+  },
+  {
+   "claim": "1814, Raffles sent Cornelius with 200 men",
+   "source": "Wikipedia, Borobudur",
+   "url": "https://en.wikipedia.org/wiki/Borobudur",
+   "quote": "In two months, Cornelius and his 200 men cut down trees."
+  },
+  {
+   "claim": "Largest Buddhist temple in the world",
+   "source": "Wikipedia, Borobudur",
+   "url": "https://en.wikipedia.org/wiki/Borobudur",
+   "quote": "Borobudur is the largest Buddhist temple in the world,"
+  },
+  {
+   "claim": "160 carved scenes on the hidden foot",
+   "source": "Wikipedia, Borobudur",
+   "url": "https://en.wikipedia.org/wiki/Borobudur",
+   "quote": "The hidden foot contains the first series with 160 narrative panels."
+  },
+  {
+   "claim": "Found by accident in 1885",
+   "source": "Wikipedia, Borobudur",
+   "url": "https://en.wikipedia.org/wiki/Borobudur",
+   "quote": "In 1885, a hidden structure at the base was accidentally discovered."
+  },
+  {
+   "claim": "Leading explanation: subsidence; rival: religious or symbolic",
+   "source": "Wikipedia, Borobudur",
+   "url": "https://en.wikipedia.org/wiki/Borobudur",
+   "quote": "Possibly fearing a subsidence"
+  },
+  {
+   "claim": "Photographed 1890 to 1891",
+   "source": "Wikipedia, Borobudur",
+   "url": "https://en.wikipedia.org/wiki/Borobudur",
+   "quote": "the reliefs were photographed by Casijan Chepas between 1890 and 1891."
+  }
  ],
  "unsure": [
-  "Nothing was opened on a live page. 'About two million blocks' is the figure most often printed; if the conservation office gives only the volume (about 55,000 cubic metres) the clue should change to that.",
-  "'Covered again' is true of all but the south-east corner, which is left open for visitors; the script keeps it simple. If that bothers a checker, say 'and mostly covered again'.",
-  "'Largest Buddhist monument on Earth': UNESCO's own words are softer ('one of the greatest'); Guinness says largest Buddhist temple. Keep or soften after the check."
+  "The old draft's 'two million blocks' was not on the page read; replaced by 'over one million' stones, the number moved in the 1970s restoration.",
+  "One corner of the hidden foot is open to visitors today; the script says covered up again, which holds for almost all of it."
  ],
- "overlap": "none: Borobudur is not in the catalogue or the new twelve."
+ "overlap": "none known; sister quizzes petra-clues, teotihuacan-clues"
 }

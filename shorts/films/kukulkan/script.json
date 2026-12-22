@@ -1,0 +1,90 @@
+{
+ "id": "kukulkan",
+ "code": "18.70",
+ "series": "What's Under",
+ "format": "DD",
+ "engine": "engine-lw",
+ "title": "A Pyramid Inside a Pyramid Inside a Pyramid",
+ "hook": "Three pyramids. One on top.",
+ "claim": "Is there a third pyramid hidden inside El Castillo at Chichén Itzá?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Inside this pyramid is a pyramid. Inside that one, another. And under all of them: water."
+  },
+  {
+   "say": "The top one is El Castillo, in Mexico. {30|Thirty} metres tall, and about a thousand years old."
+  },
+  {
+   "say": "Now go in. In the {1930s|nineteen thirties}, diggers tunnelled inside and hit a second pyramid, {20|twenty} metres tall. In the dark sat a jaguar set with jade."
+  },
+  {
+   "say": "Go deeper. In {2016|twenty sixteen}, a Mexican team announced a third pyramid inside the second. About {10|ten} metres tall. Nobody saw it. They measured it."
+  },
+  {
+   "say": "How? {96|Ninety-six} flat electrodes, stuck down with medical gel, sent a current through the ground. No drilling."
+  },
+  {
+   "say": "And at the bottom: a flooded cave. {35|Thirty-five} metres long, and up to {20|twenty} metres deep. A natural sinkhole."
+  },
+  {
+   "say": "So is the third pyramid real? Strong evidence. A digger may even have touched it in the {1940s|nineteen forties}. But its age is still a guess."
+  },
+  {
+   "say": "Three pyramids, one inside the other, over dark water. What do you think is lying at the bottom?"
+  }
+ ],
+ "shots": [
+  "HOOK and the most striking image: El Castillo at Chichén Itzá, nine terraces and a square temple, lit from the side; it turns to glass, and inside it a smaller pyramid glows, and inside that a smaller one, and below the ground a pool of blue water. Huge text 'Three pyramids. One on top.'",
+  "Side view at true scale with a ruler: pyramid 24 m plus temple 6 m = '30 m'; base '55 m'. A person 1.7 m beside it. Label 'El Castillo, Chichén Itzá, last built about 900 to 1000 CE'.",
+  "Camera slides through the outer wall along a narrow tunnel to the second pyramid, outlined in warm gold: label 'second pyramid, 20 m, found in the 1930s'. In a small room: a jaguar-shaped throne in red with round green jade discs.",
+  "The third outline lights up in cool blue inside the gold one: label 'third structure, about 10 m, announced 16 November 2016'. Draw it as a soft-edged shape, a sensor image, not crisp masonry.",
+  "Top view of the pyramid with a ring of flat metal plates around it, 96 small squares; pulses run between them; a 3D block of coloured resistivity builds up. Close-up of one plate being pressed on with clear gel. Label 'no drilling'.",
+  "Digs straight down below the pyramid: about 8 m of limestone, then a blue chamber 25 x 35 m, up to 20 m deep. Label 'cenote (sinkhole)'. The three pyramids stay lit above.",
+  "Verdict ladder at 'Strong evidence'. Lines: 'Seen by sensors', 'Perhaps touched in the 1940s', 'Never dated'.",
+  "Full cutaway holds: 30 m, 20 m, 10 m, water. Slow push down into the black-blue pool until it fills the frame. Question card: 'What is at the bottom?'"
+ ],
+ "geo": {
+  "lat": 20.6829,
+  "lon": -88.5686,
+  "label": "Chichén Itzá",
+  "region": "Yucatán, Mexico"
+ },
+ "data": {
+  "layers": [
+   {
+    "depth_m": 0,
+    "date": "last built about 900 to 1000 CE",
+    "label": "El Castillo, 24 m + 6 m temple"
+   },
+   {
+    "depth_m": "inside",
+    "date": "perhaps 600 to 800 CE",
+    "label": "second pyramid, 20 m, found in the 1930s"
+   },
+   {
+    "depth_m": "inside the second",
+    "date": "perhaps 500 to 800 CE",
+    "label": "third structure, about 10 m, announced 2016"
+   },
+   {
+    "depth_m": 8,
+    "date": "natural",
+    "label": "cenote 25 x 35 m, up to 20 m deep"
+   }
+  ],
+  "electrodes": 96,
+  "readings": 7192,
+  "base_m": 55.3
+ },
+ "caption": "El Castillo at Chichén Itzá hides a second pyramid inside it, sensors found a third inside that one, and the whole stack stands over a flooded cave up to 20 metres deep. The third pyramid was found without drilling a single hole. What do you think is lying at the bottom of that pool?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#ChichenItza #Maya #Pyramid #Mexico #WeighItYourself",
+ "sources": "UNAM, Gaceta 8 Nov 2018 (Chávez et al., Scientific Reports) · CBS News/AP, 16 Nov 2016 · Wikipedia, El Castillo",
+ "say_as": {
+  "Chichén Itzá": "Chee-chen Eet-sah",
+  "El Castillo": "El Kas-tee-yo",
+  "cenote": "seh-no-teh"
+ }
+}

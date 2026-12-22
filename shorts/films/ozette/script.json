@@ -1,0 +1,75 @@
+{
+ "id": "ozette",
+ "code": "18.89",
+ "series": "Last Day",
+ "format": "POV",
+ "engine": "engine-lw",
+ "title": "The Day the Hillside Fell on Ozette",
+ "hook": "You live here. The hill moves.",
+ "claim": "Did a mudslide bury a Makah village at Ozette, as Makah tradition says?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Ozette, on the Pacific coast. You are Makah. You live in a cedar longhouse by the beach, and the hill behind you is soaked with rain."
+  },
+  {
+   "say": "Your people hunt whales. In your house there are baskets, sleeping mats, fishhooks, and a cradle."
+  },
+  {
+   "say": "Then the wet hill lets go. Perhaps an earthquake shook it loose. We do not know who had time to run."
+  },
+  {
+   "say": "Mud covers six houses and seals them. Even wood does not rot. The cradle stays where it was."
+  },
+  {
+   "say": "The Makah never forget. They tell of a great slide that buried part of the village. In {1970|nineteen seventy}, a storm bites into the beach, and the houses come out."
+  },
+  {
+   "say": "The tribe worked with archaeologists for {11|eleven} years. They recovered {55,000|fifty-five thousand} objects."
+  },
+  {
+   "say": "Did a mudslide bury the village, just as the Makah said? Established. The date is still argued: some time between {1500|fifteen hundred} and {1700|seventeen hundred}."
+  },
+  {
+   "say": "Today the objects are in the Makah's own museum, and weavers have learned from the old baskets. With that hill above your roof, would you have left?"
+  }
+ ],
+ "shots": [
+  "HOOK: seen from the doorway of a dark cedar plank longhouse: a grey Pacific beach, rain, and through a side gap the steep wet hill right behind the roof. Text 'You live here.' then 'The hill moves.' Badge 'Last Day'. Map inset: pin at Cape Alava, label 'Ozette, Makah land, Washington State'.",
+  "Inside the longhouse, warm firelight: objects light up one at a time as named: a woven basket, sleeping mats on a bench, wooden fishhooks, a cradle hanging. Through the door, a long canoe on the beach. Draw people only as calm silhouettes; do not invent patterns or sacred designs.",
+  "Side view of the slope: house at the foot, dark waterlogged hill above; cracks open at the top, the slope begins to slide; a small ground-shake symbol with a question mark, tag 'earthquake?'. No people in the path.",
+  "Cross-section: six house shapes under a thick brown layer; then very quiet: the cradle in the dark, sealed in clay. Tag 'no air, so wood and rope survive'.",
+  "A long timeline passes over the buried houses, with an elder's silhouette telling a story to children by a fire, tag 'Makah tradition: a great slide'. Then '1970': storm waves cut the bank and straight house planks stick out.",
+  "Dig scene: clean planks, trays of objects, people working side by side; counter 0 to 55,000 'objects'; small counter '11 years'.",
+  "Verdict ladder on 'Established'. Question: 'Buried by a mudslide, as the Makah said?' Below it a date bar from 1500 to 1700 with soft edges and a tick at '26 January 1700: great earthquake, one theory'.",
+  "An old basket and a new basket side by side in museum light, same weave; tag 'Makah Museum, Neah Bay'. Then the rain and the hill again, from the doorway. Question card: 'Would you have left?'"
+ ],
+ "geo": {
+  "lat": 48.166,
+  "lon": -124.733,
+  "label": "Ozette",
+  "region": "Washington State, USA"
+ },
+ "data": {
+  "houses": 6,
+  "objects": 55000,
+  "dig_years": 11,
+  "exposed": 1970,
+  "date_range": [
+   1500,
+   1700
+  ],
+  "date_exhibit": "500 + or - 50 years before present",
+  "date_theory": "26 January 1700 earthquake, magnitude 9",
+  "museum": "Makah Museum, Makah Cultural and Research Center, Neah Bay"
+ },
+ "caption": "A wet hillside slid onto a Makah village on the Pacific coast and sealed six longhouses, baskets, cradle and all. The Makah told the story for centuries, and in 1970 a storm proved them right. With that hill above your roof, would you have left?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Ozette #Makah #Archaeology #PacificNorthwest #WeighItYourself",
+ "sources": "Makah exhibit, University of Washington Libraries · Archaeology Magazine, Sept/Oct 2022 · Washington State Magazine 2009 · Makah Cultural and Research Center, Neah Bay",
+ "say_as": {
+  "Makah": "Muh-kaw",
+  "Ozette": "Oh-zet"
+ }
+}

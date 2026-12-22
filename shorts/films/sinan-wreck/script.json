@@ -1,0 +1,98 @@
+{
+ "id": "sinan-wreck",
+ "code": "18.100",
+ "series": "By the Numbers",
+ "format": "CT",
+ "engine": "engine-lw",
+ "title": "28 Tonnes of Coins on One Ship",
+ "hook": "28 tonnes of coins.",
+ "claim": "What was a ship full of Chinese coins doing on the Korean sea floor?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "{28|Twenty-eight} tonnes of coins. That is what one wooden ship was carrying when she went down off Korea."
+  },
+  {
+   "say": "{8 million|Eight million} of them. Chinese coins, most already old when they were packed. And they were not going to be spent in China."
+  },
+  {
+   "say": "{1323|Thirteen twenty-three}. The year she left the port of Ningbo, bound for Japan. She never arrived."
+  },
+  {
+   "say": "{1975|Nineteen seventy-five}. A Korean fisherman pulls up his net and finds {6|six} pieces of pottery. He has caught a museum."
+  },
+  {
+   "say": "{26,000|Twenty-six thousand} objects came up over the next nine years. Most were pots. More than {20,000|twenty thousand} of them."
+  },
+  {
+   "say": "{364|Three hundred and sixty-four} wooden tags hung on the goods. Written with a brush: whose they were, and what was inside. Luggage labels, {700|seven hundred} years old."
+  },
+  {
+   "say": "So who was waiting? Temples in Kyoto, Japan. Established: the ship, the route and the cargo."
+  },
+  {
+   "say": "Somewhere in Kyoto, someone waited for a ship that never came. If you found {8 million|eight million} coins, what would you do first?"
+  }
+ ],
+ "shots": [
+  "HOOK and the most striking image: the hold of a wooden ship cut open side-on, filled to the ribs with bronze coins with square holes, pouring out like grain. Huge number '28 tonnes'. Beside it a line of about 20 family cars drawn at the same total weight (1.4 tonnes each).",
+  "One coin spins, then multiplies into strings of coins that fill the screen; counter to 8,000,000. Label 'mostly Song dynasty'. An arrow leaves China.",
+  "Route map: Ningbo (China) to Hakata (Japan) as a dotted line, bending north to an X off south-west Korea. Date stamp '1323'.",
+  "A net coming up over the side with six pale green pots among the fish. Map: pin 'Sinan, South Korea'. Date 'August 1975'.",
+  "Green-glazed bowls and vases rise out of wooden boxes one after another; counter to 26,000. Divers in dark water at 20 m, label '1976 to 1984'.",
+  "A thin wooden tag on a cord turns over; brushed characters appear; more tags swing in behind it, counter to 364. Beside it a modern airport luggage label at the same size.",
+  "Verdict ladder at 'Established'. A Japanese temple gate at dusk (Tofuku-ji, Kyoto), a lone lantern. Labels 'the ship', 'the route', 'the cargo' with check marks.",
+  "The empty road from the temple gate to the sea. Then the coins again, on the sea floor. Question card: 'What would you do first?'"
+ ],
+ "geo": {
+  "lat": 34.99,
+  "lon": 126.08,
+  "label": "Sinan",
+  "region": "South Korea"
+ },
+ "data": {
+  "numbers": [
+   {
+    "value": 28,
+    "unit": "tonnes",
+    "meaning": "weight of the coins"
+   },
+   {
+    "value": 8000000,
+    "unit": "coins",
+    "meaning": "Chinese, mostly Song dynasty"
+   },
+   {
+    "value": 1323,
+    "unit": "year",
+    "meaning": "left Ningbo for Japan"
+   },
+   {
+    "value": 1975,
+    "unit": "year",
+    "meaning": "six pots in a fishing net"
+   },
+   {
+    "value": 26000,
+    "unit": "objects",
+    "meaning": "raised 1976 to 1984"
+   },
+   {
+    "value": 364,
+    "unit": "tags",
+    "meaning": "wooden cargo labels"
+   }
+  ],
+  "depth_m": 20,
+  "length_m": 32,
+  "ceramics": 20664
+ },
+ "caption": "A trading ship left China for Japan in 1323 and went down off Korea with 28 tonnes of coins on board, about 8 million of them. She was found in 1975, when a fisherman's net came up with six pots in it. If you found 8 million coins, what would you do first?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Shipwreck #Korea #Treasure #SilkRoad #WeighItYourself",
+ "sources": "Lee 2016, The Silk Road 14 · UNESCO Silk Roads Programme · Medievalists.net, 16 Sept 2026 (Korea University study of the cargo marks) · Wikipedia, Shinan ship",
+ "say_as": {
+  "Sinan": "Shin-ahn"
+ }
+}

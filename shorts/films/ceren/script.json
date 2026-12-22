@@ -1,0 +1,75 @@
+{
+ "id": "ceren",
+ "code": "18.88",
+ "series": "Last Day",
+ "format": "POV",
+ "engine": "engine-lw",
+ "title": "You Live Here. Tonight, the Volcano Wakes.",
+ "hook": "The feast is still on.",
+ "claim": "Did the people of Joya de Cerén get out before the ash came?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "The year is about {660|six sixty}. You live here. The harvest feast has started. You have minutes left."
+  },
+  {
+   "say": "You farm maize and manioc in what is now El Salvador. About {200|two hundred} people share this village. Tonight there is food and drink for everyone."
+  },
+  {
+   "say": "Then, perhaps, a rumble. Less than {800|eight hundred} metres away, the volcano Loma Caldera tears open."
+  },
+  {
+   "say": "You drop everything. The pots. The food. You run for the raised white road. Dozens of footprints are still pressed into its edge."
+  },
+  {
+   "say": "Ash falls for days. {5|Five} metres of it. It fills every room and wraps every stalk of maize."
+  },
+  {
+   "say": "In {1976|nineteen seventy-six}, a bulldozer uncovers the first trace. Then the diggers find finger marks, still in the food bowls. And so far, not a single body."
+  },
+  {
+   "say": "So did they get out? Strong evidence. {12|Twelve} buildings dug, and nobody left behind. But how far they got, we do not know."
+  },
+  {
+   "say": "The pot is on the fire. The ground is growling. And nobody has told you what it means. Would you have left?"
+  }
+ ],
+ "shots": [
+  "HOOK and the most striking image: first person view inside a small thatched kitchen at dusk: a clay pot steaming on hearth stones, a painted bowl with finger marks in it, and through the low door a red glow behind the maize. Huge text 'The feast is still on.'",
+  "The village from above: small earth-walled houses with thatched roofs, gardens, straight ridged rows of maize. Labels 'maize', 'manioc', 'about 200 people'. People as small warm silhouettes around bowls.",
+  "Side view: the village left, and to the right, close by, the ground blasts up a grey-white column of steam and ash. Distance bar 'less than 800 m'. Label 'Loma Caldera'.",
+  "Point of view: the door swings, a bowl tips. Then a pale raised road, 2 m wide, label 'sacbe, the white road'; footprints appear one after another along its soft edge.",
+  "Cross-section: layers of ash stack up, thin and thick; depth ruler to 5 m with a person 1.6 m for scale; the roofs vanish. One maize plant is wrapped in ash and leaves a perfect hollow.",
+  "A yellow bulldozer blade stops at a clean cut wall of grey ash. Then the finds: a bowl with finger swipes in raking light, casts of maize stalks. Big counter: 'bodies found so far: 0'.",
+  "Verdict ladder at 'Strong evidence'. Plan of the site: 12 small buildings light up one by one, each with a check mark 'empty'. The white road runs off the edge of the dig into dark ash.",
+  "Back in the kitchen, now in grey ash light, the pot still on its stones. Question card: 'Would you have left?' with 'GO' and 'STAY'."
+ ],
+ "geo": {
+  "lat": 13.8275,
+  "lon": -89.3569,
+  "label": "Joya de Cerén",
+  "region": "El Salvador"
+ },
+ "data": {
+  "year": "about 660 CE",
+  "distance_m": "less than 800 (less than half a mile)",
+  "ash_m": 5,
+  "ash_note": "17 feet = 5.2 m, over several days",
+  "people": 200,
+  "buildings_dug": 12,
+  "found": 1976,
+  "dug_from": 1978,
+  "road_width_m": 2,
+  "bodies": 0
+ },
+ "caption": "Around the year 660 a farming village in El Salvador was holding its harvest feast when a volcano opened less than 800 metres away. Five metres of ash sealed everything, down to finger marks in the food bowls, and so far no bodies have been found. Would you have left?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#JoyaDeCeren #Maya #Volcano #ElSalvador #WeighItYourself",
+ "sources": "University of Colorado Boulder, 3 Nov 2015 (Payson Sheets) · UNESCO World Heritage List 675",
+ "say_as": {
+  "Joya de Cerén": "Hoya deh Seh-ren",
+  "manioc": "manny-ock",
+  "Loma Caldera": "Loh-mah Kal-deh-rah"
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "id": "seattle-underground",
+ "code": "18.71",
+ "series": "What's Under",
+ "format": "DD",
+ "engine": "engine-lw",
+ "title": "Seattle Raised Its Streets and Left a City Below",
+ "hook": "This pavement is a roof.",
+ "claim": "Is there an older street level under downtown Seattle?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "In Pioneer Square, Seattle, the pavement is a roof. The old one is still down there, under your shoes."
+  },
+  {
+   "say": "Up here: brick buildings, trees, coffee. And small squares of purple glass set into the ground. Remember those."
+  },
+  {
+   "say": "Now dig. In June {1889|eighteen eighty-nine}, a fire that began in a cabinet shop burned down much of the business district."
+  },
+  {
+   "say": "The town rebuilt in brick, and lifted its streets, in places by a whole storey. But the shops had already opened, down at the old level."
+  },
+  {
+   "say": "So people climbed ladders just to cross the road. Then new pavements closed the gap, and the old ones became tunnels, lit through that glass."
+  },
+  {
+   "say": "In {1907|nineteen oh seven} the city shut them, afraid of plague. They sat in the dark until {1965|nineteen sixty-five}, when a man called Bill Speidel started giving tours."
+  },
+  {
+   "say": "Is there really an older street below? Established. You can stand on it today, next to front doors that open onto a wall."
+  },
+  {
+   "say": "Next time the ground glows purple, look down. What do you think is under your street?"
+  }
+ ],
+ "shots": [
+  "HOOK: a Seattle street corner at dusk, wet pavement, a grid of small purple glass squares glowing from below; the camera tilts down through them. Text 'This pavement is a roof.' Badge 'What's Under'.",
+  "Street level, side view: a red brick building with arched windows, a tree, a passer-by with a coffee; arrow to the purple glass grid in the pavement. Tag 'Pioneer Square, today'. A depth ruler starts at 0 at the side.",
+  "The cut goes down to a burnt black layer; date tag '6 June 1889'; above it, a quick flash of wooden shopfronts with flames along a hill street down to a harbour. Tag 'started in a cabinet shop'.",
+  "Side view, the key diagram: brick building with its front door at the OLD level; the road beside it rises on fill, layer by layer, until it is level with the first floor windows. Tags 'old level', 'new street', 'up to a whole storey'.",
+  "The same diagram: a deep trench between road and shop front, a ladder on each side, a lady in a long skirt climbing; then a new pavement slab slides across the top, turning the trench into a corridor; purple glass squares let light beams down.",
+  "The corridor in the dark: a sign 'CLOSED 1907', dust, a rat's shadow; then a torch beam and a small tour group; tag '1965: tours begin'.",
+  "Verdict ladder on 'Established'. Question: 'An older street below?' Beside it: a shop window and a door, one step away from a stone retaining wall. Sub line: 'Old level still there, under Pioneer Square'.",
+  "From below, looking up: soles of shoes crossing purple glass, light beams swinging through dust. Question card: 'What is under your street?'"
+ ],
+ "geo": {
+  "lat": 47.602,
+  "lon": -122.334,
+  "label": "Pioneer Square, Seattle",
+  "region": "Washington, USA"
+ },
+ "data": {
+  "layers": [
+   {
+    "depth_m": 0,
+    "date": "today",
+    "label": "Pioneer Square street level, purple glass in the pavement"
+   },
+   {
+    "depth_m": 1,
+    "date": "after 1889",
+    "label": "new pavement on top of the gap"
+   },
+   {
+    "depth_m": 3.5,
+    "date": "before 1907",
+    "label": "old pavement and shop fronts, now tunnels"
+   },
+   {
+    "depth_m": 4,
+    "date": "6 June 1889",
+    "label": "burnt wooden town"
+   }
+  ],
+  "depth_note": "depths are drawing values: sources say several feet to one storey",
+  "fire": "6 June 1889",
+  "closed": 1907,
+  "tours": 1965
+ },
+ "caption": "In Pioneer Square, Seattle, the pavement is a roof. After the fire of 1889 the city lifted its streets by up to a storey, and the old pavements and front doors are still down there. What do you think is under your street?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Seattle #Underground #UrbanHistory #PioneerSquare #WeighItYourself",
+ "sources": "Seattle Underground, overview · HistoryLink.org, The Great Seattle Fire, Part 2"
+}

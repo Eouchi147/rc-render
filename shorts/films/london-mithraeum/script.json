@@ -1,0 +1,85 @@
+{
+ "id": "london-mithraeum",
+ "code": "18.66",
+ "series": "What's Under",
+ "format": "DD",
+ "engine": "engine-lw",
+ "title": "What's Under Bloomberg in London?",
+ "hook": "London's oldest IOU.",
+ "claim": "Is the oldest dated document in Britain a note about money?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Under this office block in London, about {12|twelve} metres down, lay a note that says: I owe."
+  },
+  {
+   "say": "Up here: Bloomberg's headquarters. Coffee, traffic, screens full of money."
+  },
+  {
+   "say": "Dig down. In {1954|nineteen fifty-four}, on a building site, a Roman temple to the god Mithras came to light. Today it is back in place, {7|seven} metres below the street."
+  },
+  {
+   "say": "Deeper. Below the temple runs the mud of a lost river, the Walbrook. No air gets in, so wood does not rot."
+  },
+  {
+   "say": "In that mud, from {2010|twenty ten} on, diggers found {405|four hundred and five} Roman writing tablets. The wax was gone. The scratches in the wood were not."
+  },
+  {
+   "say": "One is dated the eighth of January, {57|fifty-seven} CE. A man called Tibullus promises to pay {105|a hundred and five} denarii. Another holds the first known mention of London."
+  },
+  {
+   "say": "Britain's oldest dated document is about a debt? Established, until someone digs up an older one."
+  },
+  {
+   "say": "Romans, builders, bankers. Same spot, same worries about money. So what do you think is under your street?"
+  }
+ ],
+ "shots": [
+  "HOOK and the most striking image: a glass and stone office block in the City of London; the pavement slices open and the camera drops 12 m past pipes and rubble to a small dark wooden tablet with scratched lines. Huge text 'London's oldest IOU.' Depth ruler on the side.",
+  "Street level, depth '0 m': the building, buses, people with cups. Label 'Bloomberg, City of London, today'.",
+  "First layer, 7 m down: a long narrow temple with a rounded end and two rows of column bases, a marble head of a young god in a soft pointed (Phrygian) cap. Label 'Temple of Mithras, about 240 CE, found 1954'. Depth ruler '7 m'.",
+  "Next layer: black wet mud, a blue dotted line for the buried river. Label 'the Walbrook, a lost river'. A leather shoe and a wooden door sit perfect in the mud.",
+  "The deepest layer. Tablets rise one by one, counter to 405. Close-up of one: the black wax lifts away and thin scratches in the wood catch raking light.",
+  "Two tablets side by side. Left: 'I, Tibullus, owe Gratus 105 denarii', date stamp '8 January 57 CE'. Right: the address 'Londinio Mogontio = In London, to Mogontius'.",
+  "Verdict ladder at 'Established'. The line with the consuls' names lights up on the tablet: 'the year is named'. Small line: 'oldest so far'.",
+  "Pull straight back up through all layers in one move: mud, temple, foundations, street, screens with numbers. Question card: 'What is under your street?'"
+ ],
+ "geo": {
+  "lat": 51.5125,
+  "lon": -0.0906,
+  "label": "City of London",
+  "region": "England"
+ },
+ "data": {
+  "layers": [
+   {
+    "depth_m": 0,
+    "date": "today",
+    "label": "Bloomberg headquarters"
+   },
+   {
+    "depth_m": 7,
+    "date": "about 240 CE",
+    "label": "Temple of Mithras"
+   },
+   {
+    "depth_m": 12,
+    "date": "from about 50 to 80 CE",
+    "label": "Walbrook mud: 405 tablets"
+   }
+  ],
+  "tablets": 405,
+  "iou_date": "8 January 57 CE",
+  "amount_denarii": 105
+ },
+ "caption": "Seven metres under Bloomberg's office in London lies a Roman temple, and below it the mud of a lost river held 405 wooden writing tablets. The oldest dated one, from 8 January 57 CE, is an IOU for 105 denarii. So what do you think is under your street?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#London #RomanBritain #Archaeology #Londinium #WeighItYourself",
+ "sources": "MOLA (Museum of London Archaeology) · Tomlin 2016, Roman London's First Voices",
+ "say_as": {
+  "Mithras": "Mith-rass",
+  "denarii": "deh-nair-ee-eye",
+  "Tibullus": "Tib-ull-us"
+ }
+}

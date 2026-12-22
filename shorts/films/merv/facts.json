@@ -1,0 +1,60 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "Chandler: Merv the largest city in the world in 1150 with 200,000",
+   "source": "Wikipedia, Merv",
+   "url": "https://en.wikipedia.org/wiki/Merv",
+   "quote": "According to Tertius Chandler, by 1150 Merv was the world's largest city, with a population of 200,000."
+  },
+  {
+   "claim": "Chandler: Merv 200,000 in 1145 and 1150; Constantinople 200,000 in 1153 and 1160",
+   "source": "Wikipedia, List of largest cities throughout history",
+   "url": "https://en.wikipedia.org/wiki/List_of_largest_cities_throughout_history",
+   "quote": "Merv 200,000 (1150); Constantinople 200,000 (1153 and 1160) (as given by the fetch tool)"
+  },
+  {
+   "claim": "Modelski: Baghdad 1,200,000 in 1100 and 1,000,000 in 1200",
+   "source": "Wikipedia, List of largest cities throughout history",
+   "url": "https://en.wikipedia.org/wiki/List_of_largest_cities_throughout_history",
+   "quote": "Baghdad 1,200,000 (1100) [cut] Baghdad 1,000,000 (1200) (as given by the fetch tool)"
+  },
+  {
+   "claim": "All pre-census figures are uncertain",
+   "source": "Wikipedia, List of largest cities throughout history",
+   "url": "https://en.wikipedia.org/wiki/List_of_largest_cities_throughout_history",
+   "quote": "pre-19th-century figures are uncertain, especially in ancient times, and estimating populations before censuses is difficult (as given by the fetch tool)"
+  },
+  {
+   "claim": "Ten great libraries",
+   "source": "Wikipedia, Merv",
+   "url": "https://en.wikipedia.org/wiki/Merv",
+   "quote": "Yaqut al-Hamawi counted as many as 10 giant libraries in Merv, including one within a major mosque"
+  },
+  {
+   "claim": "1221: opened its gates to the Mongols and was destroyed",
+   "source": "Wikipedia, Merv",
+   "url": "https://en.wikipedia.org/wiki/Merv",
+   "quote": "In 1221, the city opened its gates to an invading Mongol horde, resulting in massive destruction."
+  },
+  {
+   "claim": "Mausoleum of Sultan Sanjar, 27 m per side, 12th century, best preserved building",
+   "source": "Wikipedia, Merv",
+   "url": "https://en.wikipedia.org/wiki/Merv",
+   "quote": "It is square, 27 metres (89 ft) per side, with two entrances on opposite sides"
+  },
+  {
+   "claim": "'may have been the world's largest city'",
+   "source": "Wikipedia, Merv",
+   "url": "https://en.wikipedia.org/wiki/Merv",
+   "quote": "During the 12th and 13th centuries, Merv may have been the world's largest city"
+  }
+ ],
+ "unsure": [
+  "Chandler's own numbers for Merv and Constantinople are equal; Merv only comes first in time, so this 'winner' is thin, and the script says the crown moved a few years later.",
+  "The Chinese capital Kaifeng is given 420,000 for 1126 in the same list, before the war that ruined it; not spoken.",
+  "Medieval writers give 700,000 to 1,300,000 dead in 1221; historians doubt such figures, so no number is used.",
+  "Both sources read are encyclopedia pages; Chandler's and Modelski's books were not opened."
+ ],
+ "overlap": "none"
+}

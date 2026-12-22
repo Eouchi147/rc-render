@@ -1,0 +1,79 @@
+{
+ "id": "zakhiku",
+ "code": "18.97",
+ "series": "Found by Accident",
+ "format": "AC",
+ "engine": "engine-lw",
+ "title": "A Drought Uncovered a 3,400-Year-Old City",
+ "hook": "The lake shrank. A city appeared.",
+ "claim": "Is the drowned city at Kemune the lost Zakhiku?",
+ "verdict": "Plausible",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A lake in Iraq shrank, and a city came up out of the water. It was {3,400|three thousand four hundred} years old."
+  },
+  {
+   "say": "The Mosul reservoir, on the river Tigris. In a drought, water was drawn off to save the crops. By early {2022|twenty twenty-two}, walls were showing."
+  },
+  {
+   "say": "The water could come back. So Kurdish and German archaeologists dug fast, through January and February."
+  },
+  {
+   "say": "They mapped a palace, a great wall with towers, a workshop district, and a storehouse several floors high."
+  },
+  {
+   "say": "It was all mud brick, and it had spent forty years under water. Yet some walls still stood metres tall. An earthquake had buried them in their own rubble, and the rubble protected them."
+  },
+  {
+   "say": "Then the best find: five clay jars, holding over {100|a hundred} tablets. Some may be letters, still sealed in clay envelopes."
+  },
+  {
+   "say": "Is this Zakhiku, a lost city of the Mittani Empire? Plausible. The diggers think so. The tablets may settle it."
+  },
+  {
+   "say": "They wrapped the ruins in plastic and gravel, and the lake closed over them. What is the best thing you ever found by accident?"
+  }
+ ],
+ "shots": [
+  "HOOK, signature image: a wide blue reservoir under a hot sky; the water line slides back and the ground plan of a city, walls and rooms in tan mud brick, rises out of wet mud. Text 'The lake shrank.' then 'A city appeared.' Badge 'Found by Accident'.",
+  "Map: Iraq, the Tigris, pin on the Mosul reservoir, label 'Kemune, Kurdistan Region of Iraq'. Side view of the reservoir: level line falls, small wheat field drinks through a canal; date tag 'early 2022'; wall tops break the surface.",
+  "Calendar with two pages, 'January' and 'February 2022'. Small figures with trowels and a total station on the mud; at the edge of the frame the water line waits. Tag 'rescue dig'.",
+  "City plan seen from above drawn line by line, each part labelled as it is named: 'palace', 'wall and towers', 'workshops', 'storehouse, several floors'. Date tag 'about 1550 to 1350 BCE'.",
+  "Cross-section of one mud brick room: a shake, upper walls fall in and fill the room (tag 'earthquake, about 1350 BCE'); a blue water layer covers it (tag '40+ years under water'); then the rubble is lifted away and clean walls stand taller than a person.",
+  "Five clay jars in a corner; one opens in cutaway, packed with small cuneiform tablets; counter 0 to '100+'. One tablet close up, half inside a clay envelope with a seal pattern.",
+  "Verdict ladder on 'Plausible'. Question: 'Is this lost Zakhiku?' Sub lines: 'The excavators think so.' 'Tablets still being read.' Name plate 'Zakhiku?' with the question mark kept.",
+  "Sheets of plastic and a layer of gravel slide over the walls, the water rises, and the surface turns smooth blue with nothing to see. Question card: 'Best thing you ever found by accident?'"
+ ],
+ "geo": {
+  "lat": 36.83,
+  "lon": 42.77,
+  "label": "Kemune",
+  "region": "Kurdistan Region, Iraq"
+ },
+ "data": {
+  "age_years": 3400,
+  "date": "about 1550 to 1350 BCE",
+  "year_dug": 2022,
+  "months": [
+   "January",
+   "February"
+  ],
+  "tablets": "over 100",
+  "jars": 5,
+  "years_under_water": "more than 40",
+  "earthquake": "about 1350 BCE",
+  "palace_first_recorded": 2018,
+  "empire": "Mittani",
+  "reservoir": "Mosul reservoir, Tigris"
+ },
+ "caption": "A lake in Iraq shrank in a drought, and a 3,400-year-old city came out of the water with a palace, a towered wall and over 100 clay tablets. Archaeologists had weeks before it drowned again. What is the best thing you ever found by accident?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Zakhiku #Iraq #Drought #LostCity #WeighItYourself",
+ "sources": "University of Freiburg and University of Tübingen, press release, 30 May 2022",
+ "say_as": {
+  "Kemune": "Keh-moo-neh",
+  "Zakhiku": "Zah-kee-koo",
+  "Mittani": "Mih-tah-nee"
+ }
+}

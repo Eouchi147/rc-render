@@ -11,36 +11,69 @@
  "narrator": "f",
  "mood": "bright",
  "beats": [
-  {"say": "Name this lost temple. Three clues. Answer at the end."},
-  {"say": "Clue one. It was built from about two million blocks of volcanic stone, stacked without mortar, around twelve hundred years ago."},
-  {"say": "Clue two. On its upper terraces sit {72|seventy-two} bell-shaped stone domes with holes in them. Inside each dome: a seated figure."},
-  {"say": "Clue three. For centuries it lay under volcanic ash and jungle, on the island of Java, until {1814|eighteen fourteen}."},
-  {"say": "Got it? Three. Two. One. Borobudur, the largest Buddhist monument on Earth."},
-  {"say": "Here is what most visitors never see. At its foot, the builders carved {160|a hundred and sixty} scenes, then buried them behind a wall of stone."},
-  {"say": "Why hide your own art? The leading idea: the monument was starting to slump, and the wall was a brace. Plausible. But no builder left a note."},
-  {"say": "The hidden panels were found in {1885|eighteen eighty-five}, photographed, and covered again. How many clues did you need?"}
+  {
+   "say": "Name this lost temple. Three clues. Answer coming up."
+  },
+  {
+   "say": "Clue one. More than a million blocks of stone, cut and stacked without mortar, about twelve hundred years ago."
+  },
+  {
+   "say": "Clue two. Near the top stand {72|seventy-two} bell-shaped domes of stone lattice. Look through the holes, and somebody is sitting inside."
+  },
+  {
+   "say": "Clue three. It lay for centuries under volcanic ash and jungle, on the island of Java. In {1814|eighteen fourteen}, {200|two hundred} men began cutting the trees away."
+  },
+  {
+   "say": "Got it? Three. Two. One. Borobudur, the largest Buddhist temple in the world."
+  },
+  {
+   "say": "Here is what most visitors never hear. Around its foot, the builders carved {160|a hundred and sixty} scenes. Then they buried them behind a wall of stone."
+  },
+  {
+   "say": "Why hide your own art? One leading idea: the temple was slipping outwards, and the new wall held it in. Plausible. Others say the reason was religious."
+  },
+  {
+   "say": "The hidden scenes were found by accident in {1885|eighteen eighty-five}, photographed, and covered up again. How many clues did you need?"
+  }
  ],
  "shots": [
-  "HOOK: a dark stepped-pyramid silhouette with a round top, no detail, a big question mark over it, three empty clue slots numbered 1, 2, 3. Hook text 'Name this lost temple.' Badge 'Three Clues'. Do not show the name or a recognisable stupa yet.",
-  "Clue card 1: blocks stacking into a stepped platform with no mortar lines; counter 'about 2,000,000 blocks'; tag 'volcanic stone, no mortar'; tag 'about 1,200 years old'.",
-  "Clue card 2: a ring of bell-shaped domes with diamond holes; count 0 to 72; then one dome in cutaway shows a seated cross-legged figure in silhouette (no face).",
-  "Clue card 3: the silhouette half buried under grey ash and green jungle; a small volcano smoking behind; locator map of Java with a pin at 7.608 S, 110.204 E, label 'Java'; the year 1814 counts up.",
-  "Countdown ring on 'Three. Two. One.', then the full monument revealed in light: nine stacked platforms, the ring of domes, the central dome. Name huge: 'Borobudur'. Line: 'the largest Buddhist monument on Earth'. Small: 'Central Java, Indonesia'.",
-  "Cross-section of the base: the original foot with a row of small carved panels, and in front of it a thick added wall of plain stone blocks that slides in and covers them. Count 0 to 160, unit line 'carved scenes, hidden'. Label 'the hidden foot'.",
-  "The same section: the monument's side leaning outward a little (arrows), then the added wall pushing back like a brace. Verdict ladder on 'Plausible' with question 'Buried to hold it up?' Sub lines: 'Leading idea: a brace.' and 'No record says why.'",
-  "A row of glass-plate photographs of relief panels (as plain framed rectangles with carved-line hints), year 1885, then the stone wall closing over them again. Closing question card: 'How many clues did you need?'"
+  "HOOK: a dark stepped silhouette with a rounded top against dawn mist, no detail, a big question mark over it, three empty clue slots numbered 1, 2, 3. Text 'Name this lost temple.' Badge 'Three Clues'. No name, no recognisable dome yet.",
+  "Clue card 1: grey stone blocks drop and stack into a stepped platform, tight joints with no mortar lines; counter '1,000,000+ stones'; tag 'no mortar'; tag 'about 1,200 years old'.",
+  "Clue card 2: a ring of bell-shaped domes with diamond-shaped holes; counter 0 to 72; the camera moves to one hole and through it: a seated cross-legged figure in soft shadow, seen from behind, calm.",
+  "Clue card 3: the silhouette half buried under grey ash and thick green trees, a volcano smoking behind; locator pin on Java at 7.608 S, 110.204 E, label 'Java'; year tag '1814'; small figures cut trees, tag '200 men'.",
+  "Countdown ring on 'Three. Two. One.', then the full monument in morning light: stacked square terraces, round terraces with the 72 domes, one great central dome. Name huge 'Borobudur'. Line 'largest Buddhist temple in the world'. Small 'Central Java, Indonesia'.",
+  "Cross-section of the base: the original foot with a row of small carved panels; counter 0 to 160 'scenes'; then thick plain blocks slide in front and cover them. Label 'the hidden foot'. This is the reveal image.",
+  "The same section: the stepped mass leans outwards a little (two arrows), the added wall pushes back like a book-end. Verdict ladder on 'Plausible', question 'Buried to hold it up?' Sub lines: 'Leading idea: a brace.' 'Rival idea: religious reasons.'",
+  "An old plate camera on a tripod faces one opened corner of the foot; framed panels in sepia, tag 'found 1885, photographed 1890 to 1891'; the wall closes again block by block. Question card: 'How many clues did you need?'"
  ],
- "geo": {"lat": -7.6079, "lon": 110.2038, "label": "Borobudur", "region": "Central Java, Indonesia"},
+ "geo": {
+  "lat": -7.6081,
+  "lon": 110.2039,
+  "label": "Borobudur",
+  "region": "Central Java, Indonesia"
+ },
  "data": {
-  "clues": ["About two million blocks of volcanic stone, no mortar, about 1,200 years old", "72 bell-shaped domes with holes, a seated figure inside each", "Under volcanic ash and jungle on Java until 1814"],
+  "clues": [
+   "More than a million stones, no mortar, about 1,200 years old",
+   "72 bell-shaped stone domes with a seated figure inside",
+   "Under volcanic ash and jungle on Java until 1814"
+  ],
   "answer": "Borobudur",
+  "stones": "over 1,000,000",
   "domes": 72,
   "hidden_panels": 160,
   "hidden_found": 1885,
+  "photographed": "1890 to 1891",
   "rediscovered": 1814,
-  "built": "about 780 to 830 CE"
+  "men_clearing": 200,
+  "relief_panels_total": 2672,
+  "buddha_statues_original": 504,
+  "built": "about 780 to 833 CE"
  },
- "caption": "Three clues to a lost temple: two million blocks without mortar, 72 stone domes with a figure inside each, and centuries under ash and jungle. Its builders also carved 160 scenes at its foot and then walled them up. How many clues did you need?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "caption": "Three clues to a lost temple: more than a million stones without mortar, 72 stone domes with a figure inside each, and centuries under ash and jungle. Its builders also carved 160 scenes around its foot, then walled them up. How many clues did you need?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#Borobudur #Indonesia #Java #LostTemples #WeighItYourself",
- "sources": "UNESCO World Heritage Centre, Borobudur Temple Compounds (list no. 592) · Borobudur Conservation Office"
+ "sources": "UNESCO World Heritage Centre, Borobudur Temple Compounds (no. 592) · Borobudur, overview with excavation history",
+ "say_as": {
+  "Borobudur": "Borra-boo-door"
+ }
 }

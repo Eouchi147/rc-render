@@ -1,0 +1,80 @@
+{
+ "id": "runway-dwellings",
+ "code": "18.78",
+ "series": "Just In",
+ "format": "JI",
+ "engine": "engine-lw",
+ "title": "100 Houses, 5,500 Years Old, Dug Up for an Airport",
+ "hook": "100 houses. One airport.",
+ "claim": "Is this the biggest group of Maykop houses ever dug?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Announced in December {2026|twenty twenty-six}: about a hundred houses, five and a half thousand years old, where an airport will stand."
+  },
+  {
+   "say": "The place is Frolovskoye, in Russia's North Caucasus. The Russian Academy of Sciences dug from July to December."
+  },
+  {
+   "say": "They opened more than {150,000|a hundred and fifty thousand} square metres. About {20|twenty} football pitches. The homes were small rooms sunk into the ground, some barely four metres across."
+  },
+  {
+   "say": "Why it matters: these were Maykop people, centuries before the first pyramids. Until now, about {20|twenty} of their settlements had given us {62|sixty-two} buildings. In total."
+  },
+  {
+   "say": "And their pots carry signs. The known number jumped from about {30|thirty} to more than {130|a hundred and thirty}. Were they counting something? The team calls that an interpretation."
+  },
+  {
+   "say": "Now the caution. This is an announcement, not a full study. The first dates come from animal bones."
+  },
+  {
+   "say": "So, the biggest group of Maykop houses ever dug? Plausible. Published plans, house by house, would settle it."
+  },
+  {
+   "say": "The finds go to a museum. The airport is due by {2029|twenty twenty-nine}. Would you have moved the airport?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail and the most striking image of the film: seen from above, a pale airport runway with its white stripes drawn as a dashed outline across green ground; under it, about 100 small house outlines glow orange. Hook text huge: '100 houses. One airport.' Badge 'Just In'. Date stamp 'December 2026'.",
+  "Map: the land between the Black Sea and the Caspian Sea with the Caucasus mountains as a ridge; pin at about 44.0 N, 41.7 E, label 'Frolovskoye, North Caucasus, Russia'. A calendar strip lights July to December 2026. Label 'Institute of Archaeology, Russian Academy of Sciences'.",
+  "The excavation from above: count to 150,000, unit line 'square metres opened'; 20 little football pitches tile the same area. Then 300 dots appear, label 'about 300 features'; 100 of them turn into house outlines, label 'about 100 read as homes'. Then one house in section: a round pit room sunk in the ground with a light roof, dimension line '3.6 to 4.6 m', a person inside for scale.",
+  "Two piles of small house icons side by side. Left: 62 houses, label 'every Maykop house known before: 62, from about 20 sites'. Right: 100 houses, label 'this one site: about 100'. The right pile grows past the left. A small timeline under it: 'Maykop houses, 38th to 34th century BCE' well before 'first pyramid, about 2650 BCE'.",
+  "A pot fragment with a few simple scratched signs (invented strokes). Counter 30 to 130, unit line 'signs known on Maykop pots (more than)'. Then three small clay lumps with the label 'counting tokens? (an interpretation)'.",
+  "Three stamps: 'press announcement', 'dates from animal bones', 'full study: not yet'. The house outlines behind turn from solid lines to dashed lines.",
+  "Verdict ladder. Question: 'The biggest group of Maykop houses ever dug?' Answer: Plausible. Sub line: 'What would settle it: published plans, house by house.'",
+  "The runway outline again over the house outlines, a small plane shape waiting at one end; tag 'airport due 2029'. Closing question card: 'Would you have moved the airport?'"
+ ],
+ "geo": {
+  "lat": 44.0,
+  "lon": 41.7,
+  "label": "Frolovskoye",
+  "region": "Karachay-Cherkessia, North Caucasus, Russia"
+ },
+ "data": {
+  "announced": "December 2026",
+  "by": "Arkhyz Archaeological Expedition, Institute of Archaeology, Russian Academy of Sciences (leader Vladimir Malashev)",
+  "published": "press release only",
+  "area_m2": 150000,
+  "pitches": 20,
+  "features": 300,
+  "dwellings": 100,
+  "known_before_buildings": 62,
+  "known_before_sites": 20,
+  "dates": "38th to 34th century BCE",
+  "house_width_m": "3.6 to 4.6 (single rooms)",
+  "potsherds": 9000,
+  "signs_before": 30,
+  "signs_after": 130,
+  "airport_due": 2029,
+  "runway_m": 3000
+ },
+ "caption": "Announced this month: about a hundred houses, 5,500 years old, dug up where an airport will stand in Russia's North Caucasus. Until now, every known settlement of these people put together had given us 62 buildings. The airport is still due by 2029. Would you have moved the airport?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Archaeology #Caucasus #BronzeAge #JustIn #WeighItYourself",
+ "sources": "Institute of Archaeology, Russian Academy of Sciences, press announcement, December 2026 · HeritageDaily, December 2026",
+ "say_as": {
+  "Maykop": "My-kop",
+  "Frolovskoye": "Fra-lov-sko-yeh"
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "id": "must-farm",
+ "code": "18.87",
+ "series": "Last Day",
+ "format": "POV",
+ "engine": "engine-lw",
+ "title": "The Village That Burned With Dinner in the Bowls",
+ "hook": "Dinner was still in the bowl.",
+ "claim": "Did this Bronze Age village burn within a year of being built?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "About {850|eight fifty} BCE. A river in eastern England. You live above it, in a brand new village on stilts."
+  },
+  {
+   "say": "Your round house stands {2|two} metres over the riverbed. Inside: bronze tools, fine linen, glass beads from far away. Tonight's dinner is porridge."
+  },
+  {
+   "say": "Then, smoke. Fire takes one house, then the next. The village is so new that its posts are still green wood."
+  },
+  {
+   "say": "You run. The young lambs indoors do not get out. Perhaps someone grabs an axe. Nobody saves the porridge."
+  },
+  {
+   "say": "The floors give way. Everything you own drops into the river, and the mud closes over it."
+  },
+  {
+   "say": "Almost {3,000|three thousand} years later, archaeologists lift it out. The bowl. The porridge. The wooden spatula, still leaning inside. And no sign that anyone died in the fire."
+  },
+  {
+   "say": "Did the village last less than a year? Strong evidence. Green timber, almost no woodworm. The cause of the fire will probably never be known."
+  },
+  {
+   "say": "A bowl, a spatula, a dinner nobody finished. What would you have grabbed on the way out?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail: dusk over reeds and still water; five thatched houses on stilts inside a ring of sharpened posts, warm light in the doorways reflected in the river. Text 'Dinner was still in the bowl.' Date chip 'about 850 BCE'. Badge 'Last Day'.",
+  "Cutaway of one round house on its stilts, dimension line '2 m' from riverbed to floor; inside, a hearth, a row of pots, a bronze axe, folded linen, a string of glass beads, one bowl with steam. A person stands by the fire for scale. Label 'you live here'.",
+  "An orange glow behind the first house; flames jump along the roofs to the next, reflected in the water. A close-up of one post with its bark on: 'still green wood'.",
+  "Silhouettes run across a wooden walkway through a gap in the fence. Behind them, one house with a small pen. No animals shown burning. The bowl sits alone by the hearth.",
+  "Side view: the stilts buckle, the floor tips, pots and tools slide into the river with a hiss of steam; the picture sinks under water with them and brown mud closes over.",
+  "THE STRIKING IMAGE: the same bowl, now in an excavation trench, black and whole, the spatula leaning on its rim, porridge crust inside; a hand with a brush. Counter 0 to 3,000 'years'. Around it a few outlines: pot, axe, bead, linen.",
+  "Verdict ladder: Strong evidence. Question: 'Did it stand less than a year?' Ticks: 'green timber', 'almost no woodworm', 'hardly any mud under the ashes'. Sub line: 'Cause of the fire: unknown.'",
+  "The bowl alone on black, a thin curl of steam. Closing question card: 'What would you have grabbed?'"
+ ],
+ "geo": {
+  "lat": 52.56,
+  "lon": -0.13,
+  "label": "Must Farm",
+  "region": "near Whittlesey, Cambridgeshire, England"
+ },
+ "data": {
+  "date": "about 850 BCE",
+  "age_years": "almost 3,000",
+  "stood": "less than a year",
+  "houses": "4 large round houses and 1 square entrance building",
+  "people_at_most": 60,
+  "height_above_riverbed_m": 2,
+  "fence_height_m": 2,
+  "fence_length_m": 49.3,
+  "half_survives": true,
+  "counts": {
+   "textile_and_fibre_items": 180,
+   "wooden_objects": 160,
+   "pots": 120,
+   "metal_pieces": 90,
+   "glass_beads": 80
+  },
+  "lamb_age_months": [
+   3,
+   6
+  ],
+  "season": "summer or early autumn, from the age of the lambs",
+  "bowl": "wheat porridge with animal fat (perhaps goat or red deer), wooden spatula resting inside",
+  "guesses_marked": [
+   "'perhaps someone grabs an axe'",
+   "'you smell smoke'"
+  ]
+ },
+ "caption": "A village on stilts burned down less than a year after it was built, almost 3,000 years ago, and fell into a river in eastern England. The mud kept everything, even a bowl of porridge with the spatula still in it. What would you have grabbed on the way out?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#BronzeAge #MustFarm #Archaeology #England #WeighItYourself",
+ "sources": "Knight et al. 2019, Antiquity, The Must Farm pile-dwelling settlement · University of Cambridge, Cambridge Archaeological Unit, 2024"
+}

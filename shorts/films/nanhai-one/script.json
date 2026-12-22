@@ -1,0 +1,83 @@
+{
+ "id": "nanhai-one",
+ "code": "18.44",
+ "series": "Wreck Dive",
+ "format": "WD",
+ "engine": "engine-lw",
+ "title": "China Lifted the Whole Seabed to Save One Ship",
+ "hook": "They lifted the whole seabed.",
+ "claim": "Can you raise a shipwreck without digging it up?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "China did not dig up this shipwreck. It lifted the seabed around her, in one piece. Guess how deep she lay."
+  },
+  {
+   "say": "A merchant ship of the Song dynasty, about {800|eight hundred} years old, loaded with porcelain and iron. She sank soon after leaving port."
+  },
+  {
+   "say": "Going down. Ten metres. Twenty. She lay at about {24|twenty-four}. An eight-storey building would reach the surface."
+  },
+  {
+   "say": "In {1987|nineteen eighty-seven}, a British company was hunting a Dutch wreck. It hit this one instead. But the silt made her nearly impossible to survey."
+  },
+  {
+   "say": "In {2007|two thousand and seven}, engineers closed a {3,000|three thousand} ton steel cage around ship, cargo and mud. They raised the lot, into a museum."
+  },
+  {
+   "say": "Inside: more than {180,000|a hundred and eighty thousand} objects, most of them porcelain. She was probably bound for Southeast Asia. Nobody knows for sure."
+  },
+  {
+   "say": "Did lifting a whole wreck really work? Established. She came up still packed in her own mud."
+  },
+  {
+   "say": "Eight centuries on the seabed. Now she has her own building. If you could lift one more wreck whole, which would it be?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail and most striking image: a giant steel box breaking the surface under a crane barge, water pouring off it, and inside it, in cutaway, a block of grey seabed with a wooden hull in it. Text 'They lifted the whole seabed.' Depth gauge on the left at 0 m. Badge 'Wreck Dive'.",
+  "The ship alive: a broad wooden Chinese junk with ribbed sails, hold in cutaway stacked with porcelain bowls and iron bundles. Labels 'Song dynasty (960 to 1279)', 'about 800 years old', 'porcelain', 'iron'.",
+  "The picture sinks past marks at 10 m and 20 m; the gauge stops at 24 m on a silty floor. Beside it an eight-storey building (3 m a floor) stands on the seabed with its roof at the surface. Label '24 m'.",
+  "1987: a survey boat above, a dotted search line for 'a Dutch ship'; the line stops on a different hull. The water turns to thick brown silt, a diver's lamp lights only a small circle. Year counts to 1987.",
+  "Three quick steps in section: 1 the steel box pushed down around the wreck, 2 beams slid underneath (the usual method; check a picture of the lift before drawing detail), 3 the box lifted. Label '3,000-ton steel cage' and '2007'. Then the box slides into a glass-roofed hall labelled 'Maritime Silk Road Museum, Guangdong'.",
+  "The hall inside: the hull in its mud, people at work on it. Counter 0 to 180,000 'objects'; bowls and vases line up. Then a map: coast of Guangdong, dotted arrow south to Southeast Asia with a question mark.",
+  "Verdict ladder: Established. Question: 'Can you raise a wreck without digging it up?' Sub line: 'Raised in 2007 with the mud still in her.'",
+  "The hull under museum lights, a visitor's silhouette at the glass. Closing question card: 'Which wreck should be lifted next?'"
+ ],
+ "geo": {
+  "lat": 21.55,
+  "lon": 111.8,
+  "label": "Nanhai One",
+  "region": "off Hailing Island, Guangdong, China"
+ },
+ "data": {
+  "depth_m": 24,
+  "depth_range_m": [
+   24,
+   26
+  ],
+  "marks_m": [
+   10,
+   20,
+   24
+  ],
+  "year_lost": "Southern Song dynasty, about 800 years ago (1127 to 1279)",
+  "year_found": 1987,
+  "year_raised": 2007,
+  "length_m": 22,
+  "length_note": "what survives of the hull is about 22 m long and 9.85 m wide; Wikipedia gives 30.4 m by 9.8 m for the ship",
+  "width_m": 9.85,
+  "found_by": "the British company Maritime Exploration, while looking for a Dutch East India Company wreck",
+  "cage_tons": 3000,
+  "objects": 180000,
+  "porcelain_pieces": 170000,
+  "storey_m": 3,
+  "storeys": 8,
+  "museum": "Maritime Silk Road Museum of Guangdong, Hailing Island"
+ },
+ "caption": "China raised an 800-year-old merchant ship without digging her up: a 3,000-ton steel cage lifted the wreck, her cargo and the seabed around her in one piece. More than 180,000 objects have come out since. If you could lift one more wreck whole, which one would it be?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#NanhaiOne #Shipwreck #China #Archaeology #WeighItYourself",
+ "sources": "NUS Press, Shipwreck Archaeology in China: Nanhai I · National Geographic History · CGTN, 3 Dec 2026"
+}

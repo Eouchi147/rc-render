@@ -1,0 +1,78 @@
+{
+ "id": "sefertepe",
+ "code": "18.73",
+ "series": "Just In",
+ "format": "JI",
+ "engine": "engine-lw",
+ "title": "The Oldest Staircase on Earth? It Has Five Steps",
+ "hook": "The first stairs on Earth?",
+ "claim": "Is the staircase at Sefertepe the oldest in the world?",
+ "verdict": "Plausible",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Announced in {2026|twenty twenty-six}: the oldest staircase in the world. It has five steps."
+  },
+  {
+   "say": "It is at Sefertepe, in Turkey, one of the stone age sites around Gobekli Tepe. Emre Güldoğan leads the dig. Stairs here are so well made, his team still uses them."
+  },
+  {
+   "say": "Five flat stones lead down into a round room. The bottom step is cut with a zigzag. More than {10,000|ten thousand} years ago, somebody decorated a stair."
+  },
+  {
+   "say": "And look where it leads. Pillars shaped like people. A red and white stone floor. A wolf and a crane, carved under your feet."
+  },
+  {
+   "say": "Why it matters: a stair means a planned building, and a way in. This was before pottery, and before the wheel."
+  },
+  {
+   "say": "Now the caution. This is a magazine report, not a full study. And the tower of Jericho, in Palestine, has a stair about as old, with {22|twenty-two} steps."
+  },
+  {
+   "say": "So, the oldest in the world? Plausible. Exact dates for both stairs, side by side, would settle it."
+  },
+  {
+   "say": "Every staircase you ever climbed has an ancestor. This one, or Jericho's? Which gets your vote?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail: looking down into a round stone room from its rim; five flat stone steps lead down in warm side light, a bare foot about to touch the top one. Hook text huge: 'The first stairs on Earth?' Badge 'Just In'. Each step gets a number 1 to 5, lighting up from the top on 'five steps'.",
+  "Map: south east Turkey, pins at 'Gobekli Tepe' (37.223 N, 38.922 E), 'Karahantepe' and, furthest east, 'Sefertepe'. Header 'Tas Tepeler: the Stone Mounds'. Label 'Istanbul University, Emre Güldoğan'.",
+  "Section through the stair: five flat slabs going down to a round room, a person 1.6 m tall for scale. Zoom to the lowest step: a zigzag line cut along its edge draws itself. Label 'more than 10,000 years old (ninth millennium BCE)'.",
+  "THE MOST STRIKING IMAGE: the round room seen from above. As each is said it lights up: pillars with simple human features around the wall; a floor of red and white stones laid in a circle pattern; a wolf and a crane cut into the floor.",
+  "A long time line: 'this stair' at the left, then 'first pottery here', then 'the wheel, about 3500 BCE', then 'pyramids'. The stair glows alone at the start.",
+  "Split frame. Left: stamp 'magazine report' and an empty page 'full study: not yet'. Right: cutaway of a round stone tower with a steep inner stair, label 'Tower of Jericho, Palestine · 22 steps'.",
+  "Verdict ladder. Question: 'The oldest stairs in the world?' Answer: Plausible. Sub line: 'What would settle it: published dates for both.'",
+  "Two stairs side by side, five steps and twenty-two steps. Closing question card: 'Sefertepe or Jericho: your vote?'"
+ ],
+ "geo": {
+  "lat": 37.35,
+  "lon": 39.75,
+  "label": "Sefertepe",
+  "region": "Şanlıurfa, Turkey"
+ },
+ "data": {
+  "announced": "2026 (Archaeology magazine, top 10 discoveries of 2026)",
+  "by": "Emre Güldoğan, Istanbul University",
+  "published": "magazine report only",
+  "steps": 5,
+  "date": "ninth millennium BCE",
+  "jericho_steps": 22,
+  "jericho_date": "about 8000 BCE",
+  "features": [
+   "pillars resembling people",
+   "red and white stone floor with a circular motif",
+   "wolf and crane carved in the floor",
+   "zigzag on the lowest step"
+  ]
+ },
+ "caption": "Five flat stones, more than 10,000 years old, going down into a round room in Turkey. Archaeology magazine calls it the oldest staircase known in the world. But the tower of Jericho, in Palestine, has a stair about as old. Which gets your vote?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Sefertepe #GobekliTepe #Neolithic #JustIn #WeighItYourself",
+ "sources": "Archaeology magazine, Top 10 Discoveries of 2026, 'A Step in Time' · Tower of Jericho: about 8000 BCE, Ancient Jericho/Tell es-Sultan, Palestine (UNESCO World Heritage)",
+ "say_as": {
+  "Sefertepe": "Seh-fair-teh-peh",
+  "Güldoğan": "Gool-doh-ahn",
+  "Gobekli Tepe": "Goh-beck-lee Teh-peh"
+ }
+}

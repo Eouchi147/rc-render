@@ -1,0 +1,78 @@
+{
+ "id": "xultun-math",
+ "code": "18.80",
+ "series": "Just In",
+ "format": "JI",
+ "engine": "engine-lw",
+ "title": "The First Maya Mathematician We Know by Name",
+ "hook": "So says White-chested Fox.",
+ "claim": "Do we now know the name of a Maya mathematician?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Announced in July {2026|twenty twenty-six}: after {1,200|twelve hundred} years, a mathematician has his name back. White-chested Fox."
+  },
+  {
+   "say": "The place: Xultun, in the jungle of Guatemala. A small room with painted walls. One of the team calls it an old whiteboard in an abandoned office."
+  },
+  {
+   "say": "On the plaster: more than {50|fifty} tiny texts. Rough sums and tables, squeezed in like notes."
+  },
+  {
+   "say": "One formula, dated to {781|seven eighty-one}, ties the movements of Mars and Venus to the Maya calendar. No telescope. No computer."
+  },
+  {
+   "say": "Next to the sums are {11|eleven} faint signs. Scans brought them back. They read: so says Sak Tahn Waax. White-chested Fox."
+  },
+  {
+   "say": "So far, this is the only Maya mathematician whose work carries a name."
+  },
+  {
+   "say": "Can we trust it? Strong evidence. It is in a peer reviewed journal. But we do not know if Fox held the brush, or if someone was quoting the master."
+  },
+  {
+   "say": "A name on a wall, waiting in the dark for {1,200|twelve hundred} years. What would you want your wall to say about you?"
+  }
+ ],
+ "shots": [
+  "HOOK and the most striking image: a dark plaster wall covered in tiny red and black Maya numbers (bars and dots); one small block of glyphs lights up gold and becomes the outline of a fox with a white chest. Huge text 'So says White-chested Fox.' Badge 'Just In · July 2026'.",
+  "Locator map of northern Guatemala, pin 'Xultun'. Then the room, about the size of a small office, drawn as an office: a stool, a wall full of notes. Quote card: 'an old whiteboard in someone's abandoned office', David Stuart, University of Texas.",
+  "The wall close up: small columns of Maya numbers appear one after another between painted figures, counter 0 to 50. Show how it works in one corner: a dot = 1, a bar = 5, a shell = 0.",
+  "Two planets, red Mars and white Venus, trace loops around a calendar wheel; three gears of different size mesh (label them 'Venus', 'Mars', '260-day calendar'). Date stamp '781 CE'. Then a telescope icon crossed out.",
+  "Faint smudges on plaster; a coloured scan bar passes and eleven glyph shapes sharpen. Under them, word by word: 'che-he-na = so says', 'Sak = white', 'Tahn = chest', 'Waax = fox'.",
+  "A long wall of blank name plates in the dark; one plate lights up: 'Sak Tahn Waax, 8th century'. Label 'the only known example'.",
+  "Verdict ladder at 'Strong evidence'. Two small scenes under a question mark: a figure painting the wall, and a figure writing while another speaks. Label 'author, or quoted?'",
+  "The room goes dark until only the fox glyph glows; then a modern whiteboard with an empty line: 'So says ______'. Question card: 'What would your wall say?'"
+ ],
+ "geo": {
+  "lat": 17.51,
+  "lon": -89.33,
+  "label": "Xultun",
+  "region": "Petén, Guatemala"
+ },
+ "data": {
+  "announced": "14 July 2026",
+  "by": "Franco D. Rossi (MIT), Heather Hurst (Skidmore College), David Stuart (University of Texas at Austin)",
+  "published": "Antiquity (peer reviewed), doi:10.15184/aqy.2026.10378",
+  "name": "Sak Tahn Waax",
+  "meaning": "White-chested Fox",
+  "texts": 50,
+  "glyphs": 11,
+  "date_text": "781 CE",
+  "cycles": [
+   "260-day ritual count",
+   "solar year",
+   "Venus",
+   "Mars"
+  ]
+ },
+ "caption": "In July 2026 researchers announced the first Maya mathematician we can call by name: Sak Tahn Waax, White-chested Fox. The name sits beside a formula from 781 CE that ties Mars and Venus to the Maya calendar, on the wall of a small room in Guatemala. What would you want your wall to say about you?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Maya #Astronomy #Maths #Guatemala #WeighItYourself",
+ "sources": "Rossi, Hurst and Stuart 2026, Antiquity (doi:10.15184/aqy.2026.10378) · Smithsonian magazine",
+ "say_as": {
+  "Xultun": "Shool-toon",
+  "Sak Tahn Waax": "Sahk Tahn Wahsh"
+ }
+}

@@ -1,0 +1,72 @@
+{
+ "id": "trellech",
+ "code": "18.91",
+ "series": "Found by Accident",
+ "format": "AC",
+ "engine": "engine-lw",
+ "title": "Moles Dug Up a Medieval Town in Wales",
+ "hook": "Moles found it first.",
+ "claim": "Is the lost town of Trellech under one man's field?",
+ "verdict": "Mixed record",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Moles dug up a medieval town. So a man spent {£32,000|thirty-two thousand pounds} on their field."
+  },
+  {
+   "say": "Trellech is a small village in south-east Wales. In its fields, moles kept pushing up medieval pottery."
+  },
+  {
+   "say": "Stuart Wilson had a degree in archaeology and a hunch. When the field came up for auction, he took a bank loan and bought it."
+  },
+  {
+   "say": "What was he after? In {1288|twelve eighty-eight}, Trellech had {378|three hundred and seventy-eight} town plots. It was one of the largest towns in Wales."
+  },
+  {
+   "say": "Then came a raid in {1291|twelve ninety-one}, after a row over poached deer. Then the Black Death, twice."
+  },
+  {
+   "say": "Many archaeologists were sceptical. One university team said it had already found the medieval town, in a different spot. Wilson kept digging."
+  },
+  {
+   "say": "So did the moles find a lost city? Mixed record. The great medieval town is real. How it was laid out is still argued over."
+  },
+  {
+   "say": "Lost to a raid and a plague. Found again by the smallest diggers in Wales. What is the best thing you ever found by accident?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail: a green field at dawn dotted with molehills; in the nearest one, a glazed piece of medieval pot sticks out of the fresh soil, a mole's nose behind it. Text 'Moles found it first.' Price tag on a fence post: '£32,000'. Badge 'Found by Accident'.",
+  "Locator map: Wales and the English border, pin at Trellech, label 'Trellech, Monmouthshire'. Then the section of the field: a mole tunnel cuts through a dark layer and carries sherds up into a molehill.",
+  "Auction scene in simple shapes: a gavel, a field plan with 'LOT', the sum '£32,000' splitting into one third 'savings' and two thirds 'bank loan'.",
+  "THE STRIKING IMAGE: today's handful of cottages and a church seen from above; then hundreds of narrow town plots draw themselves along streets around it, counter 0 to 378, year '1288'.",
+  "Timeline along the bottom: 1288 full town; 1291 torches at the edge and a deer silhouette; then 'Black Death' twice, and with each hit a block of plots goes dark until a small village is left.",
+  "Two pins on the map of the village, one 'Wilson's field', one 'the university's site', with a dotted line and a question mark between them. A trench with stone wall footings and a small team at work.",
+  "Verdict ladder: Mixed record. Question: 'Did the moles find a lost city?' Two lines: 'The great medieval town: real.' 'Its layout and centre: still argued.'",
+  "Dusk on the field, one fresh molehill rises. Closing question card: 'Best thing you ever found by accident?'"
+ ],
+ "geo": {
+  "lat": 51.745,
+  "lon": -2.725,
+  "label": "Trellech",
+  "region": "Monmouthshire, Wales"
+ },
+ "data": {
+  "price_gbp": 32000,
+  "paid": "about one third savings, the rest a bank loan",
+  "plots_1288": 378,
+  "raid_year": 1291,
+  "raid_cause": "a dispute over alleged deer poaching",
+  "plague": [
+   "1340s",
+   "1350"
+  ],
+  "search_began": 2004,
+  "found_by": "moles, then Stuart Wilson",
+  "disputed_by": "University of Wales, Newport team, digging elsewhere in the village"
+ },
+ "caption": "Moles kept pushing medieval pottery out of a field in Wales, so an archaeology graduate bought it for £32,000. He was looking for Trellech, one of the largest towns in medieval Wales. Whether his field is the heart of it is still argued over. What is the best thing you ever found by accident?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Trellech #Wales #MedievalHistory #Archaeology #WeighItYourself",
+ "sources": "Archaeology magazine, Sept/Oct 2006, interview with Stuart Wilson · The Conversation, 2017 · Wikipedia, Trellech"
+}

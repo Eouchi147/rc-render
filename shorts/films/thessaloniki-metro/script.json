@@ -1,0 +1,98 @@
+{
+ "id": "thessaloniki-metro",
+ "code": "18.68",
+ "series": "What's Under",
+ "format": "DD",
+ "engine": "engine-lw",
+ "title": "They Dug a Metro and Hit a Marble Street",
+ "hook": "A street under the station.",
+ "claim": "Did an ancient road make the Thessaloniki metro twelve years late?",
+ "verdict": "Mixed record",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Under this metro station is a marble street. The trains had to go beneath it."
+  },
+  {
+   "say": "Street level. Thessaloniki, Greece. In {2006|two thousand and six}, crews started digging a metro. It was meant to open in {2012|twenty twelve}."
+  },
+  {
+   "say": "First, the great fire of {1917|nineteen seventeen}. Its layer is still down there, with old pharmacy bottles in it."
+  },
+  {
+   "say": "Then, {5.4|five point four} metres down: marble. The high street of the old city, lined with columns. People used it for about {800|eight hundred} years."
+  },
+  {
+   "say": "And it kept coming. {300,000|Three hundred thousand} finds. {50,000|Fifty thousand} coins. A headless Aphrodite. So the tunnels dived to between {14|fourteen} and {31|thirty-one} metres, under all of it."
+  },
+  {
+   "say": "About {300|three hundred} archaeologists worked here. The builders wanted to take the street apart. The city council said no. It went to a high court."
+  },
+  {
+   "say": "Did the street make the metro twelve years late? Mixed record. The finds cost years. So did Greece's money crisis."
+  },
+  {
+   "say": "It opened in November {2024|twenty twenty-four}. Now you walk past a Byzantine high street to catch a train. What is under your street?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail and most striking image: a cutaway of the ground. Top: a modern street with a bus. Middle: a glowing white marble street with column stumps and tiny shops. Bottom: a metro train with lit windows. Hook text huge: 'A street under the station.' Badge 'What's Under'. A depth ruler runs down the left side.",
+  "Depth 0 m. Map: pin at 40.637 N, 22.942 E, label 'Thessaloniki, Greece'. Then the modern Egnatia Street in side view, a digger breaking the asphalt. Year stamps '2006: digging starts' and '2012: planned opening'.",
+  "The view sinks a little: a thin black layer in the soil, label '1917: the great fire'. In it, small glass bottles, label 'pharmacy bottles'. The ruler gives no number here.",
+  "The ruler runs to 5.4 m and stops. Marble slabs, columns on both sides, shop doorways, a person on it for scale; dimension line 'about 6 m wide'. Label 'the Decumanus Maximus, the main street'. A bar '6th to 14th century' fills, '800 years in use'.",
+  "Finds rain into trays as they are named: counts to 300,000 'finds', 50,000 'coins', a marble Aphrodite without a head. Then the ruler drops on to 14 m and 31 m; two tunnel rings light up there, below everything; a dashed ghost line at 8 m, label 'first plan: 8 m'.",
+  "Two signs on the marble: left 'take it apart, move it' (a crane hook over a slab), right 'keep it here' (a hand on a slab). Between them a court building outline. Count to 300, unit line 'archaeologists'.",
+  "Verdict ladder. Question: 'Did the street make it 12 years late?' Answer: Mixed record. Sub lines: 'The finds: years lost.' and 'The money crisis: years lost too.' Small tag: 'archaeology budget: 15 million euros planned, 188.5 million spent by 2023'.",
+  "Inside the station today: people on an escalator beside a lit stretch of marble street. Date '30 November 2024'. Closing question card: 'What is under your street?'"
+ ],
+ "geo": {
+  "lat": 40.6369,
+  "lon": 22.9419,
+  "label": "Venizelou station",
+  "region": "Thessaloniki, Greece"
+ },
+ "data": {
+  "layers": [
+   {
+    "depth_m": 0,
+    "date": "today",
+    "label": "Egnatia Street"
+   },
+   {
+    "depth_m": null,
+    "date": "1917",
+    "label": "the fire layer, with pharmacy bottles"
+   },
+   {
+    "depth_m": 5.4,
+    "date": "6th to 14th century",
+    "label": "the marble main street, with columns and shops"
+   },
+   {
+    "depth_m": 14,
+    "date": "2024",
+    "label": "metro tunnels, 14 to 31 m"
+   }
+  ],
+  "first_plan_m": 8,
+  "tunnel_max_m": 31,
+  "street_length_m": "77 to 84 (sources differ)",
+  "street_width_m": "5.5 to 6.5",
+  "finds": 300000,
+  "coins": 50000,
+  "archaeologists": 300,
+  "started": 2006,
+  "planned_opening": 2012,
+  "opened": "30 November 2024",
+  "archaeology_budget_meur": 15,
+  "archaeology_spent_meur": 188.5
+ },
+ "caption": "In Thessaloniki, Greece, metro crews dug five metres down and hit a marble high street with columns and shops. They found 300,000 objects, and the tunnels had to dive beneath the whole old city. It opened in 2024, twelve years late. What is under your street?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Thessaloniki #Greece #Metro #Archaeology #WeighItYourself",
+ "sources": "Archaeological Reports, Roman Macedonia 2014 to 2024 (Cambridge University Press) · Thessaloniki Metro finds: YouGoCulture; Greek Reporter, 3 Dec 2024",
+ "say_as": {
+  "Thessaloniki": "Thess-ah-loh-nee-kee",
+  "Aphrodite": "Afro-dye-tee"
+ }
+}

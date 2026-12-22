@@ -1,0 +1,78 @@
+{
+ "id": "teotihuacan-clues",
+ "code": "18.51",
+ "series": "Three Clues",
+ "format": "TC",
+ "engine": "engine-lw",
+ "title": "Three Clues: The City With No Known Name",
+ "hook": "Name it. Its people can't.",
+ "claim": "Do we know what language the people of Teotihuacan spoke?",
+ "verdict": "Open question",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Name this lost city. Three clues. Its own name? Nobody alive knows it."
+  },
+  {
+   "say": "Clue one. Around the year {400|four hundred}, at least {125,000|a hundred and twenty-five thousand} people lived here, many of them in {2,000|two thousand} apartment compounds."
+  },
+  {
+   "say": "Clue two. Around {550|five fifty}, its greatest monuments were burned. We do not know who lit the fires."
+  },
+  {
+   "say": "Clue three. It has a Pyramid of the Sun and a Pyramid of the Moon, a short drive from Mexico City."
+  },
+  {
+   "say": "Got it? Three. Two. One. Teotihuacan. The Aztecs called it that, long after. It means the place where men become gods."
+  },
+  {
+   "say": "Here is the news. In {2025|twenty twenty-five}, two researchers said the signs on its painted walls are writing, in a language related to Aztec."
+  },
+  {
+   "say": "So do we know what language they spoke? Open question. The researchers say they need more texts."
+  },
+  {
+   "say": "The city's real name may still be on those walls. How many clues did you need?"
+  }
+ ],
+ "shots": [
+  "HOOK: a dark skyline of stepped pyramids at dusk with no details, a city name plate where every letter is a question mark. Three empty clue slots numbered 1, 2, 3. Text 'Name it. Its people can't.' Badge 'Three Clues'. Do not show the name.",
+  "Clue card 1: a street grid seen from above fills with square walled apartment compounds, warm lights in the courtyards; counter 0 to 125,000 'people, about 400 CE'; tag '2,000 apartment compounds'.",
+  "Clue card 2: the same grid at night, only the big temples along the central avenue are burning, small orange flames; date tag 'about 550 CE'; tag 'Who? Unknown'.",
+  "Clue card 3: two stepped pyramids in daylight, one crowned with a sun disc, one with a moon crescent; road sign 'Mexico City 43 km'.",
+  "Countdown ring on 'Three. Two. One.', then the full reveal: the Avenue of the Dead with both pyramids, bright. Name huge 'Teotihuacan'. Under it in small serif: 'Aztec name: the place where men become gods'.",
+  "A red painted mural wall; a row of simple picture signs (invented neutral shapes, tagged 'illustration') lights up one by one like letters. Tag 'Current Anthropology, 2025 · University of Copenhagen'. A small tree diagram: 'early Uto-Aztecan' branching to 'Nahuatl (Aztec)', 'Cora', 'Huichol'.",
+  "Verdict ladder on 'Open question'. Question: 'Do we know their language?' Sub lines: 'A 2025 proposal.' 'Too few texts to be sure.'",
+  "The name plate from the hook again, question marks flickering, one letter almost forming, then back to a question mark. Question card: 'How many clues did you need?'"
+ ],
+ "geo": {
+  "lat": 19.6925,
+  "lon": -98.8438,
+  "label": "Teotihuacan",
+  "region": "Mexico"
+ },
+ "data": {
+  "clues": [
+   "At least 125,000 people around 400 CE, 2,000 apartment compounds",
+   "Its great monuments burned around 550 CE, by unknown hands",
+   "Pyramids of the Sun and the Moon, 43 km from Mexico City"
+  ],
+  "answer": "Teotihuacan",
+  "population_low": 125000,
+  "population_high": 200000,
+  "peak_year": 400,
+  "area_sq_miles": 8,
+  "area_km2": 21,
+  "compounds": 2000,
+  "burned_year": 550,
+  "distance_km": 43,
+  "study_year": 2025
+ },
+ "caption": "One of the largest cities of the ancient Americas, and nobody alive knows what its people called it. In 2025 two researchers said they can begin to read the signs on its walls. Three clues: how many did you need?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#LostCity #Mexico #Archaeology #Pyramids #WeighItYourself",
+ "sources": "The Metropolitan Museum of Art, Teotihuacan · Hansen & Helmke 2025, Current Anthropology (doi:10.1086/737863) · University of Copenhagen",
+ "say_as": {
+  "Teotihuacan": "Tay-oh-tee-wah-kahn"
+ }
+}

@@ -1,0 +1,81 @@
+{
+ "id": "lake-nemi",
+ "code": "18.39",
+ "series": "Lost and Found",
+ "format": "LF",
+ "engine": "engine-lw",
+ "title": "They Drained a Lake to Find Caligula's Ships",
+ "hook": "They emptied the lake.",
+ "claim": "Who burned Caligula's giant ships in 1944?",
+ "verdict": "Mixed record",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "To find a Roman emperor's ships, they emptied a lake."
+  },
+  {
+   "say": "Lake Nemi, near Rome. Caligula had {2|two} giant ships on this small lake. The larger was {73|seventy-three} metres long. That is two thirds of a football pitch."
+  },
+  {
+   "say": "On board: hot and cold running water. And a lead pipe stamped with the emperor's own name."
+  },
+  {
+   "say": "The ships went down. For centuries people fished for them. In {1446|fourteen forty-six}, divers tore planks away with hooks."
+  },
+  {
+   "say": "Then Italy tried pumps. {40 million|Forty million} cubic metres of water, gone. In March {1929|nineteen twenty-nine}, the first ship broke the surface."
+  },
+  {
+   "say": "They built a museum around both ships. On the night of {31 May 1944|the thirty-first of May, nineteen forty-four}, with the war at the door, it burned."
+  },
+  {
+   "say": "Who did it? In {1944|nineteen forty-four}, a commission blamed German soldiers. In {2023|twenty twenty-three}, two historians blamed Allied shells: there were {4|four} big holes in the roof. Mixed record."
+  },
+  {
+   "say": "Almost everything turned to ash. Only the bronzes and a few burnt timbers survived. Should they have left the ships in the lake?"
+  }
+ ],
+ "shots": [
+  "HOOK and the most striking image: a round lake seen side on, the water line dropping fast; two enormous dark wooden hulls rise out of the mud as it falls. Huge text 'They emptied the lake.'",
+  "Map of central Italy, pin 'Lake Nemi', Rome marked about 30 km north-west. Then the two ships from above, side by side, over a faint football pitch outline (105 m): '73 m x 24 m' and '70 m x 20 m'.",
+  "Cutaway of a deck: a tap with red and blue water lines. Then a lead pipe in close-up with raised letters; label 'Property of Gaius Caesar Augustus Germanicus' and under it 'that is Caligula'.",
+  "Side view: two hulls asleep on the lake floor. Ropes with hooks come down from rafts and pull off a plank. Year label '1446'.",
+  "The method is the star: big pumps on the shore, water arching away through a pipe, the lake level gauge dropping '5 m' by the first ship. Counter 0 to 40,000,000 m3. Date stamp '28 March 1929'. People the size of ants beside the hull.",
+  "The museum: two long concrete halls side by side, one hull in each. Night sky, a glow in the windows. Date stamp '31 May 1944'. No people in danger, no gore.",
+  "Two case files side by side. File 1944: 'German soldiers, very probably on purpose'. File 2023: 'Allied artillery, by accident', with a roof plan showing four round holes. Verdict ladder at 'Mixed record'.",
+  "The two empty halls; the outline of each hull drawn in light on the floor, a bronze animal head in front. Question card: 'Raise them, or leave them in the lake?'"
+ ],
+ "geo": {
+  "lat": 41.713,
+  "lon": 12.702,
+  "label": "Lake Nemi",
+  "region": "near Rome, Italy"
+ },
+ "data": {
+  "ship1_m": [
+   73,
+   24
+  ],
+  "ship2_m": [
+   70,
+   20
+  ],
+  "first_try": 1446,
+  "water_m3": 40000000,
+  "first_ship_surfaced": "28 March 1929",
+  "level_drop_m_at_first_ship": 5,
+  "both_exposed": "10 June 1931",
+  "fire": "night of 31 May 1944",
+  "roof_holes": 4,
+  "football_pitch_m": 105,
+  "commission_1944": "German soldiers",
+  "study_2023": "Allied artillery, by accident"
+ },
+ "caption": "Italy pumped out a lake to reach two giant ships built for the emperor Caligula. They stood in a museum for a few years, then burned in a single night in 1944, and historians still argue about who did it. Should they have left the ships in the lake?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Caligula #AncientRome #Shipwreck #Italy #WeighItYourself",
+ "sources": "Altamura and Paolucci 2023, L'incendio delle navi di Nemi (Engramma 203) · Toson 2023, HPA 13 · Wikipedia, Nemi ships",
+ "say_as": {
+  "Nemi": "Neh-mee"
+ }
+}

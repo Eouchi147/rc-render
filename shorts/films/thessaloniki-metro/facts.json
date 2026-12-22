@@ -1,0 +1,84 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "Main line works began in 2006; first planned for 2012; opened 30 November 2024",
+   "source": "Wikipedia, Thessaloniki Metro (overview)",
+   "url": "https://en.wikipedia.org/wiki/Thessaloniki_Metro",
+   "quote": "(as summarised by the fetch tool) The main line's construction began in 2006. Line 1 was originally scheduled for 2012. Line 1 opened on 30 November 2024."
+  },
+  {
+   "claim": "The street lies 5.4 m down",
+   "source": "Wikipedia, Venizelou metro station (overview)",
+   "url": "https://en.wikipedia.org/wiki/Venizelou_metro_station",
+   "quote": "at 5.4 metres (18 ft) below ground level."
+  },
+  {
+   "claim": "Marble, columns, main avenue; shops and houses beside it",
+   "source": "Wikipedia, Venizelou metro station (overview)",
+   "url": "https://en.wikipedia.org/wiki/Venizelou_metro_station",
+   "quote": "Roman Thessaloniki's marble-clad and column-lined Decumanus Maximus (main east-west avenue)"
+  },
+  {
+   "claim": "In use from the 6th to the 14th century, so about 800 years",
+   "source": "YouGoCulture",
+   "url": "https://yougoculture.com/news/first-metro-network-ancient-monuments",
+   "quote": "from the 6th to the 14th century."
+  },
+  {
+   "claim": "A layer from the fire of 1917, with pharmacy bottles",
+   "source": "YouGoCulture",
+   "url": "https://yougoculture.com/news/first-metro-network-ancient-monuments",
+   "quote": "Pharmacy bottles from the 1917 fire layer."
+  },
+  {
+   "claim": "77 m of the street uncovered at Venizelou",
+   "source": "Archaeological Reports, Cambridge University Press",
+   "url": "https://www.cambridge.org/core/journals/archaeological-reports/article/5-archaeological-fieldwork-and-research-in-roman-macedonia-20142024/A00B3436AE230474277389B89A8A533B",
+   "quote": "(as summarised by the fetch tool) A 77-metre segment of the decumanus maximus was uncovered; 'impressively preserved'"
+  },
+  {
+   "claim": "Over 300,000 finds",
+   "source": "Greek Reporter, 3 Dec 2024",
+   "url": "https://greekreporter.com/2024/12/03/venizelou-thessaloniki-metro-station-museum-archaeology/",
+   "quote": "over 300,000 artifacts uncovered during its construction."
+  },
+  {
+   "claim": "50,000 coins, a headless Aphrodite, about 300 archaeologists",
+   "source": "Wikipedia, Thessaloniki Metro (overview)",
+   "url": "https://en.wikipedia.org/wiki/Thessaloniki_Metro",
+   "quote": "(as summarised by the fetch tool) a headless Aphrodite statue [and] 50,000 coins [and] About 300 archaeologists were employed."
+  },
+  {
+   "claim": "Tunnels sunk to 14 to 31 m",
+   "source": "Greek Reporter, 3 Dec 2024",
+   "url": "https://greekreporter.com/2024/12/03/venizelou-thessaloniki-metro-station-museum-archaeology/",
+   "quote": "to deeper depths ranging from 14 to 31 meters below ground level."
+  },
+  {
+   "claim": "Builder wanted to take the road apart, the city council wanted it in place; it went to the Council of State",
+   "source": "Wikipedia, Venizelou metro station (overview)",
+   "url": "https://en.wikipedia.org/wiki/Venizelou_metro_station",
+   "quote": "(as summarised by the fetch tool) Attiko Metro wanted to disassemble the road and reassemble it elsewhere. The City Council wanted the find to stay in situ. The case reached the Council of State"
+  },
+  {
+   "claim": "Delays: the finds and the financial crisis",
+   "source": "Wikipedia, Thessaloniki Metro (overview)",
+   "url": "https://en.wikipedia.org/wiki/Thessaloniki_Metro",
+   "quote": "(as summarised by the fetch tool) The page attributes them largely to archaeological finds and the Greek financial crisis."
+  },
+  {
+   "claim": "Archaeology: 188.5 million euros by 2023 against 15 million planned (picture only)",
+   "source": "Wikipedia, Thessaloniki Metro (overview)",
+   "url": "https://en.wikipedia.org/wiki/Thessaloniki_Metro",
+   "quote": "(as summarised by the fetch tool) Costs reached 188.5 million euros by 2023, against an original archaeological budget of 15 million"
+  }
+ ],
+ "unsure": [
+  "Start year: AP says construction began in 2003, the overview page 2006 for the main line; the film uses 2006.",
+  "Whether the street at Venizelou was never moved or was lifted and put back is told differently by different pages, so the film says only that you can see it there now.",
+  "The depth of the 1917 layer is not given anywhere read: no number on the ruler.",
+  "The topic title '18 years because of a road' is too simple: the money crisis also counted. Hence Mixed record."
+ ],
+ "overlap": "none in the catalogue. istanbul-yenikapi and mexico-city-under (batch 18) are other cities; this one's own point is the fight over keeping the street."
+}

@@ -1,0 +1,75 @@
+{
+ "id": "jerusalem-drain",
+ "code": "18.77",
+ "series": "Just In",
+ "format": "JI",
+ "engine": "engine-lw",
+ "title": "A Tunnel for Rain, Under Jerusalem",
+ "hook": "Soot arrows. 1867. Now an answer.",
+ "claim": "Did Jerusalem have a planned rainwater system about 2,800 years ago?",
+ "verdict": "Plausible",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Announced in December {2026|twenty twenty-six}: the stone tunnel under Jerusalem that nobody could explain."
+  },
+  {
+   "say": "Jerusalem, Palestine. Archaeologists have followed the channel for {156|a hundred and fifty-six} metres, along the old valley that runs through the middle of the city."
+  },
+  {
+   "say": "Stone walls. Great slabs for a roof. It is just {1.1|one point one} metres high. You would have to crawl."
+  },
+  {
+   "say": "Somebody did. In {1867|eighteen sixty-seven}, the British explorer Charles Warren crawled in. He could not say how old it was. His team's arrows, drawn in soot, are still there."
+  },
+  {
+   "say": "Now the answer: rain. The team says it was built by the early {8th|eighth} century BCE, to carry rainwater towards a great dam of about {800|eight hundred} BCE."
+  },
+  {
+   "say": "Careful. A royal project? A main street on top? Those are the excavators' ideas. The dates need checking by others."
+  },
+  {
+   "say": "So was this one planned system for a whole city? Plausible. Independent dates would help."
+  },
+  {
+   "say": "A soot arrow waited {159|a hundred and fifty-nine} years in the dark. Convinced, or too early to call?"
+  }
+ ],
+ "shots": [
+  "HOOK, signature image: a low stone tunnel seen from inside, huge roof slabs overhead, a lamp's glow, and on the slab a black arrow drawn in soot. Text 'Soot arrows. 1867.' then 'Now an answer.' Badge 'Just In'.",
+  "Map: pin label 'Jerusalem, Palestine' (no other country name anywhere on the map). Then a simple relief of the city from above with one valley line down the middle; the channel draws itself along it; counter 0 to 156 m.",
+  "Cross-section of the channel: two stone walls, a thick slab on top, inner size arrows '1.2 m wide' and '1.1 m high'; a standing adult outline beside it (1.7 m) that has to go down on hands and knees to fit.",
+  "1867: a man in Victorian clothes crawls with a candle, side view cutaway; he draws an arrow on the slab with soot. Tag 'Charles Warren, 1867'. The arrow stays while the scene fades to today's work lamp.",
+  "Rain falls on flat roofs, runs through small openings in the channel walls, flows along the floor and out towards a big stone dam holding a pool. Tags 'channel: by the early 8th century BCE', 'dam: 805 to 795 BCE'. Water in blue is the only strong colour.",
+  "Two columns: 'Found' (channel, 156 m; side openings; soot arrows) ticked, and 'Proposed' (royal project; main street above; one system with the dam) with open circles. Small note 'published in 'Atiqot 122, 2026, the excavators' own journal'.",
+  "Verdict ladder on 'Plausible'. Question: 'One planned rain system?' Sub lines: 'Channel and dam: similar dates.' 'Next: independent dates.'",
+  "The soot arrow again, close, lamp light moving over it, a counter 1867 to 2026 = 159 years. Question card: 'Convinced, or too early?'"
+ ],
+ "geo": {
+  "lat": 31.7745,
+  "lon": 35.2355,
+  "label": "Jerusalem",
+  "region": "Palestine"
+ },
+ "data": {
+  "announced": "17 December 2026 (report), first published in the excavators' journal in December 2026",
+  "by": "Yiftah Shalev, Efrat Bocher and Yuval Gadot",
+  "published": "'Atiqot 122 (2026)",
+  "length_m": 156,
+  "width_m": 1.2,
+  "height_m": 1.1,
+  "built": "no later than the early 8th century BCE",
+  "in_use_until": "586 BCE (apparently)",
+  "dam_date": "805 to 795 BCE",
+  "warren_year": 1867,
+  "warren_crawled_m": 183,
+  "years_waiting": 159
+ },
+ "caption": "In 1867 an explorer crawled into a stone tunnel under Jerusalem, Palestine, left arrows drawn in soot, and could not say what it was. In December 2026 archaeologists announced an answer: a channel for rain, built about 2,800 years ago. Are you convinced, or is it too early to call?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Jerusalem #Palestine #Archaeology #JustIn #WeighItYourself",
+ "sources": "Domesticating Jerusalem's Central Valley, 'Atiqot 122 (2026) · Archaeology Wiki, 17 Dec 2026 · Archaeology News Online Magazine, Dec 2026",
+ "say_as": {
+  "BCE": "B C E"
+ }
+}

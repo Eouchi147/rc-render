@@ -1,0 +1,81 @@
+{
+ "id": "atlit-yam",
+ "code": "18.32",
+ "series": "Lost and Found",
+ "format": "LF",
+ "engine": "engine-lw",
+ "title": "A Village Drowned 8,000 Years Ago. Its Well Is Still There.",
+ "hook": "A village under the sea.",
+ "claim": "Do the skeletons of Atlit Yam hold the oldest confirmed case of tuberculosis?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "There is a village on the floor of the Mediterranean, with its houses, its dead, and a stone well."
+  },
+  {
+   "say": "Atlit Yam, off the coast of Palestine. People built it about {9,000|nine thousand} years ago, when the sea was lower and this was dry land."
+  },
+  {
+   "say": "They farmed, kept cattle, and fished. Divers have counted more than {6,000|six thousand} fish remains. Nearly all of them grey triggerfish."
+  },
+  {
+   "say": "Then the sea climbed. Salt water may have reached the well first. No fresh water, no village."
+  },
+  {
+   "say": "In {1984|nineteen eighty-four}, marine archaeologist Ehud Galili was looking for shipwrecks. He found houses instead, about ten metres down."
+  },
+  {
+   "say": "In two of the skeletons, a woman and a baby, scientists found traces of tuberculosis. Its DNA. Its waxy fats. After thousands of years in the sea."
+  },
+  {
+   "say": "The oldest confirmed case? Strong evidence. When the study came out, in {2008|two thousand and eight}, no older one had been proved by molecules."
+  },
+  {
+   "say": "Seven standing stones still wait down there, in a half circle, in the green light. What do you think they were for?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail: blue water seen from the side, light falling from the surface; on the sand below, low stone house walls and the dark round mouth of a well. A diver hangs above the well for scale. Hook text huge: 'A village under the sea.' Badge 'Lost and Found'.",
+  "Map: eastern Mediterranean coast, pin at 32.711 N, 34.935 E, label 'Atlit Yam, off the coast of Palestine'. Never write any other country name. Then a side view of the coast: today's sea level line and a lower dashed line, the village standing dry between them; label 'about 9,000 years ago: dry land'.",
+  "Village life in side view: stone houses, a cow, a grain plot, a man with a fishing line. Count 0 to 6,000, unit line 'fish remains found'. One grey triggerfish large (deep flat body, spine on the back), label 'grey triggerfish: about 92%'.",
+  "Cutaway of the well: a stone-lined shaft 1.5 m wide and 5.5 m deep (a person 1.7 m tall beside it for scale), fresh water at the bottom in light blue. The sea line climbs at the side; a darker salt wedge creeps through the ground into the well. Labels: 'well, 5.5 m deep', 'salt water creeps in'. Then the sea covers everything.",
+  "1984: a diver with a lamp following the seabed, a dotted search line; expected thing as a ghost outline (a ship), found thing solid (house walls). Depth ruler 0 to 12 m with the band 8 to 12 m lit, label '8 to 12 m down, 300 to 500 m offshore'. Label 'Ehud Galili'.",
+  "Two simple resting outlines, a large and a small one, drawn as quiet shapes, no detail: labels 'woman, about 25' and 'baby, about 12 months'. Two test panels light up in turn: 'DNA of the bacterium' (a helix) and 'fats from its cell wall' (wavy lines).",
+  "Verdict ladder. Question: 'The oldest confirmed case?' Answer: Strong evidence. Sub line: 'Confirmed by DNA and fats, PLoS ONE 2008.'",
+  "THE CLOSING IMAGE: seven tall stones in a half circle on the seabed, light rays from above, each labelled once '600 kg'. Closing question card: 'What were the stones for?'"
+ ],
+ "geo": {
+  "lat": 32.7108,
+  "lon": 34.9352,
+  "label": "Atlit Yam",
+  "region": "off the coast of Palestine"
+ },
+ "data": {
+  "age_years_ago": "9,250 to 8,160",
+  "depth_m": "8 to 12",
+  "offshore_m": "300 to 500",
+  "area_ha": 6,
+  "well_depth_m": 5.5,
+  "well_width_m": 1.5,
+  "standing_stones": 7,
+  "stone_weight_kg": 600,
+  "fish_remains": 6000,
+  "triggerfish_pct": 92,
+  "found_year": 1984,
+  "found_by": "Ehud Galili",
+  "tb_study": 2008,
+  "tb_people": [
+   "woman, about 25",
+   "infant, about 12 months"
+  ]
+ },
+ "caption": "A stone age village lies about 10 metres under the sea off the coast of Palestine, with its houses, its graves and its well. In 2008, two of its skeletons gave the oldest case of tuberculosis confirmed by molecules at the time. Seven standing stones are still down there. What do you think they were for?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AtlitYam #Palestine #UnderwaterArchaeology #StoneAge #WeighItYourself",
+ "sources": "Hershkovitz et al. 2008, PLoS ONE (doi:10.1371/journal.pone.0003426) · Atlit Yam excavations (Galili et al.)",
+ "say_as": {
+  "Atlit": "Ahtleet",
+  "Galili": "Gah-lee-lee"
+ }
+}

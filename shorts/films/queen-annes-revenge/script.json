@@ -1,0 +1,82 @@
+{
+ "id": "queen-annes-revenge",
+ "code": "18.62",
+ "series": "Two Truths, One Lie",
+ "format": "TL",
+ "engine": "engine-lw",
+ "title": "Blackbeard's Ship: Two Truths and a Lie",
+ "hook": "One of these is false.",
+ "claim": "Which famous fact about the ship of Blackbeard is false?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Three facts about Blackbeard's ship. One of them is false. Can you spot it?"
+  },
+  {
+   "say": "Fact one. On board was a syringe for squirting mercury into the last place a sailor wants it."
+  },
+  {
+   "say": "Fact two. Divers found his treasure on the wreck: chests packed with gold coins."
+  },
+  {
+   "say": "Fact three. Pages from a book about a voyage around the world were stuffed inside one of the cannons."
+  },
+  {
+   "say": "Which is the lie? Three. Two. One."
+  },
+  {
+   "say": "The treasure. No chest. The gold so far is about {17,000|seventeen thousand} tiny flakes. Together, they weigh as much as {5|five} sheets of paper."
+  },
+  {
+   "say": "The syringe and the book? Established. Mercury was the treatment for the great pox. And {16|sixteen} scraps of paper from the cannon matched a book printed in {1712|seventeen twelve}."
+  },
+  {
+   "say": "One more truth, rarely told. Before the pirates took her, this ship carried {1,265|one thousand two hundred and sixty-five} enslaved Africans across the ocean."
+  },
+  {
+   "say": "Three facts, one lie. Which one did you pick?"
+  }
+ ],
+ "shots": [
+  "HOOK and thumbnail: a big three-masted pirate ship with 40 gunports at dusk, black flag. Huge text 'One of these is false.' A small tag 'ONE IS FALSE' stays on screen until the reveal.",
+  "Statement card 1: 'A mercury syringe'. A slim metal syringe with a curved nozzle, silver beads of mercury rolling off the tip. A sailor silhouette crosses his legs (gentle humour, nothing explicit).",
+  "Statement card 2: 'Chests of gold'. A classic open chest spilling coins on the sea bed, in warm light.",
+  "Statement card 3: 'A book in a cannon'. A small cannon with torn printed pages sticking out of the back chamber.",
+  "The three cards stacked, numbered 1, 2, 3. Countdown ring.",
+  "Card 2 gets a FALSE stamp. The chest melts away to a small pinch of gold flakes in a dish on a scale: '25 grams'. On the other pan: 5 sheets of A4 paper. Label 'all the gold so far: almost 17,000 flakes'.",
+  "Verdict ladder at 'Established'. Left: the syringe, label 'for the great pox (syphilis)'. Right: 16 dark paper scraps float into place over a printed page, title 'A Voyage to the South Sea, 1712'.",
+  "Tone drops. The ship turns pale and loses the black flag: name 'La Concorde'. 1,265 small lights cross from West Africa to the Caribbean on a map. Hold two seconds in quiet, no joke, no gold.",
+  "The three cards again, card 2 greyed out with its FALSE stamp. Question card: 'Which one did you pick?' with 1, 2, 3."
+ ],
+ "geo": {
+  "lat": 34.69,
+  "lon": -76.69,
+  "label": "Beaufort Inlet",
+  "region": "North Carolina, USA"
+ },
+ "data": {
+  "statements": [
+   "A syringe for mercury was on board",
+   "Divers found chests of gold coins",
+   "Book pages were stuffed in a cannon"
+  ],
+  "lie_index": 1,
+  "lie_note": "lie_index counts from 0; the second statement is the false one",
+  "lost": 1718,
+  "found": 1996,
+  "paper_scraps": 16,
+  "book": 1712,
+  "enslaved": 1265,
+  "gold_flakes": 17000,
+  "gold_grams": 25,
+  "depth_m": 8.5,
+  "guns_found": 30,
+  "former_name": "La Concorde"
+ },
+ "caption": "A mercury syringe, chests of gold, and pages of a book stuffed in a cannon: three facts about Blackbeard's ship, the Queen Anne's Revenge, and one of them is false. The lie is the treasure chests: the wreck has given up only 25 grams of gold flakes. Which one did you pick?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Blackbeard #Pirates #Shipwreck #TwoTruthsOneLie #WeighItYourself",
+ "sources": "Queen Anne's Revenge Project, North Carolina (qaronline.org) · NC Department of Natural and Cultural Resources, 4 Jan 2018 · Archaeology magazine, 2015",
+ "say_as": {}
+}

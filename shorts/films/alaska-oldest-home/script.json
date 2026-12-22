@@ -1,0 +1,86 @@
+{
+ "id": "alaska-oldest-home",
+ "code": "18.74",
+ "series": "Just In",
+ "format": "JI",
+ "engine": "engine-lw",
+ "title": "The Oldest Home in the Americas Is a Stain in the Soil",
+ "hook": "The oldest home in the Americas?",
+ "claim": "Has the oldest home in the Americas been found in Alaska?",
+ "verdict": "Plausible",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Announced in October {2026|twenty twenty-six}: the oldest home yet found in the Americas. It was smaller than a parking space."
+  },
+  {
+   "say": "A ridge above the Tanana River, in Alaska. Kelly Graf of the University of Kansas led the dig. Two Alaska Native elders are co-authors."
+  },
+  {
+   "say": "What they found: stained soil about {3|three} metres long, the mark of a wooden post, and a hearth. Age: about {13,800|thirteen thousand eight hundred} years."
+  },
+  {
+   "say": "Nearby: a big earth oven, and more than {80,000|eighty thousand} finds. Other early camps were quick hunting stops. Here, people stayed."
+  },
+  {
+   "say": "Now the caution. No walls survive. No roof. Graf herself only says it is probably the earliest."
+  },
+  {
+   "say": "What would settle it? More houses of the same age. The team was still digging this year."
+  },
+  {
+   "say": "So, the oldest home in the Americas? Plausible. The study is published and dated. The house is a shape in the dirt."
+  },
+  {
+   "say": "The elders gave this place its name. It means: they were there. Would you call it a home? Tell us."
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail: night on a treeless ridge, a small tent-like shelter of poles and hides glowing from a fire inside, a huge valley and mountains behind. Text 'The oldest home in the Americas?' Tag 'ANNOUNCED OCT 2026'. Badge 'Just In'. A dashed rectangle of a parking space (4.8 x 2.4 m) laid over the shelter (3 x 2 m) for size.",
+  "Locator map of Alaska: pin near Nenana on the Tanana River, Fairbanks marked as the nearest city; label 'Shég' Xdaltth'í''. Name card: 'Kelly Graf, University of Kansas'. Second card: 'Two Alaska Native elders, co-authors'.",
+  "Plan view of the dig: a dark oval stain with a dimension line 'about 3 m' by '1.5 to 2 m', a round post mark, a small pit, a hearth of glowing charcoal. Counter to '13,800 years'.",
+  "Same plan, wider: a large earth oven full of charcoal and bones; around it dots for finds, counter to 80,000. A stone anvil with bison bones beside the shelter. Label 'a base camp, not a stopover'.",
+  "THE STRIKING IMAGE: the glowing shelter fades until only the stain, the post mark and the hearth are left on the ground. Labels: 'no walls', 'no roof'. Quote chip: 'probably' (Kelly Graf).",
+  "Three empty dashed outlines like the first, with question marks, on neighbouring ridges; chip 'digging went on in 2026'.",
+  "Verdict ladder: Plausible. Question: 'The oldest home in the Americas?' Sub lines: 'Published, peer reviewed, dated.' 'But the house is a shape in the dirt.'",
+  "The ridge at dawn, empty; the name appears: 'Shég' Xdaltth'í'' and under it 'they were there'. Closing question card: 'Would you call it a home?'"
+ ],
+ "geo": {
+  "lat": 64.55,
+  "lon": -149.1,
+  "label": "Shég' Xdaltth'í'",
+  "region": "near Nenana, Alaska, USA"
+ },
+ "data": {
+  "announced": "14 October 2026",
+  "by": "Kelly Graf, Ted Goebel and colleagues, University of Kansas, with local Native elders",
+  "published": "Science Advances (doi:10.1126/sciadv.aeh0802)",
+  "age_years": 13800,
+  "later_layers_years": [
+   13000,
+   12700
+  ],
+  "dwelling_m": [
+   3,
+   1.75
+  ],
+  "parking_space_m": [
+   4.8,
+   2.4
+  ],
+  "finds": 80000,
+  "name_meaning": "they were there",
+  "features": [
+   "stained floor",
+   "post mark",
+   "small pit",
+   "hearth",
+   "earth oven",
+   "stone anvil with bison bones"
+  ]
+ },
+ "caption": "Archaeologists in Alaska think they have found the oldest home in the Americas: a shelter smaller than a parking space, about 13,800 years old. What is left is a stain, a post mark and a hearth, and local Native elders named the site 'they were there'. Would you call it a home?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Alaska #IceAge #Archaeology #FirstAmericans #WeighItYourself",
+ "sources": "Graf et al. 2026, Science Advances (doi:10.1126/sciadv.aeh0802) · University of Kansas release, 14 Oct 2026 · Alaska Public Media, 11 Nov 2026 · Live Science, Oct 2026"
+}

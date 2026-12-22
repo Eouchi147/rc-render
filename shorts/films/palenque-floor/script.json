@@ -1,0 +1,82 @@
+{
+ "id": "palenque-floor",
+ "code": "18.98",
+ "series": "Found by Accident",
+ "format": "AC",
+ "engine": "engine-lw",
+ "title": "The Floor Had Finger Holes. A King Was Under It.",
+ "hook": "The floor had finger holes.",
+ "claim": "Was the man under the pyramid at Palenque King Pakal?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A stone floor in the jungle had finger holes in it. Under that floor lay a king."
+  },
+  {
+   "say": "Palenque, Mexico, late {1940s|nineteen forties}. In a temple on top of a pyramid, archaeologist Alberto Ruz looks down. One slab has two rows of holes, plugged with stone."
+  },
+  {
+   "say": "He lifts it. Under it is a staircase, going down into the pyramid. And somebody filled it with rubble, on purpose, right up to the top."
+  },
+  {
+   "say": "Clearing it took four seasons. {25|Twenty-five} metres down, in June {1952|nineteen fifty-two}, they reached the bottom."
+  },
+  {
+   "say": "A vaulted room. A huge stone coffin, under a carved lid of about five tonnes. Inside lay a man in a mask of green jade."
+  },
+  {
+   "say": "It changed what people thought a Maya pyramid was. Not only a platform for a temple. Also a royal tomb."
+  },
+  {
+   "say": "Was he King Pakal? Strong evidence. The carvings say Pakal died at about {80|eighty}. The first bone study said forty years too young. A later team said eighty fits."
+  },
+  {
+   "say": "Plenty of people had walked over that slab. One man looked down. Would you have noticed the holes?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail and most striking image: a floor of stone slabs seen from above in warm lamp light; one slab has two neat rows of round holes; two fingers of a hand reach into one of them; green light leaks up from the gaps. Hook text huge: 'The floor had finger holes.' Badge 'Found by Accident'.",
+  "Map of Mexico: pin at 17.484 N, 92.046 W, label 'Palenque, Mexico'. Then the pyramid in side view, stepped, a small temple on top, a man with a lamp inside it; label 'Alberto Ruz, late 1940s'. Zoom to the slab: holes, each closed by a round stone plug that pops out.",
+  "Cutaway of the pyramid (the picture that carries the film): under the temple floor a vaulted stair runs down, turns once, and runs down again. It is packed with grey rubble; buckets of it go up.",
+  "The rubble empties from the cutaway step by step while a depth ruler counts to 25, unit line 'metres down'. 'Four seasons' as four tally marks. At the bottom a chamber lights up. Date stamp '15 June 1952'.",
+  "A vaulted chamber (9 m long, 4 m wide, 7 m high), a carved stone coffin that fills much of it, a person beside it for scale; the lid lifts on jacks, label 'about 5 tonnes, 3.8 by 2.2 m'. Then a face mask made of many small green stone pieces with white eyes; label 'jade mask'. No bones shown.",
+  "Two small pyramids side by side: left label 'what experts said: a base for a temple', right label 'what Ruz found: a tomb inside'. The right one shows its hidden stair in green.",
+  "Verdict ladder. Question: 'Is it King Pakal?' Answer: Strong evidence. Sub lines: 'Carvings: about 80.' 'First bone study: about 40.' 'Later team: 80 fits.'",
+  "The temple floor again, bare feet of many people crossing the slab as faint footprints; one lamp stops at the holes. Closing question card: 'Would you have noticed the holes?'"
+ ],
+ "geo": {
+  "lat": 17.4839,
+  "lon": -92.0464,
+  "label": "Palenque",
+  "region": "Chiapas, Mexico"
+ },
+ "data": {
+  "year_slab": "1948 (some accounts 1949)",
+  "date_tomb": "15 June 1952",
+  "depth_m": 25,
+  "seasons": 4,
+  "lid_tonnes": 5,
+  "lid_m": [
+   3.8,
+   2.2
+  ],
+  "chamber_m": [
+   9,
+   4,
+   7
+  ],
+  "mask_pieces": "about 200",
+  "pakal": "603 to 683 CE",
+  "found_by": "Alberto Ruz Lhuillier"
+ },
+ "caption": "An archaeologist noticed two rows of holes in a temple floor at Palenque, Mexico. He lifted the slab and found a staircase packed with rubble. Four seasons of digging later, in 1952, he reached a king in a jade mask. Would you have noticed the holes?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Palenque #Maya #Mexico #Archaeology #WeighItYourself",
+ "sources": "Mesoweb Reports, Advanced Age Confirmed for Pakal of Palenque (Tiesler and team) · Tiesler & Cucina 2006, Janaab' Pakal of Palenque",
+ "say_as": {
+  "Palenque": "Pah-len-keh",
+  "Pakal": "Pah-kahl",
+  "Ruz": "Rooss"
+ }
+}

@@ -4,46 +4,76 @@
  "series": "Wreck Dive",
  "format": "WD",
  "engine": "engine-lw",
- "title": "A King's Dragon Ship, Only 10 Metres Down",
+ "title": "The King's Saffron Still Smells After 527 Years Under Water",
  "hook": "A king's ship. Guess the depth.",
  "claim": "Is Gribshunden the best preserved ship from the age of Columbus?",
  "verdict": "Strong evidence",
  "narrator": "f",
  "mood": "tense",
  "beats": [
-  {"say": "A king's warship from the age of Columbus lies off Sweden. Guess how deep."},
-  {"say": "Summer, {1495|fourteen ninety-five}. King Hans of Denmark sails for a summit in Sweden on his flagship, Gribshunden. He goes ashore. Fire breaks out. She sinks at anchor."},
-  {"say": "The answer: about {10|ten} metres. A three-storey house would reach the surface. Local divers knew the wreck for decades. Nobody knew whose it was."},
-  {"say": "Baltic water has no shipworm, so the oak survives. In {2015|twenty fifteen}, divers raised the figurehead: a sea monster with a man in its jaws."},
-  {"say": "Then the surprise: the king's spice rack. Saffron, ginger, cloves and peppercorns, five hundred years under water, and still recognisable."},
-  {"say": "What nobody knows is how the fire started. The few written accounts are short, and they do not say."},
-  {"say": "So is this the best preserved ship of Columbus's time? Strong evidence. Nothing else this complete, from those same years, has been found."},
-  {"say": "A dragon, a king and a pinch of saffron, ten metres down. What would you want them to bring up next?"}
+  {
+   "say": "A king's warship from the age of Columbus lies off Sweden. Guess how deep."
+  },
+  {
+   "say": "Summer, {1495|fourteen ninety-five}. King Hans of Denmark sails for a summit, hoping the Swedes will elect him king too. While he is ashore, his flagship, Gribshunden, goes down at anchor."
+  },
+  {
+   "say": "About {10|ten} metres. A three-storey house. A local diving club found her in the {1970s|nineteen seventies}, not knowing whose she was."
+  },
+  {
+   "say": "The Baltic is not salty enough for shipworm, so her oak survives. In {2015|twenty fifteen}, divers raised the figurehead: a sea monster with a person in its jaws."
+  },
+  {
+   "say": "Then, the king's spices. Ginger. Cloves. Pepper. And saffron that still smells, after {527|five hundred and twenty-seven} years under water."
+  },
+  {
+   "say": "Now the puzzle. Old documents say fire and an explosion sank her. In {2022|twenty twenty-two}, the archaeologists said they had seen no sign of either."
+  },
+  {
+   "say": "So is she the best preserved ship of Columbus's time? Strong evidence. That is Lund University's claim, and they are the ones digging her."
+  },
+  {
+   "say": "A monster, a king and a pinch of saffron, ten metres down. What should they bring up next?"
+  }
  ],
  "shots": [
   "HOOK at the surface: calm Baltic, small rocky islands, the depth gauge on the left with a scale that runs to thousands of metres, its marker waiting at 0. Hook text 'A king's ship. Guess the depth.' Badge 'Wreck Dive'. A ghost outline of a late medieval warship with fore and stern castles under the waterline.",
-  "The ship afloat (a carvel-built warship with high castles and three masts, about 35 m long), a royal pennant, the year 1495 counting up. Labels: 'Gribshunden', 'flagship of King Hans of Denmark', 'off Ronneby'. On 'Fire breaks out' flames rise amidships; on 'sinks at anchor' she slides under, the anchor cable still taut. Small locator map: pin at 56.13 N, 15.30 E, label 'Ronneby, Sweden (then Denmark)'.",
-  "THE GAG OF THE FILM: the gauge starts down as if for a deep dive, and stops almost at once at 10 m. Count 0 to 10, unit line 'metres'. Beside it a three-storey house drawn to scale on the seabed with its roof at the surface. Then a diver silhouette over timbers, label 'known to local divers since the 1970s, identified in 2013'.",
-  "Seabed at 10 m: oak frames and planks standing out of the silt, no shipworm holes (a crossed-out worm with the label 'no shipworm in the Baltic'). Then the figurehead rises on a lifting strap: a long carved timber ending in a monster's head with a small human figure in its jaws. Year 2015. Label 'figurehead, raised 2015'.",
-  "A wooden spice box layout, four compartments, each filling as its word is said: 'saffron' (red threads), 'ginger', 'cloves', 'peppercorns'. Header 'the king's spice rack'. Source tag 'Larsson and Foley 2023, PLOS ONE'. Number '500 years under water'.",
-  "The burning ship again as a dark silhouette with a question mark in the flames; two short torn manuscript strips to stand for the written accounts. Text: 'How did the fire start? Not recorded.'",
-  "Verdict ladder. Question: 'The best preserved ship of Columbus's time?' Answer: Strong evidence. Sub lines: 'Built about 1485.' and 'Nothing else this complete.'",
+  "The ship afloat (a carvel-built warship with high castles and three masts, about 32 m long), a royal pennant, the year 1495 counting up. Labels: 'Gribshunden', 'flagship of King Hans of Denmark'. A dotted course from Denmark towards 'Kalmar: the summit', stopping at 'Ronneby'. A small boat rows the king ashore; then the ship slides under, the anchor cable still taut. Small locator map: pin at 56.13 N, 15.30 E, label 'Ronneby, Sweden (then Denmark)'.",
+  "THE GAG OF THE FILM: the gauge starts down as if for a deep dive, and stops almost at once at 10 m. Count 0 to 10, unit line 'metres'. Beside it a three-storey house drawn to scale on the seabed with its roof at the surface. Then a diver silhouette over timbers, label 'found by a local diving club, 1970s'.",
+  "Seabed at 10 m: oak frames and planks standing out of the silt, no shipworm holes (a crossed-out worm with the label 'too fresh for shipworm'). Then the figurehead rises on a lifting strap: a long carved timber ending in a monster's head (lion ears, crocodile mouth) with a small human figure in its jaws. Year 2015. Label 'figurehead, raised August 2015'.",
+  "A wooden spice box, four compartments, each filling as its word is said: 'ginger', 'cloves', 'pepper', 'saffron' (red threads, last and biggest, with scent lines rising). Header 'the king's spices'. Count 0 to 527, unit line 'years under water'. Source tag 'Larsson and Foley 2023, PLOS ONE'. The film's most striking image.",
+  "Split frame. Left: an old document with the words 'fire' and 'explosion' and a small drawing of the ship in flames. Right: a clean oak timber under a diver's lamp, label 'no sign of either (2022)'. A question mark between them.",
+  "Verdict ladder. Question: 'The best preserved ship of Columbus's time?' Answer: Strong evidence. Sub line: 'Lund University: the best in the world.'",
   "The wreck on the seabed with the three objects lit one by one: the monster figurehead, a small crown, saffron threads. Depth tag '10 m'. Closing question card: 'What should they bring up next?'"
  ],
- "geo": {"lat": 56.13, "lon": 15.3, "label": "Gribshunden", "region": "Ronneby, Sweden"},
+ "geo": {
+  "lat": 56.13,
+  "lon": 15.3,
+  "label": "Gribshunden",
+  "region": "Ronneby, Sweden"
+ },
  "data": {
   "depth_m": 10,
   "year_lost": 1495,
-  "year_found": "known to local divers since the 1970s; archaeologists told about 2000; identified as Gribshunden in 2013",
-  "length_m": "about 35",
-  "found_by": "local sport divers; studied by Blekinge Museum, Lund University and partners",
-  "built": "about 1485",
+  "year_found": "1970s, by a local diving club; tentatively identified in 2002",
+  "length_m": "about 32 (estimate); wreck site about 30 by 10 m",
+  "found_by": "local diving club; studied by Lund University and partners",
+  "built": "1485, probably in the Low Countries",
   "figurehead_raised": 2015,
-  "spices": ["saffron", "ginger", "cloves", "peppercorns"],
-  "compare": "a three-storey house (about 10 m) would reach the surface"
+  "spices": [
+   "ginger",
+   "cloves",
+   "pepper",
+   "saffron"
+  ],
+  "saffron_ml": 450,
+  "years_under_water": 527,
+  "compare": "a three-storey house is about 10 m tall"
  },
- "caption": "A Danish king's flagship from the age of Columbus burned and sank in 1495, and it lies only about 10 metres down off Sweden. Divers have raised its sea monster figurehead and found the king's saffron, ginger and cloves. What would you want them to bring up next?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "caption": "A Danish king's flagship from the age of Columbus sank in 1495, and it lies only about 10 metres down off Sweden. Divers have raised her sea monster figurehead and found the king's saffron, which still smells. What would you want them to bring up next?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#Shipwreck #Gribshunden #Baltic #Medieval #WeighItYourself",
- "sources": "Larsson & Foley 2023, PLOS ONE (doi:10.1371/journal.pone.0281010) · Blekinge Museum · Lund University",
- "say_as": {"Gribshunden": "Grips-hoon-den"}
+ "sources": "Larsson & Foley 2023, PLOS ONE (doi:10.1371/journal.pone.0281010) · Lund University, 16 Sep 2022",
+ "say_as": {
+  "Gribshunden": "Grips-hoon-den"
+ }
 }

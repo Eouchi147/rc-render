@@ -1,0 +1,91 @@
+{
+ "id": "seuthopolis",
+ "code": "18.85",
+ "series": "Your Call",
+ "format": "FK",
+ "engine": "engine-lw",
+ "title": "Should Bulgaria Drain a Ring in a Lake?",
+ "hook": "A dry city inside a lake?",
+ "claim": "Is there a Thracian royal city under Koprinka lake?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "A king's city lies at the bottom of a lake in Bulgaria. One architect wants to build a wall around it, and pump the water out."
+  },
+  {
+   "say": "Seuthopolis, capital of the Thracian king Seuthes the Third, {2,300|two thousand three hundred} years old. Found in {1948|nineteen forty-eight} during dam works. They had six years to dig. Then came the lake."
+  },
+  {
+   "say": "Side one: build the ring. A wall {420|four hundred and twenty} metres across. The city dry inside, {20|twenty} metres below the lake. You arrive by boat."
+  },
+  {
+   "say": "Side two: leave it. The ring would cost at least {50 million|fifty million} euros. The walls are only knee high, and the mud is protecting them."
+  },
+  {
+   "say": "Side three: copy it. Rebuild a street on the shore, and let the real city sleep."
+  },
+  {
+   "say": "Where is it today? Architect Zheko Tilev proposed the ring in {2005|two thousand and five}. We found no sign that building has started."
+  },
+  {
+   "say": "Is the city really down there? Established. It was fully dug before the water came."
+  },
+  {
+   "say": "One: ring. Two: leave it. Three: copy it. Your call. Which number?"
+  }
+ ],
+ "shots": [
+  "HOOK, signature image: a calm blue lake among green hills, and in the middle of it a perfect round hole with a wall, the water held back, a small stone city dry at the bottom in sunlight. Text 'A dry city inside a lake?' Badge 'Your Call'.",
+  "Map pin 'Koprinka lake, near Kazanlak, Bulgaria'. A bronze-coloured royal head in profile, name tag 'Seuthes III'. Then: diggers and a half-built dam, tag '1948'; a five-sided city wall and its streets are drawn in chalk lines while a '6 years' clock runs; blue water slides over it, depth tag '20 m'.",
+  "Card 1 'BUILD THE RING': cross-section of the lake with the ring wall; size arrows '420 m across', '20 m of water'; a little boat docks at the rim, visitors go down in a lift; the Colosseum outline (188 m long) fits inside twice for scale.",
+  "Card 2 'LEAVE IT': low walls, knee high beside a standing person (60 to 70 cm), under a blanket of soft mud and still water, a fish passing; beside it a stack of coins tagged '50 million euros or more'.",
+  "Card 3 'COPY IT': on the shore a rebuilt street of low houses with tiled roofs and visitors; under the lake the original in faint outline.",
+  "The architect's model of the ring on a table; calendar pages flip from 2005; the model stays a model; tag 'Proposed 2005'; an empty construction sign on the shore.",
+  "Verdict ladder on 'Established'. Question: 'Is the city down there?' Beside it the excavation plan: walls, a grid of streets, a small fortified corner tagged 'royal residence'.",
+  "The three cards side by side with big numbers 1, 2, 3 over the lake at dusk; question card: 'Your call: 1, 2 or 3?'"
+ ],
+ "geo": {
+  "lat": 42.617,
+  "lon": 25.306,
+  "label": "Seuthopolis",
+  "region": "Koprinka reservoir, Bulgaria"
+ },
+ "data": {
+  "sides": [
+   {
+    "n": 1,
+    "name": "Build the ring",
+    "case": "See a king's city dry, in its real place, and bring visitors"
+   },
+   {
+    "n": 2,
+    "name": "Leave it",
+    "case": "At least 50 million euros; walls only 60 to 70 cm high; mud protects them"
+   },
+   {
+    "n": 3,
+    "name": "Copy it",
+    "case": "Rebuild on the shore and leave the original under water"
+   }
+  ],
+  "ring_m": 420,
+  "water_depth_m": 20,
+  "found": 1948,
+  "dug_until": 1953,
+  "proposed": 2005,
+  "cost_eur_min": 50000000,
+  "ruin_height_cm": "60 to 70",
+  "city_ha": 5,
+  "city_wall_m": 890,
+  "city_wall_shape": "five sides"
+ },
+ "caption": "A Thracian king's city lies at the bottom of a lake in Bulgaria. An architect wants to put a ring wall 420 metres across around it and pump it dry. Build the ring, leave it, or copy it on the shore? Your call: 1, 2 or 3.\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Seuthopolis #Bulgaria #Thracians #LostCity #WeighItYourself",
+ "sources": "Archaeology in Bulgaria, 9 Sept 2015 · Seuthopolis, overview (citing the Princeton Encyclopedia of Classical Sites)",
+ "say_as": {
+  "Seuthopolis": "Soo-thop-olis",
+  "Seuthes": "Soo-theez"
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "id": "merv",
+ "code": "18.59",
+ "series": "Pick One",
+ "format": "VS",
+ "engine": "engine-lw",
+ "title": "The Biggest City on Earth in 1150: Pick One",
+ "hook": "1150. Which city was bigger?",
+ "claim": "Was Merv the largest city in the world around 1150?",
+ "verdict": "Mixed record",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "The year is {1150|eleven fifty}. Two cities fight for the title of biggest on Earth: Merv, or Constantinople. Pick now."
+  },
+  {
+   "say": "Merv. A desert oasis on the Silk Road, in today's Turkmenistan. One visitor counted ten great libraries."
+  },
+  {
+   "say": "Constantinople. Capital of the Byzantine Empire, on the water between Europe and Asia. Today we call it Istanbul."
+  },
+  {
+   "say": "Locked in? Three. Two. One."
+  },
+  {
+   "say": "Merv. In the most quoted list, by the historian Tertius Chandler, it takes the crown with {200,000|two hundred thousand} people. A few years later, Constantinople has it."
+  },
+  {
+   "say": "But nobody was counting heads. These are estimates, and other scholars crown other cities. One gives Baghdad a million people."
+  },
+  {
+   "say": "So was Merv really number one? Mixed record."
+  },
+  {
+   "say": "In {1221|twelve twenty-one} it opened its gates to the Mongols, and the city was destroyed. Most people have never heard its name. Did you get it? Be honest."
+  }
+ ],
+ "shots": [
+  "HOOK: split screen, two skylines at night facing each other, left sand-coloured with a blue dome, right on the water with a great shallow dome; a gold crown hangs between them and tips left and right. Text '1150. Which city was bigger?' Badge 'Pick One'. Two buttons 'MERV' and 'CONSTANTINOPLE'.",
+  "Card A 'MERV': desert plain, a ring of mud brick walls, canals, camel caravan arriving, one tall square domed mausoleum; ten small book-stack icons light up, tag '10 great libraries'. Small locator pin: Turkmenistan.",
+  "Card B 'CONSTANTINOPLE': sea on three sides, long triple walls, ships, a great dome; tag 'today: Istanbul'. Small locator pin on the Bosporus.",
+  "Full-screen countdown ring on 'Three. Two. One.', the crown spinning.",
+  "The crown lands on MERV. Bars rise to the same height: 'Merv 200,000 (1145, 1150)' and 'Constantinople 200,000 (1153)'. A slim timeline 1145 to 1160 shows the crown moving across from left to right at 1153. Credit 'estimate: T. Chandler'.",
+  "The bars turn into dotted outlines with question marks. A third, much taller dotted bar grows behind them: 'Baghdad 1,000,000? (another estimate, for 1100 to 1200)'. Tag 'no census: all estimates'.",
+  "Verdict ladder on 'Mixed record'. Question: 'Was Merv number one?' Sub lines: 'One famous list says yes.' 'Others disagree.'",
+  "The striking last image: the same view of Merv today, worn walls like melted sand, one domed mausoleum still standing (27 m square), camels grazing where the crowd was; date tag '1221'. Question card: 'Did you get it?'"
+ ],
+ "geo": {
+  "lat": 37.6628,
+  "lon": 62.1925,
+  "label": "Merv",
+  "region": "Turkmenistan"
+ },
+ "data": {
+  "options": [
+   {
+    "name": "Merv",
+    "value": 200000,
+    "unit": "people (Chandler, 1145 and 1150)"
+   },
+   {
+    "name": "Constantinople",
+    "value": 200000,
+    "unit": "people (Chandler, 1153)"
+   }
+  ],
+  "winner": "Merv",
+  "winner_note": "by one estimate, and only for a few years",
+  "baghdad_other_estimate": 1000000,
+  "baghdad_note": "Modelski: 1,200,000 in 1100 and 1,000,000 in 1200",
+  "libraries": 10,
+  "destroyed": 1221,
+  "mausoleum_side_m": 27
+ },
+ "caption": "In 1150 two cities fought for the title of biggest on Earth: Merv, in the desert of today's Turkmenistan, and Constantinople. One famous list crowns Merv, but nobody was counting heads. Did you get it? Be honest.\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Merv #SilkRoad #Turkmenistan #LostCity #WeighItYourself",
+ "sources": "Population estimates: Chandler; Modelski (as listed in 'Largest cities throughout history') · Merv, overview with Yaqut al-Hamawi",
+ "say_as": {
+  "Merv": "Murv",
+  "Tertius": "Ter-shus"
+ }
+}

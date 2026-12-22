@@ -1,0 +1,73 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "Found in 1887 by a local person digging sebakh",
+   "source": "Wikipedia, Sebakh",
+   "url": "https://en.wikipedia.org/wiki/Sebakh",
+   "quote": "In 1887, a local inhabitant who was delving into sebakh deposits accidentally discovered more than 300 cuneiform tablets"
+  },
+  {
+   "claim": "Sebakh is rotted mud brick, rich soil used on fields",
+   "source": "Wikipedia, Sebakh",
+   "url": "https://en.wikipedia.org/wiki/Sebakh",
+   "quote": "the term is primarily used to describe decomposed mudbricks from archaeological sites"
+  },
+  {
+   "claim": "382 tablets known, 350 of them letters",
+   "source": "Wikipedia, Amarna letters",
+   "url": "https://en.wikipedia.org/wiki/Amarna_letters",
+   "quote": "The known tablets total 382 and fragments (350 are letters and the rest literary texts"
+  },
+  {
+   "claim": "382 (second source); found 1887; sold to dealers; later excavations found more",
+   "source": "USC West Semitic Research Project",
+   "url": "https://dornsife.usc.edu/wsrp/el-amarna-tablets/",
+   "quote": "local Egyptian peasants found a few tablets in the ruins of the Akhetaten palace complex in 1887 and sold them to antiquities dealers (as given by the fetch tool)"
+  },
+  {
+   "claim": "Most are in a form of Akkadian, not Egyptian",
+   "source": "Wikipedia, Amarna letters",
+   "url": "https://en.wikipedia.org/wiki/Amarna_letters",
+   "quote": "not in the language of ancient Egypt."
+  },
+  {
+   "claim": "About thirty years, middle of the 14th century BCE",
+   "source": "Wikipedia, Amarna letters",
+   "url": "https://en.wikipedia.org/wiki/Amarna_letters",
+   "quote": "spanning a period of no more than thirty years in the middle of the 14th century BC"
+  },
+  {
+   "claim": "'gold is as plentiful as dust'",
+   "source": "Tushratta, quoted on Wikipedia, Amarna letters",
+   "url": "https://en.wikipedia.org/wiki/Amarna_letters",
+   "quote": "In my brother's country gold is as plentiful as dust."
+  },
+  {
+   "claim": "'You have sent plated ones of wood'",
+   "source": "Tushratta, quoted on Wikipedia, Amarna letters",
+   "url": "https://en.wikipedia.org/wiki/Amarna_letters",
+   "quote": "You have sent plated ones of wood."
+  },
+  {
+   "claim": "Tushratta complained about plated wooden statues (second source)",
+   "source": "National Geographic History",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/pharaohs-amarna-letters-expose-politics-3300-years-ago",
+   "quote": "[gold]-plated statues of wood."
+  },
+  {
+   "claim": "Berlin about 202, London 99, Cairo 49 to 50, Paris 7, Moscow 3",
+   "source": "Wikipedia, Amarna letters",
+   "url": "https://en.wikipedia.org/wiki/Amarna_letters",
+   "quote": "Berlin (about 202-203 tablets), the British Museum in London (99), the Egyptian Museum in Cairo (49-50) (as given by the fetch tool)"
+  }
+ ],
+ "unsure": [
+  "The finder is often said to be a village woman; no page read this session confirmed it, so the script says 'someone'.",
+  "Another account says local people dug the tablets out secretly on purpose; the first find is described as an accident on the Sebakh page and as 'chance finds' by National Geographic.",
+  "The story that experts first called them fakes was not confirmed, so it is out.",
+  "Tushratta's two lines come from his letters and are placed side by side here.",
+  "Coordinates from general reference."
+ ],
+ "overlap": "hittite-archive in this batch is another clay archive (Hattusa); this one owns the accident and the complaint about gold"
+}

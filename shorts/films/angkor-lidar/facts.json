@@ -1,21 +1,65 @@
 {
- "checked": null,
- "status": "DRAFT, NOT FACT CHECKED ON LIVE PAGES. The session's web fetch budget (100 an hour, shared by all workers) ran out at about 16:01 UTC, so no page could be opened for this film. Every row in to_check is from the writer's memory and must be confirmed before the film is voiced.",
- "facts": [],
- "to_check": [
-  {"claim": "Peak population of Greater Angkor about 700,000 to 900,000, in the 13th century, a model estimate", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8104873", "source": "Klassen et al. 2021, Science Advances 7(19) eabf8441"},
-  {"claim": "Ordinary people lived in wooden houses on earth mounds beside ponds; only temples were of stone or brick", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8104873", "source": "Klassen et al. 2021; Evans et al. 2013"},
-  {"claim": "April 2012 helicopter lidar by the Khmer Archaeology LiDAR Consortium led by Damian Evans, about 370 sq km over Angkor, Phnom Kulen and Koh Ker", "url": "https://blogs.nature.com/blog/sprawling-khmer-cities-unearthed-in-cambodian-jungle/", "source": "Evans et al. 2013, PNAS 110(31), doi:10.1073/pnas.1306539110"},
-  {"claim": "The scan showed planned street grids, mounds and ponds around Angkor Wat and Angkor Thom", "url": "https://www.cambridge.org/core/journals/antiquity/article/landscape-of-angkor-wat-redefined/F3F0731A514E338A76DA8A906458A890", "source": "Evans et al. 2013; Evans and Fletcher 2015, Antiquity"},
-  {"claim": "Mahendraparvata on Phnom Kulen, an earlier capital linked to Jayavarman II and the year 802 CE, mapped by lidar", "url": "https://www.smithsonianmag.com/history/lost-city-cambodia-180958508", "source": "Chevance et al. 2019, Antiquity 93(371), doi:10.15184/aqy.2019.133"},
-  {"claim": "Second lidar campaign in 2015 covered about 1,900 sq km", "url": "https://www.smithsonianmag.com/history/lost-city-cambodia-180958508", "source": "Evans 2016, Journal of Archaeological Science"},
-  {"claim": "Angkor at its peak was about eight hundred years ago (13th century)", "url": "https://www.eurekalert.org/news-releases/560558", "source": "Klassen et al. 2021 press release"},
-  {"claim": "The three DOIs in the sources line resolve", "url": "https://doi.org/10.1073/pnas.1306539110", "source": "doi.org"}
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "Greater Angkor held about 700,000 to 900,000 people at its peak in the 13th century (model estimate)",
+   "source": "Klassen et al. 2021, Science Advances",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8104873",
+   "quote": "(as summarised by the fetch tool) about 700,000 to 900,000 inhabitants in the Greater Angkor Region at its peak in the 13th century CE; the range reflects uncertainty about how densely the embankments were occupied"
+  },
+  {
+   "claim": "One of the biggest cities of its age",
+   "source": "Klassen et al. 2021, Science Advances",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8104873",
+   "quote": "(as summarised by the fetch tool) Angkor surpasses any other premodern settlement complex in spatial extent"
+  },
+  {
+   "claim": "Homes stood on earth mounds and rotted away; temples were of stone and brick",
+   "source": "Klassen et al. 2021, Science Advances",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8104873",
+   "quote": "(as summarised by the fetch tool) nonreligious architecture was made almost entirely of organic materials that decayed centuries ago; temples were built of stone and brick"
+  },
+  {
+   "claim": "Houses of light material that rots",
+   "source": "Evans & Fletcher 2015, Antiquity",
+   "url": "https://www.cambridge.org/core/product/F3F0731A514E338A76DA8A906458A890/core-reader",
+   "quote": "Angkorian period residential structures were largely constructed of lightweight, non-durable organic materials"
+  },
+  {
+   "claim": "Street grid; most blocks have four mounds and a pond",
+   "source": "Evans & Fletcher 2015, Antiquity",
+   "url": "https://www.cambridge.org/core/product/F3F0731A514E338A76DA8A906458A890/core-reader",
+   "quote": "most blocks containing four occupation mounds and an excavated pond"
+  },
+  {
+   "claim": "Blocks about 100 by 100 m (picture only)",
+   "source": "Evans & Fletcher 2015, Antiquity",
+   "url": "https://www.cambridge.org/core/product/F3F0731A514E338A76DA8A906458A890/core-reader",
+   "quote": "a smaller grid of narrower pathways forming rectangular spaces or 'blocks' (generally 100 x 100 m)"
+  },
+  {
+   "claim": "In April 2012 a team led by Damian Evans flew a helicopter lidar over 370 sq km",
+   "source": "Nature News blog, 2013",
+   "url": "https://blogs.nature.com/blog/sprawling-khmer-cities-unearthed-in-cambodian-jungle/",
+   "quote": "370 square kilometres of Khmer territory [and] April 2012 [and] an archaeologist at the University of Sydney, Australia"
+  },
+  {
+   "claim": "Mahendraparvata, one of the first capitals",
+   "source": "Nature News blog, 2013",
+   "url": "https://blogs.nature.com/blog/sprawling-khmer-cities-unearthed-in-cambodian-jungle/",
+   "quote": "may be the city of Mahendraparvata, one of the empire's first capitals"
+  },
+  {
+   "claim": "A second survey in 2015 covered about 1,910 sq km (data only)",
+   "source": "Science News 2016",
+   "url": "https://www.sciencenews.org/article/lidar-maps-vast-network-cambodias-hidden-cities",
+   "quote": "Laser mapping in 2015 of about 1,910 square kilometers of largely forested land in northern Cambodia."
+  }
  ],
  "unsure": [
-  "Nothing here was opened on a live page. The figures are well known and I hold them with high confidence, but the exact lidar areas (370 and about 1,900 sq km) and the three DOIs need a look.",
-  "'One of the biggest cities of its age' is the film's claim; the script stops short of 'the biggest', which older papers (Evans et al. 2007) said of its area, not its population.",
-  "Angkor was never forgotten by Cambodians and monks stayed at Angkor Wat; the film says the CITY around the temples was lost to view, not the temples."
+  "In 2013 the identification of Mahendraparvata was a 'may be'; the 2019 Antiquity paper (Chevance et al.) is titled 'Mahendraparvata: an early Angkor-period capital defined through airborne laser scanning at Phnom Kulen', seen in search results.",
+  "'One of the biggest' and not 'the biggest': the paper claims first place for area, not for people.",
+  "Angkor was never forgotten by Cambodians; the film says the city AROUND the temples was lost to view."
  ],
- "overlap": "none in the catalogue. Batch 18 also has valeriana and pacunam-lidar (Maya lidar): same method, different continent; this film's own image is the wooden city that rotted away."
+ "overlap": "none in the catalogue. Batch 18 also has valeriana and pacunam-lidar (Maya lidar): same method, different continent; this film's own image is the city of light houses that rotted away."
 }

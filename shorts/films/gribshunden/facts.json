@@ -1,22 +1,84 @@
 {
- "checked": null,
- "status": "DRAFT, NOT FACT CHECKED ON LIVE PAGES. The session's web fetch budget (100 an hour, shared by all workers) ran out at about 16:01 UTC. Every row in to_check is from the writer's memory and must be confirmed before the film is voiced.",
- "facts": [],
- "to_check": [
-  {"claim": "Gribshunden was the flagship of King Hans (John) of Denmark and sank in the summer of 1495 off Ronneby after a fire, while at anchor, with the king ashore, on the way to a summit at Kalmar", "url": "https://en.wikipedia.org/wiki/Gribshunden", "source": "to find: Blekinge Museum or Lund University page"},
-  {"claim": "The wreck lies at about 10 m", "url": "https://en.wikipedia.org/wiki/Gribshunden", "source": "to find"},
-  {"claim": "Known to local divers since the 1970s, reported to archaeologists about 2000, identified as Gribshunden in 2013", "url": "https://en.wikipedia.org/wiki/Gribshunden", "source": "to find"},
-  {"claim": "The figurehead, a sea monster with a human figure in its jaws, was raised in 2015", "url": "https://en.wikipedia.org/wiki/Gribshunden", "source": "to find: Blekinge Museum"},
-  {"claim": "Spices found include saffron, ginger, cloves and peppercorns", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0281010", "source": "Larsson and Foley 2023, PLOS ONE, 'The king's spice cabinet'"},
-  {"claim": "The Baltic's brackish water keeps out shipworm, which is why the timber survives", "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0281010", "source": "Larsson and Foley 2023 (introduction)"},
-  {"claim": "The cause of the fire is not recorded", "url": "https://en.wikipedia.org/wiki/Gribshunden", "source": "to find; some accounts mention an explosion, so check the wording 'they do not say'"},
-  {"claim": "Researchers describe it as the best preserved ship of its period (the age of Columbus and da Gama); built about 1485; about 35 m long", "url": "https://www.lunduniversity.lu.se", "source": "to find: Lund University news (Brendan Foley)"},
-  {"claim": "Position near Stora Ekon off Ronneby, about 56.13 N, 15.30 E", "url": "https://en.wikipedia.org/wiki/Gribshunden", "source": "to find"}
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "Lost at the end of June 1495, while King Hans was ashore near Ronneby",
+   "source": "Larsson & Foley 2023, PLOS ONE",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9879437",
+   "quote": "disembarked, presumably with a noble retinue to meet officials in the nearby town of Ronneby"
+  },
+  {
+   "claim": "He was heading to a summit at Kalmar, hoping to be elected king of Sweden",
+   "source": "Larsson & Foley 2023, PLOS ONE",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9879437",
+   "quote": "expected the Swedish Council to elect him as their king"
+  },
+  {
+   "claim": "Flagship of King Hans",
+   "source": "Lund University 2022",
+   "url": "https://lunduniversity.lu.se/article/cutting-edge-science-reveals-gribshundens-shipwrecked-secrets",
+   "quote": "the flagship of the Danish-Norwegian King Hans"
+  },
+  {
+   "claim": "Sank at anchor",
+   "source": "Wikipedia, Gribshunden (overview)",
+   "url": "https://en.wikipedia.org/wiki/Gribshunden",
+   "quote": "Gribshunden suffered an explosion, burned, and sank at anchor"
+  },
+  {
+   "claim": "About 10 m deep, found by a local diving club in the 1970s",
+   "source": "Wikipedia, Gribshunden (overview)",
+   "url": "https://en.wikipedia.org/wiki/Gribshunden",
+   "quote": "In the 1970s, the local diving club discovered the wreck at a depth of 10 m (33 ft)"
+  },
+  {
+   "claim": "Depth, second source: about 11 m of water",
+   "source": "Larsson & Foley 2023, PLOS ONE",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9879437",
+   "quote": "settled onto a soft sea floor in about 11 meters of water"
+  },
+  {
+   "claim": "Low salt keeps out shipworm",
+   "source": "Larsson & Foley 2023, PLOS ONE",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9879437",
+   "quote": "prevent the propagation of the wood-eating Teredo navalis shipworm"
+  },
+  {
+   "claim": "Figurehead raised in August 2015, a sea monster with a person in its mouth",
+   "source": "Wikipedia, Gribshunden (overview)",
+   "url": "https://en.wikipedia.org/wiki/Gribshunden",
+   "quote": "dog-like or dragon-like sea monster with lion ears, devouring a person in its crocodilian mouth"
+  },
+  {
+   "claim": "Ginger, cloves, pepper and saffron found; saffron still smells after 527 years",
+   "source": "Larsson & Foley 2023, PLOS ONE",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9879437",
+   "quote": "saffron retains its distinctive aroma after 527 years submerged"
+  },
+  {
+   "claim": "Documents say fire and explosion; no sign seen by 2022",
+   "source": "Lund University 2022",
+   "url": "https://lunduniversity.lu.se/article/cutting-edge-science-reveals-gribshundens-shipwrecked-secrets",
+   "quote": "Medieval documents state there was fire and an explosion, but we have not seen any signs of that."
+  },
+  {
+   "claim": "Best preserved ship of its age, in the university's words",
+   "source": "Lund University 2022",
+   "url": "https://lunduniversity.lu.se/article/cutting-edge-science-reveals-gribshundens-shipwrecked-secrets",
+   "quote": "the world's best-preserved ship from the Age of Exploration"
+  },
+  {
+   "claim": "Same age as the ships of Columbus",
+   "source": "Lund University 2022",
+   "url": "https://lunduniversity.lu.se/article/cutting-edge-science-reveals-gribshundens-shipwrecked-secrets",
+   "quote": "a proxy for the vessels of Christopher Columbus and Vasco da Gama"
+  }
  ],
  "unsure": [
-  "Nothing was opened on a live page. The riskiest lines: 'He goes ashore' (I recall the king was not aboard when she burned), 'the few written accounts do not say' how the fire started, and the decades-long diver knowledge.",
-  "The DOI in the sources line is from memory.",
-  "The verdict rests on the research team's own claim that nothing as complete survives from those years; a museum page should carry that sentence."
+  "Depth: 10 m (overview) against about 11 m (the study); the film says 'about ten'.",
+  "Position 56.13 N, 15.30 E is approximate: no page read gives coordinates, only 'north of Stora Ekon in the Blekinge archipelago'. Use a wide map.",
+  "The 2015 figurehead rests on the overview page; no museum page was opened for it.",
+  "Deaths left out: the only account is one the overview says must be read critically."
  ],
- "overlap": "none: no film in the catalogue or the new twelve covers a medieval Baltic wreck. Batch 18 has vasa and kronan (17th century Swedish warships) in the What Sank It? format; this is a dive with a spice cabinet."
+ "overlap": "none: no film in the catalogue covers a medieval Baltic wreck. Batch 18 has vasa and kronan (17th century Swedish warships) in the What Sank It? format; this is a dive with a spice cabinet."
 }

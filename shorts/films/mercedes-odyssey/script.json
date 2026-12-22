@@ -1,0 +1,94 @@
+{
+ "id": "mercedes-odyssey",
+ "code": "18.84",
+ "series": "Your Call",
+ "format": "FK",
+ "engine": "engine-lw",
+ "title": "595,000 Sunken Coins: Who Owns Them?",
+ "hook": "595,000 coins. Whose?",
+ "claim": "Was the Black Swan treasure really from the Spanish frigate Mercedes?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Nearly {600,000|six hundred thousand} coins, lifted off the Atlantic floor. {3|Three} sides want them. You decide."
+  },
+  {
+   "say": "{1804|Eighteen oh four}. British warships fire on the Spanish frigate Mercedes, on her way home from South America. She explodes. More than {250|two hundred and fifty} people die."
+  },
+  {
+   "say": "Side one: the finder. An American company, Odyssey, found the wreck in {2007|two thousand and seven}. It took the risk and brought the coins up."
+  },
+  {
+   "say": "Side two: Spain. She was a navy ship. A warship belongs to its country, even on the sea floor. And people died in her."
+  },
+  {
+   "say": "Side three: Peru. It told the court that the treasure came from there, physically, culturally and historically. Spain ruled that land when the ship sailed."
+  },
+  {
+   "say": "In court, Spain won. American judges sent the coins there in {2012|twenty twelve}. Peru's claim was rejected. So were claims by {25|twenty-five} descendants."
+  },
+  {
+   "say": "Was it really the Mercedes? Established. The courts called it beyond contest. What is fair is another matter."
+  },
+  {
+   "say": "The finder, the flag, or the land it came from. Your call. Comment {1|one}, {2|two} or {3|three}?"
+  }
+ ],
+ "shots": [
+  "HOOK and the most striking image: a robot arm in a cone of light over a hill of silver coins on a black sea floor. Huge text '595,000 coins. Whose?' Three plain markers numbered 1, 2, 3 (no national flags).",
+  "Map: dotted line from Montevideo towards Cadiz, ending off the south coast of Portugal, '5 October 1804'. A line of ships and one flash far away on the horizon. Label 'silver, gold, copper and tin on board'.",
+  "Side 1 card 'THE FINDER · Odyssey Marine Exploration'. Survey ship above, robot below on a long cable. Line: 'We searched. We found it.' Date 'March 2007'.",
+  "Side 2 card 'THE FLAG · Spain'. The frigate whole again, 36 guns, and small lights rising from the water, one for each of the dead. Line: 'A navy ship. And a grave.'",
+  "Side 3 card 'THE SOURCE · Peru'. A mountain with a mine mouth, a stamped silver coin, a llama train to the coast. Line: 'It came from here.'",
+  "A gavel falls; the coin hill slides across a map from Florida to Spain, date '25 February 2012'. Two folders stamped 'rejected': 'Peru' and '25 descendants'.",
+  "Verdict ladder at 'Established', sub line 'The ship: yes. What is fair: your call.'",
+  "The coin hill splits into three equal piles under the numbers 1, 2, 3. Question card: '1 Finder · 2 Spain · 3 Peru'."
+ ],
+ "geo": {
+  "lat": 36.5,
+  "lon": -8.0,
+  "label": "Off southern Portugal",
+  "region": "Atlantic Ocean"
+ },
+ "data": {
+  "sides": [
+   {
+    "n": 1,
+    "name": "The finder (Odyssey)",
+    "case": "searched, paid and brought the coins up"
+   },
+   {
+    "n": 2,
+    "name": "Spain",
+    "case": "a navy ship stays its country's, and people died in her"
+   },
+   {
+    "n": 3,
+    "name": "Peru",
+    "case": "the treasure came from there, physically, culturally and historically"
+   }
+  ],
+  "coins": 595000,
+  "date_lost": "5 October 1804",
+  "year_lost": 1804,
+  "year_found": 2007,
+  "dead": "more than 250 (265 in one count)",
+  "survivors": 51,
+  "guns": 36,
+  "descendants": 25,
+  "court": [
+   "District Court 22 December 2009",
+   "Court of Appeals 21 September 2011",
+   "Supreme Court declined 14 May 2012"
+  ],
+  "returned": "25 February 2012"
+ },
+ "caption": "An American company lifted about 595,000 coins from a Spanish frigate that exploded in 1804. The courts gave them to Spain, and Peru, where the treasure came from, asked for them too. The finder, the flag, or the land it came from: comment 1, 2 or 3?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Shipwreck #Treasure #Mercedes #YourCall #WeighItYourself",
+ "sources": "ArThemis, University of Geneva, case note Mercedes Shipwreck (2013) · US Court of Appeals, 11th Circuit, 21 Sept 2011 · Wikipedia, Nuestra Señora de las Mercedes",
+ "say_as": {
+  "Mercedes": "Mer-seh-dess"
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "id": "bismarck-titanic",
+ "code": "18.61",
+ "series": "Pick One",
+ "format": "VS",
+ "engine": "engine-lw",
+ "title": "Which Lies Deeper: The Titanic or the Bismarck?",
+ "hook": "Titanic or Bismarck? Pick now.",
+ "claim": "Does the Bismarck lie deeper than the Titanic?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Two giants on the floor of the Atlantic. Which lies deeper: the Titanic, or the battleship Bismarck? Pick now."
+  },
+  {
+   "say": "The Titanic. A luxury liner, lost to an iceberg in {1912|nineteen twelve}. The most famous wreck in the world."
+  },
+  {
+   "say": "The Bismarck. Germany's giant battleship, battered by the British navy in May {1941|nineteen forty-one}. She sank west of France."
+  },
+  {
+   "say": "Locked in? Three. Two. One."
+  },
+  {
+   "say": "The Bismarck. She lies at about {4,790|four thousand seven hundred and ninety} metres. The Titanic, at about {3,800|three thousand eight hundred}. That gap is three Eiffel Towers."
+  },
+  {
+   "say": "How do we know? The same man found them both. Robert Ballard searched five hundred square kilometres of seabed, and reached the Bismarck in {1989|nineteen eighty-nine}."
+  },
+  {
+   "say": "So is the Bismarck really deeper? Established. People have been down there in small submarines, and seen her."
+  },
+  {
+   "say": "The Bismarck landed on an undersea volcano, long dead, and slid down its side. She came to rest upright. Did you get it? Be honest."
+  }
+ ],
+ "shots": [
+  "HOOK, split screen thumbnail, both ships at the surface above one black water column: left the liner with four funnels, letter A 'TITANIC'; right the battleship with big gun turrets, letter B 'BISMARCK'. Text 'Which lies deeper?' Badge 'Pick One'.",
+  "Option A: the liner at night with lit portholes and an iceberg; label 'Titanic, 1912'. A pin at 41.73 N, 49.95 W. No depth yet: a gauge with '?'.",
+  "Option B: the battleship in grey seas, shell splashes around her; label 'Bismarck, May 1941'. A pin west of Brest, France, with a dotted line '650 km'. No depth yet: a gauge with '?'. No flags with party symbols.",
+  "Both ships start to sink side by side, frozen at the waterline; countdown ring on 'Three. Two. One.'",
+  "THE STRIKING IMAGE: both fall together down one gauge; the Titanic stops at 3,800 m on a ledge, the Bismarck keeps going and stops at 4,790 m. In the gap between them, three Eiffel Towers (330 m each) stacked. B lights up.",
+  "Two date cards joined by one line: '1985 Titanic' and '1989 Bismarck', label 'Robert Ballard'. A search box on a chart, '520 sq km', with back and forth sonar tracks; the last track hits.",
+  "Verdict ladder: Established. Question: 'Is the Bismarck deeper?' A small submersible with lamps beside the hull. Sub line: 'Visited by crewed submersibles.'",
+  "Side view of a dark undersea mountain: a long slide scar down its slope, and two thirds of the way down the battleship, upright, mud to her waterline, round empty holes where the main turrets were; a turret lies upside down further off. Closing question card: 'Did you get it? Be honest.'"
+ ],
+ "geo": {
+  "lat": 48.17,
+  "lon": -16.2,
+  "label": "Bismarck wreck",
+  "region": "North Atlantic, west of Brest, France"
+ },
+ "data": {
+  "options": [
+   {
+    "name": "Titanic",
+    "value": 3800,
+    "unit": "m deep"
+   },
+   {
+    "name": "Bismarck",
+    "value": 4790,
+    "unit": "m deep"
+   }
+  ],
+  "winner": "Bismarck",
+  "difference_m": 990,
+  "eiffel_height_m": 330,
+  "eiffel_count": 3,
+  "year_found": {
+   "Titanic": 1985,
+   "Bismarck": 1989
+  },
+  "search_area_km2": 520,
+  "km_west_of_brest": 650,
+  "date_lost": "27 May 1941",
+  "survivors": 114,
+  "crew": 2200,
+  "titanic": {
+   "lat": 41.7256,
+   "lon": -49.9469
+  }
+ },
+ "caption": "Which lies deeper: the Titanic or the battleship Bismarck? It is the Bismarck, by about 990 metres, the height of three Eiffel Towers. The same man, Robert Ballard, found them both. Did you get it? Be honest.\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Bismarck #Titanic #Shipwreck #DeepSea #WeighItYourself",
+ "sources": "Battleship Bismarck website (kbismarck.com), the wreck · NOAA Ocean Exploration · Woods Hole Oceanographic Institution"
+}

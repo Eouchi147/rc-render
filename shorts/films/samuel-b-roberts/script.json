@@ -1,0 +1,78 @@
+{
+ "id": "samuel-b-roberts",
+ "code": "18.41",
+ "series": "Wreck Dive",
+ "format": "WD",
+ "engine": "engine-lw",
+ "title": "The Deepest Wreck Ever Found Took On a Fleet",
+ "hook": "Guess how deep she lies.",
+ "claim": "Is the USS Samuel B. Roberts the deepest shipwreck ever found?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "The deepest shipwreck ever found is a small ship that attacked a battle fleet. Guess how deep."
+  },
+  {
+   "say": "The USS Samuel B. Roberts. {25 October 1944|October twenty-fifth, nineteen forty-four}, off Samar in the Philippines. Her captain warned the crew they could not expect to survive. Then he attacked."
+  },
+  {
+   "say": "She fired {608|six hundred and eight} of her {650|six hundred and fifty} shells. Then she sank. {89|Eighty-nine} of her {224|two hundred and twenty-four} men died."
+  },
+  {
+   "say": "Now go down. Past the depth of the Titanic. {6,865|Six thousand, eight hundred and sixty-five} metres. Twenty Eiffel Towers, end to end."
+  },
+  {
+   "say": "In June {2022|twenty twenty-two}, two men in a small submarine found her. Her hull is in two pieces."
+  },
+  {
+   "say": "They saw the rear gun. Paul Carr died there, trying to load the last shell."
+  },
+  {
+   "say": "The deepest wreck ever found? Established. But the team also searched below {7,000|seven thousand} metres for another ship, the Gambier Bay. Nothing."
+  },
+  {
+   "say": "The exact position is secret. This is a war grave. Should people visit a place like this, or leave it in the dark?"
+  }
+ ],
+ "shots": [
+  "HOOK at the surface: a small grey warship, side view, alone on a wide sea at dawn; far on the horizon a line of much larger ship silhouettes. Depth gauge at the side reads 0 m. Text 'Guess how deep she lies.' Badge 'Wreck Dive'. Tone: quiet, respectful, no explosions close up.",
+  "Map: the Philippines, pin off the island of Samar (area only, NOT an exact position), label 'Battle off Samar, 25 October 1944'. Then the ship turning towards the fleet. Quote card in serif: 'a fight against overwhelming odds from which survival could not be expected', credit 'Lt Cdr Robert W. Copeland, to his crew'.",
+  "Shell counter runs 0 to 608 'of 650'. Clock '10:07'. The ship slips under stern first, no figures shown. Then a plain memorial line: '89 of 224 men died'. Hold it still for a second.",
+  "The descent: camera sinks beside a depth ruler. Tick at 3,800 m 'Titanic', tick at 6,469 m 'USS Johnston, same battle', stop at 6,865 m. A stack of 20 small Eiffel Towers (330 m each) beside the ruler. Light fades to black by 1,000 m.",
+  "A small round-windowed submersible with two lamps comes out of the dark. In the light: a slim hull on pale mud, the mast lying down, a gap where the stern has broken away. Tags 'June 2022', 'two people aboard'.",
+  "The lamp rests on the rear gun mount, barrel pointing out into the dark. Name plate: 'Paul H. Carr, Gunner's Mate'. Nothing else moves. No human remains.",
+  "Verdict ladder on 'Established'. Question: 'Deepest wreck ever found?' Sub line: '6,865 m, record listed by Guinness'. Below, a second search lamp sweeps empty seabed: 'Gambier Bay: searched below 7,000 m, not found'.",
+  "The submersible's lamps move away and the wreck returns to darkness; one faint line of light on the hull. Text 'A war grave'. Question card: 'Visit, or leave in the dark?'"
+ ],
+ "geo": {
+  "lat": 11.7,
+  "lon": 126.2,
+  "label": "off Samar",
+  "region": "Philippine Sea (area only, exact position is kept secret)"
+ },
+ "data": {
+  "depth_m": 6865,
+  "depth_first_reported_m": 6895,
+  "year_lost": 1944,
+  "year_found": 2022,
+  "length_m": 93,
+  "found_by": "Victor Vescovo and Jeremie Morizet, submersible Limiting Factor",
+  "date_lost": "25 October 1944, 10:07",
+  "crew": 224,
+  "dead": 89,
+  "shells_fired": 608,
+  "shells_total": 650,
+  "titanic_depth_m": 3800,
+  "johnston_depth_m": 6469,
+  "eiffel_m": 330,
+  "eiffel_count": 20
+ },
+ "caption": "The deepest shipwreck ever found is a small ship that attacked a battle fleet and did not expect to survive. The USS Samuel B. Roberts lies 6,865 metres down, off the Philippines, and her exact position is kept secret. Should people visit a war grave like this, or leave it in the dark?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Shipwreck #WW2History #DeepSea #USNavy #WeighItYourself",
+ "sources": "Guinness World Records · US Naval History and Heritage Command (DANFS) · Stars and Stripes 2022 · Divernet 2022",
+ "say_as": {
+  "Samar": "Sah-mar"
+ }
+}

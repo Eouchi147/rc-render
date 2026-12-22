@@ -1,0 +1,121 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "one of the largest ships in the world when built",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "one of the largest seagoing vessels in the world."
+  },
+  {
+   "claim": "one of the biggest warships of its time",
+   "source": "Vrak, Museum of Wrecks, Stockholm",
+   "url": "https://www.vrak.se/en/explore/dive-deep-among-the-wrecks/1600-talet/1676-kronan",
+   "quote": "It was one of the biggest warships of its time."
+  },
+  {
+   "claim": "exploded 1 June 1676 off Öland",
+   "source": "Kalmar County Museum",
+   "url": "https://kalmarlansmuseum.se/the-royal-ship-kronan/",
+   "quote": "On 1 June 1676, the Royal Ship Kronan exploded during the naval battle off the southern tip of Öland."
+  },
+  {
+   "claim": "850 aboard",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "When she sank there were 850 people on board - 500 sailors and 350 soldiers."
+  },
+  {
+   "claim": "about 40 survived",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "only 40 men, including himself, survived the sinking"
+  },
+  {
+   "claim": "Creutz a treasury official",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "a prominent treasury official."
+  },
+  {
+   "claim": "Creutz had no naval command experience",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "Creutz had no experience as a naval commander, something that would later prove crucial."
+  },
+  {
+   "claim": "signal by Uggla",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "had signaled that he was going about,"
+  },
+  {
+   "claim": "turned left with too much sail",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "Kronan turned to port (left), but with too much sail, and heeled so far over"
+  },
+  {
+   "claim": "flooded through gunports",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "she began to flood through the open gunports."
+  },
+  {
+   "claim": "powder in the forward part ignited for unknown reasons",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "the gunpowder store in the forward part of the Kronan ignited for unknown reasons and exploded"
+  },
+  {
+   "claim": "blast tore the starboard side",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "a large section of the starboard side forward of the mainmast."
+  },
+  {
+   "claim": "inquiry June 1676 to October 1677",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "The commission began its work on 7 June 1676 and finished in October 1677"
+  },
+  {
+   "claim": "no sentences",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "without passing any sentences."
+  },
+  {
+   "claim": "255 gold coins",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "a collection of 255 gold coins was found,"
+  },
+  {
+   "claim": "more than 30,000 artefacts",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "More than 30,000 artifacts have been recovered."
+  },
+  {
+   "claim": "depth 26 m",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "The remains of Kronan lie at a depth of 26 m (85 ft)"
+  },
+  {
+   "claim": "found by Franzén, who also located the Vasa",
+   "source": "Wikipedia, Kronan (ship)",
+   "url": "https://en.wikipedia.org/wiki/Kronan_(ship)",
+   "quote": "had also located the 17th-century warship Vasa in the 1950s."
+  }
+ ],
+ "unsure": [
+  "Depth 26 m (Wikipedia) or 27 m (Vrak); shown as 26.",
+  "Crew: 850 (Wikipedia), more than 800 (Kalmar museum).",
+  "The survivor count comes from one survivor's account.",
+  "Most of the detail (signal, inquiry, blast side) rests on Wikipedia's summary of the scholarly books; the museums confirm the date, the turn, the unreefed sail and the explosion.",
+  "The quote for 850 aboard has a dash replaced by a hyphen (house rule)."
+ ],
+ "overlap": "vasa (18.08): there the ship was badly designed, a harbour gust did it and about 30 died. Here the design was sound; a commander's turn in battle and an explosion did it, and the suspects are a man, a signal and gunpowder."
+}

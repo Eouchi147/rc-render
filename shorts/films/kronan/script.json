@@ -1,0 +1,84 @@
+{
+ "id": "kronan",
+ "code": "18.50",
+ "series": "What Sank It?",
+ "format": "WS",
+ "engine": "engine-lw",
+ "title": "The Warship That Turned Too Fast, Then Exploded",
+ "hook": "She turned. Then she exploded.",
+ "claim": "What destroyed the Swedish flagship Kronan in 1676?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "One of the biggest warships of her time made one turn. Then she blew apart."
+  },
+  {
+   "say": "The Baltic, {1 June 1676|the first of June, sixteen seventy-six}. Kronan leads Sweden's fleet against the Danes and the Dutch. {850|Eight hundred and fifty} people are aboard. About {40|forty} live."
+  },
+  {
+   "say": "Suspect one: the admiral. Lorentz Creutz came from the royal treasury. He had no experience of commanding at sea."
+  },
+  {
+   "say": "Suspect two: a signal. Some officers said another admiral signalled a turn first. Others said only Creutz could decide."
+  },
+  {
+   "say": "Suspect three: the gunpowder. It was stored in the front of the ship. Something set it off."
+  },
+  {
+   "say": "Now the evidence. She turned left with too much sail up. She leaned until the sea came in through her gunports. Then the powder blew off her front right side."
+  },
+  {
+   "say": "So what destroyed Kronan? A bad turn, then a blast. Established. What lit the powder is still unknown. An inquiry sentenced nobody."
+  },
+  {
+   "say": "Divers have since raised {255|two hundred and fifty-five} gold coins and over {30,000|thirty thousand} objects. You are the judge now. The admiral, the signal, or the powder?"
+  }
+ ],
+ "shots": [
+  "HOOK and the most striking image: a giant three-decked warship under full sail leaning hard to her left in rough grey sea; then the front half vanishes in a single orange-white flash that lights the underside of the clouds. Huge text 'She turned.' then 'Then she exploded.' No people.",
+  "Sea map: island of Öland off south-east Sweden, pin 'Kronan, 1 June 1676', blue arrow 'Swedish fleet', red arrow 'Danish and Dutch fleet'. Then 850 small dots, all but 40 go dark.",
+  "Detective board (sea chart as the board, not the Vasa board), card 1 of 3: 'THE ADMIRAL · Lorentz Creutz'. Icon: a money chest beside a ship's wheel. Note: 'Treasury man. No experience as a naval commander.'",
+  "Card 2 of 3: 'THE SIGNAL'. Icon: a flag going up on a second ship. Two notes facing each other: 'Uggla signalled first' and 'Only Creutz could decide'.",
+  "Card 3 of 3: 'THE POWDER'. Icon: stacked powder barrels in a cross-section of the bow, one lantern, a big question mark over the spark. Note: 'Lit by: unknown'.",
+  "Cross-section and top view together, three steps with numbers: 1 'too much sail' (wind arrow), 2 'sea enters the gunports' on the left side, 3 the blast removes a large piece of the right side forward of the main mast. Keep it a clean diagram.",
+  "Verdict ladder at 'Established'. Lines: 'Bad turn + open gunports + blast'. Under it, in outline: 'The spark: unknown'. A file stamped 'June 1676 to October 1677: no sentence'.",
+  "The wreck at 26 m in dim green light; a scatter of gold ducats glows, counter to 255, then 30,000 objects. Question card with three choices: 'The admiral · The signal · The powder'."
+ ],
+ "geo": {
+  "lat": 56.449,
+  "lon": 16.672,
+  "label": "Öland",
+  "region": "Sweden"
+ },
+ "data": {
+  "suspects": [
+   "The admiral",
+   "The signal",
+   "The powder"
+  ],
+  "guilty": "A hard turn under too much sail with the gunports open, then the forward powder store exploded; what lit it is unknown",
+  "date_lost": "1 June 1676",
+  "aboard": 850,
+  "survivors": 40,
+  "depth_m": 26,
+  "year_found": 1980,
+  "found_by": "Anders Franzén, who also located the Vasa",
+  "gold_coins": 255,
+  "objects": 30000,
+  "guns": "105 to 110 aboard (planned 124 to 126)",
+  "inquiry": [
+   "7 June 1676",
+   "October 1677"
+  ]
+ },
+ "caption": "In 1676 the Swedish flagship Kronan, one of the largest ships in the world, turned under too much sail, leaned over, flooded and exploded. About 40 of the 850 people aboard survived, and an inquiry sentenced nobody. You are the judge: the admiral, the signal, or the powder?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Kronan #Shipwreck #Sweden #NavalHistory #WeighItYourself",
+ "sources": "Kalmar County Museum · Vrak, Museum of Wrecks, Stockholm · Wikipedia, Kronan (ship)",
+ "say_as": {
+  "Kronan": "Kroo-nan",
+  "Creutz": "Kroyts",
+  "Öland": "Er-land"
+ }
+}

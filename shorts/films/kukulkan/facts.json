@@ -1,0 +1,90 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "24 m high plus 6 m temple",
+   "source": "Wikipedia, El Castillo, Chichen Itza",
+   "url": "https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza",
+   "quote": "The structure is 24 m (79 ft) high, plus an additional 6 m (20 ft) for the temple at the top."
+  },
+  {
+   "claim": "base 55.3 m",
+   "source": "Wikipedia, El Castillo, Chichen Itza",
+   "url": "https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza",
+   "quote": "The square base measures 55.3 m (181 ft) across."
+  },
+  {
+   "claim": "last construction about 900 to 1000 CE",
+   "source": "Wikipedia, El Castillo, Chichen Itza",
+   "url": "https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza",
+   "quote": "probably took place between 900-1000 CE"
+  },
+  {
+   "claim": "excavation inside began 1931; finds 1935 and 1936",
+   "source": "Wikipedia, El Castillo, Chichen Itza",
+   "url": "https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza",
+   "quote": "the work of excavation and exploration began."
+  },
+  {
+   "claim": "jaguar set with jade",
+   "source": "Wikipedia, El Castillo, Chichen Itza",
+   "url": "https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza",
+   "quote": "a form of jadeite."
+  },
+  {
+   "claim": "10 m structure inside the 20 m pyramid",
+   "source": "CBS News, 16 November 2016",
+   "url": "https://www.cbsnews.com/news/experts-say-original-pyramid-found-at-mayan-ruins-in-mexico",
+   "quote": "a 10-meter (yard) tall structure within the 20-meter tall 'intermediate' pyramid."
+  },
+  {
+   "claim": "found by electrical resistivity tomography",
+   "source": "CBS News, 16 November 2016",
+   "url": "https://www.cbsnews.com/news/experts-say-original-pyramid-found-at-mayan-ruins-in-mexico",
+   "quote": "tri-dimensional electric resistivity tomography, or 'ERT-3D.'"
+  },
+  {
+   "claim": "perhaps touched in the 1940s",
+   "source": "CBS News, 16 November 2016",
+   "url": "https://www.cbsnews.com/news/experts-say-original-pyramid-found-at-mayan-ruins-in-mexico",
+   "quote": "may be new, or may be a structure detected in the 1940s."
+  },
+  {
+   "claim": "its age is uncertain",
+   "source": "CBS News, 16 November 2016",
+   "url": "https://www.cbsnews.com/news/experts-say-original-pyramid-found-at-mayan-ruins-in-mexico",
+   "quote": "it is difficult to say with certitude if it is one of the oldest buildings at the site."
+  },
+  {
+   "claim": "third structure perhaps 500 to 800",
+   "source": "CBS News, 16 November 2016",
+   "url": "https://www.cbsnews.com/news/experts-say-original-pyramid-found-at-mayan-ruins-in-mexico",
+   "quote": "between 500 and 800 A.D."
+  },
+  {
+   "claim": "7,192 readings, 96 flat electrodes with gel (page reader summary)",
+   "source": "Gaceta UNAM, 8 November 2018",
+   "url": "https://www.gaceta.unam.mx/publica-nature-scientific-reports-hallazgo-arqueologico-en-chichen/",
+   "quote": "siete mil 192 observaciones"
+  },
+  {
+   "claim": "cenote 8 m below the pyramid",
+   "source": "Gaceta UNAM, 8 November 2018",
+   "url": "https://www.gaceta.unam.mx/publica-nature-scientific-reports-hallazgo-arqueologico-en-chichen/",
+   "quote": "un cenote a ocho metros debajo de la pirámide de Kukulkán."
+  },
+  {
+   "claim": "cenote 25 by 35 m, up to 20 m deep",
+   "source": "Wikipedia, El Castillo, Chichen Itza",
+   "url": "https://en.wikipedia.org/wiki/El_Castillo,_Chichen_Itza",
+   "quote": "approximately 82 by 114 feet (25 by 35 meters) and as many as 65 feet (20 meters) deep."
+  }
+ ],
+ "unsure": [
+  "The 1940s remark is Geoffrey Braswell's (UC San Diego), who was not on the team; the script says 'may'.",
+  "The cenote was read by the same kind of sensors, nobody has swum in it; the verdict beat covers the pyramid claim only.",
+  "'No drilling' follows from the flat plates replacing copper bars.",
+  "Depth order inside a pyramid is not a depth below ground: layers are marked 'inside'."
+ ],
+ "overlap": "cholula and mexico-city-under are other digs in Mexico; neither has nested pyramids read by sensors."
+}

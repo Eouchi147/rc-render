@@ -1,0 +1,81 @@
+{
+ "id": "lost-maya-2026",
+ "code": "18.25",
+ "series": "Just In",
+ "format": "JI",
+ "engine": "engine-lw",
+ "title": "The Lost Maya City the Looters Missed",
+ "hook": "No road. No looters.",
+ "claim": "Did a Maya city stand untouched in the jungle for a thousand years?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Announced in June {2026|twenty twenty-six}: a lost Maya city, with no sign that looters ever found it."
+  },
+  {
+   "say": "It is in the Calakmul reserve, in Campeche, Mexico. Ivan Šprajc's team cut a path with machetes for {5|five} kilometres to reach it."
+  },
+  {
+   "say": "So they named it Minanbé. In Yucatec Maya, that means: there is no road."
+  },
+  {
+   "say": "A laser scan from the air had shown where to go. On the ground stood a pyramid over {13|thirteen} metres tall, and {14|fourteen} stone monuments."
+  },
+  {
+   "say": "One stone carries a date. In our calendar: {849|eight forty-nine}. That is close to the collapse of the great Maya cities around it."
+  },
+  {
+   "say": "In November, more: the glyphs name a ruler, Bat, and what may be the city's real name. Sakil."
+  },
+  {
+   "say": "Is the city real? Strong evidence. People have stood in it. But the reading of the stones is not peer reviewed yet, and nobody has reported a dig."
+  },
+  {
+   "say": "For a thousand years the forest kept it. So: dig it up, or leave it alone?"
+  }
+ ],
+ "shots": [
+  "HOOK and the most striking image of the film: from above, unbroken green jungle canopy at dawn; one stepped pyramid roof just breaks through the leaves. Huge text 'No road.' then 'No looters.' Badge 'Just In · June 2026'.",
+  "Locator map of the Yucatan Peninsula, soft circle (not a sharp pin) over the Calakmul Biosphere Reserve, label 'Calakmul reserve, Campeche'. Then a side view: a small team with machetes, a cut path growing left to right, counter 0 to 5 km. Name label: 'Ivan Šprajc, Slovenian Academy of Sciences and Arts'.",
+  "The word 'Minanbé' set huge, then splits in two: 'mina'an = there is no' and 'be = road'. Behind it the cut path fades back into green.",
+  "The canopy wipes away left to right to a grey lidar relief of the site. Then a side view of the pyramid in Rio Bec style, ruler '13 m +', a person 1.7 m tall beside it for scale. A row of 14 standing stones and round altars pops in one by one, counter 0 to 14. Small label '15 hectares'.",
+  "Close view of a carved upright stone (stela) with one square day sign glowing; label '5 Ajaw = 849 CE'. A timeline below: 'Late Classic 600 to 900 CE', a marker at 849, and the line fading out after 900 with the label 'cities abandoned'.",
+  "Second date stamp 'November 2026'. A glyph block turns over to a bat silhouette: 'Suutz' = Bat'. A second block turns over to 'Sakil?' with the question mark kept visible. Under 'Sakil?': 'linked to whiteness'.",
+  "Verdict ladder at 'Strong evidence'. Two columns: CHECKED 'walked, mapped, 14 monuments recorded' and NOT YET 'peer review, excavation'.",
+  "Pull back up through the canopy until only green is left and the path has closed. Question card: 'Dig it up, or leave it alone?'"
+ ],
+ "geo": {
+  "lat": 18.7,
+  "lon": -89.6,
+  "label": "Calakmul reserve",
+  "region": "Campeche, Mexico"
+ },
+ "data": {
+  "announced": "22 June 2026",
+  "by": "Ivan Šprajc (Slovenian Academy of Sciences and Arts), authorised by INAH",
+  "published": "press release only (INAH Boletín 259; update 9 November 2026)",
+  "name": "Minanbé",
+  "meaning": "there is no road",
+  "path_km": 5,
+  "hectares": 15,
+  "pyramid_m": 13,
+  "monuments": 14,
+  "monuments_by_november": 20,
+  "date_carved": "5 Ajaw = 849 CE",
+  "ruler": "Suutz' (Bat)",
+  "possible_ancient_name": "Sakil",
+  "note": "geo is the reserve, not the site: no exact position has been given, do not draw a precise pin"
+ },
+ "caption": "In June 2026 archaeologists announced a lost Maya city in the jungle of Campeche, Mexico, and it shows no sign of looting. They had to cut 5 kilometres of path to reach it, so they named it Minanbé: there is no road. Dig it up, or leave it alone?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Maya #LostCity #Mexico #Archaeology #WeighItYourself",
+ "sources": "INAH Boletín 259, 22 June 2026 · INAH, 9 November 2026 · Smithsonian magazine",
+ "say_as": {
+  "Šprajc": "Shprights",
+  "Minanbé": "Mee-nan-beh",
+  "Suutz'": "Soots",
+  "Calakmul": "Kalak-mool",
+  "Sakil": "Sah-keel"
+ }
+}

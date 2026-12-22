@@ -1,0 +1,80 @@
+{
+ "id": "monte-prama",
+ "code": "18.94",
+ "series": "Found by Accident",
+ "format": "AC",
+ "engine": "engine-lw",
+ "title": "A Farmer Was Ploughing. He Hit a Giant's Head.",
+ "hook": "The plough hit a head.",
+ "claim": "Are the stone giants of Mont'e Prama really about 3,000 years old?",
+ "verdict": "Plausible",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A farmer was ploughing his field in Sardinia when he hit a giant's head."
+  },
+  {
+   "say": "{28|Twenty-eight} March, {1974|nineteen seventy-four}, near the town of Cabras. The plough had been turning up odd stones there for years. This one had a face."
+  },
+  {
+   "say": "Archaeologists dug. Out came about {5,000|five thousand} broken pieces of carved stone. A jigsaw, and no picture on the box."
+  },
+  {
+   "say": "Put together, they are people. Archers. Warriors. Boxers. All taller than you: two metres and more."
+  },
+  {
+   "say": "Then the giants waited in a museum store for about thirty years. In {2007|two thousand and seven}, restorers finally began to rebuild them. {25|Twenty-five} are back on their feet."
+  },
+  {
+   "say": "They had stood over a graveyard with more than {150|a hundred and fifty} tombs, beside a paved road. And somebody smashed them. Who did it is still argued."
+  },
+  {
+   "say": "Are they about {3,000|three thousand} years old? Plausible. Experts put them anywhere from the {11th|eleventh} to the {8th|eighth} century BCE."
+  },
+  {
+   "say": "More than two thousand years in the dirt, until one plough. What is the best thing you ever dug up?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail and most striking image: section of a ploughed field; above ground a tractor plough and a farmer's boots; just under the soil, a huge stone face with two perfect double-circle eyes, looking straight up. Hook text huge: 'The plough hit a head.' Badge 'Found by Accident'.",
+  "Map of the western Mediterranean: pin on the west coast of Sardinia at 39.966 N, 8.448 E, label 'Mont'e Prama, near Cabras, Sardinia'. Date stamp '28 March 1974'. The head is lifted out, a hand brushes the soil off its face.",
+  "Fragments spread out on a dark table seen from above, more and more of them: hands, a shield edge, a bow, half a face. Count 0 to 5,000, unit line 'pieces'. An empty jigsaw box beside them.",
+  "The pieces fly together into three giants side by side: an archer with a bow, a warrior with a round shield, a boxer holding a shield over his head. A person 1.7 m tall stands beside them; dimension line '2 to 2.6 m'. Name labels 'archer', 'warrior', 'boxer'.",
+  "A museum store: shelves of wooden boxes, dust; a year strip runs from 1979 to 2007 with 'about 30 years in store'. Then a rebuilt giant rises on a steel stand; count 0 to 25, unit line 'statues restored'.",
+  "The site from above: a curved line of small round graves, a paved road beside it with upright slabs, the giants standing along it; count to 150, unit line 'tombs (more than)'. Then the giants topple one by one, label 'smashed: by whom?'.",
+  "Verdict ladder. Question: 'About 3,000 years old?' Answer: Plausible. Under it a time bar from '11th century BCE' to '8th century BCE' lit from end to end.",
+  "The field again at dusk, the furrows, one double-circle eye glinting between them. Closing question card: 'Best thing you ever dug up?'"
+ ],
+ "geo": {
+  "lat": 39.9658,
+  "lon": 8.4483,
+  "label": "Mont'e Prama",
+  "region": "Sardinia, Italy"
+ },
+ "data": {
+  "found": "28 March 1974",
+  "found_by": "farmers Sisinnio Poddi and Battista Meli",
+  "fragments": 5000,
+  "heads": 15,
+  "torsos": 22,
+  "statues_estimated": 44,
+  "statues_restored": 25,
+  "height_m": "2 to 2.6",
+  "types": [
+   "archers",
+   "warriors",
+   "boxers"
+  ],
+  "store_years": "about 30",
+  "restored": "2007 to 2012",
+  "tombs": 150,
+  "date": "11th to 8th century BCE, debated"
+ },
+ "caption": "In 1974 a farmer in Sardinia hit a stone head with his plough. Under his field lay about 5,000 broken pieces of giant archers, warriors and boxers, two metres tall and more. It took more than thirty years to put 25 of them back together. What is the best thing you ever dug up?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Sardinia #Giants #Italy #Archaeology #WeighItYourself",
+ "sources": "Italian Academy, Columbia University: Mont'e Prama, Excavation, Research and Restoration · Fondazione Mont'e Prama",
+ "say_as": {
+  "Cabras": "Kah-brass"
+ }
+}

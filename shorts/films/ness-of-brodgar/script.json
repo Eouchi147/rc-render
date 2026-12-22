@@ -1,0 +1,85 @@
+{
+ "id": "ness-of-brodgar",
+ "code": "18.82",
+ "series": "Your Call",
+ "format": "FK",
+ "engine": "engine-lw",
+ "title": "They Dug for 20 Years, Then Buried It Again",
+ "hook": "Found it. Buried it again.",
+ "claim": "Would the stone buildings of the Ness of Brodgar fall apart if they stayed open to the air?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "They spent twenty years digging up one of the great stone age sites of Europe. Then they buried it again. On purpose."
+  },
+  {
+   "say": "The Ness of Brodgar, in Orkney, Scotland. Huge stone buildings, five thousand years old. In one spot lay the shin bones of about {400|four hundred} cattle."
+  },
+  {
+   "say": "Side one: bury it. In the wind and rain, this stone splits into flakes. The diggers say that, left open, the buildings would simply disintegrate."
+  },
+  {
+   "say": "Side two: keep digging. There is more down there, and a buried building teaches nobody."
+  },
+  {
+   "say": "Side three: build a roof, and let people see it. The team says the cost is prohibitive, and its foundations would cut into what is still buried."
+  },
+  {
+   "say": "The team chose. Digging ended in August {2024|twenty twenty-four}. The trenches were filled in, and the gate was closed."
+  },
+  {
+   "say": "Does open air really destroy it? Strong evidence. They showed a wall top cleaned the summer before, already in pieces."
+  },
+  {
+   "say": "Five thousand years safe in the dark. Twenty in the light. Your call: {1|one}, bury it. {2|Two}, keep digging. {3|Three}, build a roof?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail and most striking image: a great stone building seen from above in a green field between two lochs, sharp walls, a hearth in the middle; a digger pushes earth back over half of it, the half under the earth already grass. Hook text huge: 'Found it. Buried it again.' Badge 'Your Call'.",
+  "Map: Scotland with Orkney at the top, pin at 58.997 N, 3.216 W, label 'Ness of Brodgar, Orkney'. Then a time bar 'about 3300 BCE' next to 'Great Pyramid, about 2560 BCE'. Then the plan of one square building with a ring of small bones round it; count 0 to 400, unit line 'cattle'.",
+  "Card '1 · Bury it'. A block of layered stone in rain; thin flakes lift and drop off its face one after another; quote on screen: 'the structures would simply disintegrate'.",
+  "Card '2 · Keep digging'. Section of the ground: walls showing at the top, more walls going down in outline with question marks.",
+  "Card '3 · Build a roof'. A wide light roof on posts over the walls, small visitors on a walkway; its foundation posts cut down through dotted walls still in the ground; a stack of coins grows beside it, label 'costs are prohibitive'.",
+  "A year strip runs from 2003 to 2024 and stops. The trenches fill from the bottom: earth, then grass. Date stamp 'August 2024: digging ends'. A closed gate.",
+  "Verdict ladder. Question: 'Does open air destroy it?' Answer: Strong evidence. Beside it two pictures of one wall top: 'cleaned, summer 2023' whole, 'June 2024' in flakes.",
+  "The green field with nothing to see, and the outlines of the buildings glowing faintly under the grass. Closing question card: 'Your call: 1, 2 or 3' with '1 Bury it · 2 Keep digging · 3 Build a roof'."
+ ],
+ "geo": {
+  "lat": 58.9972,
+  "lon": -3.2156,
+  "label": "Ness of Brodgar",
+  "region": "Orkney, Scotland"
+ },
+ "data": {
+  "sides": [
+   {
+    "n": 1,
+    "name": "Bury it",
+    "case": "Open to the air, the stone splits and the buildings would disintegrate"
+   },
+   {
+    "n": 2,
+    "name": "Keep digging",
+    "case": "More lies below, and buried knowledge teaches nobody"
+   },
+   {
+    "n": 3,
+    "name": "Build a roof",
+    "case": "People could see it, but the cost is prohibitive and foundations would cut into buried remains"
+   }
+  ],
+  "dug": "2003 to August 2024",
+  "built": "from about 3300 BCE",
+  "cattle": 400,
+  "area_ha": 2.5,
+  "buried_safe_years": 5000
+ },
+ "caption": "For twenty years they uncovered huge stone age buildings in Orkney, older than the pyramids. Then the diggers themselves decided to bury them again, because the stone falls apart in the open air. Your call: 1, bury it. 2, keep digging. 3, build a roof?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Orkney #Scotland #StoneAge #Archaeology #WeighItYourself",
+ "sources": "Ness of Brodgar Project, 15 Aug 2024 (nessofbrodgar.co.uk)",
+ "say_as": {
+  "Brodgar": "Brod-gar"
+ }
+}

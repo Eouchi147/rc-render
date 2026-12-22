@@ -1,0 +1,89 @@
+{
+ "id": "oseberg-lie",
+ "code": "18.65",
+ "series": "Two Truths, One Lie",
+ "format": "TL",
+ "engine": "engine-lw",
+ "title": "A Viking Ship Burial: Two Truths and a Lie",
+ "hook": "One of these is false.",
+ "claim": "Is it a lie that Vikings wore horned helmets?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Three Viking facts. One of them is false. Can you spot it?"
+  },
+  {
+   "say": "One. The great Viking ship grave at Oseberg held no warrior king. It held two women."
+  },
+  {
+   "say": "Two. We know the season they were buried: autumn, in the year {834|eight thirty-four}."
+  },
+  {
+   "say": "Three. Viking warriors rode into battle in helmets with horns."
+  },
+  {
+   "say": "Which is the lie? Three. Two. One."
+  },
+  {
+   "say": "The horns. Not one horned helmet has turned up from the Viking Age. The only preserved helmet, from a warrior's grave in Norway, has none."
+  },
+  {
+   "say": "Oseberg is in Norway. The wood of the grave chamber gave the date. The bones gave the women. One was about {80|eighty}, the other over {50|fifty}."
+  },
+  {
+   "say": "No horns on Viking helmets? Strong evidence. Horned figures do appear in their art. But no text from the time puts horns on a warrior."
+  },
+  {
+   "say": "They went with {14|fourteen} horses, a cart and four sleighs. Who they were, nobody knows. Did the horns fool you?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail: the tall curled prow of the Oseberg ship, carved with twisting animals, against a night sky; three empty cards float in front, numbered 1, 2, 3. Text 'One of these is false.' Badge 'Two Truths, One Lie'.",
+  "Card 1: the ship on a burial mound in section; inside the tent-like grave chamber, two figures lie side by side on a bed (outlines, respectful). Text 'Two women in the great ship grave'.",
+  "Card 2: a cut end of an oak beam with tree rings; the last ring glows; autumn leaves. Text 'Buried in autumn 834'.",
+  "Card 3: the classic cartoon warrior in silhouette with big horns on his helmet. Text 'Horned helmets in battle'.",
+  "The three cards side by side, countdown ring on 'Three. Two. One.'",
+  "THE STRIKING IMAGE: the horns snap off and fall; what is left is the real thing: a rounded iron cap with a spectacle-shaped guard around the eyes. Label 'Gjermundbu, Norway: no horns'. Card 3 stamped 'LIE'.",
+  "Cards 1 and 2 stamped 'TRUE'. Map of the Oslo fjord, pin 'Oseberg, near Tønsberg'. The ship side on, dimension line '21.6 m'. Two outlines with ages 'about 80' and '50 to 55'.",
+  "Verdict ladder: Strong evidence. Question: 'No horns on Viking helmets?' A small woven or cast figure with horns, label 'in art, yes'; beside it an empty helmet stand, 'on a real helmet: none found'.",
+  "The burial ship full: 14 horse outlines, a carved cart, four sleighs, 30 oars. Closing question card: 'Did the horns fool you?'"
+ ],
+ "geo": {
+  "lat": 59.305,
+  "lon": 10.447,
+  "label": "Oseberg",
+  "region": "near Tønsberg, Norway"
+ },
+ "data": {
+  "statements": [
+   "The great ship grave at Oseberg held two women",
+   "We know they were buried in autumn 834",
+   "Viking warriors wore helmets with horns in battle"
+  ],
+  "lie_index": 2,
+  "lie_number": 3,
+  "lie_note": "lie_index counts from 0; the third statement is the false one",
+  "burial": "autumn 834",
+  "ship_length_m": 21.58,
+  "ship_width_m": 5.1,
+  "oars": 30,
+  "ages": [
+   "about 80",
+   "50 to 55"
+  ],
+  "horses": 14,
+  "sleighs": 4,
+  "cart": 1,
+  "dogs": 3,
+  "ox": 1,
+  "excavated": "1904 to 1905"
+ },
+ "caption": "Three Viking facts, and one is false. The great ship grave at Oseberg held two women, they were buried in the autumn of 834, and Vikings fought in horned helmets. The horns are the lie: not one such helmet has been found. Did the horns fool you?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Vikings #Oseberg #Norway #MythBusting #WeighItYourself",
+ "sources": "National Museum of Denmark, Helmets · Wikipedia, Oseberg ship (Gustafson and Shetelig's excavation, 1904 to 1905)",
+ "say_as": {
+  "Oseberg": "Oh-seh-berg"
+ }
+}

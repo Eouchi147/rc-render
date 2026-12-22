@@ -1,0 +1,74 @@
+{
+ "id": "gjellestad",
+ "code": "18.95",
+ "series": "Found by Accident",
+ "format": "AC",
+ "engine": "engine-lw",
+ "title": "A Viking Ship Was Hiding Under a Potato Field",
+ "hook": "15 cm under the potatoes.",
+ "claim": "Was there really a Viking ship under this field?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A Viking ship lay {15|fifteen} centimetres under a potato field. Farmers had been ploughing right over it."
+  },
+  {
+   "say": "Gjellestad, Norway, {2018|twenty eighteen}. Officials wanted an old burial mound checked. So a team drove a radar across the field next to it."
+  },
+  {
+   "say": "The screen showed ten more mounds nobody could see. And inside one of them, the outline of a ship."
+  },
+  {
+   "say": "She was more than {18|eighteen} metres long, built around the year {800|eight hundred}. A ship grave, for somebody who mattered."
+  },
+  {
+   "say": "But the ship was dying. An old drainage ditch had dried the wood, and a fungus was eating what was left. In {2020|twenty twenty}, an emergency dig began."
+  },
+  {
+   "say": "It was Norway's first dig of a Viking ship grave in over a century. Most of the wood had gone. But about {1,400|fourteen hundred} iron rivets were still there."
+  },
+  {
+   "say": "So, a real Viking ship? Established. Each rivet was mapped where it lay. Together they give back the shape of the hull."
+  },
+  {
+   "say": "The wood forgot. The nails remembered. If it were your field, would you let them dig?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail and most striking image: section of a field: a potato plant and a plough blade on top; a hand's width below, the long curved outline of a ship made of glowing rivets. Dimension line '15 cm'. Text '15 cm under the potatoes.' Badge 'Found by Accident'.",
+  "Locator map of southern Norway: pin at Gjellestad near Halden, close to the Swedish border. One tall grass mound beside a road; a small vehicle with a radar sled drives back and forth over the flat field.",
+  "Radar screen: grey noise, then ten dark rings appear one by one, counter to 10; inside the largest ring a pointed oval, a ship seen from above.",
+  "The ship rises from the outline: dimension line 'more than 18 m', date chip 'about 800'. On the deck, under a tent, a shape with a question mark. The mound is heaped over it.",
+  "Section again: a ditch marked '1960s' cuts the mound, the blue water level drops, the planks above it turn pale and crumble; pale threads of fungus spread. Date chip '2020'. A big white tent goes up over the site.",
+  "Two date cards: '1904 to 1905: Oseberg' and '2020: Gjellestad'. Then the wood fades away and rivets stay hanging in the soil, counter to 1,400.",
+  "Verdict ladder: Established. Question: 'A Viking ship under the field?' The rivets, as points of light, join into the hull and turn slowly in 3D.",
+  "Dusk, the field, the ship of light sailing just under the grass. Closing question card: 'Would you let them dig?'"
+ ],
+ "geo": {
+  "lat": 59.13,
+  "lon": 11.26,
+  "label": "Gjellestad",
+  "region": "near Halden, Norway"
+ },
+ "data": {
+  "depth_cm": 15,
+  "length_m_min": 18,
+  "keel_m": 18,
+  "built": "about 800",
+  "year_found": 2018,
+  "dig_began": 2020,
+  "mounds_found": 10,
+  "rivets": 1400,
+  "ditch": "1960s",
+  "last_ship_grave_dig": "1904 to 1905",
+  "found_by": "Norwegian Institute for Cultural Heritage Research (NIKU), with ground-penetrating radar"
+ },
+ "caption": "A Viking ship lay 15 centimetres under a potato field in Norway, and farmers had been ploughing right over it. Radar found it in 2018. The wood was nearly gone, but about 1,400 iron rivets still held its shape. If it were your field, would you let them dig?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Vikings #Gjellestad #Norway #Archaeology #WeighItYourself",
+ "sources": "National Geographic, Viking ship burial at Gjellestad · Museum of Cultural History, University of Oslo",
+ "say_as": {
+  "Gjellestad": "Yellestad"
+ }
+}

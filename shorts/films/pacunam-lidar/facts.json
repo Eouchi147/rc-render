@@ -1,0 +1,54 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "61,480 structures; 29 per sq km",
+   "source": "Canuto et al. 2018, Science (author copy, NSF repository)",
+   "url": "https://par.nsf.gov/servlets/purl/10097677",
+   "quote": "61,480, for a density of 29 structures/km² (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "2,144 sq km of the Maya Biosphere Reserve, in 12 survey blocks",
+   "source": "Canuto et al. 2018, Science",
+   "url": "https://par.nsf.gov/servlets/purl/10097677",
+   "quote": "2,144 km² of the Maya Biosphere Reserve, in 10 polygons and 12 survey blocks (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "Roughly 33.5 billion laser pulses, from 650 m",
+   "source": "Canuto et al. 2018, Science",
+   "url": "https://par.nsf.gov/servlets/purl/10097677",
+   "quote": "It covered roughly 33.5 billion laser pulses ... 15 pulses/m² from 650 m altitude (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "About 106 km of causeways within and between sites",
+   "source": "Canuto et al. 2018, Science",
+   "url": "https://par.nsf.gov/servlets/purl/10097677",
+   "quote": "about 106 km within and between sites (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "362 sq km of deliberately modified farmland",
+   "source": "Canuto et al. 2018, Science",
+   "url": "https://par.nsf.gov/servlets/purl/10097677",
+   "quote": "362 km² of deliberately modified farmland (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "Terraces and irrigation channels; 362 sq km; 61,480 structures; 7 to 11 million people (second source)",
+   "source": "Tulane University release, 2018",
+   "url": "https://news.tulane.edu/pr/unprecedented-study-confirms-massive-scale-lowland-maya-civilization",
+   "quote": "362 square kilometers of terraces or otherwise modified agricultural terrain ... 61,480 ancient structures in the survey region ... an estimated population of 7 to 11 million"
+  },
+  {
+   "claim": "7 to 11 million people across the 95,000 sq km central lowlands; peak 650 to 800 CE",
+   "source": "Canuto et al. 2018, Science",
+   "url": "https://par.nsf.gov/servlets/purl/10097677",
+   "quote": "7 million to 11 million across the 95,000 km² central Maya Lowlands ... Late Classic peak (650 to 800 CE) (as summarised by the fetch tool)"
+  }
+ ],
+ "unsure": [
+  "The open copy was read through a page reader that paraphrases: the numbers are exact, the wording around them is not.",
+  "The university release prints '106 square kilometers of causeways', a slip: the paper gives about 106 km of length, and the film follows the paper.",
+  "The population is a model: how many houses were lived in at once is an assumption. Hence Plausible, not Strong evidence.",
+  "Location is the middle of the survey area, approximate."
+ ],
+ "overlap": "Close to valeriana (18.07): that one is an accidental find of one city in Mexico through a web search; this one is a planned survey in Guatemala, told as numbers, and it never mentions a search or a single lost city."
+}

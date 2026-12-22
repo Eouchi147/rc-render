@@ -1,0 +1,66 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "About eighty snack bars",
+   "source": "Pompeii Archaeological Park",
+   "url": "https://pompeiisites.org/en/?p=26830",
+   "quote": "In Pompeii alone there are eighty of them."
+  },
+  {
+   "claim": "Duck, goat, fish and snail in the jars",
+   "source": "Pompeii Archaeological Park",
+   "url": "https://pompeiisites.org/en/?p=26830",
+   "quote": "a fragment of duck bone was in fact found inside one of the containers [and] alongside pig, goat, fish, and land snail remains (second half as summarised by the fetch tool)"
+  },
+  {
+   "claim": "The lava story is a misconception",
+   "source": "BBC Science Focus, with archaeologist Dr Darius Arya",
+   "url": "https://www.sciencefocus.com/planet-earth/7-pompeii-secrets-discoveries",
+   "quote": "But that's a misconception, according to archaeologist Dr Darius Arya"
+  },
+  {
+   "claim": "Ash and falling rock buried the city",
+   "source": "Steven Tuck, PBS NewsHour / The Conversation",
+   "url": "https://www.pbs.org/newshour/world/archaeologists-find-records-of-pompeii-survivors-that-reveal-how-they-rebuilt-their-lives",
+   "quote": "As the ash and rock fell to Earth, it buried the ancient cities of Pompeii and Herculaneum."
+  },
+  {
+   "claim": "Waves of hot rock, ash and gas killed",
+   "source": "BBC Science Focus",
+   "url": "https://www.sciencefocus.com/planet-earth/7-pompeii-secrets-discoveries",
+   "quote": "Hot rock, ash and gas now came crashing down the side of Vesuvius onto the towns below [and] These devastating waves of gas are called pyroclastic flows"
+  },
+  {
+   "claim": "More than 200 survivors traced, in 12 cities",
+   "source": "Steven Tuck, PBS NewsHour / The Conversation",
+   "url": "https://www.pbs.org/newshour/world/archaeologists-find-records-of-pompeii-survivors-that-reveal-how-they-rebuilt-their-lives",
+   "quote": "I found evidence of over 200 survivors in 12 cities."
+  },
+  {
+   "claim": "By names found only in Pompeii or Herculaneum",
+   "source": "Steven Tuck, PBS NewsHour / The Conversation",
+   "url": "https://www.pbs.org/newshour/world/archaeologists-find-records-of-pompeii-survivors-that-reveal-how-they-rebuilt-their-lives",
+   "quote": "I took Roman names unique to Pompeii or Herculaneum"
+  },
+  {
+   "claim": "Around 1,300 bodies found",
+   "source": "BBC Science Focus",
+   "url": "https://www.sciencefocus.com/planet-earth/7-pompeii-secrets-discoveries",
+   "quote": "we have found around 1,300 bodies"
+  },
+  {
+   "claim": "The dead found are only part of the population; perhaps most people lived",
+   "source": "Live Science, book extract",
+   "url": "https://www.livescience.com/archaeology/romans/people-made-it-out-of-the-cities-alive-tracing-the-survivors-of-pompeii-and-herculaneum-2-000-years-after-vesuvius-erupted",
+   "quote": "perhaps even a majority"
+  }
+ ],
+ "unsure": [
+  "Body counts differ: about 1,150 in older sources, 'around 1,300' in the page read. The film says 'about 1,300'.",
+  "Another count of named survivors is 172 (Live Science); Tuck's own figure is 'over 200'.",
+  "'Many more people walked away' is a careful reading: a third of the city is not dug yet, and no exact number of survivors exists.",
+  "Narration never touches the date of the eruption: that is pompeii-date."
+ ],
+ "overlap": "pompeii-date (18.02) is about WHEN (the charcoal note); this one is about HOW it was buried and who got out. No shared fact except the volcano."
+}

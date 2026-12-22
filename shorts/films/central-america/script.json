@@ -1,0 +1,90 @@
+{
+ "id": "central-america",
+ "code": "18.83",
+ "series": "Your Call",
+ "format": "FK",
+ "engine": "engine-lw",
+ "title": "He Found Tons of Gold. Then 500 Coins Went Missing.",
+ "hook": "10 years in jail. 500 coins.",
+ "claim": "Are 500 gold coins from the Ship of Gold really missing?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "He found a ship full of gold. Then he spent ten years in prison, after refusing to say where {500|five hundred} coins went."
+  },
+  {
+   "say": "The SS Central America sank in a hurricane in {1857|eighteen fifty-seven}. {425|Four hundred and twenty-five} people drowned, with tonnes of California gold. In {1988|nineteen eighty-eight}, Tommy Thompson found her."
+  },
+  {
+   "say": "Side one: the investors. They put in {$12.7 million|twelve point seven million dollars}. Gold sold for about {$50 million|fifty million}. They say they were never paid."
+  },
+  {
+   "say": "Side two: Thompson. He says it went on legal fees and bank loans, and the coins went to a trust in Belize."
+  },
+  {
+   "say": "Side three: the judge. In {2015|twenty fifteen} he jailed Thompson until he answered. In {2025|twenty twenty-five} he gave up."
+  },
+  {
+   "say": "Thompson walked free in March {2026|twenty twenty-six}. The coins have not turned up."
+  },
+  {
+   "say": "So, are the coins really unaccounted for? Established. Where they are, nobody has said."
+  },
+  {
+   "say": "Your call. One: keep pressing until he answers. Two: ten years was enough. Three: leave the gold on the seabed. Comment one, two or three. Which is it?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail: a heap of gold coins glows on a black seabed inside the ribs of a ship; across it falls the shadow of prison bars. Text '10 years in jail. 500 coins.' Badge 'Your Call'.",
+  "1857: a side-wheel steamer with three masts in huge waves; chips '12 September 1857', '425 dead', 'tonnes of gold'. Then the seabed: the paddle wheel and scattered bars, year counter to 1988. Map: off the coast of the Carolinas, soft area, label 'SS Central America'.",
+  "Card 1 'THE INVESTORS': a stack going in, '$12.7 million', a stack coming out, '$50 million', and an empty hand. Line under it: 'We were never paid.'",
+  "Card 2 'THE TREASURE HUNTER': two arrows from the $50 million, 'legal fees' and 'bank loans'; a small bag of coins on an arrow to 'a trust in Belize'.",
+  "Card 3 'THE JUDGE': a gavel, a wall calendar flipping from 2015 to 2025, then the word 'contempt' struck through.",
+  "A prison gate opens on a bright road, date chip 'March 2026'. A row of 500 small coin outlines, empty. Counter '500 missing'.",
+  "Verdict ladder: Established. Question: 'Are 500 coins unaccounted for?' Sub line: 'Where they are: nobody has said.'",
+  "Three big buttons light up in turn: '1 Keep pressing', '2 Ten years was enough', '3 Leave the gold down there'. Closing card: 'Comment 1, 2 or 3.'"
+ ],
+ "geo": {
+  "lat": 31.6,
+  "lon": -77.0,
+  "label": "SS Central America (approximate)",
+  "region": "Atlantic, off the Carolinas, USA"
+ },
+ "data": {
+  "sides": [
+   {
+    "n": 1,
+    "name": "Keep pressing",
+    "case": "Investors put in $12.7 million and say they were never paid from the sale of the gold."
+   },
+   {
+    "n": 2,
+    "name": "Ten years was enough",
+    "case": "Thompson says the money went on legal fees and loans and the coins went to a trust in Belize; the judge ended the contempt because more prison would not make him talk."
+   },
+   {
+    "n": 3,
+    "name": "Leave the gold on the seabed",
+    "case": "425 people died there; some would rather the wreck were left alone."
+   }
+  ],
+  "year_lost": 1857,
+  "date_lost": "12 September 1857",
+  "dead": 425,
+  "aboard": 578,
+  "gold_tonnes": 9,
+  "year_found": 1988,
+  "invested_usd": 12700000,
+  "sold_usd": "about $50 million ($52 million in 2000)",
+  "coins_missing": 500,
+  "coins_value_usd": 2500000,
+  "jailed": "December 2015",
+  "contempt_ended": "February 2025",
+  "released": "4 March 2026"
+ },
+ "caption": "Tommy Thompson found the Ship of Gold in 1988. In 2015 a judge jailed him for not saying where 500 gold coins went; in March 2026 he walked free, and the coins are still unaccounted for. One: keep pressing. Two: ten years was enough. Three: leave the gold on the seabed. Which is it?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#ShipOfGold #Shipwreck #Treasure #GoldRush #WeighItYourself",
+ "sources": "Fortune (AP), 10 March 2026 · Wikipedia, Tommy Gregory Thompson · Wikipedia, SS Central America"
+}

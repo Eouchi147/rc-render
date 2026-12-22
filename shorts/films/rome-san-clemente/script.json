@@ -1,0 +1,91 @@
+{
+ "id": "rome-san-clemente",
+ "code": "18.67",
+ "series": "What's Under",
+ "format": "DD",
+ "engine": "engine-lw",
+ "title": "One Church in Rome, Three Worlds Below",
+ "hook": "This church stands on a church.",
+ "claim": "Is a temple of Mithras buried under the church of San Clemente?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "This church in Rome stands on top of another church. And that one stands on a temple to a different god."
+  },
+  {
+   "say": "Start at street level. San Clemente, near the Colosseum, built in the {12th|twelfth} century. Now take the stairs down."
+  },
+  {
+   "say": "First layer: a whole second church, from the {4th|fourth} century, with paintings still on the walls. Around {1100|eleven hundred} they packed it with rubble, to carry the new one."
+  },
+  {
+   "say": "Next layer: a Roman house. In its underground dining room, around the year {200|two hundred}, people worshipped the god Mithras."
+  },
+  {
+   "say": "And at the bottom, about {20|twenty} metres down, the Rome that burned under Nero in the year {64|sixty-four}. Its ruins became foundations."
+  },
+  {
+   "say": "Who found all this? The head of the priory, Joseph Mullooly. In {1857|eighteen fifty-seven} he guessed the ground had once been much lower. So he dug for thirteen years, under his own church."
+  },
+  {
+   "say": "Is there really a temple of Mithras under the church? Established. The stairs are open to visitors."
+  },
+  {
+   "say": "Every age here used the last one as its floor. What do you think is under your street?"
+  }
+ ],
+ "shots": [
+  "HOOK, signature image: a cutaway tower of time. At the top a church with a small bell gable in evening light; below ground, another church; below that a low vaulted room with a glowing altar. Text 'This church stands on a church.' Badge 'What's Under'. A depth ruler down the left side.",
+  "Street level: the nave in side view, gold mosaic in the apse, patterned floor; tag '12th century'; small map tag 'Rome, near the Colosseum'. A stair opens in the floor. Ruler at 0.",
+  "Dig 1: columns and arches of an older, wider church, painted panels glowing on the walls; then rubble pours in and fills it up to the tops of the columns, and the upper church lands on it. Tags '4th century', 'filled about 1100'.",
+  "Dig 2: brick Roman house; a low barrel-vaulted room, stone benches along both sides, a small carved altar block at the centre; lamps. Tags 'Roman house, 1st century' and 'temple of Mithras, about 200 CE'. No worshippers' faces.",
+  "Dig 3, deepest: burnt black layer with broken walls filled with earth, new walls standing on them; ruler stops at 'about 20 m' with a six-storey building outline beside it for scale; tag 'fire of 64 CE'.",
+  "1857: a priest in a long habit with a lantern and a pick at the foot of a shaft; the ruler shows the old ground far below; years count 1857 to 1870.",
+  "The full cutaway again, each layer lights up with its date: '12th century', '4th century', 'about 200', '64'. Verdict ladder on 'Established'. Question: 'A temple of Mithras under the church?'",
+  "The camera rises fast from the dark lowest room through every floor to the lit street, where a scooter passes. Question card: 'What is under your street?'"
+ ],
+ "geo": {
+  "lat": 41.8893,
+  "lon": 12.4976,
+  "label": "San Clemente",
+  "region": "Rome, Italy"
+ },
+ "data": {
+  "layers": [
+   {
+    "depth_m": 0,
+    "date": "12th century",
+    "label": "today's church"
+   },
+   {
+    "depth_m": 6,
+    "date": "4th century",
+    "label": "first church, filled with rubble about 1100"
+   },
+   {
+    "depth_m": 13,
+    "date": "about 200 CE",
+    "label": "Roman house with a temple of Mithras"
+   },
+   {
+    "depth_m": 20,
+    "date": "64 CE",
+    "label": "ruins of Nero's fire, reused as foundations"
+   }
+  ],
+  "depth_note": "only 20 m (street level of the 1st century) comes from the source; the two middle depths are drawing values, do not print them",
+  "dug": "1857 to 1870",
+  "dug_by": "Father Joseph Mullooly, prior",
+  "drain_tunnel": "1912 to 1914, Father Louis Nolan"
+ },
+ "caption": "This church in Rome stands on a church, which stands on a temple of Mithras, which stands on the ruins of Nero's fire. A priest who lived there dug it all out from 1857. What do you think is under your street?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Rome #SanClemente #Mithras #Underground #WeighItYourself",
+ "sources": "Basilica of San Clemente, Rome: official history (basilicasanclemente.com)",
+ "say_as": {
+  "Mullooly": "Mul-looly",
+  "Mithras": "Mith-rass",
+  "Clemente": "Cleh-men-teh"
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "kyrenia",
+ "code": "18.48",
+ "series": "What Sank It?",
+ "format": "WS",
+ "engine": "engine-lw",
+ "title": "Spear Points in the Hull: Who Sank the Kyrenia Ship?",
+ "hook": "Storm, old age or pirates?",
+ "claim": "Was the Kyrenia ship sunk by pirates?",
+ "verdict": "Open question",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "She went down with thousands of almonds on board and spear points in her hull. Somebody, or something, sank her."
+  },
+  {
+   "say": "The Kyrenia ship, a small Greek trader, about {2,300|two thousand three hundred} years ago. Four crew, nearly {400|four hundred} jars, one mile from a harbour in Cyprus."
+  },
+  {
+   "say": "Suspect one: the storm. This coast has no shelter, and bad weather comes without warning."
+  },
+  {
+   "say": "Suspect two: old age. She had been through four major repairs. Shipworm had riddled her planks, and her hull was wrapped in lead."
+  },
+  {
+   "say": "Suspect three: pirates. Spear points turned up in the hull, and some experts think they were stuck in it when she sank."
+  },
+  {
+   "say": "Now the strange part. The captain's scales, weights and purse were missing. And in the wreck lay a small lead curse tablet."
+  },
+  {
+   "say": "Pirates, then? Open question. The first excavators saw no evidence of piracy. Later researchers looked at the spears again, and disagreed."
+  },
+  {
+   "say": "A diving teacher found her in {1965|nineteen sixty-five}, during a storm. So who would you blame: the storm, old age, or pirates?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail: the small round-bellied Greek trader (one mast, one square sail, about 14 m) tilting on dark water; three question tags hang from her: a lightning cloud, a cracked plank, a spear point. Hook text huge: 'Storm, old age or pirates?' Almonds spill from a jar in front; a spear point beside it.",
+  "Map of Cyprus: pin just off the north coast at Kyrenia, label 'Kyrenia, Cyprus'; small tag '2 km from the harbour'. Side view of the ship cut open: rows of jars in the hold, four small figures on deck. Labels '4 crew', '381 jars', '14 m'. Year tag 'about 280 BCE'.",
+  "Detective board, card 1 of 3: 'SUSPECT 1 · THE STORM'. Icon: a gust over a bare coast. Pinned note: 'no shelter on this coast'.",
+  "Card 2 of 3: 'SUSPECT 2 · OLD AGE'. Icon: a plank full of small round holes with patches. Notes: 'four major repairs', 'shipworm', 'hull wrapped in lead'. A small gauge 'perhaps 80 years old'.",
+  "Card 3 of 3: 'SUSPECT 3 · PIRATES'. Icon: a spear point stuck in a plank. Note: 'spear points in the hull'.",
+  "EVIDENCE scene, two halves. Left: a captain's shelf with dotted empty outlines labelled 'scales', 'weights', 'coins' and the word 'missing'. Right: a small folded sheet of lead with scratched marks, label 'curse tablet'. The most striking image of the film: the grey folded tablet turning in the lamp light.",
+  "Verdict ladder. Question: 'Sunk by pirates?' Answer: Open question. Sub lines: 'First excavators: no evidence of piracy.' and 'Later: look at the spears.'",
+  "1965: a diver swims under a rough surface; below him a long heap of jars on the seabed, depth ruler to 33 m. Closing question card: 'Who would you blame?' with three choices: 'The storm · Old age · Pirates'."
+ ],
+ "geo": {
+  "lat": 35.35,
+  "lon": 33.335,
+  "label": "Kyrenia",
+  "region": "north coast of Cyprus"
+ },
+ "data": {
+  "suspects": [
+   "The storm",
+   "Old age",
+   "Pirates"
+  ],
+  "guilty": "Open: storm, age and piracy are all still argued",
+  "year_lost": "between 296 and 271 BCE (2024 dating), most likely 286 to 272 BCE",
+  "year_found": 1965,
+  "found_by": "Andreas Cariolou, diving instructor",
+  "depth_m": 33,
+  "length_m": 14,
+  "jars": 381,
+  "almonds": 9000,
+  "crew": 4,
+  "repairs": 4,
+  "harbour_km": 2
+ },
+ "caption": "A small Greek trader sank off Cyprus about 2,300 years ago with thousands of almonds on board. There were spear points in her hull and a lead curse tablet in the wreck, and her captain's scales were gone. Storm, old age or pirates: who would you blame?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Shipwreck #Cyprus #AncientGreece #Pirates #WeighItYourself",
+ "sources": "Penn Museum, Expedition magazine (Katzev) · Cultural Heritage Agency of the Netherlands, MaSS: Kyrenia · Cornell University, June 2024",
+ "say_as": {
+  "Kyrenia": "Kye-ree-nee-uh"
+ }
+}

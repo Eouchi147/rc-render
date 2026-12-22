@@ -1,0 +1,83 @@
+{
+ "id": "pompeii-lava",
+ "code": "18.64",
+ "series": "Two Truths, One Lie",
+ "format": "TL",
+ "engine": "engine-lw",
+ "title": "Pompeii: Two Truths and One Famous Lie",
+ "hook": "One of these is a lie.",
+ "claim": "Which famous fact about Pompeii is false: the snack bars, the lava or the survivors?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Three facts about Pompeii. One is false. Spot it before the clock runs out."
+  },
+  {
+   "say": "One. This Roman town had about {80|eighty} snack bars. On the menu: duck, goat, fish and snails."
+  },
+  {
+   "say": "Two. When Vesuvius erupted, rivers of lava buried the city."
+  },
+  {
+   "say": "Three. Plenty of people got out alive. We even know some of their names."
+  },
+  {
+   "say": "So, which is the lie? Three. Two. One."
+  },
+  {
+   "say": "The lava. What buried Pompeii was falling rock and ash. Then came the killer: waves of hot gas and ash, racing down the mountain."
+  },
+  {
+   "say": "The snack bars are there to count. And the survivors? Strong evidence. Historian Steven Tuck searched other towns for names known only from Pompeii and its neighbour. He traced over {200|two hundred} people."
+  },
+  {
+   "say": "About {1,300|thirteen hundred} bodies have been found. Many more people simply walked away, and opened a new door somewhere else. Did the lava fool you?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail: Vesuvius erupting behind a Roman street, three big numbered cards 1, 2, 3 floating in front, a red question mark jumping between them. Hook text huge: 'One of these is a lie.' Small tag 'ONE IS FALSE' stays on screen through beat 5.",
+  "Statement card 1: a painted street counter with round holes for food jars; a duck, a goat, a fish and a snail pop out of the holes one by one. Text 'about 80 snack bars'.",
+  "Statement card 2: a glowing river of lava rolling down the slope towards the town walls. Text 'buried by lava'. It must look convincing.",
+  "Statement card 3: a family with a bundle and a hand cart walking out through a town gate, a dark cloud behind. Text 'many people got away'.",
+  "The three cards stacked, numbered 1, 2, 3. Countdown ring on 'Three. Two. One.' Question on screen: 'Which is the lie?'",
+  "Card 2 gets a FALSE stamp and cracks. Then the true picture, the most striking image of the film: section of a street, light stones and ash rain down and pile up past the doors, floor by floor; then a low grey cloud races along the ground from the mountain. Labels: '1. falling rock and ash' and '2. waves of hot gas and ash (pyroclastic flows)'.",
+  "Left: a street plan of Pompeii with 80 dots, label '80 snack bars'. Right: a map of the coast of Italy; from Pompeii lines run out to a dozen towns, a name on a stone at the end of each; count to 200, unit line 'people traced, in 12 towns'. Then the verdict ladder: Strong evidence.",
+  "A new door in another town opens, a painted shop sign is hung up; far away the mountain, quiet now. Closing question card: 'Did the lava fool you?'"
+ ],
+ "geo": {
+  "lat": 40.75,
+  "lon": 14.49,
+  "label": "Pompeii",
+  "region": "Bay of Naples, Italy"
+ },
+ "data": {
+  "statements": [
+   "Pompeii had about 80 snack bars",
+   "Lava buried the city",
+   "Many people got out alive, and we know some of their names"
+  ],
+  "lie_index": 1,
+  "lie_number": 2,
+  "lie_note": "lie_index counts from 0; the second statement is the false one",
+  "snack_bars": 80,
+  "menu": [
+   "duck",
+   "goat",
+   "fish",
+   "snails"
+  ],
+  "survivors_traced": 200,
+  "survivor_towns": 12,
+  "bodies_found": 1300,
+  "population": "about 30,000 (Tuck's figure for the community)"
+ },
+ "caption": "Three facts about Pompeii: about 80 snack bars, a city buried by lava, and people who got away. One is a lie. It is the lava: falling rock, ash and waves of hot gas did it, and a historian has traced more than 200 survivors by name. Did the lava fool you?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Pompeii #Vesuvius #TwoTruthsOneLie #AncientRome #WeighItYourself",
+ "sources": "Pompeii Archaeological Park, Thermopolium of Regio V, 2020 · Steven Tuck, The Conversation and PBS, 2024 · BBC Science Focus, 7 Pompeii myths",
+ "say_as": {
+  "Pompeii": "Pom-pay",
+  "Vesuvius": "Veh-soo-vee-us"
+ }
+}

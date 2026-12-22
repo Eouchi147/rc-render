@@ -1,21 +1,103 @@
 {
- "checked": null,
- "status": "DRAFT, NOT FACT CHECKED ON LIVE PAGES. The session's web fetch budget (100 an hour, shared by all workers) ran out at about 16:01 UTC. Every row in to_check is from the writer's memory and must be confirmed before the film is voiced.",
- "facts": [],
- "to_check": [
-  {"claim": "Baiae was the resort of the Roman rich on the Bay of Naples; Julius Caesar and Nero had villas there", "url": "https://en.wikipedia.org/wiki/Baiae", "source": "to find: Parco Archeologico dei Campi Flegrei page; ancient sources (Tacitus, Suetonius)"},
-  {"claim": "Seneca calls Baiae a place to avoid, a 'harbour (or inn) of vices' (deversorium vitiorum), and says he left the day after he arrived", "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_51", "source": "Seneca, Epistulae Morales 51"},
-  {"claim": "Hot springs, the oyster beds of the nearby Lucrine Lake, boat parties", "url": "https://en.wikisource.org/wiki/Moral_letters_to_Lucilius/Letter_51", "source": "Seneca Letter 51 (boat parties); Pliny on Sergius Orata's oysters"},
-  {"claim": "The lower town sank because of bradyseism in the Campi Flegrei caldera; remains now lie about 4 to 6 m under water", "url": "https://en.wikipedia.org/wiki/Baiae", "source": "to find: Parco sommerso di Baia official page"},
-  {"claim": "Outlines were first noticed from the air in the 20th century (often credited to the pilot Raimondo Bucher, 1940s or 1950s), then divers surveyed", "url": "https://en.wikipedia.org/wiki/Baiae", "source": "to find; the script only says 'last century, pilots'"},
-  {"claim": "It is a protected underwater archaeological park (since 2002); statues on the seabed are replicas and the originals are in the museum in the Castle of Baia", "url": "https://en.wikipedia.org/wiki/Baiae", "source": "to find: park and museum pages"},
-  {"claim": "The ground at the Campi Flegrei is still moving today (uplift and earthquakes at Pozzuoli since 2005, strong in 2023 to 2025)", "url": "https://www.ov.ingv.it", "source": "INGV Osservatorio Vesuviano bulletins"},
-  {"claim": "Coordinates about 40.817 N, 14.070 E", "url": "https://en.wikipedia.org/wiki/Baiae", "source": "to find"}
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "Julius Caesar had a villa at Baiae",
+   "source": "Wikipedia, Baiae",
+   "url": "https://en.wikipedia.org/wiki/Baiae",
+   "quote": "Julius Caesar had a villa there, and much of the town became imperial property under Augustus."
+  },
+  {
+   "claim": "Nero had a villa there",
+   "source": "Wikipedia, Baiae",
+   "url": "https://en.wikipedia.org/wiki/Baiae",
+   "quote": "Nero had a notable villa constructed in the middle of the 1st century and Hadrian died at his villa in AD 138."
+  },
+  {
+   "claim": "Caesar and Nero (second source)",
+   "source": "Artnet News",
+   "url": "https://news.artnet.com/art-world/baia-underwater-archaeological-park-2029596?amp=1",
+   "quote": "home to a villa belonging to Julius Caesar, as well as properties built for the emperors Augustus, Nero, and Caligula."
+  },
+  {
+   "claim": "Warm mineral springs fed the baths",
+   "source": "Wikipedia, Baiae",
+   "url": "https://en.wikipedia.org/wiki/Baiae",
+   "quote": "The public and private baths of Baiae were filled with warm mineral water"
+  },
+  {
+   "claim": "Drunks on the beach, sailing parties",
+   "source": "Seneca, Letter 51, tr. Gummere",
+   "url": "https://standardebooks.org/ebooks/seneca/moral-letters-to-lucilius/richard-m-gummere/text/letter-51",
+   "quote": "To witness persons wandering drunk along the beach, the riotous revelling of sailing parties"
+  },
+  {
+   "claim": "Seneca left the day after he arrived",
+   "source": "Seneca, Letter 51, tr. Gummere",
+   "url": "https://standardebooks.org/ebooks/seneca/moral-letters-to-lucilius/richard-m-gummere/text/letter-51",
+   "quote": "and I left it the day after I reached it"
+  },
+  {
+   "claim": "Bradyseism put the ruins on the seabed",
+   "source": "Parco Sommerso di Baia (official)",
+   "url": "https://parcosommersobaia.beniculturali.it/en/introduzione",
+   "quote": "The Submerged Park of Baia is an archeological reality of immense value that the bradyseism has confined on the seabed."
+  },
+  {
+   "claim": "Lower town under water by the 8th century",
+   "source": "Wikipedia, Baiae",
+   "url": "https://en.wikipedia.org/wiki/Baiae",
+   "quote": "The lower part of Baiae was largely submerged by the sea by the 8th century."
+  },
+  {
+   "claim": "Seen from the air in the 1940s by an air force pilot",
+   "source": "Artnet News",
+   "url": "https://news.artnet.com/art-world/baia-underwater-archaeological-park-2029596?amp=1",
+   "quote": "was first spotted back in the 1940s by Raimondo Baucher, an Italian air force pilot who was flying overhead."
+  },
+  {
+   "claim": "Mosaics, sculptures, roads and columns about 5 m down",
+   "source": "Wikipedia, Baiae",
+   "url": "https://en.wikipedia.org/wiki/Baiae",
+   "quote": "Mosaics, traces of frescoes, sculptures, road layouts and columns are also well-preserved about 5 m below sea level."
+  },
+  {
+   "claim": "The nymphaeum lies at 7 m",
+   "source": "Parco Sommerso di Baia (official)",
+   "url": "https://parcosommersobaia.beniculturali.it/en/introduzione",
+   "quote": "situated at minus 7 meters on the seabed opposite to Punta Epitaffio."
+  },
+  {
+   "claim": "Snorkellers can visit",
+   "source": "Parco Sommerso di Baia (official)",
+   "url": "https://parcosommersobaia.beniculturali.it/en/introduzione",
+   "quote": "This villa is now one of the most visited by divers and snorkelers."
+  },
+  {
+   "claim": "Statues moved to the castle museum, copies on the seabed",
+   "source": "Wikipedia, Baiae",
+   "url": "https://en.wikipedia.org/wiki/Baiae",
+   "quote": "The sculptures were transferred to the Museo Archeologico dei Campi Flegrei in the Castle of Baia [cut] while copies were placed in their original position in the submerged site."
+  },
+  {
+   "claim": "Protected since 2002",
+   "source": "Wikipedia, Baiae",
+   "url": "https://en.wikipedia.org/wiki/Baiae",
+   "quote": "The protected areas were established in 2002 as a unique example in the Mediterranean"
+  },
+  {
+   "claim": "The ground has been rising since 2005",
+   "source": "Italian Civil Protection, current crisis page",
+   "url": "https://rischi.protezionecivile.gov.it/en/volcanic/volcanoes-italy/phlegraean-fields/bradyseism-phlegraean-fields/current-crisis/",
+   "quote": "began in 2005 and is still ongoing"
+  }
  ],
  "unsure": [
-  "Nothing was opened on a live page. I chose only claims I hold with high confidence and left out the 2024 restored marble floor and the pilot's name because I could not confirm their details.",
-  "Whether Caesar's and Nero's villas were at Baiae itself or just beside it is the kind of detail a museum page should settle; ancient writers place both there.",
-  "'A few metres down' and the shot label 'about 5 m' need the park's own figure."
+  "The old draft's 'harbour of vice' is a paraphrase found on Wikipedia; Gummere's translation says 'luxury has claimed it for her own exclusive resort', so the script uses what Seneca says he saw and did.",
+  "Seneca also says the villas of Marius, Pompey and Caesar stood on the hilltops near Baiae, so the drawing puts them above the shore.",
+  "Sources give different sinking dates (third to fifth century for much of it, eighth for the lower town); the script uses 'by the eighth century'.",
+  "The pilot is spelled Baucher by Artnet and Bucher elsewhere, so he is not named; the 1940s date rests on that one page.",
+  "'Roman guests once walked across' is a fair inference from a villa floor, not a recorded event."
  ],
  "overlap": "none: the catalogue's drowned-coasts film is about Ice Age sea level; this is one Roman town and a volcano"
 }

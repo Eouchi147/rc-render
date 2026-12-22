@@ -1,0 +1,79 @@
+{
+ "id": "catalhoyuk-clues",
+ "code": "18.53",
+ "series": "Three Clues",
+ "format": "TC",
+ "engine": "engine-lw",
+ "title": "Three Clues: The Town With No Streets",
+ "hook": "No streets. Three clues.",
+ "claim": "Did families in this Stone Age town follow the mother's line?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Name this lost town. Three clues. Count how many you need."
+  },
+  {
+   "say": "Clue one. It was thriving {9,000|nine thousand} years ago. Homes were built on top of older homes, up to {18|eighteen} levels deep."
+  },
+  {
+   "say": "Clue two. It had no streets. People walked across the roofs, and climbed down a ladder to get inside."
+  },
+  {
+   "say": "Clue three. The dead stayed home, buried under the floor. Cattle heads hung on the walls. It is in Turkey, and it starts with a C."
+  },
+  {
+   "say": "Got it? Three. Two. One. Çatalhöyük."
+  },
+  {
+   "say": "In {2025|twenty twenty-five}, DNA from more than {130|a hundred and thirty} of its dead brought a surprise. The women of a house were family. The men had moved in."
+  },
+  {
+   "say": "So did families follow the mother's line? Strong evidence. Girls even got five times more grave gifts than boys. That does not mean women ruled."
+  },
+  {
+   "say": "A town where your street was your neighbour's roof. How many clues did you need?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail: a honeycomb of flat mud roofs seen from above at sunset, ladders sticking out of square holes, smoke rising from each, people walking on top; not one street. Text 'No streets. Three clues.' Three empty clue lamps in the corner. Badge 'Three Clues'. Do not write the name or 'Turkey' before beat 4.",
+  "Clue lamp 1 lights. Section through a mound: house floors stacked like pages, counter to 18 'levels'. Age counter to '9,000 years'.",
+  "Clue lamp 2 lights. THE STRIKING IMAGE: cutaway of three houses side by side with shared walls, no doors to the ground; a figure walks over the roofs and climbs down a ladder through a hole into a warm room with an oven.",
+  "Clue lamp 3 lights. The same room: under a raised clay platform, a curled skeleton outline (respectful, simple); a plastered cattle head with horns on the wall. Then a map of Turkey with no pin and the letter 'C'.",
+  "Countdown ring on 'Three. Two. One.' Then the name lands: 'ÇATALHÖYÜK', pin on the Konya plain, central Turkey, label 'about 7000 BCE'.",
+  "The house again, x-ray style: gold lines link a grandmother, a mother and a daughter under the same floor; a man's outline outside gets a dotted arrow in. Counter to '130+ people tested', date '2025'.",
+  "Verdict ladder: Strong evidence. Question: 'Did families follow the mother's line?' Two small rows of grave gifts: girls 5, boys 1. Sub line: 'That is not the same as women in charge.'",
+  "Night over the roofs, oven light glowing up through every hole. Closing question card: 'How many clues did you need?' '1 · 2 · 3'."
+ ],
+ "geo": {
+  "lat": 37.6667,
+  "lon": 32.8281,
+  "label": "Çatalhöyük",
+  "region": "Konya Plain, central Turkey"
+ },
+ "data": {
+  "clues": [
+   "Thriving 9,000 years ago; homes on top of homes, up to 18 levels",
+   "No streets: walk on the roofs, climb down a ladder",
+   "The dead under the floor, cattle heads on the wall; in Turkey, starts with C"
+  ],
+  "answer": "Çatalhöyük",
+  "country": "Turkey",
+  "occupied": "about 7100 to 5600 BCE (some give 7500)",
+  "flourished": "about 7000 BCE",
+  "levels": 18,
+  "area_ha": 12.5,
+  "people": "600 to 800 (recent estimate) or 5,000 to 7,000 (older estimate)",
+  "dna_people": "more than 130",
+  "dna_year": 2025,
+  "girls_vs_boys_gifts": 5,
+  "found": 1958
+ },
+ "caption": "This town had no streets: people walked over the roofs and climbed down a ladder to get home, 9,000 years ago. New DNA from more than 130 of its dead shows the women were the family and the men moved in. How many clues did you need?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Archaeology #StoneAge #AncientDNA #Quiz #WeighItYourself",
+ "sources": "Female lineages and changing kinship patterns in Neolithic Çatalhöyük, Science 2025 (doi:10.1126/science.adr2915) · Stockholm University, 26 June 2025 · Wikipedia, Çatalhöyük",
+ "say_as": {
+  "Çatalhöyük": "Chah-tal-her-yook"
+ }
+}

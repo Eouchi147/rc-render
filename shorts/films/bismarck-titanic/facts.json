@@ -1,0 +1,84 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "Bismarck lies at 4,790 m",
+   "source": "kbismarck.com, The wreck",
+   "url": "https://kbismarck.com/wreck.html",
+   "quote": "at a depth of 4,790 meters (15,700 feet)"
+  },
+  {
+   "claim": "Titanic lies at 3,800 m",
+   "source": "NOAA Ocean Exploration (row checked today for titanic-depth)",
+   "url": "https://oceanexplorer.noaa.gov/multimedia/daily-image/media/20210415.html",
+   "quote": "the depth of the Titanic is 3,800 meters (12,467 feet)."
+  },
+  {
+   "claim": "Titanic sank in April 1912",
+   "source": "NOAA Ocean Exploration (row checked today for titanic-depth)",
+   "url": "https://oceanexplorer.noaa.gov/multimedia/daily-image/media/20210415.html",
+   "quote": "The page says the ship sank on April 15, 1912, after striking an iceberg (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "Bismarck found 8 June 1989 by Ballard after a search of about 200 square miles (about 520 sq km)",
+   "source": "kbismarck.com, The wreck",
+   "url": "https://kbismarck.com/wreck.html",
+   "quote": "The page gives 8 June 1989 as the discovery date, after a search of about 200 square miles (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "Ballard led the team that found the Titanic in 1985",
+   "source": "Woods Hole Oceanographic Institution (row checked today for titanic-depth)",
+   "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/ocean-human-lives/underwater-archaeology/rms-titanic/1985-discovery-of-rms-titanic/",
+   "quote": "Team leaders Dr. Robert D. Ballard of WHOI and Jean Louis Michel of IFREMER."
+  },
+  {
+   "claim": "Upright in mud up to the waterline",
+   "source": "kbismarck.com, The wreck",
+   "url": "https://kbismarck.com/wreck.html",
+   "quote": "The hull rests upright embedded in mud that covers the keel to about the level of the ship's designed waterline."
+  },
+  {
+   "claim": "Main turrets fell off and lie upside down",
+   "source": "kbismarck.com, The wreck",
+   "url": "https://kbismarck.com/wreck.html",
+   "quote": "they are now upside-down on the bottom."
+  },
+  {
+   "claim": "Crewed MIR submersibles dived there in 2001, 2002 and 2005",
+   "source": "kbismarck.com, The wreck",
+   "url": "https://kbismarck.com/wreck.html",
+   "quote": "Six double dives with MIR submersibles."
+  },
+  {
+   "claim": "Eiffel Tower 330 m, so 990 m is three",
+   "source": "Eiffel Tower official site (row checked today for titanic-depth)",
+   "url": "https://www.toureiffel.paris/en/the-monument/key-figures",
+   "quote": "Main figures: current height 1,083 feet"
+  },
+  {
+   "claim": "Scuttled after severe battle damage, 27 May 1941; one of the two largest battleships Germany built",
+   "source": "Wikipedia, German battleship Bismarck",
+   "url": "https://en.wikipedia.org/wiki/Bismarck_(ship)",
+   "quote": "Scuttled following severe battle damage, 27 May 1941 in the North Atlantic. ... Bismarck and her sister ship Tirpitz were the largest battleships ever built by Germany."
+  },
+  {
+   "claim": "She struck an extinct undersea volcano and slid two thirds of the way down",
+   "source": "Wikipedia, German battleship Bismarck",
+   "url": "https://en.wikipedia.org/wiki/Bismarck_(ship)",
+   "quote": "Bismarck slid down the mountain, coming to a stop about two-thirds of the way down."
+  },
+  {
+   "claim": "Coordinates 48 10 N, 16 12 W; about 650 km west of Brest; depth about 4,791 m; found 8 June 1989 by Ballard",
+   "source": "Wikipedia, German battleship Bismarck",
+   "url": "https://en.wikipedia.org/wiki/Bismarck_(ship)",
+   "quote": "about 650 km (400 mi) west of Brest ... approximately 4,791 m (15,719 ft). ... The wreck of Bismarck was discovered on 8 June 1989 by Robert Ballard."
+  }
+ ],
+ "unsure": [
+  "The Titanic half stays short on purpose: titanic-depth (18.01) tells her story.",
+  "Distance from Brest: Wikipedia says 650 km, kbismarck.com says 470 miles; the narration says only 'west of France'.",
+  "Whether scuttling or British torpedoes sank her is still debated, so the script says 'battered by the British navy' and 'she sank'.",
+  "'Same man' is shorthand: both finds were team efforts, and the Titanic's was joint with France."
+ ],
+ "overlap": "Shares the Titanic depth with titanic-depth (18.01), but not its story: no Navy mission, no debris trail, no decay. Here the Bismarck is the subject."
+}

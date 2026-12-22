@@ -1,0 +1,72 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "A company wanted to recover the Marconi wireless, cutting the roof if needed",
+   "source": "CBS News, 20 May 2020",
+   "url": "https://www.cbsnews.com/news/titanic-telegraph-distress-calls-salvage-judge-ruling/",
+   "quote": "cut the heavily corroded roof to retrieve the radio."
+  },
+  {
+   "claim": "Distress calls until the end",
+   "source": "CBS News, 20 May 2020 (the company's words)",
+   "url": "https://www.cbsnews.com/news/titanic-telegraph-distress-calls-salvage-judge-ruling/",
+   "quote": "until seawater was literally lapping at their feet."
+  },
+  {
+   "claim": "2,208 aboard, about 700 lived",
+   "source": "CBS News, 20 May 2020",
+   "url": "https://www.cbsnews.com/news/titanic-telegraph-distress-calls-salvage-judge-ruling/",
+   "quote": "(as summarised by the fetch tool) killing all but about 700 of the 2,208 people aboard"
+  },
+  {
+   "claim": "The US ocean agency (NOAA) says it is probably surrounded by remains and should be left alone",
+   "source": "CBS News, 20 May 2020",
+   "url": "https://www.cbsnews.com/news/titanic-telegraph-distress-calls-salvage-judge-ruling/",
+   "quote": "by the mortal remains of more than 1,500 people"
+  },
+  {
+   "claim": "In May 2020 Judge Rebecca Beach Smith allowed it",
+   "source": "CBS News, 20 May 2020",
+   "url": "https://www.cbsnews.com/news/titanic-telegraph-distress-calls-salvage-judge-ruling/",
+   "quote": "will contribute to the legacy left by the indelible loss of the Titanic, those who survived."
+  },
+  {
+   "claim": "Believed to be in a deck house near the grand staircase",
+   "source": "CBS News, 20 May 2020",
+   "url": "https://www.cbsnews.com/news/titanic-telegraph-distress-calls-salvage-judge-ruling/",
+   "quote": "(as summarised by the fetch tool) It is believed to still be in a deck house near the grand staircase."
+  },
+  {
+   "claim": "The trip was delayed by the pandemic, then the government went to court",
+   "source": "Associated Press in the Jerusalem Post, 23 Jan 2025",
+   "url": "https://www.jpost.com/archaeology/archaeology-around-the-world/article-838865",
+   "quote": "indefinitely delayed the expedition"
+  },
+  {
+   "claim": "In January 2025 the government withdrew because the company had no plans to go in 2025 or later",
+   "source": "Associated Press in the Jerusalem Post, 23 Jan 2025",
+   "url": "https://www.jpost.com/archaeology/archaeology-around-the-world/article-838865",
+   "quote": "(as summarised by the fetch tool) the government withdrew because RMS Titanic said it won't visit the wreck in 2025 or conduct future expeditions"
+  },
+  {
+   "claim": "The company's next trip would have been images only (side three)",
+   "source": "Associated Press in the Jerusalem Post, 23 Jan 2025",
+   "url": "https://www.jpost.com/archaeology/archaeology-around-the-world/article-838865",
+   "quote": "(as summarised by the fetch tool) After the 2023 OceanGate Titan implosion, its next voyage would only record external images and video."
+  },
+  {
+   "claim": "August 2026: the same judge halted the sale of over 360 items (picture only)",
+   "source": "Courthouse News, 24 Aug 2026",
+   "url": "https://www.courthousenews.com/federal-court-halts-sale-of-titanic-artifacts-for-now/",
+   "quote": "over 360 items"
+  }
+ ],
+ "unsure": [
+  "'Two Marconi men': the two operators are general knowledge (the page says 'operators'); names left out.",
+  "Nobody is quoted as having seen the radio recently on the pages read, so the verdict is Plausible.",
+  "'A government lawsuit' is the 2023 challenge in the same court case, dropped in January 2025.",
+  "The loss of the Titan submersible (2023) is left out of the narration: five people died, and it deserves more than a clause."
+ ],
+ "overlap": "titanic-depth (18.01) owns the depth, the 1985 find, the scan and the bow railing; none of them appears here. This film is only about the radio and the vote."
+}

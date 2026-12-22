@@ -1,0 +1,86 @@
+{
+ "id": "hvalsey",
+ "code": "18.90",
+ "series": "Last Day",
+ "format": "POV",
+ "engine": "engine-lw",
+ "title": "The Last Wedding in Viking Greenland",
+ "hook": "One wedding. Then silence.",
+ "claim": "Do we know why the Norse left Greenland?",
+ "verdict": "Open question",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "September, {1408|fourteen oh eight}. Hvalsey, on the coast of Greenland. You live here, and today you are going to a wedding."
+  },
+  {
+   "say": "The church is stone, sixteen metres long, with walls a metre and a half thick. Sigrid Björnsdóttir is marrying Thorstein Ólafsson. Perhaps the whole fjord came. We do not know."
+  },
+  {
+   "say": "But people talk. Up the coast there was another settlement. Some time in the last sixty years, it emptied."
+  },
+  {
+   "say": "And look at your plate. Your ancestors came to farm. Now you eat seal. One study says up to {80%|eighty per cent} of the diet."
+  },
+  {
+   "say": "Two years later the couple sail away. In Iceland, the wedding is written down. And then, nothing. It is the last thing anyone wrote about the Norse in Greenland."
+  },
+  {
+   "say": "The church survived too. Its walls still stand beside the same cold water."
+  },
+  {
+   "say": "So why did they go? Open question. Colder years, lost trade, cheap ivory, plague: all are on the list. None has won."
+  },
+  {
+   "say": "Perhaps there was a last one to leave. One boat, one look back at an empty church. Would you have left?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail and most striking image: first-person view down a green slope to a small grey stone church beside a cold blue fjord, small icebergs in the water, a thin line of people in wool cloaks walking to its door. Hook text huge: 'One wedding. Then silence.' Badge 'Last Day'. Date tag '16 September 1408'. Small locator map: pin at 60.829 N, 45.782 W, label 'Hvalsey, Greenland'.",
+  "Inside the church by candle light: a couple seen from behind at the front. Dimension lines on the building: '16 m' long, '8 m' wide, 'walls 1.5 m thick' with a person for scale. Name labels 'Sigrid' and 'Thorstein'. Small tag 'how many guests? unknown'.",
+  "Map of south west Greenland with two clusters of small farm lights: 'Eastern Settlement' in the south (Hvalsey inside it) and 'Western Settlement' further up the coast. The western lights go out one by one; label 'empty between 1350 and 1400'.",
+  "First-person view of a wooden plate. A bar beside it, split 'farm' and 'sea': the sea part climbs until it reads 'up to 80% seal'. A cow outline fades, a seal outline fills in.",
+  "A small ship leaves the fjord, label '1410'. Then a hand writes with a quill; the letter is folded and sealed, label 'Iceland'. Then a time line runs on from 1408: 1420, 1450, 1500, all empty, no more letters. The sound drops. Label 'the last written word'.",
+  "The same view as the hook, today: the grey walls without a roof, no people, the same fjord and ice. Label 'Hvalsey church today'.",
+  "Verdict ladder. Question: 'Why did they go?' Answer: Open question. Four small cards around it: 'colder years', 'lost trade', 'cheap ivory', 'plague', each with a question mark.",
+  "From the water, looking back over the stern of a small boat: the church getting smaller. Closing question card: 'Would you have left?'"
+ ],
+ "geo": {
+  "lat": 60.8286,
+  "lon": -45.7817,
+  "label": "Hvalsey",
+  "region": "South Greenland"
+ },
+ "data": {
+  "date": "16 September 1408 (one overview page: 14 or 16)",
+  "names": [
+   "Sigrid Björnsdóttir",
+   "Thorstein Ólafsson"
+  ],
+  "church_m": [
+   16,
+   8
+  ],
+  "wall_m": 1.5,
+  "western_settlement_empty": "between 1350 and 1400",
+  "seal_pct_max": 80,
+  "population_peak": "2,000 to 10,000 (estimates)",
+  "causes": [
+   "colder years",
+   "lost trade",
+   "falling ivory prices",
+   "plague",
+   "conflict",
+   "drought"
+  ]
+ },
+ "caption": "In September 1408, people walked to a wedding in a stone church by a Greenland fjord. It is the last thing anyone wrote down about the Norse there. Then the settlement fell silent, and why is still argued. Would you have left?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Vikings #Greenland #Norse #LastDay #WeighItYourself",
+ "sources": "Nyegaard 2009, Journal of the North Atlantic, Special Volume 2 (Hvalsey Fjord Church) · Icelandic documents on the wedding of 1408",
+ "say_as": {
+  "Hvalsey": "Kval-say",
+  "Björnsdóttir": "Byurns-doh-teer",
+  "Ólafsson": "Oh-lafs-son"
+ }
+}

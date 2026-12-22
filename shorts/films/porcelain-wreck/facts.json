@@ -1,0 +1,71 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {
+   "claim": "Announced 1 June 2026; investigated in May 2026",
+   "source": "Riksantikvaren",
+   "url": "https://riksantikvaren.no/en/the-porcelain-wreck-spectacular-shipwreck-discovery-in-the-skagerrak/",
+   "quote": "Published 1 June 2026. In May 2026, marine archaeologists spent several days investigating the wreck from a research vessel (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "600 m deep in the Skagerrak between Norway and Denmark; exact position withheld",
+   "source": "Riksantikvaren",
+   "url": "https://riksantikvaren.no/en/the-porcelain-wreck-spectacular-shipwreck-discovery-in-the-skagerrak/",
+   "quote": "About 600 metres deep in the Skagerrak ... The exact location is withheld for site protection and safety (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "Found by Espen Saastad, a watchmaker who runs a small survey company; he alerted the authorities",
+   "source": "Riksantikvaren",
+   "url": "https://riksantikvaren.no/en/the-porcelain-wreck-spectacular-shipwreck-discovery-in-the-skagerrak/",
+   "quote": "Espen Saastad, a watchmaker from Porsgrunn who also runs a small survey and salvage business, found it. He alerted the authorities (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "Galiot with two masts, about 22 m long, almost upright, rudder missing",
+   "source": "Riksantikvaren",
+   "url": "https://riksantikvaren.no/en/the-porcelain-wreck-spectacular-shipwreck-discovery-in-the-skagerrak/",
+   "quote": "A round-sterned galiot with two masts, about 22 metres long. It lies almost upright on its keel (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "Robot (ROV) with arm and suction, on a one-kilometre cable",
+   "source": "Riksantikvaren",
+   "url": "https://riksantikvaren.no/en/the-porcelain-wreck-spectacular-shipwreck-discovery-in-the-skagerrak/",
+   "quote": "a remotely operated vehicle (ROV) with a robotic arm, suction device, and cameras, tethered by a one-kilometre cable (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "Cargo: mostly blue and white Chinese porcelain, chandelier parts, glasses, barrels of grain, crates that may hold textiles, tea, herbs or medicines",
+   "source": "Norwegian Maritime Museum",
+   "url": "https://marmuseum.no/en/the-porcelain-wreck",
+   "quote": "Large quantities of Chinese porcelain, mostly blue and white ... Barrels of grain ... Crates that may hold textiles and organic materials, possibly tea, herbs, or medicines (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "The crates have not been examined yet",
+   "source": "Riksantikvaren",
+   "url": "https://riksantikvaren.no/en/the-porcelain-wreck-spectacular-shipwreck-discovery-in-the-skagerrak/",
+   "quote": "The crates have not been examined yet (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "Name, nationality, home port and destination unknown; a trawl has dragged out some cargo",
+   "source": "Norwegian Maritime Museum",
+   "url": "https://marmuseum.no/en/the-porcelain-wreck",
+   "quote": "A trawl has dragged some cargo out at a couple of points (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "Brick stamped by the Lübeck brickworks, in operation until 1772; date about 1750",
+   "source": "Norwegian Maritime Museum",
+   "url": "https://marmuseum.no/en/the-porcelain-wreck",
+   "quote": "A brick stamped by the Lübecker Ratsziegelei suggests the brickworks' operating period (15th century to 1772) as a bound (as summarised by the fetch tool)"
+  },
+  {
+   "claim": "DNA analysis of the grain is under way",
+   "source": "Riksantikvaren",
+   "url": "https://riksantikvaren.no/en/the-porcelain-wreck-spectacular-shipwreck-discovery-in-the-skagerrak/",
+   "quote": "Grain samples are undergoing DNA analysis (as summarised by the fetch tool)"
+  }
+ ],
+ "unsure": [
+  "The map point is the middle of the Skagerrak: the authorities withhold the real position, so the film must show a soft area, never a pin.",
+  "'Around 1750' is the museum's estimate; no scientific paper yet, and the script says the full study is still to come.",
+  "No object count is given on either page, so none is spoken."
+ ],
+ "overlap": "none; the batch's svaelget-cog is a medieval cog in shallow water"
+}

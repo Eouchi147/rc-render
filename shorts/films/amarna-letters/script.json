@@ -1,0 +1,84 @@
+{
+ "id": "amarna-letters",
+ "code": "18.93",
+ "series": "Found by Accident",
+ "format": "AC",
+ "engine": "engine-lw",
+ "title": "A Pharaoh's Mail, Found Digging for Fertiliser",
+ "hook": "Digging for fertiliser. Hit royal mail.",
+ "claim": "Are the Amarna letters the real diplomatic post of the pharaohs?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Someone digging for fertiliser in Egypt hit a pharaoh's mail. It was more than three thousand years old."
+  },
+  {
+   "say": "Amarna, on the Nile, {1887|eighteen eighty-seven}. Old mud brick rots into rich soil, so farmers dug up the ruins for their fields."
+  },
+  {
+   "say": "Then, out of the dirt: small clay tablets, covered in tiny wedge marks. Nothing like Egyptian writing."
+  },
+  {
+   "say": "They were letters. {382|Three hundred and eighty-two} tablets are known today. Most are in Akkadian, the language kings used to write to each other."
+  },
+  {
+   "say": "And the kings complain. Tushratta of Mitanni wanted statues of gold. He writes: you have sent plated ones of wood. In my brother's country, gold is as plentiful as dust."
+  },
+  {
+   "say": "The finders sold their tablets to dealers. Today they are split between Berlin, London, Cairo and more."
+  },
+  {
+   "say": "So is this really the pharaohs' post? Established. About thirty years of it, from the reigns of Amenhotep the Third and Akhenaten."
+  },
+  {
+   "say": "A king moaning about a cheap present, saved by farmers who wanted better soil. What is the best thing you ever found by accident?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail: a farmer's hoe stuck in dark crumbly soil, and beside its blade a palm-sized clay tablet covered in wedge marks, lit warm. Text 'Digging for fertiliser.' then 'Hit royal mail.' Badge 'Found by Accident'.",
+  "Map: Egypt, the Nile, pin label 'Amarna', year tag '1887'. Then a side view: low mud brick ruins, people filling baskets with dark soil, a donkey, green field beyond; label 'sebakh: rotted mud brick, rich in nitrogen'.",
+  "Close on a pit wall: small tan tablets slide out of the soil one after another. Split comparison: left a few neat Egyptian hieroglyph shapes tagged 'Egyptian', right wedge marks tagged 'this'.",
+  "Counter 0 to 382 'tablets known'. Map lines like post routes run into Amarna from 'Babylon', 'Mitanni', 'Byblos'. A tablet shrinks into an envelope icon. Tag 'Akkadian: the language of diplomacy'.",
+  "The funny scene: a crowned king in side view opens a crate, lifts out a gleaming statue, scratches it: wood under thin gold. Quote cards in serif: 'You have sent plated ones of wood.' then 'gold is as plentiful as dust'. Credit 'Tushratta of Mitanni, Amarna letters'.",
+  "The pile of tablets divides into museum plinths with counts: 'Berlin about 200', 'London 99', 'Cairo about 50', 'and more'.",
+  "Verdict ladder on 'Established'. Question: 'Really the pharaohs' post?' Sub lines: '382 tablets known.' 'About 30 years, 14th century BCE.' Two cartouche-like name tags: 'Amenhotep III', 'Akhenaten'.",
+  "One tablet on a green field of young wheat at sunset, the hoe beside it, tiny wedge marks catching the light. Question card: 'Best thing you ever found by accident?'"
+ ],
+ "geo": {
+  "lat": 27.65,
+  "lon": 30.9,
+  "label": "Amarna",
+  "region": "Egypt"
+ },
+ "data": {
+  "year_found": 1887,
+  "tablets": 382,
+  "letters": 350,
+  "span_years": 30,
+  "century": "mid 14th century BCE",
+  "museums": {
+   "Berlin": "about 202",
+   "London": 99,
+   "Cairo": "49 to 50",
+   "Paris": 7,
+   "Moscow": 3
+  },
+  "language": "Akkadian (most)",
+  "kings": [
+   "Amenhotep III",
+   "Akhenaten",
+   "Tushratta of Mitanni"
+  ]
+ },
+ "caption": "In 1887 someone digging for fertiliser in Egypt hit the pharaohs' mail: clay letters more than three thousand years old. In one of them a king complains that his gold statues turned out to be plated wood. What is the best thing you ever found by accident?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Amarna #AncientEgypt #Akhenaten #Cuneiform #WeighItYourself",
+ "sources": "Amarna letters, overview (tablet counts and translations) · USC West Semitic Research Project · National Geographic History",
+ "say_as": {
+  "Akhenaten": "Ah-ken-ah-ten",
+  "Akkadian": "Uh-kay-dee-an",
+  "Tushratta": "Tush-rah-ta",
+  "Mitanni": "Mih-tah-nee"
+ }
+}

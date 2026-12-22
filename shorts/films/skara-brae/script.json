@@ -1,0 +1,81 @@
+{
+ "id": "skara-brae",
+ "code": "18.58",
+ "series": "Pick One",
+ "format": "VS",
+ "engine": "engine-lw",
+ "title": "Which Is Older: Stonehenge or This Village?",
+ "hook": "Pick one. Now.",
+ "claim": "Is the village of Skara Brae older than the great stones of Stonehenge?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Which is older: the great stones of Stonehenge, or a village on a Scottish beach? Pick now."
+  },
+  {
+   "say": "Stonehenge. A ring of giant stones on an English plain. The most famous old stones in the world, perhaps."
+  },
+  {
+   "say": "Skara Brae, in Orkney. Stone houses with stone beds, and a stone dresser facing the front door."
+  },
+  {
+   "say": "Locked in? Three. Two. One."
+  },
+  {
+   "say": "The village. People settled there from about {3300|thirty-three hundred} BCE. The great stones went up around {2500|twenty-five hundred} BCE."
+  },
+  {
+   "say": "How do we know? Things that once lived, left in the village's rubbish, hold radiocarbon. It is a clock that starts when they die."
+  },
+  {
+   "say": "How sure? Strong evidence. One twist: Stonehenge began as a round ditch, about {3000|three thousand} BCE. Even that is younger than the first homes at Skara Brae."
+  },
+  {
+   "say": "In {1850|eighteen fifty}, a storm tore the grass away and there it was, furniture still in place. Did you get it right? Be honest."
+  }
+ ],
+ "shots": [
+  "HOOK and thumbnail: split screen. Left: the great stones of Stonehenge at sunset. Right: round stone houses sunk in green turf above a grey sea. Huge text 'Pick one. Now.' Labels 'STONEHENGE' and 'SKARA BRAE', a pulsing 'OR' between.",
+  "Option A card. The great upright stones with their lintels, seen from low down, sun between two of them. A person beside one for height.",
+  "Option B card. Cut-away of one house: central hearth, a stone box bed on each side, a two-shelf stone dresser straight ahead of the low door, stone shelves in the wall. Label the bed, hearth, dresser.",
+  "Countdown 3, 2, 1. The two pictures pulse in turn.",
+  "Timeline from 3400 BCE to 2400 BCE. Start the axis at 3400 BCE. Marker 'Skara Brae, first homes: about 3300 BCE' lands first; a lighter marker 'most of the houses you see today: about 2900 BCE'; then 'Stonehenge, great stones: about 2500 BCE'. Gap bracket from first to last: 'about 800 years'.",
+  "A scrap of once living material from a rubbish heap; dots of carbon-14 fade away one by one like a dial running down. Label 'radiocarbon clock'.",
+  "Verdict ladder at 'Strong evidence'. Stonehenge from above in two steps: first only a round ditch ('about 3000 BCE'), then the big stones appear ('about 2500 BCE').",
+  "Night storm: waves and wind peel the turf from a dune like a blanket; the dresser and beds are underneath. Question card: 'Did you get it?' with 'YES' and 'NO'."
+ ],
+ "geo": {
+  "lat": 59.0487,
+  "lon": -3.3417,
+  "label": "Skara Brae",
+  "region": "Orkney, Scotland"
+ },
+ "data": {
+  "options": [
+   {
+    "name": "Stonehenge, great stones",
+    "value": 2500,
+    "unit": "BCE"
+   },
+   {
+    "name": "Skara Brae",
+    "value": 3300,
+    "unit": "BCE"
+   }
+  ],
+  "houses_visible": 2900,
+  "abandoned": 2500,
+  "winner": "Skara Brae",
+  "storm": 1850,
+  "ditch": 3000
+ },
+ "caption": "One is a ring of giant stones. The other is a village with stone beds and stone dressers, buried under a beach in Orkney until a storm in 1850 tore the grass away. Which is older: the great stones of Stonehenge, or Skara Brae? Did you get it right? Be honest.\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Stonehenge #SkaraBrae #Orkney #Archaeology #WeighItYourself",
+ "sources": "Bayliss et al. 2017, Antiquity · Historic Environment Scotland · English Heritage",
+ "say_as": {
+  "Skara Brae": "Skarra Bray",
+  "Orkney": "Awk-nee"
+ }
+}

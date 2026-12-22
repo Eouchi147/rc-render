@@ -4,7 +4,7 @@
  "series": "What Sank It?",
  "format": "WS",
  "engine": "engine-lw",
- "title": "What Killed the First Submarine Crew to Sink a Ship?",
+ "title": "What Killed the Eight Men of the Hunley?",
  "hook": "Eight men. Nobody tried to escape.",
  "claim": "What killed the crew of the submarine H. L. Hunley in 1864?",
  "verdict": "Open question",
@@ -12,39 +12,39 @@
  "mood": "tense",
  "beats": [
   {
-   "say": "Eight men sank an enemy warship from under the water. No crew in history had done it before. None of them came home."
+   "say": "Eight men sank a warship from a submarine they cranked by hand. Then they all died."
   },
   {
-   "say": "February {1864|eighteen sixty-four}, off Charleston, in the American Civil War. The Confederate submarine Hunley, turned by a hand crank, drives a torpedo into the USS Housatonic. The warship sinks in minutes. The Hunley vanishes."
+   "say": "Charleston, {1864|eighteen sixty-four}. American Civil War. The Confederate submarine Hunley rams a torpedo into the USS Housatonic. The warship sinks within minutes. The Hunley never comes back."
   },
   {
-   "say": "She was raised in the year {2000|two thousand}. Inside, every man was still at his station. Nobody had tried to get out."
+   "say": "She was raised in {2000|the year two thousand}. The men were still at their stations. No sign that anyone tried to escape."
   },
   {
-   "say": "Suspect one: the air. Eight men in a sealed iron tube. But suffocation is slow, and nobody moved."
+   "say": "Suspect one: the air. Eight men, sealed in an iron tube. But would nobody have moved?"
   },
   {
-   "say": "Suspect two: a lucky shot. A hole in the forward tower could have let the sea in. But the pumps were never used."
+   "say": "Suspect two: the sea. A broken pipe could have flooded her in three minutes. But the pumps were not set to pump water out."
   },
   {
-   "say": "Suspect three: their own weapon. The torpedo sat on a pole less than {5|five} metres ahead. In {2017|twenty seventeen}, researchers tested a scale model and argued the blast wave killed them at once, straight through the hull."
+   "say": "Suspect three: their own weapon. A bomb on a pole. In {2017|twenty seventeen}, Duke University researchers tested a model. They say the blast killed them."
   },
   {
-   "say": "Case closed? No. The team conserving the Hunley says the Navy studied that idea and rejected it. Open question."
+   "say": "The US Navy tested the charge at full size, and says that is unlikely. So what killed them? Open question."
   },
   {
-   "say": "Three suspects, and no proof. Who would you blame?"
+   "say": "Eight men, each in his place in the dark, for {136|a hundred and thirty-six} years. The air, the sea, or their own weapon. Which do you blame?"
   }
  ],
  "shots": [
-  "HOOK, thumbnail: the Hunley in side view, a slim dark iron tube with two small towers and a long spar pointing forward, hanging in dark water. Huge text 'Eight men.' then 'Nobody tried to escape.' Series badge 'What Sank It?'.",
-  "Night sea off Charleston, 17 February 1864. Locator map pin: Charleston, South Carolina. The Hunley low in the water approaches a three-masted steam warship, 'USS Housatonic'; the spar touches the hull, a flash; the warship settles. Cutaway of the sub: eight seated figures on one bench turning a long crank.",
-  "2000: a crane lifts the sub in a cradle out of the water. Then the cutaway again: eight simple seated silhouettes, each in his place along the crank. Label 'every man at his station'.",
-  "Detective board, card 1 'THE AIR': the sealed tube with a shrinking air gauge. Then a mark against it: 'slow, and nobody moved'.",
-  "Card 2 'A LUCKY SHOT': the forward tower with a small hole, water coming in. Mark against it: 'pumps never used'.",
-  "Card 3 'THEIR OWN WEAPON': side diagram with the spar measured 'under 5 m' from the bow to the torpedo; a pressure wave drawn as rings passing through the hull. Small '2017 study, scale model'.",
-  "Card 3 gets a 'DISPUTED' stamp, not 'GUILTY'. Verdict ladder: Open question. Question: 'What killed the crew?' Sub lines: 'A 2017 study says the blast.' 'The conservators say the Navy ruled it out.'",
-  "Closing card: the three suspect cards in a row, numbered; text 'Who would you blame?'"
+  "HOOK, thumbnail: the Hunley side view in dark green water, a slim iron tube 12 m long with two small towers and a long pole pointing forward from the bow. Text 'Eight men.' then 'Nobody tried to escape.' Badge 'What Sank It?'.",
+  "Locator pin: Charleston, South Carolina, date '17 February 1864'. Night sea: the Hunley just under the surface, its pole touches the hull of a three-masted steam warship labelled 'USS Housatonic'; one flash under water; the warship settles. Cutaway of the sub: seven seated silhouettes at one long crank, one at the front steering.",
+  "A crane lifts the sub in a cradle through the surface, tag '8 August 2000'. Then the cutaway: eight plain seated silhouettes, each in his place. Label 'still at their stations'. Respectful: silhouettes only, no bones.",
+  "Detective board, card 1 of 3 'THE AIR': the sealed tube, an air gauge falling. Note pinned against it: 'Nobody moved?'",
+  "Card 2 of 3 'THE SEA': cutaway of the front ballast tank with a cracked pipe, water rising, a clock hand sweeping 3 minutes. Note against it: 'Pumps not set to pump out'.",
+  "Card 3 of 3 'THEIR OWN WEAPON': side diagram, the pole measured '16 ft, about 5 m', charge '135 lb of black powder'; blast rings pass through the hull. Small bench model tag 'Duke 2017: scale model 2 m long'.",
+  "Split card: left 'Duke 2017: the blast killed them', right 'US Navy 2017: unlikely', a red string between them pulled tight. Verdict ladder on 'Open question', question 'What killed the crew?'",
+  "The Hunley on the seabed at night, a counter runs to '136 years'; then the three suspect cards in a row with the question 'Which do you blame?'"
  ],
  "geo": {
   "lat": 32.72,
@@ -55,19 +55,28 @@
  "data": {
   "suspects": [
    "The air",
-   "A lucky shot",
+   "The sea",
    "Their own weapon"
   ],
   "guilty": "none proven",
   "date": "17 February 1864",
   "crew": 8,
   "year_raised": 2000,
-  "spar_m": "under 5 (16 feet, 4.9 m)",
+  "years_down": 136,
+  "length_ft": 40,
+  "length_m": 12,
+  "spar_ft": 16,
+  "spar_m": 4.9,
+  "charge_lb": 135,
   "study_year": 2017,
-  "target": "USS Housatonic"
+  "model_ft": 6.5,
+  "target": "USS Housatonic",
+  "pipe_flood_min": 3
  },
- "caption": "Eight men, the first submarine crew ever to sink an enemy ship, and none came home. When the Hunley was raised in 2000 every man was still at his station. The air, a lucky shot, or their own torpedo: who would you blame?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "caption": "Eight men cranked a submarine by hand, sank a warship and never came home. When the Hunley was raised in 2000 they were still at their stations, with no sign that anyone tried to get out. The air, the sea or their own weapon: which do you blame?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#Hunley #Submarine #CivilWar #Shipwreck #WeighItYourself",
- "sources": "Lance et al. 2017, PLOS ONE (doi:10.1371/journal.pone.0182244) · Friends of the Hunley · Naval History and Heritage Command",
- "fact_check": "pending: written from the writer's memory plus search-result headlines; the pages could not be opened (WebFetch budget for the session ran out). Every row under 'unverified' in facts.json must be opened before this film is voiced."
+ "sources": "Lance et al. 2017, PLOS ONE (doi:10.1371/journal.pone.0182244) · US Navy 2017, Black Powder Blast Effects on Hunley (NHHC) · Friends of the Hunley",
+ "say_as": {
+  "Housatonic": "Hoosa-tonic"
+ }
 }

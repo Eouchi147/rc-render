@@ -1,0 +1,87 @@
+{
+ "id": "whydah",
+ "code": "18.49",
+ "series": "What Sank It?",
+ "format": "WS",
+ "engine": "engine-lw",
+ "title": "What Sank the Pirate Ship With Its Name on a Bell?",
+ "hook": "A pirate ship. One bell. Proof.",
+ "claim": "What sank the pirate ship Whydah in 1717?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "This bell reads: {THE WHYDAH GALLY 1716|The Whydah Gally, seventeen sixteen}. It proves a wreck off Cape Cod is a pirate ship. What sank her?"
+  },
+  {
+   "say": "April {26|twenty-sixth}, {1717|seventeen seventeen}. Captain Sam Bellamy has {146|a hundred and forty-six} people aboard, and four tonnes of silver and gold."
+  },
+  {
+   "say": "Suspect one: the storm. Winds of {110 km/h|a hundred and ten kilometres an hour}. Waves at least {9|nine} metres high."
+  },
+  {
+   "say": "Suspect two: the weight. The treasure, plus more than {60|sixty} cannon, in one wooden hull."
+  },
+  {
+   "say": "Suspect three: the wine. That same day, the pirates had captured a ship full of Madeira. Did they drink it? Nobody knows."
+  },
+  {
+   "say": "The evidence. Around midnight she hit a sandbar, {150|a hundred and fifty} metres from the beach. Her mast snapped. She rolled, and her own cannon smashed through the decks."
+  },
+  {
+   "say": "So what sank the Whydah? The storm, using a sandbar. Strong evidence. The weight finished her. The wine is only a hunch."
+  },
+  {
+   "say": "Two of her crew lived. The bell stayed under the sand until {1985|nineteen eighty-five}. Who would you blame: the storm, the weight, or the wine?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail and most striking image: a bronze ship's bell, crusted with sea growth, turns slowly in dark green water; light rakes across the raised letters 'THE WHYDAH GALLY 1716' (spell exactly so). Text 'A pirate ship. One bell. Proof.' Badge 'What Sank It?'.",
+  "Map of Cape Cod, pin at 41.89 N, 69.96 W on the outer (east) coast, label 'Wellfleet, Cape Cod'. The ship side on, three masts, black flag. Chips: '26 April 1717', '146 aboard', '4 tonnes of silver and gold'.",
+  "Detective board, card 1: 'SUSPECT 1 · THE STORM'. A wave with a dimension line '9 to 12 m' beside a two-storey house; wind gauge at '110 km/h'.",
+  "Card 2: 'SUSPECT 2 · THE WEIGHT'. Hull in cutaway: sacks of coins at the bottom, a row of cannon, counter to 60; the waterline creeps up the hull.",
+  "Card 3: 'SUSPECT 3 · THE WINE'. A smaller ship, label 'Mary Anne', hold full of barrels marked 'Madeira'; a barrel rolls across to the pirate ship with a question mark.",
+  "EVIDENCE: section of the shore at night, beach to the left, sandbar at '150 m'. The bow hits, the main mast breaks, the hull rolls over and cannon drop straight through the decks. Four quick steps numbered 1 to 4.",
+  "Verdict ladder: Strong evidence. Question: 'What sank the Whydah?' Red string on the board ties 'THE STORM' to a small sketch of a sandbar; 'THE WEIGHT' gets 'accomplice'; 'THE WINE' gets 'hunch'.",
+  "146 small figures on the beach line, all fade except two. The bell rises through sand, year counter to 1985. Closing question card: 'Who would you blame?' 'The storm · The weight · The wine'."
+ ],
+ "geo": {
+  "lat": 41.892,
+  "lon": -69.9595,
+  "label": "Whydah wreck site",
+  "region": "off Wellfleet, Cape Cod, USA"
+ },
+ "data": {
+  "suspects": [
+   "The storm",
+   "The weight",
+   "The wine"
+  ],
+  "guilty": "The storm: it drove her onto a sandbar; her own weight and cannon broke her up",
+  "date_lost": "26 April 1717, about midnight",
+  "year_lost": 1717,
+  "year_found": 1984,
+  "bell_raised": 1985,
+  "bell_text": "THE WHYDAH GALLY 1716",
+  "aboard": 146,
+  "crew_survivors": 2,
+  "wind_kmh": 110,
+  "wave_m": [
+   9,
+   12
+  ],
+  "distance_from_beach_m": 150,
+  "cannon": 60,
+  "treasure_tonnes": 4.1,
+  "pieces_recovered": 200000,
+  "found_by": "Barry Clifford"
+ },
+ "caption": "A bronze bell reading THE WHYDAH GALLY 1716 proved that a wreck off Cape Cod was Sam Bellamy's pirate ship. She went down in a storm in 1717 with about four tonnes of silver and gold; two of her crew lived. Who would you blame: the storm, the weight, or the wine?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Whydah #Pirates #Shipwreck #CapeCod #WeighItYourself",
+ "sources": "Wikipedia, Whydah Gally · National Geographic, Whydah Gally pirate ship",
+ "say_as": {
+  "Whydah": "Widda",
+  "WHYDAH": "Widda"
+ }
+}

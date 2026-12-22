@@ -1,0 +1,92 @@
+{
+ "id": "porcelain-wreck",
+ "code": "18.79",
+ "series": "Just In",
+ "format": "JI",
+ "engine": "engine-lw",
+ "title": "A Watchmaker Found a Ship Full of Chinese Porcelain",
+ "hook": "600 metres down. Still full.",
+ "claim": "Is this really a trading ship lost around 1750?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Announced in June {2026|twenty twenty-six}: a ship full of Chinese porcelain, {600|six hundred} metres down. A watchmaker found it."
+  },
+  {
+   "say": "This is the Skagerrak, between Norway and Denmark. Espen Saastad makes watches. On the side, he surveys the seabed."
+  },
+  {
+   "say": "In May, an underwater robot went down on a cable {1|one} kilometre long. It filmed a ship with two masts, {22|twenty-two} metres long, sitting almost upright."
+  },
+  {
+   "say": "On board: blue and white porcelain, pieces of chandelier, barrels of grain, and closed crates. A shipment, stopped in time."
+  },
+  {
+   "say": "Now the caution. No name. No flag. No home port. And a fishing trawl has already dragged some cargo away."
+  },
+  {
+   "say": "One clue: a brick from the galley, stamped by a brickworks in Lübeck that closed in {1772|seventeen seventy-two}. Next, DNA tests on the grain."
+  },
+  {
+   "say": "So, a trading ship lost around {1750|seventeen fifty}? Strong evidence. The porcelain, the hull and the brick all fit. The full study is still to come."
+  },
+  {
+   "say": "The exact spot is being kept secret. The crates are still shut. Tea? Cloth? Medicine? What do you think is inside?"
+  }
+ ],
+ "shots": [
+  "HOOK, thumbnail and most striking image: a robot's two lamps cut through black water and light a heap of blue and white bowls and plates spilling from a wooden hull. Text '600 metres down. Still full.' Depth label '600 m'. Tag 'ANNOUNCED JUNE 2026'. Badge 'Just In'.",
+  "Locator map: Norway, Denmark, Sweden, the sea between them labelled 'Skagerrak'; a soft circle, no pin (the position is withheld), with a small padlock. Beside it a watchmaker's bench: a watch movement under a loupe. Label 'Espen Saastad, watchmaker, Porsgrunn'.",
+  "Section of the sea: research vessel on top, a thin cable '1 km' down to a robot with an arm and lamps; the hull side on, two mast stumps, dimension line '22 m', nearly upright on its keel, rudder missing. Gauge stops at 600 m; two Eiffel Towers (330 m each) stacked would stick out of the water by only 60 m.",
+  "Close-ups pop one by one: a stack of blue and white plates, a glass chandelier arm, stemmed goblets, a barrel with grain, a closed crate with a question mark.",
+  "Three blank cards: 'Name: unknown', 'Flag: unknown', 'Home port: unknown'. Then two long scrape marks across the seabed through the cargo: 'trawl marks'.",
+  "A single brick turns in the light, its stamp glowing: 'Lübeck'. A timeline bar for the brickworks ends at '1772'. Then a grain of rye or barley beside a DNA strand: 'tests under way'.",
+  "Verdict ladder: Strong evidence. Question: 'A trading ship from around 1750?' Three ticks: 'porcelain style', 'shape of the hull', 'stamped brick'. Sub line: 'Full study still to come.'",
+  "The robot's light slides over a closed crate and goes out. Closing question card: 'What is in the crates?' with three choices 'Tea · Cloth · Medicine'."
+ ],
+ "geo": {
+  "lat": 58.0,
+  "lon": 9.5,
+  "label": "Skagerrak (exact position withheld)",
+  "region": "between Norway and Denmark"
+ },
+ "data": {
+  "announced": "1 June 2026",
+  "by": "Norwegian Directorate for Cultural Heritage and the Norwegian Maritime Museum",
+  "published": "press release only",
+  "depth_m": 600,
+  "length_m": 22,
+  "masts": 2,
+  "ship_type": "round-sterned galiot",
+  "sunk": "about 1750",
+  "brickworks_closed": 1772,
+  "cable_km": 1,
+  "found_by": "Espen Saastad, watchmaker, Porsgrunn",
+  "usual_crew": "five or six",
+  "grant_nok": 2900000,
+  "unknown": [
+   "name",
+   "nationality",
+   "home port",
+   "destination",
+   "cause of sinking"
+  ],
+  "cargo": [
+   "Chinese porcelain, mostly blue and white",
+   "chandelier parts",
+   "goblets and bottles",
+   "barrels of grain",
+   "closed crates"
+  ]
+ },
+ "caption": "A Norwegian watchmaker found a ship full of Chinese porcelain, 600 metres down between Norway and Denmark. She sank around 1750, she has no name, and some of her crates have never been opened. What do you think is inside?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Shipwreck #Porcelain #Norway #Archaeology #WeighItYourself",
+ "sources": "Norwegian Directorate for Cultural Heritage (Riksantikvaren), 1 June 2026 · Norwegian Maritime Museum, The Porcelain Wreck",
+ "say_as": {
+  "Saastad": "Sawstad",
+  "Skagerrak": "Skah-ger-rack"
+ },
+ "replaces": "herculaneum-ashes"
+}
