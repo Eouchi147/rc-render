@@ -1,0 +1,70 @@
+{
+ "id": "guess-glirarium",
+ "code": "22.29",
+ "series": "What Is It?",
+ "engine": "engine-quiz",
+ "title": "The Jar With a Lodger Inside",
+ "hook": "Who lived in this jar? A, B or C?",
+ "claim": "Is the holey Roman jar with ledges inside a fattening jar for dormice?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A Roman clay jar, full of holes. And somebody lived in here. What is it?"
+  },
+  {
+   "say": "Look inside. Little walkways run round the wall, and there is a hollow for food. Then the lid goes on, and the light goes out."
+  },
+  {
+   "say": "Is it A, a beehive? B, a birdcage? Or C, a fattening jar?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. A fattening jar, for dormice. Not mice. Edible dormice, much bigger, and on the menu in parts of Croatia and Slovenia even now."
+  },
+  {
+   "say": "The Roman farm writer Varro gives the method. Acorns, walnuts, chestnuts. And no light. In the dark, they grow fat."
+  },
+  {
+   "say": "At one famous dinner, in a Roman novel, they arrive dipped in honey and rolled in poppy seeds."
+  },
+  {
+   "say": "Rome tried to ban them in {115 BCE|one hundred and fifteen BCE}. It did not work. Later hosts had them weighed at the table, while up to {30|thirty} clerks wrote it all down."
+  },
+  {
+   "say": "A dormouse jar? Strong evidence. Varro describes one, and nine jars that match have been identified."
+  },
+  {
+   "say": "So. One dormouse, in honey, with poppy seeds. One bite: yes or no?"
+  }
+ ],
+ "caption": "A Roman jar with holes in the wall and walkways inside. It was home to a dormouse, until dinner. One bite of dormouse in honey: yes or no?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientRome #FoodHistory #Archaeology #GuessTheObject #WeighItYourself",
+ "sources": "Varro, On Agriculture 3.15 · Pliny, Natural History 8.223 · Petronius, Satyricon 31 · Ammianus Marcellinus 28.4 · Beerden, study of the Roman dormouse jars (Leiden University repository, item 3280960)",
+ "checks": [
+  {
+   "claim": "Varro's jar: channels along the sides, a hollow for food; acorns, walnuts, chestnuts; covered, they grow fat in the dark",
+   "source": "https://atlasobscura.com/articles/dormouse-jars-glirarium-rome",
+   "quote": "channels along the sides / a hollow for holding the food / in such a jar acorns, walnuts, or chestnuts are placed; and when a cover is placed over the jars they grow fat in the dark"
+  },
+  {
+   "claim": "Dormice in honey and poppy seeds at Trimalchio's dinner in the Satyricon; the ban by Scaurus in 115 BCE; up to 30 scribes record the weights (Ammianus); served in some Croatian and Slovenian restaurants",
+   "source": "https://atlasobscura.com/articles/dormouse-jars-glirarium-rome",
+   "quote": "dormice seasoned with honey and poppy-seed / serving exotic avians, mollusks, and dormice / these rodents are now grilled or stewed in select Croatian and Slovenian restaurants"
+  },
+  {
+   "claim": "Clay jars with inner ribs and holes; the ban did not work; the fatter the better, sometimes weighed at banquets",
+   "source": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/secondary/DARSAG/Glirarium.html",
+   "quote": "Glirarium, Daremberg and Saglio (reader summary: dolia with internal ribs and holes, kept in the dark; the sumptuary law was ineffective; weighed at banquets)"
+  },
+  {
+   "claim": "Nine jars identified with reasonable certainty, several from Pompeii; pierced for air, with ribs inside as walkways",
+   "source": "https://scholarlypublications.universiteitleiden.nl/access/item%3A3280960/view",
+   "quote": "Nine dormouse-jars can, with reasonable certainty, be identified as such / The sides of the jar were pierced with small holes to aerate the container / had ribs (semitae) on the inside, serving as walkways for dormice"
+  }
+ ],
+ "ask": "One bite: yes or no?"
+}
