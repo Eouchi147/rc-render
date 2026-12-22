@@ -8,6 +8,12 @@ on:
         description: "Long film ids, separated by commas or spaces, or all"
         required: true
         default: "all"
+      only:
+        description: "Only these clip ids, separated by spaces (empty: every clip of the film)"
+        default: ""
+      release:
+        description: "Release the long film comes from and the clips go to: films feeds the studio; rc-shorts is a draft"
+        default: "films"
 permissions:
   contents: write
 concurrency:
@@ -49,13 +55,19 @@ jobs:
       - name: clips
         env:
           GH_REPO: ${{ github.repository }}
-        run: python3 farm/clips.py ${{ matrix.film }}
+          GH_TOKEN: ${{ github.token }}
+          REL: ${{ inputs.release }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          if [ "$REL" != films ]; then mkdir -p build && gh release download "$REL" -p "${{ matrix.film }}.mp4" -D build; fi
+          python3 farm/clips.py ${{ matrix.film }} $ONLY
       - name: publish
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          REL: ${{ inputs.release }}
         run: |
           ls -la build/clips || true
           f=$(ls build/clips/*.mp4 build/clips/*.clips.json 2>/dev/null || true)
-          [ -n "$f" ] && gh release upload films $f --clobber || echo "nothing to publish"
+          [ -n "$f" ] && gh release upload "$REL" $f --clobber || echo "nothing to publish"

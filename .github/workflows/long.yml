@@ -13,6 +13,9 @@ on:
       chunks:
         description: "How many machines film it"
         default: "8"
+      release:
+        description: "Release it goes to: films feeds the studio; rc-shorts is a draft, for the owner to approve first"
+        default: "films"
 permissions:
   contents: write
 concurrency:
@@ -134,6 +137,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
+          REL: ${{ inputs.release }}
         run: |
-          gh release view films >/dev/null 2>&1 || gh release create films --title "Rendered films" --notes "Finished films and their sound packs, one asset per film."
-          gh release upload films build/${{ inputs.id }}.mp4 build/${{ inputs.id }}.chapters.txt build/${{ inputs.id }}.description.txt build/${{ inputs.id }}.qa.json --clobber
+          gh release view "$REL" >/dev/null 2>&1 || gh release create "$REL" --title "Rendered films" --notes "Finished films and their sound packs, one asset per film."
+          gh release upload "$REL" build/${{ inputs.id }}.mp4 build/${{ inputs.id }}.chapters.txt build/${{ inputs.id }}.description.txt build/${{ inputs.id }}.qa.json --clobber
