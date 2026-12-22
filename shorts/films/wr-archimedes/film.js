@@ -17,5 +17,5 @@ const FILM = () => {
     { b: 6, set: 'record', grade: 'cold', bg: { set: 'desk', grade: 'cold', items: [['page', { ...leaf, rows: 18 }]] } },
     { b: 6, at: '@No-0.2', set: 'black', grade: 'cold', cam: 'in', front: c => { c.shadowColor = '#7fe0ff'; c.shadowBlur = 24; geo(c, 540, 780, 5.4, 1, '#c9f4ff'); c.shadowBlur = 0; }, text: [{ s: 'The Method', x: 540, y: 420, al: 'center', k: 'i', size: 110, at: '+0.3' }] },
     { b: 7, set: 'room', grade: 'lamp', deco: 'boxes', lamp: [540, 440], cam: 'in', focus: [540, 930], items: [['table', { x: 540, y: 1170, h: 220 }], ['book', { x: 540, y: 890, h: 150, stain: 1, d: .84 }]] },
-    finish(7, 'cold', { at: '@owned-0.2' }) ] };
+    finish(7, 'cold', { at: '@And-0.1' }) ] };
 };

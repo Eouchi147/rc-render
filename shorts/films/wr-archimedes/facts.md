@@ -19,3 +19,5 @@ Disagreements and cuts
 - The name is Johannes (Walters) or Ioannes (Noel, Smithsonian). The film uses Johannes.
 - Where the book is today: deposited by its owner at the Walters since 1999. No page read confirms that it is still there in 2026, so `where` gives the year of deposit and the script names no museum.
 - Cut: New York as the place of the sale and Heiberg's magnifying glass (neither is in the pages read), the number of leaves, the price of rival bids.
+
+- Added 22 Dec 2026: one of three lost leaves (leaf 123) was identified in the Musee des Beaux-Arts, Blois, by Victor Gysembergh (CNRS); CNRS press release of 9 March 2026, page read. The same page places the manuscript at the Walters Art Museum, Baltimore, so `where` now says so.
