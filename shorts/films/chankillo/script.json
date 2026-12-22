@@ -1,0 +1,44 @@
+{
+ "id": "chankillo",
+ "code": "21.09",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "Thirteen Towers That Tell the Date",
+ "hook": "Thirteen towers. One moving Sun.",
+ "claim": "Were the thirteen towers of Chankillo built to follow the Sun?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "In the desert of Peru, thirteen stone towers tell the date, to within three days."
+  },
+  {
+   "say": "This is {Chankillo|Chan-kee-yo}. The towers went up about {2,300|two thousand three hundred} years ago, in a row along a low ridge."
+  },
+  {
+   "say": "West of them, a corridor {40|forty} metres long ends in an opening that faces the towers."
+  },
+  {
+   "say": "Stand there at dawn. In June, the Sun rises at the left end of the row. By December, at the right. Then it turns back."
+  },
+  {
+   "say": "The gaps between them are about five metres wide. See which gap holds the Sun, and you know the time of year."
+  },
+  {
+   "say": "But was that the plan? The other doorways here had fittings for a door. This opening had none. It seems made for looking."
+  },
+  {
+   "say": "To the east are traces of a second viewpoint, for sunset."
+  },
+  {
+   "say": "So, were they built to follow the Sun? Strong evidence. What was it all for? Still open. But nearby, people feasted."
+  },
+  {
+   "say": "The Sun was already walking that ridge. They gave it something to count."
+  }
+ ],
+ "caption": "Thirteen stone towers on a ridge in Peru, about 2,300 years old, can still be read as a calendar: find the gap where the Sun rises, and you know the date to within two or three days. If you had to mark one sunrise a year from your own window, which day would you choose?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Chankillo #Peru #Archaeoastronomy #Archaeology #WeighItYourself",
+ "sources": "Ghezzi & Ruggles 2007, Science 315 (doi:10.1126/science.1136415) · Ghezzi, Chankillo, Portal to the Heritage of Astronomy (UNESCO and IAU)"
+}

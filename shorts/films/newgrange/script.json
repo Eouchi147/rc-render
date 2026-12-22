@@ -1,0 +1,44 @@
+{
+ "id": "newgrange",
+ "code": "21.15",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "Seventeen Minutes of Light",
+ "hook": "A tomb with a slot for the Sun.",
+ "claim": "Was Newgrange built to let in the midwinter sunrise?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "On two or three mornings a year, for about seventeen minutes, the Sun shines into the heart of a tomb."
+  },
+  {
+   "say": "This is Newgrange, in Ireland. It is more than five thousand years old."
+  },
+  {
+   "say": "In the roof of its passage sits a stone box, open at the front. Behind it is a slit, for light."
+  },
+  {
+   "say": "At the winter solstice, the rising Sun lines up with the slit. A beam runs eighteen metres, to the floor of the inner chamber."
+  },
+  {
+   "say": "In the {1960s|nineteen sixties}, the archaeologist Michael O'Kelly put the box back together. On {21|the twenty-first of} December {1967|nineteen sixty-seven}, he went in and waited."
+  },
+  {
+   "say": "The light came. His team were the first known to see it since prehistoric times."
+  },
+  {
+   "say": "But today the beam arrives four and a half minutes after sunrise. When the tomb was new, it came at sunrise exactly."
+  },
+  {
+   "say": "So, was it built to catch the midwinter Sun? Established. What it meant to them is open."
+  },
+  {
+   "say": "On the shortest days, somebody made sure the dead got the first light."
+  }
+ ],
+ "caption": "A tomb in Ireland has a slot above its passage that lets the Sun in for about seventeen minutes, on two or three mornings a year. It is more than 5,000 years old and it still works. If you could be inside for one sunrise, who would you take with you?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Newgrange #WinterSolstice #Ireland #Archaeoastronomy #WeighItYourself",
+ "sources": "Ray 1989, Nature 337 (doi:10.1038/337343a0) · National Museum of Ireland, The Winter Solstice at Newgrange · Office of Public Works, Ireland · Clavin 2025, RTÉ Brainstorm"
+}

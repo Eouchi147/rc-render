@@ -1,0 +1,44 @@
+{
+ "id": "agassiz-ice",
+ "code": "21.51",
+ "series": "Laughed At",
+ "engine": "engine-sky",
+ "title": "The Boulders That Should Not Be There",
+ "hook": "This rock is 100 km from home",
+ "claim": "Did ice carry giant boulders out of the Alps?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This boulder is in the wrong place. It is granite from Mont Blanc, a hundred kilometres away."
+  },
+  {
+   "say": "It lies in a wood near {Neuchâtel|Nuh-shah-tell}, Switzerland. About {350|three hundred and fifty} cubic metres of it."
+  },
+  {
+   "say": "What moves a stone like that? Many blamed a giant rush of water. But water rarely rolls boulders uphill."
+  },
+  {
+   "say": "In {1837|eighteen thirty-seven}, Swiss naturalists came to hear Louis {Agassiz|Ag-uh-see} talk about fossil fish. He talked about ice instead. Glaciers, he said, had moved the stones."
+  },
+  {
+   "say": "It went badly. The explorer Alexander von Humboldt told him to drop the ice, and get back to the fish. Others mocked."
+  },
+  {
+   "say": "He was not even the first to say it. Still, it took about thirty years to be widely accepted."
+  },
+  {
+   "say": "Now the stone has a date. It has stood in the open for about {22,000|twenty-two thousand} years, since the height of the last ice age."
+  },
+  {
+   "say": "So, did ice carry the boulders? Established. It came all this way."
+  },
+  {
+   "say": "The glacier has gone. The stone is still waiting for a lift home."
+  }
+ ],
+ "caption": "A block of Mont Blanc granite sits in a Swiss wood, 100 kilometres from home. In 1837 Louis Agassiz said ice had carried it, to a room that had come to hear about fossil fish. Is there a big lonely rock near you, and what do people say about how it got there?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#IceAge #Glacier #Switzerland #Geology #WeighItYourself",
+ "sources": "Worsley 2024, Mercian Geologist 21(1), La Pierre-à-Bot and the glacial theory · History of Geo- and Space Sciences preprint hgss-2021-17, Pioneers of the Ice Age Models"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "zodiac-shift",
+ "code": "21.08",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Is Your Star Sign a Month Out?",
+ "hook": "Aries begins. The Sun disagrees.",
+ "claim": "Has the sky really moved away from the dates of the star signs?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Your star sign is about a month out of step with the sky. Real, or not? Pick a side."
+  },
+  {
+   "say": "Don't blame {NASA|nassa}. It said in {2016|twenty sixteen}: we didn't change any zodiac signs, we did the math."
+  },
+  {
+   "say": "But in late March, when the sign of Aries begins, the real Sun is still in front of Pisces. It needs four more weeks."
+  },
+  {
+   "say": "The Earth did it. It wobbles like a spinning top, once in about {26,000|twenty-six thousand} years. The Greek astronomer Hipparchus caught the drift."
+  },
+  {
+   "say": "Babylonian astronomers had cut the Sun's path into twelve equal slices, like their twelve months."
+  },
+  {
+   "say": "The real Sun crosses Scorpius in a week, then spends {18|eighteen} days in Ophiuchus, who got no slice."
+  },
+  {
+   "say": "So, has the sky slipped away from the signs? Established. What a sign means is not weighed here."
+  },
+  {
+   "say": "Born in early December? Your Sun was in the constellation with no horoscope."
+  }
+ ],
+ "caption": "On the day the sign of Aries begins, the real Sun is still in front of Pisces. NASA did not move it. The Earth did, with a wobble that takes about 26,000 years. When is your birthday, and did you know which stars the Sun was really in?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Zodiac #Ophiuchus #Astronomy #NightSky #WeighItYourself",
+ "sources": "NASA Goddard, From Stargazers to Starships: Precession · Scientific American, Your Zodiac Sign Is Likely Wrong · EarthSky, Sun's entry into each constellation (2018) · Smithsonian Magazine 2016"
+}

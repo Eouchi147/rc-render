@@ -1,0 +1,47 @@
+{
+ "id": "x21-sky",
+ "code": "21.0",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "Kit demo",
+ "hook": "Kit demo",
+ "claim": "?",
+ "verdict": "Ruled out",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Orion stands over the desert at night and nobody needs a telescope to see it."
+  },
+  {
+   "say": "Seven sisters in the sky, but most people count six of them tonight."
+  },
+  {
+   "say": "The Plough and the pole and the whole northern sky with its lines drawn."
+  },
+  {
+   "say": "The Moon waxes from a thin crescent to a full disc in half a month."
+  },
+  {
+   "say": "The Moon slides over the Sun and the corona shows for a few short minutes."
+  },
+  {
+   "say": "The shadow of the Earth crosses the Moon and turns it the colour of copper."
+  },
+  {
+   "say": "The Sun moves along the ecliptic through thirteen constellations and not twelve of them."
+  },
+  {
+   "say": "At dusk the stones stand there and the Sun goes down behind them slowly."
+  },
+  {
+   "say": "The southern sky has a dark emu in the Milky Way beside the cross."
+  },
+  {
+   "say": "A day at sea and a night in a city and a forest at dawn."
+  }
+ ],
+ "caption": "x",
+ "hashtags": "#a",
+ "sources": "Kit demo"
+}

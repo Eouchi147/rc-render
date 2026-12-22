@@ -1,0 +1,44 @@
+{
+ "id": "inca-pleiades",
+ "code": "21.21",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "The Farmers Who Read El Niño in the Stars",
+ "hook": "Dim stars. Plant later.",
+ "claim": "Can the brightness of the Pleiades in June warn Andean farmers of a dry season?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "For at least four hundred years, farmers in the Andes have read the coming rains in the stars."
+  },
+  {
+   "say": "They are {Aymara|Eye-mah-rah} and {Quechua|Ketch-wah} farmers, high in Peru and Bolivia. The stars are a cluster, the {Pleiades|Plee-uh-deez}."
+  },
+  {
+   "say": "In late June, before dawn, they look. How bright is the cluster? How big does it seem?"
+  },
+  {
+   "say": "Big and bright means rain, and a good potato crop. Dim means a dry season. So they plant the potatoes later."
+  },
+  {
+   "say": "But how could stars know about rain? In {2000|the year two thousand}, three scientists published an answer, from harvest records and satellites."
+  },
+  {
+   "say": "The stars don't change. The air in front of them does. In {El Niño|El Neen-yo} years, there is more high, thin cloud in June. Almost transparent, but it dims the stars."
+  },
+  {
+   "say": "And months later, {El Niño|El Neen-yo} usually brings these fields less rain."
+  },
+  {
+   "say": "So, can dim stars warn of a dry season? Strong evidence. A warning, not a promise."
+  },
+  {
+   "say": "You can hardly see that cloud. They saw what it did to the stars, centuries before satellites."
+  }
+ ],
+ "caption": "Farmers in Peru and Bolivia look at the Pleiades in late June, and if the stars are dim they plant their potatoes later. Satellite data suggest why it works: thin, almost invisible cloud that comes with El Niño. What sign did your grandparents use to tell the weather?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Pleiades #ElNino #Andes #Astronomy #WeighItYourself",
+ "sources": "Orlove, Chiang & Cane 2000, Nature 403 (doi:10.1038/47456) · Columbia University, 10 Jan 2000 · NASA Earthdata, Stars, Clouds, Crops · UC Davis, 6 Jan 2000"
+}

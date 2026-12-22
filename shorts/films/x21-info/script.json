@@ -1,0 +1,38 @@
+{
+ "id": "x21-info",
+ "code": "21.0",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Kit demo",
+ "hook": "Kit demo",
+ "claim": "?",
+ "verdict": "Ruled out",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "You can see the wall from space. True, or not? Lock in your answer."
+  },
+  {
+   "say": "Nobody has seen it from there. The verdict is Ruled out, and that stays."
+  },
+  {
+   "say": "The pyramid came first. Then the queen came. Then the moon landing came."
+  },
+  {
+   "say": "They sounded sure. The turn came with a single stone, and evidence grew."
+  },
+  {
+   "say": "The wave was a tall one, taller than a house and a ship, far taller."
+  },
+  {
+   "say": "At ten the mountain went. The receipt says ash and dust and frost."
+  },
+  {
+   "say": "So, can you see it? Ruled out. The story is older than space flight."
+  }
+ ],
+ "caption": "x",
+ "hashtags": "#a",
+ "sources": "Kit demo"
+}

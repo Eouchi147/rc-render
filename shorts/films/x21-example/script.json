@@ -1,0 +1,29 @@
+{
+ "id": "x21-example",
+ "code": "21.0",
+ "series": "The Day",
+ "engine": "engine-sky",
+ "title": "Example film",
+ "hook": "Kit demo",
+ "claim": "?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "At {10:02|ten oh two} in the morning, the island of Krakatoa tore itself apart."
+  },
+  {
+   "say": "The noise was heard on Rodrigues, about {4,800|four thousand eight hundred} kilometres away."
+  },
+  {
+   "say": "Then the sea rose. In places the waves were {30|thirty} metres high."
+  },
+  {
+   "say": "Was it the loudest sound anyone wrote down? Established, as far as the records go."
+  }
+ ],
+ "caption": "x",
+ "hashtags": "#a",
+ "sources": "Example only, not for publication"
+}

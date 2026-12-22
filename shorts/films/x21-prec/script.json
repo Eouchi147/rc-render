@@ -1,0 +1,26 @@
+{
+ "id": "x21-prec",
+ "code": "21.0",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Kit demo",
+ "hook": "Kit demo",
+ "claim": "?",
+ "verdict": "Ruled out",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Thuban sat near the pole when the pyramid builders looked up at the north."
+  },
+  {
+   "say": "Today it is Polaris that sits there and all the others go round it."
+  },
+  {
+   "say": "On paper the chart is drawn in ink with the seven stars of the Plough."
+  }
+ ],
+ "caption": "x",
+ "hashtags": "#a",
+ "sources": "Kit demo"
+}

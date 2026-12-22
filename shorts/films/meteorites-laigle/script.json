@@ -1,0 +1,41 @@
+{
+ "id": "meteorites-laigle",
+ "code": "21.05",
+ "series": "Laughed At",
+ "engine": "engine-sky",
+ "title": "Stones Do Not Fall From the Sky",
+ "hook": "The afternoon it rained stones",
+ "claim": "Do stones really fall from the sky?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "In {1803|eighteen oh three}, it rained stones in France. Most scholars had long been sure that never happens."
+  },
+  {
+   "say": "In {1768|seventeen sixty-eight}, one reportedly fell at {Lucé|Loo-say}. Three scholars, the chemist {Lavoisier|Lah-vwah-zee-ay} among them, said no: an ordinary stone, hit by lightning."
+  },
+  {
+   "say": "Space was supposed to be empty. And the reports came second hand, from villages."
+  },
+  {
+   "say": "In {1794|seventeen ninety-four}, the physicist Ernst {Chladni|Klahd-nee} gathered {18|eighteen} reports of falling rocks, and said they came from space. The reaction ran from doubt to ridicule."
+  },
+  {
+   "say": "Then, on {26 April 1803|the twenty-sixth of April}, a fireball crossed Normandy. The bang carried {120|a hundred and twenty} kilometres. Two or three thousand stones fell near {L'Aigle|Leg-luh}."
+  },
+  {
+   "say": "The government sent the physicist {Biot|Bee-oh}, aged {29|twenty-nine}. He asked village by village. No local rock or furnace matched the stones. They lay in an oval, ten kilometres by four."
+  },
+  {
+   "say": "So, do stones fall from the sky? Established. From our own solar system? Confirmed only in the {1950s|nineteen fifties}."
+  },
+  {
+   "say": "The villagers had a point. It took a few thousand stones to make it."
+  }
+ ],
+ "caption": "Two or three thousand stones came down on the Normandy countryside in one afternoon in 1803. Before that, a report on a fallen stone, co-signed by the great chemist Lavoisier, had blamed lightning. If a stone landed in your garden tonight, who would you call first?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Meteorite #Normandy #Space #HistoryOfScience #WeighItYourself",
+ "sources": "Marvin, Meteoritics & Planetary Science (doi:10.1111/j.1945-5100.2007.tb00606.x) · Gounelle 2003, MetSoc abstract 5251 · Fletcher, Introduction to the Study of Meteorites · AMNH, Ernst Chladni"
+}

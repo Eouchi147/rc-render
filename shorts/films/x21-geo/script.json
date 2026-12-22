@@ -1,0 +1,35 @@
+{
+ "id": "x21-geo",
+ "code": "21.0",
+ "series": "The Day",
+ "engine": "engine-sky",
+ "title": "Kit demo",
+ "hook": "Kit demo",
+ "claim": "?",
+ "verdict": "Ruled out",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "The world turns slowly here, and then a wave goes round the whole globe from one place."
+  },
+  {
+   "say": "From one city to another it is a long arc across the sea and land for the globe."
+  },
+  {
+   "say": "Here is the strait between two big islands, and here are the rings that spread outward."
+  },
+  {
+   "say": "This is the Channel today, narrow, with chalk on both sides of the water here."
+  },
+  {
+   "say": "The Pacific is wide, and the canoe goes far across it, island by island by island."
+  },
+  {
+   "say": "The sea in the middle of the land is here with a route across it from the east."
+  }
+ ],
+ "caption": "x",
+ "hashtags": "#a",
+ "sources": "Kit demo"
+}

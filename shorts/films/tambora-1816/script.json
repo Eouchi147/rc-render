@@ -1,0 +1,44 @@
+{
+ "id": "tambora-1816",
+ "code": "21.11",
+ "series": "The Day",
+ "engine": "engine-sky",
+ "title": "The Year Without a Summer",
+ "hook": "Snow in June. A volcano did it.",
+ "claim": "Did a volcano in Indonesia cause the Year Without a Summer?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "On the {10th|tenth} of April, {1815|eighteen fifteen}, an Indonesian mountain blew itself apart. The next June, it snowed in New England."
+  },
+  {
+   "say": "Tambora, on the island of Sumbawa. It stood {4,300|four thousand three hundred} metres high, and lost the top third."
+  },
+  {
+   "say": "A year later, half the people of Sumbawa were dead."
+  },
+  {
+   "say": "Its sulphur spread worldwide. The planet cooled by about half a degree. It sounds like nothing."
+  },
+  {
+   "say": "But in June {1816|eighteen sixteen}, a storm left up to thirty centimetres of snow in the north eastern United States. In Europe, grain prices at least doubled."
+  },
+  {
+   "say": "At Lake Geneva, bad weather kept some friends indoors, writing ghost stories. Mary Shelley was eighteen. Hers was Frankenstein."
+  },
+  {
+   "say": "Tambora's sulphur is still there, in polar ice."
+  },
+  {
+   "say": "So, did a volcano take the summer? Established. It made such cold in Europe up to a hundred times more likely. The rain is less certain. Much of it may have been ordinary weather."
+  },
+  {
+   "say": "A mountain fell apart in the tropics. And in the rain, a monster was born."
+  }
+ ],
+ "caption": "In June 1816 it snowed in New England, and at Lake Geneva it was so cold and wet that Mary Shelley, aged 18, stayed in and began Frankenstein. A year earlier, a volcano in Indonesia had lost its top third. If your summer were cancelled this year, what would you make indoors?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Tambora #Frankenstein #Volcano #ClimateHistory #WeighItYourself",
+ "sources": "Brönnimann & Krämer 2016, Tambora and the Year Without a Summer of 1816, University of Bern · Schurer et al. 2019, Environmental Research Letters (doi:10.1088/1748-9326/ab3a10) · Texas State University 2011"
+}

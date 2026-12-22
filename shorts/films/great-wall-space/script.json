@@ -1,0 +1,41 @@
+{
+ "id": "great-wall-space",
+ "code": "21.14",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Can You See the Great Wall From Space?",
+ "hook": "Armstrong was asked. A lot.",
+ "claim": "Is the Great Wall of China the only human work visible from the Moon?",
+ "verdict": "Ruled out",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "The Great Wall of China is the only human work visible from the Moon. Real, or not? Take a guess."
+  },
+  {
+   "say": "Ask somebody who stood there. Neil Armstrong couldn't make out anything built by people."
+  },
+  {
+   "say": "So come closer, to low orbit. China's own astronaut Yang Liwei said he couldn't see it either."
+  },
+  {
+   "say": "The trouble is colour. The wall matches the land around it. Desert roads stand out better."
+  },
+  {
+   "say": "In {2004|two thousand and four}, Leroy Chiao photographed what seems to be a piece of it, through a long lens. He wasn't sure."
+  },
+  {
+   "say": "A Ripley's cartoon made the claim in {1932|nineteen thirty-two}, when nobody could go and check."
+  },
+  {
+   "say": "So, from the Moon? Ruled out. From low orbit, a few astronauts say they caught it, in the right light."
+  },
+  {
+   "say": "The easiest human work to spot from orbit is a city at night. We left the lights on."
+  }
+ ],
+ "caption": "In 1932 a Ripley's cartoon said the Great Wall was the only human work you could see from the Moon. Then people went to the Moon, and Neil Armstrong couldn't make out anything built by people. Who first told you this one: a teacher, a parent or a quiz?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#GreatWall #Space #Astronauts #China #WeighItYourself",
+ "sources": "NASA 2005, China's Wall Less Great in View from Space · Scientific American, Is China's Great Wall Visible from Space?"
+}

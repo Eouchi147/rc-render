@@ -1,0 +1,41 @@
+{
+ "id": "kraken",
+ "code": "21.10",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Was the Kraken Real?",
+ "hook": "The beak was real.",
+ "claim": "Is there a real animal behind the kraken?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A sea monster, full of arms, that could drag the largest ship down. The kraken. Real, or not? Take a guess."
+  },
+  {
+   "say": "Off Japan, in {2004|two thousand and four}, a camera hung {900|nine hundred} metres down. A giant squid grabbed the bait."
+  },
+  {
+   "say": "It pulled for four hours, then got away, minus {5.5|five and a half} metres of tentacle."
+  },
+  {
+   "say": "One giant squid eye was about {27|twenty-seven} centimetres across. A dinner plate, looking back."
+  },
+  {
+   "say": "In {1752|seventeen fifty-two}, a bishop in Norway described the kraken. Round, flat, full of arms, and {2.5|two and a half} kilometres around."
+  },
+  {
+   "say": "A century later, a giant washed up in Denmark. People cut it up for bait. Only the beak survived. It gave us the giant squid's scientific name."
+  },
+  {
+   "say": "A real animal behind the story? Strong evidence. Sinking ships? Nothing here shows that."
+  },
+  {
+   "say": "The bishop got the size wrong. He was right about the arms."
+  }
+ ],
+ "caption": "In 2004 a camera 900 metres down, off Japan, photographed a living giant squid for the first time in the wild. It fought the line for four hours and left a 5.5 metre piece of tentacle behind. The old kraken story had the size wrong and the arms right. Which other sea monster do you think had a real animal behind it?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Kraken #GiantSquid #DeepSea #SeaMonsters #WeighItYourself",
+ "sources": "Kubodera & Mori 2005, Proc. R. Soc. B (PMC1559985) · Nilsson et al. 2012, Current Biology (doi:10.1016/j.cub.2012.02.031) · The Kraken: when myth encounters science, 2014 (SciELO) · Biodiversity Heritage Library 2014"
+}

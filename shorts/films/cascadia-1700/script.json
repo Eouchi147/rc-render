@@ -1,0 +1,44 @@
+{
+ "id": "cascadia-1700",
+ "code": "21.07",
+ "series": "The Day",
+ "engine": "engine-sky",
+ "title": "The Earthquake Dated by a Wave in Japan",
+ "hook": "A tsunami with no earthquake.",
+ "claim": "Can a wave in Japan date an earthquake in North America?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "In January {1700|seventeen hundred}, a tsunami hit Japan in the middle of the night. Nobody there had felt an earthquake."
+  },
+  {
+   "say": "At {Kuwagasaki|Koo-wah-gah-sah-kee}, the flood destroyed {13|thirteen} houses. Fire took {20|twenty} more."
+  },
+  {
+   "say": "The wave came ashore along nearly a thousand kilometres of coast. It became known as the orphan tsunami."
+  },
+  {
+   "say": "The parent was across the Pacific. On the Washington coast stand dead red cedars, killed when the land suddenly sank."
+  },
+  {
+   "say": "Researchers dug up the roots and read the rings. The last one grew in {1699|sixteen ninety-nine}. By spring, the trees were dead."
+  },
+  {
+   "say": "On Vancouver Island, Chief Louis {Nookmis|Nook-miss} told the story in {1964|nineteen sixty-four}. The land shook at night. A big wave came. People on high ground lived."
+  },
+  {
+   "say": "Run the wave back about ten hours, and the Cascadia fault broke around nine in the evening, on the {26th|twenty-sixth} of January."
+  },
+  {
+   "say": "An earthquake dated by a wave an ocean away? Established. Its size, around magnitude nine, is an estimate."
+  },
+  {
+   "say": "The chance of another in the next fifty years? At least one in ten."
+  }
+ ],
+ "caption": "In January 1700 a tsunami flooded villages in Japan, and nobody there had felt an earthquake. Its parent was an ocean away, and drowned trees on the coast of Washington kept the other half of the record. If you live on the Pacific coast, how far is your home from high ground?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Cascadia #Tsunami #Earthquake #PacificNorthwest #WeighItYourself",
+ "sources": "Satake et al. 1996, Nature (doi:10.1038/379246a0) · Atwater et al., USGS Professional Paper 1707 · Ludwin et al. 2005, Seismological Research Letters · USGS Fact Sheet 2025-3050"
+}

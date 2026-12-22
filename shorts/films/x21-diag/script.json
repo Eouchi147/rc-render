@@ -1,0 +1,32 @@
+{
+ "id": "x21-diag",
+ "code": "21.0",
+ "series": "Why Is It Like That",
+ "engine": "engine-sky",
+ "title": "Kit demo",
+ "hook": "Kit demo",
+ "claim": "?",
+ "verdict": "Ruled out",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "The stick is one metre tall and its shadow makes an angle of seven degrees at noon."
+  },
+  {
+   "say": "The Earth goes round the Sun with its axis leaning the same way all year."
+  },
+  {
+   "say": "The headline ran across the front page and people believed every word of it."
+  },
+  {
+   "say": "The old print shows him in the cave with the ice on the wall behind."
+  },
+  {
+   "say": "The Sun, the Earth and the Moon, all three in a single straight line."
+  }
+ ],
+ "caption": "x",
+ "hashtags": "#a",
+ "sources": "Kit demo"
+}

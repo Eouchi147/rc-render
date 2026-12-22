@@ -1,0 +1,41 @@
+{
+ "id": "seasons-distance",
+ "code": "21.23",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Is Summer When We Are Closest to the Sun?",
+ "hook": "Closest to the Sun: in January.",
+ "claim": "Is it summer because the Earth is closest to the Sun?",
+ "verdict": "Ruled out",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Summer comes when the Earth is closest to the Sun. True, or not? Place your bet."
+  },
+  {
+   "say": "The Earth is closest in early January: about {147|a hundred and forty-seven} million kilometres. In northern winter."
+  },
+  {
+   "say": "In early July it is farthest: about {152|a hundred and fifty-two} million. And Europe goes to the beach."
+  },
+  {
+   "say": "The gap is only about three per cent. Too weak to make the seasons."
+  },
+  {
+   "say": "The Earth leans, by {23.4|twenty-three point four} degrees. In June the north tips towards the Sun, for longer, brighter days. In December, the south does."
+  },
+  {
+   "say": "Fooled? You are in good company. In the {1980s|nineteen eighties}, a film crew quizzed a Harvard graduation about the seasons and the Moon. Most slipped up."
+  },
+  {
+   "say": "So, does distance make summer? Ruled out. It is the tilt."
+  },
+  {
+   "say": "So if you are shivering in early January, that is as close to the Sun as you get."
+  }
+ ],
+ "caption": "The Earth is closest to the Sun in early January and about five million kilometres farther away in early July. Summer comes from the tilt, not the distance. In 2027 the closest point falls on 3 January, at 02:38 GMT. Where are you, and which season is outside your window right now?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Seasons #Perihelion #Astronomy #Winter #WeighItYourself",
+ "sources": "US Naval Observatory, The Seasons and the Earth's Orbit · Scientific American 2023, Earth's Aphelion Isn't the Reason for the Seasons · timeanddate.com, Perihelion and Aphelion"
+}

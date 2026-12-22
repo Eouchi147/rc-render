@@ -1,0 +1,44 @@
+{
+ "id": "year-536",
+ "code": "21.16",
+ "series": "The Day",
+ "engine": "engine-sky",
+ "title": "536: The Year the Sun Went Dim",
+ "hook": "The Sun shone like the Moon.",
+ "claim": "Did volcanoes dim the Sun in the year 536?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "In March of the year {536|five thirty-six}, the Sun went dim. It lasted up to eighteen months."
+  },
+  {
+   "say": "The writer {Procopius|Pro-coh-pee-us} was alive to see it. The Sun, he wrote, gave its light without brightness, like the Moon. In Italy, another writer saw no shadows at noon."
+  },
+  {
+   "say": "That summer was bitterly cold across Europe, Asia and North America. In Europe, about two degrees colder than usual."
+  },
+  {
+   "say": "Around {540|five forty}, it happened again. In tree rings from the Altai mountains of Siberia, the {540s|five forties} are the coldest decade in the record."
+  },
+  {
+   "say": "The culprit left its mark in the ice. In Greenland, those layers hold volcanic acid. From two eruptions, not one."
+  },
+  {
+   "say": "Which volcano came first? Still argued. Ash in Greenland points to North America. Ash in the Alps points to Iceland."
+  },
+  {
+   "say": "So, did volcanoes dim the Sun? Strong evidence. Which ones? Open."
+  },
+  {
+   "say": "In {541|five forty-one} came plague. Did the cold help it along? Nobody can say."
+  },
+  {
+   "say": "Somewhere there is a volcano that dimmed the Sun. We still cannot point to it."
+  }
+ ],
+ "caption": "In March 536 the Sun went dim, and in places it stayed dim for up to 18 months. One writer said it shone like the Moon. The answer was waiting in the ice of Greenland. If the Sun went dim tomorrow, what would you do first?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#536AD #Volcano #ClimateHistory #Byzantine #WeighItYourself",
+ "sources": "Sigl et al. 2015, Nature (doi:10.1038/nature14565) · Büntgen et al. 2016, Nature Geoscience (doi:10.1038/ngeo2652) · Procopius and Cassiodorus, quoted at History.com"
+}

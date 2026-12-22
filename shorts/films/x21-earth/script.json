@@ -1,0 +1,38 @@
+{
+ "id": "x21-earth",
+ "code": "21.0",
+ "series": "Earth's Receipts",
+ "engine": "engine-sky",
+ "title": "Kit demo",
+ "hook": "Kit demo",
+ "claim": "?",
+ "verdict": "Ruled out",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "A ship meets a wave that is taller than anything the sailors have ever seen before."
+  },
+  {
+   "say": "The mountain opens and the ash climbs into the sky for hours and hours and hours."
+  },
+  {
+   "say": "Under the soil lies sand, and under the sand lies peat, and that is the clue."
+  },
+  {
+   "say": "One ring in the wood is different from all of the others in this old tree."
+  },
+  {
+   "say": "In the ice there is a dark line and it tells of a volcano far away."
+  },
+  {
+   "say": "The canoe sails on under the stars with a longship and a steamer for scale."
+  },
+  {
+   "say": "The sea falls away and then it comes back up to where a person stands now."
+  }
+ ],
+ "caption": "x",
+ "hashtags": "#a",
+ "sources": "Kit demo"
+}

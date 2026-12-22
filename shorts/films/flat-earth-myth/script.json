@@ -1,0 +1,38 @@
+{
+ "id": "flat-earth-myth",
+ "code": "21.02",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Did Medieval People Think the Earth Was Flat?",
+ "hook": "Who really flattened the Earth?",
+ "claim": "Did medieval Europeans believe the Earth was flat before Columbus sailed?",
+ "verdict": "Ruled out",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Before Columbus, people thought a ship could sail off the edge of a flat Earth. True, or not? Lock it in."
+  },
+  {
+   "say": "Medieval students read the opposite. From the foot of a ship's mast, you lose the signal on shore. Climb up, and there it is again. So the sea must curve."
+  },
+  {
+   "say": "That textbook is from the thirteenth century. Long before it, Aristotle had pointed at eclipses of the Moon. The shadow's edge is always curved."
+  },
+  {
+   "say": "The quarrel with Columbus was about distance. By one reckoning, he made the globe a quarter too small."
+  },
+  {
+   "say": "Then, in {1828|eighteen twenty-eight}, Washington Irving published a life of Columbus, with an invented showdown. Later writers made it flatter."
+  },
+  {
+   "say": "So did medieval scholars think the Earth was flat? Ruled out. What farmers pictured, we can't say."
+  },
+  {
+   "say": "Columbus was wrong about the size. A continent he didn't know about saved him."
+  }
+ ],
+ "caption": "The book medieval astronomy students started with explains why the sea is curved: climb the mast, and the shore comes back into view. The quarrel with Columbus was about distance, and the flat Earth was pinned on the Middle Ages centuries later. Were you taught at school that Columbus showed the Earth was round?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#FlatEarth #Columbus #MiddleAges #HistoryMyths #WeighItYourself",
+ "sources": "Sacrobosco, On the Sphere (tr. Thorndike 1949) · Aristotle, On the Heavens II.14 · Hayton 2014, Haverford College · IEEE Spectrum, Columbus's Geographical Miscalculations"
+}
