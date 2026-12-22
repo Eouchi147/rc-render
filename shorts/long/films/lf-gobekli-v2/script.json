@@ -1,0 +1,574 @@
+{
+ "id": "lf-gobekli-v2",
+ "code": "23.64",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Who would you invite?",
+ "title": "How to Throw a Party in 9500 BC",
+ "yt_title": "How to Throw a Party in 9500 BC (Göbekli Tepe)",
+ "hook": "No shops, no pots. And stone giants.",
+ "claim": "Did hunters build Göbekli Tepe?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "You want a big party. Good! But there are some problems. There are no shops, because there are no towns. There are no plates, because nobody here makes pots.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There are no cows, no sheep, and no bread from a field. And the year is about {9,500|nine thousand five hundred} BC.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And still, you want stone giants, five and a half metres tall, standing in the middle of the room. Don't worry. I am your party planner. And somebody has done this before.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The place",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Every good party needs a good place. And this one is on a hill, in the southeast of Turkey. It is called Göbekli Tepe. The name means something like Potbelly Hill.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "You can see very far from up here. There is good stone, right next to you. But there is no spring.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The water is about five kilometres away. So people cut holes in the rock, and they caught the rain. All together, enough for a thousand big baths.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1963|nineteen sixty-three}, some scientists walked over this hill. They saw flat stones, and they thought, these are old graves. And they went home. Thirty-one years later, a man called Klaus Schmidt looked at the same stones. And he saw the head of a giant.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Because under the ground, there were round rooms, up to twenty metres wide. And in the walls, and in the middle, there were pillars, like a big letter T.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They are some of the oldest giant stone buildings in the world. Stonehenge came more than six thousand years later.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The guests",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Now, the guests. First, the tall ones. Look at this pillar. It has arms. It has long fingers, on its belly.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It has a belt, and a fox under its arm. The top of the T is the head. So these are not just stones. They are somebody.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Who? Their grandparents? Heroes? Something that we have no word for? Nobody wrote it down, because nobody could write. So on the guest list, I put a question mark.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And then, the short guests. People like you. How many do you need? One pillar never left the ground. It is seven metres long, and it weighs about fifty tonnes. Maybe it had a crack. You do not move that with two friends.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So where did they come from? Look at the small, black knives. They are made of glass from volcanoes. And every volcano has its own glass, like a fingerprint. Some of this glass came from five hundred kilometres away.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Did people walk that far, to come to this hill? Or did the glass go from hand to hand, like a present that you give to the next person? We do not know. But somebody, in the end, brought it here.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The decorations",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Now, the walls. What would you like? Balloons? No. They wanted snakes. A lot of snakes. Also foxes, wild pigs, vultures, and scorpions. It is not a party for small children.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And please do not think that it was all grey. In {2023|twenty twenty-three}, they found a wild pig made of stone, as big as a real one.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there was still paint on it. Its tongue was red. And there was black, and white. So this room had colours.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2025|twenty twenty-five}, they were repairing a wall. And in the wall, there was a man. A stone man, as big as you, lying down. Somebody had put him in there, when they built it. Maybe he was a gift.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the neighbours had parties, too! There are about a dozen of these places on the hills.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "At one of them, Karahan Tepe, a stone face looks at you from the wall. And in {2026|twenty twenty-six}, they found something wonderful there. It is a person, riding a leopard.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And how do you make all this without metal? With flint. It is a hard stone, and it cuts a softer one. You make a line around your giant. You put wood under it. And then, everybody pushes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The menu",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "And everybody is hungry! So, what is for dinner? The bones tell us. Mostly gazelle. Also wild cows, and wild donkeys. All of them were hunted. There was not one farm animal.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And we know when. The big hunts were from the middle of the summer to the autumn. That is when the gazelles came.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So maybe that is when people came, too. You have a lot of meat, and you have no fridge. So you call your friends.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there was something with the meat. They found more than seven thousand stones for grinding. That is a very big kitchen.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They were grinding wild grain. And there was no big store for it. So the food was not for the winter. It was for now.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And was there beer? I knew that you would ask me. They found big stone tubs, and the biggest holds a hundred and sixty litres.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there were traces of something that you also get when you make beer. But the scientists say, it is only a first sign. So put a question mark on the beer.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But the idea is clever. Why would people move a fifty tonne stone? Nobody can make them. But if there is a feast at the end? We still do it today. When you move house, your friends come for the pizza.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The strange guests",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Now, two people are at the door, and they are not on the list. The first one says, I am from a lost civilisation. A great comet destroyed my home, and I came here to teach these hunters.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is a popular idea. The writer Graham Hancock says that this place is too good to be a first try. That is a fair thing to ask.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So let us look in the bags. A teacher from far away brings something new. A strange tool, or a strange plant.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But the tools are local tools. The stone is local stone. And the animals on the walls are the animals from these hills.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So far, there is nothing in the bag. And we have only looked in one part of the house. About nine tenths of the hill is still under the ground.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The second one has a map of the stars. He points at a pillar with a big vulture on it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "An engineer, Martin Sweatman, says that these animals are stars. And that they show a date, almost thirteen thousand years ago, when a comet hit the Earth.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But the people who dig here looked at the walls. And the oldest wall in that room is at least seven hundred years younger than the date.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And with so many animals, you can find a lot of stars. It is like clouds. If you want to see a rabbit, you will see a rabbit.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The morning after",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "It is the morning after the party. And who cleans up? For twenty years, we had a nice story. They said that people filled these rooms with earth, on purpose, and said goodbye. But in {2020|twenty twenty}, the team looked at their notes again.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the answer was the hill. The rooms are low, and the hill is high. And after heavy rain, or an earthquake, it came down.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "More than once. And the people built walls to stop it. So nobody hid this place. It was a very bad place for a cellar.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And that means one more thing. What was up there, on the hill, that came down? Houses! They have found fireplaces, and floors, and beads.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in the summer of {2026|twenty twenty-six}, they opened new ground in the north. The first thing they saw was more rooms.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in September {2026|twenty twenty-six}, there was a new study. For the first time, they had two real graves. One of them was under the floor of a house. There were at least three people in it. One was a girl of eleven to fourteen.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Before, they had only found pieces of bones, all mixed up. Some of us thought of dark rituals. But maybe it is simple, and sad. People kept their dead at home, under the floor, close to them. And then the hill came down.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So this was not only a place for a party. People lived here. They swept these floors. For about fifteen hundred years. And only near the end of that time do we see real farms. First the big stones. Then the bread.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, here is your bill. Hunters, who made stone giants, before there were farms. Established. The big feasts? Plausible. The kitchen is real, but nobody left us a guest list. And the beer? Open question. So do not write it on the invitation yet.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Did somebody bury it all on purpose? At Göbekli Tepe, that is a mixed record. The hill did most of it. And the teachers from a lost civilisation? Awaiting discovery. We looked in the bag. It is empty, so far.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? One tool, or one seed, from far away, in the oldest floor. Or one of these rooms, with a date that is a thousand years older. And there is a lot of hill left to look in.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Do you know what I like most? We thought that people had to have farms first. Then houses, then cities, and then they could do something big together. And here are some hunters who say, no. First, we do something big together.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So who do you invite? And who will carry the stone? Tell me. Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Hunters made stone giants",
+   "grade": "Established"
+  },
+  {
+   "claim": "The big feasts",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "Beer",
+   "grade": "Open question"
+  },
+  {
+   "claim": "Buried on purpose",
+   "grade": "Mixed record"
+  },
+  {
+   "claim": "Teachers from a lost civilisation",
+   "grade": "Awaiting discovery"
+  }
+ ],
+ "comment_prompt": "Who would you invite, and who would carry the stone?",
+ "description": "You want a big party. It is 9500 BC. There are no shops, no pots, no cows and no bread. And you want stone giants in the middle of the room. A party planner takes you to Göbekli Tepe: the place, the guests, the painted decorations, the menu, two strange guests at the door, and the morning after.\n\n{chapters}\n\nThe verdicts\nHunters made stone giants: Established\nThe big feasts: Plausible\nBeer: Open question\nBuried on purpose: Mixed record\nTeachers from a lost civilisation: Awaiting discovery\n\nWhat would change our minds: a tool or a seed from far away in the oldest floor, or a room a thousand years older.\n\nSources\nGresky et al. 2026, doi:10.1371/journal.pone.0358979\nGerman Archaeological Institute 2023, painted boar statue from Building D at Göbekli Tepe\nArchaeology Magazine 2025, Life-size human statue found at Göbeklitepe\nTurkish Ministry of Culture and Tourism 2026, human figure riding a leopard from Karahan Tepe\nCarter, T. 2012, obsidian sources at Göbekli Tepe\nSchmidt 2012, Göbekli Tepe\nPeters & Schmidt 2004, Anthropozoologica 39\nDietrich & Schmidt 2010, Neo-Lithics 2/10\nDietrich et al. 2012, doi:10.1017/S0003598X00047840\nDietrich, Köksal-Schmidt, Notroff & Schmidt 2013, Neo-Lithics 1/13\nHerrmann & Schmidt 2012, in Klimscha et al.\nDietrich et al. 2019, doi:10.1371/journal.pone.0215214\nClare 2020, doi:10.34780/efb.v0i2.1012\nKinzel et al. 2020, doi:10.34780/n42qpb15\nKarul 2021, Türk Arkeoloji ve Etnografya Dergisi 82\nÖzdoğan 2022, doi:10.15184/aqy.2022.125\nSweatman & Tsikritsis 2017, Mediterranean Archaeology and Archaeometry 17\nNotroff, Dietrich O., Clare, Dietrich L., Schlindwein, Kinzel, Lelek-Tvetmarken & Sönmez 2017, Mediterranean Archaeology and Archaeometry 17\nSweatman 2024, doi:10.1080/1751696X.2024.2373876\nHolliday et al. 2023, doi:10.1016/j.earscirev.2023.104502\nSweatman, Powell, West & Young 2024, Airbursts and Cratering Impacts 2\nHancock 2015, Magicians of the Gods\nDietrich O. 2016, The Tepe Telegrams\nArchaeology",
+ "caption": "No shops, no pots, no cows, no bread. And you want stone giants in the middle of the room. A party planner takes you to Göbekli Tepe in 9500 BC: gazelle for dinner, maybe beer, a painted wild pig, and a person riding a leopard next door. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#GobekliTepe #KarahanTepe #Archaeology #StoneAge #AncientHistory #WeighItYourself",
+ "sources": [
+  "Gresky, J. & Clare, L. 2026, First burials give insights into mortuary rites at Göbeklitepe, Early Neolithic Türkiye, PLOS ONE 21(9): e0358979, doi:10.1371/journal.pone.0358979",
+  "German Archaeological Institute 2023, painted boar statue from Building D at Göbekli Tepe",
+  "Archaeology Magazine 2025, Life-size human statue found at Göbeklitepe (29 September 2025)",
+  "Turkish Ministry of Culture and Tourism 2026, human figure riding a leopard from Karahan Tepe (reported 2 September 2026)",
+  "Carter, T. 2012, obsidian sources at Göbekli Tepe (Live Science report, 2012)",
+  "Schmidt 2012, Göbekli Tepe: A Stone Age Sanctuary in South-Eastern Anatolia (ex oriente, Berlin)",
+  "Peters & Schmidt 2004, Anthropozoologica 39(1): 179-218",
+  "Dietrich & Schmidt 2010, Neo-Lithics 2/10: 82-83 (radiocarbon date from the wall plaster of Enclosure D)",
+  "Dietrich, Heun, Notroff, Schmidt & Zarnkow 2012, Antiquity 86: 674-695, doi:10.1017/S0003598X00047840",
+  "Dietrich, Köksal-Schmidt, Notroff & Schmidt 2013, Neo-Lithics 1/13 (establishing a radiocarbon sequence for Göbekli Tepe)",
+  "Herrmann & Schmidt 2012, in Klimscha et al. (eds), Wasserwirtschaftliche Innovationen im archäologischen Kontext (water at Göbekli Tepe)",
+  "Dietrich L., Meister, Dietrich O., Notroff, Kiep, Heeb, Beuger & Schütt 2019, PLOS ONE 14(5): e0215214, doi:10.1371/journal.pone.0215214",
+  "Clare 2020, e-Forschungsberichte des DAI 2020(2), doi:10.34780/efb.v0i2.1012",
+  "Kinzel, Clare & Sönmez 2020, Istanbuler Mitteilungen 70: 9-45, doi:10.34780/n42qpb15",
+  "Karul 2021, Türk Arkeoloji ve Etnografya Dergisi 82 (buried buildings at Pre-Pottery Neolithic Karahantepe)",
+  "Özdoğan 2022, Antiquity 96(390): 1599-1605, doi:10.15184/aqy.2022.125",
+  "Sweatman & Tsikritsis 2017, Mediterranean Archaeology and Archaeometry 17(1) (decoding Göbekli Tepe with archaeoastronomy)",
+  "Notroff, Dietrich O., Clare, Dietrich L., Schlindwein, Kinzel, Lelek-Tvetmarken & Sönmez 2017, Mediterranean Archaeology and Archaeometry 17(2): 57-63 (More than a vulture)",
+  "Sweatman & Tsikritsis 2017, Mediterranean Archaeology and Archaeometry 17(2) (comment on More than a vulture)",
+  "Sweatman 2024, Time and Mind, doi:10.1080/1751696X.2024.2373876",
+  "Holliday et al. 2023, Earth-Science Reviews 247: 104502, doi:10.1016/j.earscirev.2023.104502",
+  "Sweatman, Powell, West & Young 2024, Airbursts and Cratering Impacts 2(1) (rebuttal of Holliday et al.)",
+  "Hancock 2015, Magicians of the Gods (Coronet, London)",
+  "Dietrich O. 2016, The Tepe Telegrams (DAI Göbekli Tepe project blog): the site's rediscovery (2 June), the quarries (3 May), dating Göbekli Tepe (22 June)",
+  "Archaeology (Archaeological Institute of America) news, 20 August 2026: dwellings detected near monuments at Göbekli Tepe (geophysical survey, Karul)"
+ ],
+ "facts": [
+  {
+   "fact": "In 1963 a survey by the Universities of Istanbul and Chicago noted the mound and its slabs but took them for graves of a much later period; in October 1994 Klaus Schmidt recognised the head of a T-shaped pillar of the Nevalı Çori type; excavation began in 1995 (DAI with the Şanlıurfa Museum).",
+   "source": "Dietrich O. 2016, The Tepe Telegrams (rediscovery post, quoting Schmidt 2006)"
+  },
+  {
+   "fact": "The name means roughly Potbelly Hill (Hill of the Navel); the mound is about 300 m across, 15 m high and covers about 9 ha.",
+   "source": "Residual Continuum facts base (case page Wonders: Göbekli Tepe, DAI figures); Taş Tepeler project site description (9 ha)"
+  },
+  {
+   "fact": "The monumental buildings are round to oval, around 20 m in diameter, with pillars up to 5.5 m high; later rectangular buildings are smaller.",
+   "source": "Dietrich L. et al. 2019, PLOS ONE, doi:10.1371/journal.pone.0215214"
+  },
+  {
+   "fact": "Enclosure D is the best preserved; eleven pillars stand in its ring wall around the two central pillars (P18 and P31), which are about 5.5 m tall.",
+   "source": "Residual Continuum facts base (case page), after Haklay & Gopher 2020, Cambridge Archaeological Journal, doi:10.1017/S0959774319000660; Dietrich et al. 2012, Antiquity"
+  },
+  {
+   "fact": "Pillar 18 shows an arm bent at the elbow, two hands resting on the stomach, a belt and a loincloth on the front, and appears to carry a fox under its arm.",
+   "source": "DAI Göbekli Tepe archive, The Tepe Telegrams (28 January 2019); Dietrich et al. 2012, Antiquity (hands, decorated belts and a loincloth)"
+  },
+  {
+   "fact": "The T-pillars seem to represent stylised human-like beings, the horizontal part the head and the shaft the body.",
+   "source": "Peters & Schmidt 2004, Anthropozoologica 39(1)"
+  },
+  {
+   "fact": "Among carved animals, snakes are most frequent (about 28%), then foxes (about 15%), boars (about 9%) and cranes (about 6%); vultures and scorpions also occur.",
+   "source": "Peters & Schmidt 2004, Anthropozoologica 39(1), figures as given in the Residual Continuum facts base (Göbekli Tepe long read)"
+  },
+  {
+   "fact": "Pillars were quarried on the plateau: flint picks (and possibly wooden tools) cut channels around the shape, and wooden beams and wedges most probably lifted it out at a natural fault line. An unfinished pillar 7 m long and 1.5 m thick, estimated at around 50 t, was abandoned, perhaps because a crack or flaw appeared.",
+   "source": "Dietrich O. 2016, The Tepe Telegrams (quarries post, 3 May 2016)"
+  },
+  {
+   "fact": "The animals most often represented in the bones are gazelle, aurochs (wild cattle) and Asian wild ass, a range typical of hunters; no domesticated animals are indicated.",
+   "source": "Dietrich et al. 2012, Antiquity, doi:10.1017/S0003598X00047840; Peters & Schmidt 2004"
+  },
+  {
+   "fact": "Organic remains from the fill can be older or younger than the enclosures, with younger samples deposited at lower depths (an inverse stratigraphy).",
+   "source": "Dietrich et al. 2013, Neo-Lithics 1/13; Dietrich O. 2016, The Tepe Telegrams (dating post)"
+  },
+  {
+   "fact": "Wall plaster from Enclosure D (KIA-44149) gave 9984 ± 42 BP, 9745 to 9314 cal BC at 95.4%.",
+   "source": "Dietrich & Schmidt 2010, Neo-Lithics 2/10"
+  },
+  {
+   "fact": "The site dates to about 9500 to 8000 cal BC; dates on mud-mortar residues are more homogeneous than fill dates; round-oval buildings were in some cases remodelled to rectangular, the two types overlap, and some multi-phase buildings stayed in use more than five centuries.",
+   "source": "Clare 2020, e-Forschungsberichte des DAI, doi:10.34780/efb.v0i2.1012"
+  },
+  {
+   "fact": "The earlier interpretation was rapid, intentional backfilling of the enclosures after use.",
+   "source": "Dietrich et al. 2012, Antiquity (p. 675)"
+  },
+  {
+   "fact": "A re-evaluation of two decades of records suggests the enclosures were inundated by displaced deposits from higher knolls and slopes, explaining mixed PPNA and PPNB material and heterogeneous dates.",
+   "source": "Clare 2020, e-Forschungsberichte des DAI"
+  },
+  {
+   "fact": "Slope slides, possibly triggered by heavy rainfall or seismic activity, damaged the buildings; the builders added slope stabilisation and a terrace wall.",
+   "source": "Kinzel, Clare & Sönmez 2020, Istanbuler Mitteilungen 70, doi:10.34780/n42qpb15"
+  },
+  {
+   "fact": "At Karahan Tepe the fill went in by stages and was capped with large flat stones (one about 2.65 x 1.65 m), which looks intentional.",
+   "source": "Karul 2021, Türk Arkeoloji ve Etnografya Dergisi 82, as summarised in the Residual Continuum facts base (not read directly)"
+  },
+  {
+   "fact": "Hancock argues Göbekli Tepe is too sophisticated to be a first attempt and that survivors of a lost Ice Age civilisation destroyed around 12,900 years ago passed on knowledge to hunter-gatherers.",
+   "source": "Hancock 2015, Magicians of the Gods; Residual Continuum facts base (lost-civilization Short, case pages)"
+  },
+  {
+   "fact": "Excavation from 2015 to 2019 found round-oval structures packed together around an activity area with a sequence of hearths and stone and bone bead production, and a sub-floor burial in a rectangular building with the disturbed remains of at least three individuals.",
+   "source": "Clare 2020, e-Forschungsberichte des DAI"
+  },
+  {
+   "fact": "The nearest accessible springs are about 5 km away; rock-cut pits that may have served as rainwater cisterns had a combined capacity of about 153 cubic metres; a carved, slab-covered bedrock channel was part of an on-site water system.",
+   "source": "Notroff 2017, The Tepe Telegrams, citing Herrmann & Schmidt 2012; Clare 2020"
+  },
+  {
+   "fact": "More than 7,000 food-processing artefacts (grinding slabs and bowls, handstones, pestles, mortars) were analysed; with no large storage facilities found, the authors argue for food made for immediate use at large work feasts.",
+   "source": "Dietrich L. et al. 2019, PLOS ONE"
+  },
+  {
+   "fact": "The Taş Tepeler (Stone Hills) programme covers about a dozen Pre-Pottery Neolithic sites in the Şanlıurfa region, including Göbeklitepe, Karahantepe, Gürcütepe, Sayburç, Çakmaktepe, Harbetsuvan, Sefertepe and Yeni Mahalle.",
+   "source": "Austrian Archaeological Institute (ÖAW) 2025; Taş Tepeler project"
+  },
+  {
+   "fact": "Karahan Tepe Structure AB measures about 7 x 6 m and is cut 3.5 m into the bedrock, with a human head carved from the bedrock on one wall and ten pillars left in place.",
+   "source": "Taş Tepeler project site description (Karahantepe); Karul 2021"
+  },
+  {
+   "fact": "At Sayburç, a bench relief about 3.7 m long in an 11 m rock-cut building shows a man flanked by two leopards and a second man beside a bull; ninth millennium BC.",
+   "source": "Özdoğan 2022, Antiquity, doi:10.15184/aqy.2022.125"
+  },
+  {
+   "fact": "Pillar 43 in Enclosure D carries a vulture with a disc by its wing, smaller birds, a scorpion, a snake, three handled objects along the top and a headless man with an erect phallus.",
+   "source": "Schmidt 2012; Notroff et al. 2017; Residual Continuum facts base (case page)"
+  },
+  {
+   "fact": "Sweatman (a chemical engineer at Edinburgh) and Tsikritsis read the animals as astronomical symbols, matched them to star patterns with software, read the disc as the Sun, dated the scene to 10,950 BC ± 250 and called the pillar a memorial to a comet strike; the headless man may indicate loss of life.",
+   "source": "Sweatman & Tsikritsis 2017, Mediterranean Archaeology and Archaeometry 17(1); University of Edinburgh press release 2017"
+  },
+  {
+   "fact": "Precession: the Earth's axis wobbles like a top, one full circle in about 25,800 years (said as about twenty-six thousand).",
+   "source": "Standard astronomical value (Residual Continuum facts base, case page The Great Year: 1 degree in 71.6 years, 25,772 years)"
+  },
+  {
+   "fact": "Sweatman 2024 counts V-shaped marks on a pillar as days: 365, as 12 lunar months plus 11 days, with the summer solstice marked, and calls it a lunisolar calendar, the earliest known; the paper also covers Karahan Tepe.",
+   "source": "Sweatman 2024, Time and Mind, doi:10.1080/1751696X.2024.2373876"
+  },
+  {
+   "fact": "The excavators replied in the same journal in 2017: 10,950 BC ± 250 is 700 to 1,000 years older than the oldest radiocarbon date for Enclosure D (from organic material in wall plaster); more than 60 T-pillars are known and the selection looks arbitrary; prehistoric hunters need not have seen the same constellations; the headless man's emphasised phallus contradicts a lifeless reading; the enclosures may have been roofed, limiting their use as observatories.",
+   "source": "Notroff et al. 2017, Mediterranean Archaeology and Archaeometry 17(2): 57-63; Notroff 2017, The Tepe Telegrams"
+  },
+  {
+   "fact": "A 2023 review by a large team called the Younger Dryas impact hypothesis refuted; its proponents, Sweatman among them, published a rebuttal in 2024.",
+   "source": "Holliday et al. 2023, Earth-Science Reviews, doi:10.1016/j.earscirev.2023.104502; Sweatman, Powell, West & Young 2024, Airbursts and Cratering Impacts 2(1)"
+  },
+  {
+   "fact": "Fieldwork in September and October 2025 found new architectural structures outside the excavated areas; in August 2026 a geophysical survey was reported to show several large buildings near the enclosures whose layouts suggest dwellings.",
+   "source": "ÖAW 2025 project report; Archaeology (AIA) news, 20 August 2026, citing IFL Science (press reports, not yet peer reviewed)"
+  },
+  {
+   "fact": "About 153 cubic metres of water is about 1,900 baths of 80 litres (said: nearly two thousand bathfuls).",
+   "source": "Arithmetic on Herrmann & Schmidt 2012"
+  },
+  {
+   "fact": "Map positions: Göbekli Tepe 37.223 N, 38.922 E; Karahan Tepe 37.093 N, 39.304 E (about 37 km apart in a straight line; published distances of 46 km and 60 km differ, so no distance is said or labelled).",
+   "source": "Map coordinates: Wikipedia articles Göbekli Tepe and Karahan Tepe (coordinates and the two published distances)"
+  },
+  {
+   "fact": "First two intact burials: at least three people (woman of 35 or more, man of 20 to 30, girl of 11 to 14) in a pit under the plaster floor of a rectangular building, and a young adult beside Building A; both later than the oldest buildings; 928 loose fragments may come from graves moved by slope slides.",
+   "source": "Gresky & Clare 2026, PLOS ONE"
+  },
+  {
+   "fact": "Painted limestone boar, 1.35 m long, red tongue, black and white pigment, Building D, about 8700 to 8200 BC.",
+   "source": "German Archaeological Institute 2023"
+  },
+  {
+   "fact": "Life-size human statue laid in the base of a wall between Buildings B and D; perhaps a votive gift.",
+   "source": "Archaeology Magazine, 29 September 2025"
+  },
+  {
+   "fact": "About 70 cm sculpture of a person riding a leopard, Karahan Tepe, announced 2026.",
+   "source": "The Debrief, 2 September 2026"
+  },
+  {
+   "fact": "About 130 obsidian tools matched to sources about 250 and 500 km away; trade is possible.",
+   "source": "Live Science 2012, on Carter"
+  },
+  {
+   "fact": "Six limestone vessels of up to 160 litres; oxalate traces are only a first indication of beer.",
+   "source": "The Tepe Telegrams, 24 April 2016"
+  },
+  {
+   "fact": "A new trench on the north side was opened in August 2026; walls just below the surface.",
+   "source": "Tas Tepeler news, 13 August 2026"
+  }
+ ],
+ "names": [
+  {
+   "name": "Göbekli Tepe",
+   "say": "guh-BECK-lee TEP-eh (LEX has göbekli and tepe)"
+  },
+  {
+   "name": "Sanliurfa",
+   "say": "SHAHN-luh-OOR-fah (LEX has sanliurfa)"
+  },
+  {
+   "name": "Karahan Tepe",
+   "say": "kah-rah-HAHN TEP-eh (LEX has karahan)"
+  },
+  {
+   "name": "Klaus Schmidt",
+   "say": "KLOWSS SHMIT"
+  },
+  {
+   "name": "Lee Clare",
+   "say": "LEE CLAIR"
+  },
+  {
+   "name": "Necmi Karul",
+   "say": "NEJ-mee kah-ROOL"
+  },
+  {
+   "name": "Graham Hancock",
+   "say": "GRAY-um HAN-kock"
+  },
+  {
+   "name": "Martin Sweatman",
+   "say": "MAR-tin SWET-mun"
+  },
+  {
+   "name": "Younger Dryas",
+   "say": "YUNG-ger DRY-us (LEX has dryas)"
+  },
+  {
+   "name": "Potbelly",
+   "say": "POT-belly"
+  },
+  {
+   "name": "BCE",
+   "say": "bee see ee (as in the Shorts)"
+  }
+ ],
+ "say_as": {
+  "Göbekli": "Go-beckly",
+  "Tepe": "Teppay",
+  "Karahan": "Kara-hahn",
+  "Klaus": "Klowss",
+  "BC": "B C",
+  "Sweatman": "Swett-man"
+ },
+ "pictures": [
+  "karahan/tepe",
+  "karahan/face",
+  "karahan/urfa"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Why did scientists walk past Göbekli Tepe?"
+  },
+  {
+   "chapter": 2,
+   "question": "Who are the stone giants?"
+  },
+  {
+   "chapter": 3,
+   "question": "Was Göbekli Tepe painted?"
+  },
+  {
+   "chapter": 4,
+   "question": "Was there beer at Göbekli Tepe?"
+  },
+  {
+   "chapter": 5,
+   "question": "Is there a comet on the Vulture Stone?"
+  },
+  {
+   "chapter": 6,
+   "question": "Who buried Göbekli Tepe?"
+  }
+ ],
+ "words": 1584
+}
