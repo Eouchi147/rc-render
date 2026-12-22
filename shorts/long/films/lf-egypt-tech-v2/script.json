@@ -1,0 +1,523 @@
+{
+ "id": "lf-egypt-tech-v2",
+ "code": "23.52",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "What is in your drawer?",
+ "title": "Did Egypt Lose a Machine?",
+ "yt_title": "Did Egypt Lose a Machine? Somebody Handed One In",
+ "hook": "Somebody has lost a machine.",
+ "claim": "Did ancient Egypt have lost machines?",
+ "verdict": "Awaiting discovery",
+ "narrator": "d",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Somebody has lost a machine. That is the story. A machine that could cut granite like butter, in Egypt, five thousand years ago.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "People point to a stone jar, as round as a full moon. To a piece of granite, with a spiral cut into it. To stone boxes as heavy as forty cars.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So we are going to open a lost property office. Four people are waiting, with four tickets. Each ticket says: the Egyptians had a machine, and now it is missing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "We will fill in the forms. And at the end, we will look in the box under the desk. Because something really was handed in.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Ticket one: the spinner",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Ticket one. Lost: a lathe. That is a machine that spins a stone, very fast, against a blade. Last seen: inside a jar.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Under the oldest pyramid in Egypt, people found more than {30,000|thirty thousand} stone jars, bowls and plates. Some were already antiques when they went in. They carried the names of older kings.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Most are soft stone. But some are granite, and that is so hard that a copper knife just slides off. How do you make a jar out of that?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2023|twenty twenty-three}, engineers and collectors began to scan jars like these with light. Some were almost perfectly round. The mistakes were smaller than the width of a hair.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That sounds like a machine. But look at the form. Where was it found? For those star jars, that line is mostly empty. They come from private collections. And a modern lathe can make a jar that round. On that, both sides agree.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So in {2025|twenty twenty-five}, a researcher tried a fair test. He took nineteen jars from a museum in London, jars with a known history. He scanned them next to new jars, some made by machine and some made by hand.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The machine jars all looked alike. The old jars did not look like them. On the outside, they measured like jars made by hand. On the inside they were rounder, but a little off centre, like a hole made with a drill and sand.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The collectors do not agree. They say that better jars are in other museums, still waiting for a scan. Fair enough. So we write on ticket one: not found yet. Bring us a perfect jar, from a sealed tomb.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Ticket two: the singing drill",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Ticket two. Lost: a drill that sings. Last seen: in a lump of granite, about as tall as a coffee cup.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is called core seven. When you push a pastry cutter into dough, a round piece stays inside. This is that round piece, but in granite. Flinders Petrie picked it up at Giza in {1881|eighteen eighty-one}. It was rubbish, from the age of the pyramids.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Around it runs a groove, like the stripe on a candy cane. With every turn, Petrie said, it drops by two and a half millimetres. So the drill bit that deep, every time it went round. How? He imagined a tube with jewels for teeth.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A hundred years later, a machinist called Christopher Dunn did the sum. That is five hundred times more than a modern diamond drill. So he had an idea. A drill that shakes so fast that it sings.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is a good question. Could a copper tube ever do that? Here is the trick, and you may have it at home. Sandpaper. The paper does not scratch the wood. The sand does.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Scientists give minerals a number for how hard they are. Copper gets three. Granite gets six or seven. And desert sand? Seven. So pour sand under a copper tube, and turn it. The copper only carries the sand.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Denys Stocks tried it in Egypt, on real granite, with a bow and a copper tube. Three men. Twenty hours. A hole six centimetres deep. And out came a core, with grooves all around it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Grooves, or one long spiral? Two engineers followed the line on core seven with a thread, and said: one spiral. Others say many scratches, that only look like one. So the groove is an open question. And the singing drill? Not found yet.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Ticket three: the flat maker",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Ticket three. Lost: a machine that makes things flat. Last seen: in the dark, under the sand at Saqqara.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There is a tunnel there, with twenty-four stone boxes. Each one is as big as a van. The heaviest, with its lid, may weigh {62|sixty-two} tonnes. That is about forty cars.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1995|nineteen ninety-five}, Christopher Dunn climbed into one, with a steel ruler and a torch. He held the ruler on the stone, and put the light behind it. If the stone has a dip, you see a thin line of light. He saw nothing. Perfectly flat, he said.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Can you make flat stone without a machine? Yes, and it is almost boring. Take two stones, put sand between them, and rub. The high spots touch first, so they wear away first. Keep going, and it gets flatter and flatter.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And who lost it? Some people say, someone older than Egypt. But some of the boxes have names on them. Amasis. Cambyses. Khababash. Three kings. When they lived, the pyramids were already about two thousand years old.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in the same tunnels were hundreds of small stone tablets, left by visitors. They tell us who the boxes were for. Bulls. Holy bulls, buried with honours, one after another.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Here is what is missing. As far as we know, nobody has published a full scan of all twenty-four boxes. So the ticket stays on the desk. But the boxes already have an owner.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Ticket four: the power plant",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Ticket four is the biggest. Lost: a power plant. Last seen: at Giza, in front of everybody.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1998|nineteen ninety-eight}, the same Christopher Dunn said that the Great Pyramid was never a tomb. It was an engine. Chemicals ran down the small tunnels, and made a gas. The granite room began to hum. And a beam of energy flew out of the side.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "We like this ticket, because a machine leaves a mess. So you can go and look for it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There is salt on the walls of the Queen's Chamber. Did the chemicals leave it? In {2026|twenty twenty-six}, a team tested it. It is plain rock salt. It comes out of the stone itself, which was once the floor of a sea. And it is still growing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the humming granite? If you squeeze one crystal of quartz, it gives a tiny bit of electricity. That is true. But in granite the crystals point every way, like a crowd pulling on a hundred ropes. Most of it cancels out.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then there is the paint. High above that room are five low spaces. Four of them stayed shut until {1837|eighteen thirty-seven}. Inside, the builders had painted their marks, and the name of a king. Khufu. Khufu. Khufu.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "We even have a diary from the job. A man called Merer wrote down how his crew brought stone to the pyramid, by boat. The papers found with it count out food for the workers. There is no power plant on the list.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So we stamp ticket four. Ruled out. Not because it is silly. Because it could be checked, and people checked.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The box under the desk",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Now, the box. Something was handed in. In fact, it was handed in about a hundred years ago, and nobody noticed.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Archaeologists had opened a grave at Badari, in the south of Egypt. A man was buried there, before the first pharaoh. With him was a bit of copper, about as long as your finger. They called it a little awl, a spike for making holes, with some leather wound round it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It went to a museum in Cambridge. And there it stayed.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then two researchers looked again, much closer. They saw fine scratches, and rounded edges. This thing had been spinning. And the leather was not decoration. It was six turns of a string. The string of a bow.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Wind a string around a stick, tie it to a bow, and push the bow back and forth. The stick spins one way, then the other. That is a machine. Wood, string, copper and one good idea. It is about {5,300|five thousand three hundred} years old.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "For the jars, there was a bigger one. We know what it looked like, because the Egyptians drew it. A bent handle, with two heavy stones tied near the top. A stone bit at the bottom. You turn it, and turn it, and turn it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And they were proud of it. They put that drill into their writing. Draw it, and you have written the word craft.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So did Egypt have a lost machine? In a way, yes. We lost it, in a drawer.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So let us close the office. Jars made on a machine, five thousand years ago? Awaiting discovery. A singing drill? Awaiting discovery. How the groove on core seven was cut? Open question.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The boxes, made for the bulls? Strong evidence. The power plant? Ruled out.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And hard stone, worked with copper, sand and a lot of time? Strong evidence. We have the tools, the drawings, the drill holes, and people who have done it again.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So, a lost high technology? Awaiting discovery. Nobody has found a machine like that, or even one screw from it, in a layer with a date.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? One perfect jar, from a sealed tomb. Core seven, scanned next to a core made with sand. All twenty-four boxes, scanned inside and out. Or one strange little piece of metal, in the right place.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And please, look in the drawers. The next lost machine may already have a label on it, with the wrong word.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Five thousand years ago, someone sat down with a lump of granite, a stick and a bag of sand. They knew it would take a very long time. And they started anyway. Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "A lost high technology",
+   "grade": "Awaiting discovery"
+  },
+  {
+   "claim": "Hard stone, copper and sand",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "The groove on core seven",
+   "grade": "Open question"
+  },
+  {
+   "claim": "Boxes made for the bulls",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "The Giza power plant",
+   "grade": "Ruled out"
+  }
+ ],
+ "comment_prompt": "A perfect jar, a spiral in granite, a flat box, a power plant. Which ticket would you keep open the longest?",
+ "description": "We opened a lost property office. Four tickets: a lathe for the perfect stone jars, a singing drill for core seven, a flattening machine for the giant boxes at Saqqara, and a power plant at Giza. We filled in every form. Then we looked in the box under the desk, because a museum really did have a machine without knowing it.\n\n{chapters}\n\nThe verdicts\nA lost high technology in ancient Egypt: Awaiting discovery\nHard stone worked with copper, sand and time: Strong evidence\nHow the groove on core seven was cut: Open question\nThe boxes made for the Apis bulls: Strong evidence\nThe Giza power plant: Ruled out\n\nWhat would change our minds: a perfect jar from a sealed, dated tomb; core seven scanned next to a core drilled with sand; a full scan of all 24 boxes; one machine part from a dated layer.\n\nSources\nFomitchev-Zamilov, M. 2025, doi:10.1038/s40494-025-02196-7\nAston, B. G. 1994, Ancient Egyptian Stone Vessels: Materials and Forms, Heidelberger Orientverlag\nPetrie, W. M. F. 1883, The Pyramids and Temples of Gizeh, Field & Tuer, London (sections 129 to 133\nUCL Petrie Museum catalogue, UC16036: granite core from a tubular drill hole, found by Petrie at Giz\nDunn, C. P. 1984, Advanced Machining in Ancient Egypt?, Analog Science Fiction/Science Fact, August\nDunn, C. P. 1998, The Giza Power Plant: Technologies of Ancient Egypt, Bear & Company\nDunn, C. P. 2010, Lost Technologies of Ancient Egypt: Advanced Engineering in the Temples of the Pha\nGorelick, L. & Gwinnett, A. J. 1983, Ancient Egyptian stone-drilling: an experimental perspective on\nStocks, D. A. 1993, doi:10.1017/S0003598X00045804\nStocks, D. A. 2001, doi:10.1017/S0003598X00052777\nStocks, D. A. 2023, doi:10.4324/9781003269922\nKruglyakov, O. V. 2018, Principles of tubular free abrasive drilling (experiments by N. Vasyutin and\nOdler, M. & Kmosek, J. 2025, doi:10.1553/AEundL35s289\nThot Sign List, sign U24 (Gardiner): a stoneworker's drill weighted at the top with stones, writing\nMariette, A. 1857, Le Serapeum de Memphis, Gide, Paris; and Mariette, A. 1882, Le Serapeum de Memphi\nMalinine, M., Posener, G. & Vercoutter, J. 1968, Catalogue des steles du Serapeum de Memphis, Imprim\nDodson, A. 2005, Bull cults, in S. Ikram (ed.), Divine Creatures: Animal Mummies in Ancient Egypt, A\nDunn, C. P., Advanced Machining in Ancient Egypt (extended web edition, with his visit of 24 Februar\nSessa, C., Deraz, R., Popovych, O., Tayoubi, M., Elkarmoty, M., Helal, H., Grosse, C. U. et al. 2026, doi:10.1038/s41598-026-48805-8\nTuck, G. J., Stacey, F. D. & Starkey, J. 1977, A search for the piezoelectric effect in quartz-beari\nVyse, H. 1840-42, Operations Carried On at the Pyramids of Gizeh in 1837, 3 vols, James Fraser, Lond\nTallet, P. 2017, Les papyrus de la mer Rouge I: Le journal de Merer, Institut francais d'archeologie\nTallet, P. & Lehner, M. 2021, The Red Sea Scrolls: How Ancient Papyri Reveal the Secrets of the Pyra\nNewcastle University, 9 February 2026, A 5,300-year-old bow drill rewrites the story of ancient Egyp\nUnchartedX, 20 May 2026, reply on precise vases, private collections and museums (the collectors' si\nWilson, E. and Gear, J., report on the Petrie Museum drill cores, published on gizapower.com (the gr",
+ "caption": "Four people walk into a lost property office. Each one has lost an ancient Egyptian machine. A museum in Cambridge really did have one, under the wrong name, for about a hundred years. Verdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientEgypt #LostTechnology #Archaeology #Engineering #Giza #WeighItYourself",
+ "sources": [
+  "Fomitchev-Zamilov, M. 2025, A metrological method for manufacturing quality assessment and classification of ancient Egyptian stone vessels, npj Heritage Science 13: 659, doi:10.1038/s40494-025-02196-7",
+  "Aston, B. G. 1994, Ancient Egyptian Stone Vessels: Materials and Forms, Heidelberger Orientverlag",
+  "Petrie, W. M. F. 1883, The Pyramids and Temples of Gizeh, Field & Tuer, London (sections 129 to 133, plate xiv: core no. 7)",
+  "UCL Petrie Museum catalogue, UC16036: granite core from a tubular drill hole, found by Petrie at Giza in 1881-82, 'core 7', height 11 cm, circumference about 16.3 and 14.3 cm at the two ends, 4th Dynasty",
+  "Dunn, C. P. 1984, Advanced Machining in Ancient Egypt?, Analog Science Fiction/Science Fact, August 1984 (feed rate comparison; ultrasonic machining)",
+  "Dunn, C. P. 1998, The Giza Power Plant: Technologies of Ancient Egypt, Bear & Company",
+  "Dunn, C. P. 2010, Lost Technologies of Ancient Egypt: Advanced Engineering in the Temples of the Pharaohs, Bear & Company",
+  "Gorelick, L. & Gwinnett, A. J. 1983, Ancient Egyptian stone-drilling: an experimental perspective on a scholarly disagreement, Expedition 25(3): 40-47 (Penn Museum)",
+  "Stocks, D. A. 1993, Making stone vessels in ancient Mesopotamia and Egypt, Antiquity 67(256): 596-603, doi:10.1017/S0003598X00045804",
+  "Stocks, D. A. 2001, Testing ancient Egyptian granite-working methods in Aswan, Upper Egypt, Antiquity 75(287): 89-94, doi:10.1017/S0003598X00052777",
+  "Stocks, D. A. 2023, Experiments in Egyptian Archaeology: Stoneworking Technology in Ancient Egypt, 2nd edition, Routledge, doi:10.4324/9781003269922 (1st edition 2003)",
+  "Kruglyakov, O. V. 2018, Principles of tubular free abrasive drilling (experiments by N. Vasyutin and colleagues, 2010 to 2018), antropogenez.ru (not peer reviewed)",
+  "Odler, M. & Kmosek, J. 2025, The earliest metal drill of Naqada IID dating, Agypten und Levante / Egypt and the Levant 35: 289ff., doi:10.1553/AEundL35s289 (announced by Newcastle University, February 2026)",
+  "Thot Sign List, sign U24 (Gardiner): a stoneworker's drill weighted at the top with stones, writing hmwt 'craft' and hmww 'craftsman'",
+  "Mariette, A. 1857, Le Serapeum de Memphis, Gide, Paris; and Mariette, A. 1882, Le Serapeum de Memphis, ed. G. Maspero, Vieweg, Paris (p. 113: Linant de Bellefonds' calculation of a box and lid, at most 62 t)",
+  "Malinine, M., Posener, G. & Vercoutter, J. 1968, Catalogue des steles du Serapeum de Memphis, Imprimerie nationale, Paris",
+  "Dodson, A. 2005, Bull cults, in S. Ikram (ed.), Divine Creatures: Animal Mummies in Ancient Egypt, American University in Cairo Press, 72-105",
+  "Dunn, C. P., Advanced Machining in Ancient Egypt (extended web edition, with his visit of 24 February 1995 to the Serapeum: parallel (straightedge) and flashlight; 'perfectly flat'; wished for equipment to scan the entire surface)",
+  "Sessa, C., Deraz, R., Popovych, O., Tayoubi, M., Elkarmoty, M., Helal, H., Grosse, C. U. et al. 2026, Material characterization of stone surfaces in the inner chambers of the Khufu (Cheops) Pyramid: towards informed conservation strategies, Scientific Reports 16: 12586, doi:10.1038/s41598-026-48805-8",
+  "Tuck, G. J., Stacey, F. D. & Starkey, J. 1977, A search for the piezoelectric effect in quartz-bearing rocks, Tectonophysics 39(4): T7-T11",
+  "Vyse, H. 1840-42, Operations Carried On at the Pyramids of Gizeh in 1837, 3 vols, James Fraser, London",
+  "Tallet, P. 2017, Les papyrus de la mer Rouge I: Le journal de Merer, Institut francais d'archeologie orientale, Cairo",
+  "Tallet, P. & Lehner, M. 2021, The Red Sea Scrolls: How Ancient Papyri Reveal the Secrets of the Pyramids, Thames & Hudson",
+  "Newcastle University, 9 February 2026, A 5,300-year-old bow drill rewrites the story of ancient Egyptian tools (Museum of Archaeology and Anthropology, Cambridge, 1924.948 A, Badari grave 3932)",
+  "UnchartedX, 20 May 2026, reply on precise vases, private collections and museums (the collectors' side)",
+  "Wilson, E. and Gear, J., report on the Petrie Museum drill cores, published on gizapower.com (the groove followed with a thread; not peer reviewed)"
+ ],
+ "facts": [
+  {
+   "fact": "Between 30,000 and 40,000 stone vessels (Lacau and Lauer: '30 a 40.000 pieces', besides countless fragments) were found in galleries under Djoser's Step Pyramid at Saqqara (galleries VI and VII, excavated by Quibell, Firth and Lauer in the 1930s); most are travertine (calcite), with hundreds in hard stones (892 in 'Chephren' anorthosite gneiss, granite vats, basalt, porphyritic stones, siltstone), and many carry inscriptions of First and Second Dynasty kings.",
+   "source": "Lacau & Lauer 1959, 1965 (IFAO); Quibell 1934, 1935 (ASAE 34, 35); Aston 1994"
+  },
+  {
+   "fact": "Djoser's Step Pyramid dates to the Third Dynasty, about 2670 to 2650 BCE (some 4,700 years ago), and is generally held to be Egypt's oldest pyramid.",
+   "source": "Lehner 1997, The Complete Pyramids (Thames & Hudson)"
+  },
+  {
+   "fact": "Since 2023, YouTube researchers and amateur scanners (for example Ben van Kerkwyk of UnchartedX and Adam Young of the Artefact Foundation) drew public attention to the manufacturing quality of certain Predynastic Egyptian stone vessels in private collections; scan data of one granite vase was released on 19 February 2023, and analyses reported deviations of a few tens of micrometres (thousandths of an inch).",
+   "source": "Fomitchev-Zamilov 2025, npj Heritage Science, doi:10.1038/s40494-025-02196-7 (introduction); Qvist, M. 2023 (rev. 2025), Abstractions Set in Granite (online essay; not peer reviewed)"
+  },
+  {
+   "fact": "In December 2025 (received 16 May, published 16 December) a peer-reviewed metrology study scanned 19 Predynastic vessels from the Petrie Museum with a Keyence VL-500 3D scanner (validated to 0.001 inch), alongside 25 modern machine-made (lathe-turned) and 24 contemporary handmade stone vases; it fitted circles to 100 slices of each and combined circularity and concentricity into a quality metric.",
+   "source": "Fomitchev-Zamilov 2025, npj Heritage Science 13: 659, doi:10.1038/s40494-025-02196-7"
+  },
+  {
+   "fact": "Result: the machine-made vases formed a tight cluster; the outer surfaces of the Predynastic vessels were statistically indistinguishable from modern handmade ones (p = 0.87) and none clustered with the machine-made; their inner surfaces were nearly as round as machine work but poorly centred, which the author reads as hollowing with boring bars or grinding heads and quartz sand slurry, as tested experimentally by Stocks.",
+   "source": "Fomitchev-Zamilov 2025, npj Heritage Science, doi:10.1038/s40494-025-02196-7"
+  },
+  {
+   "fact": "Core 7 (Petrie Museum UC16036) is a granite core from a tubular drill hole, found by Petrie at Giza in 1881-82, 11 cm tall, about 16.3 cm round at one end and 14.3 cm at the other, dated to the 4th Dynasty.",
+   "source": "UCL Petrie Museum catalogue, UC16036; Petrie 1883, pl. xiv"
+  },
+  {
+   "fact": "Petrie (1883) wrote that core 7's grooves form a regular spiral, as deep in the quartz as in the feldspar, and that 'the spiral of the cut sinks .1 inch in the circumference of 6 inches, or 1 in 60'; he concluded that only fixed jewel points (corundum, or perhaps diamond) could explain it, and estimated a load of at least a ton or two on 4-inch drills in granite. He also recorded saw cuts 8 feet or more long on the King's Chamber coffer.",
+   "source": "Petrie 1883, The Pyramids and Temples of Gizeh, sections 129-133"
+  },
+  {
+   "fact": "Christopher Dunn's 1984 article in Analog (August 1984) was a study of Petrie's book: he compared Petrie's 0.1 inch per revolution with a modern diamond drill in granite (900 rpm, 1 inch in 5 minutes, told to him in 1983 by Donald Rahn of a granite surface-plate firm), about 0.0002 inch per revolution, so 500 times more, and proposed ultrasonic machining. By his own account (October 1999) he had not yet inspected the core in person and planned to visit the Petrie Museum.",
+   "source": "Dunn 1984, Analog (web edition, pages 1, 3 and 5); Dunn 1999, 'Petrie's infamous core #7' (gizapower.com)"
+  },
+  {
+   "fact": "On the Mohs scale copper is about 3, feldspar about 6 and quartz 7; quartz sand can therefore abrade granite while copper only carries and presses it.",
+   "source": "Stocks 2003, 2023 (Routledge); standard mineralogy"
+  },
+  {
+   "fact": "At Aswan, Stocks's team (three men) turned an 8 cm copper tube (1 mm wall) with a bow drill patterned on ancient representations, at about 120 turns a minute, with dry quartz sand; in 20 hours it sank 6 cm (about 3 mm an hour, a cutting rate of 5.2 cubic cm of granite an hour) and produced a core; the cores and holes carry concentric striations up to 2.5 mm wide, which Stocks attributes to angular quartz fragments embedded in the copper or compacted tailings.",
+   "source": "Stocks 2001, Antiquity 75: 89-94, doi:10.1017/S0003598X00052777; Stocks 2023, foreword and ch. 4"
+  },
+  {
+   "fact": "Gorelick and Gwinnett (1983) showed that the lines inside drill holes depend heavily on the abrasive used; they could not tell which abrasive the Egyptians used for granite.",
+   "source": "Gorelick & Gwinnett 1983, Expedition 25(3): 40-47"
+  },
+  {
+   "fact": "Russian experimenters drilling granite with copper tubes and loose abrasive (2010 to 2018) report that grooves form from abrasive particles caught and dragged under the tube, appear irregularly, and can 'jump from line to line', giving the appearance of a helix; they did not reproduce a regular spiral like core 7's.",
+   "source": "Kruglyakov 2018, antropogenez.ru (not peer reviewed)"
+  },
+  {
+   "fact": "The hieroglyph U24 depicts a stoneworker's drill weighted at the top with stones; it writes hmwt 'craft' and hmww 'craftsman'. Old Kingdom tomb reliefs at Saqqara (Dynasties 5 and 6) and the New Kingdom tomb of Rekhmire show craftsmen drilling and polishing stone vessels with it.",
+   "source": "Thot Sign List U24; Art Institute of Chicago, cats. 46-49; Davies 1943; UCL Digital Egypt, stone vessels"
+  },
+  {
+   "fact": "A copper-alloy drill bit (63 mm long, about 1.5 g; arsenic, nickel, lead and silver) from Badari grave 3932 (Museum of Archaeology and Anthropology, Cambridge, 1924.948 A), dated to Naqada IID, late 4th millennium BCE (about 5,300 years ago), still has six coils of a leather thong, the remains of a bow-drill string, wrapped around it.",
+   "source": "Odler & Kmosek 2025, Egypt and the Levant 35, doi:10.1553/AEundL35s289; Newcastle University press release, February 2026"
+  },
+  {
+   "fact": "Auguste Mariette found the head of a sphinx in the sand at Saqqara in 1850, followed the buried avenue of sphinxes, and first entered the catacombs of the Serapeum in November 1851.",
+   "source": "Mariette 1857; Dodson 2005"
+  },
+  {
+   "fact": "Twenty-four stone boxes (granite, basalt and similar hard stones) remain in the Greater Vaults of the Serapeum; one large one was calculated by Linant de Bellefonds at 62 tonnes at most (37.6 t for the box, 24.4 t for the lid); outside 3.85 m long, 2.32 m high and wide; inside 3.17 x 1.46 x 1.73 m; lid 0.98 m thick.",
+   "source": "Mariette 1882, p. 113"
+  },
+  {
+   "fact": "The Apis bulls, sacred living animals of Memphis, were buried at Saqqara for about 1,400 years, from the reign of Amenhotep III (14th century BCE) to the end of the Ptolemaic period; Khaemwaset, son of Ramesses II, opened the Lesser Vaults; the Greater Vaults were begun under Psamtik I, around his year 52 (about 612 BCE), and extended under the Ptolemies.",
+   "source": "Dodson 2005; Mariette 1857; Brugsch 1891 (year 52 stela); Malinine, Posener & Vercoutter 1968"
+  },
+  {
+   "fact": "Four of the 24 boxes are inscribed: a red granite box of Amasis II (year 23), a grey granite box dedicated by Cambyses II (only its lid inscribed), a box of Khababash (year 2, about 336 BCE, text on the lid), and one with empty cartouches of the late Ptolemaic period.",
+   "source": "Gunn 1926; Mariette 1857; Dodson 2005"
+  },
+  {
+   "fact": "Christopher Dunn visited the Serapeum on 24 February 1995 and checked the surfaces of the boxes with a machinist's precision parallel (a straightedge) and a flashlight, climbing inside one box through a broken edge; he found no light under the edge ('perfectly flat') and wrote that he wished he had had the equipment to scan the entire surface. In Lost Technologies of Ancient Egypt (2010) he describes the same check (no light showing between the steel and the stone) and argues that the boxes were machined.",
+   "source": "Dunn, Advanced Machining in Ancient Egypt (web edition, page 7); Dunn 2010 (Bear & Company), publisher's excerpt"
+  },
+  {
+   "fact": "Granite for the boxes came from Aswan, which lies nearly 900 km up the Nile from Memphis and Saqqara (about 220 km by river from Aswan to Luxor and about 670 km from Luxor to Cairo), so it travelled downstream; no ancient text describes how the boxes were installed in their chambers.",
+   "source": "Dodson 2005; Arnold, D. 1991, Building in Egypt: Pharaonic Stone Masonry (Oxford University Press)"
+  },
+  {
+   "fact": "In The Giza Power Plant (1998) Dunn proposed that chemicals fed into the Queen's Chamber shafts produced hydrogen, that the granite King's Chamber resonated, and that a microwave beam left through the southern shaft; he attributed the salt on the Queen's Chamber walls to a chemical reaction.",
+   "source": "Dunn 1998, The Giza Power Plant (Bear & Company)"
+  },
+  {
+   "fact": "A 2026 study of the chamber surfaces found that the salt efflorescence on the Queen's Chamber limestone is mainly halite, an inherent component of the marine (nummulitic) limestone; areas without visible salt in 2022 were extensively covered by 2024; in the King's Chamber, relative humidity rose from about 75% at dawn to about 90% at peak visiting time and CO2 from about 860 to over 5,800 ppm.",
+   "source": "Sessa et al. 2026, Scientific Reports 16: 12586, doi:10.1038/s41598-026-48805-8"
+  },
+  {
+   "fact": "Measured piezoelectric effects in quartz-bearing rocks are orders of magnitude weaker than in a single quartz crystal, consistent with randomly oriented grains.",
+   "source": "Tuck, Stacey & Starkey 1977, Tectonophysics 39: T7-T11"
+  },
+  {
+   "fact": "The lowest of the five relieving chambers above the King's Chamber was entered by Nathaniel Davison in 1765; the four above it were opened by Howard Vyse's team in 1837 by blasting, and contain red-painted work-gang marks including names formed on Khufu's name.",
+   "source": "Vyse 1840-42; Lehner 1997"
+  },
+  {
+   "fact": "Papyri found in 2013 at Wadi al-Jarf on the Red Sea include the logbook of the inspector Merer, whose crew shipped limestone from Tura to Akhet-Khufu ('Horizon of Khufu'), the pyramid, late in Khufu's reign.",
+   "source": "Tallet 2017 (IFAO); Tallet & Lehner 2021 (Thames & Hudson)"
+  },
+  {
+   "fact": "A copper alloy object 63 mm long, about 1.5 g, from grave 3932 at Badari (an adult man, Naqada IID, late 4th millennium BCE) was published in the 1920s as a little awl of copper with some leather thong wound round it. Magnification shows fine striations, rounded edges and a slight curve at the working end, which point to rotation; six coils of leather are read as a bowstring. It is in Cambridge, 1924.948 A.",
+   "source": "Newcastle University, 9 February 2026; Odler and Kmosek 2025, doi:10.1553/AEundL35s289"
+  },
+  {
+   "fact": "The npj Heritage Science paper of December 2025 compared 19 Petrie Museum vessels with 25 machine-made and 24 handmade modern vases. Collectors reply that the most precise vessels are in private hands with partial histories, or in larger museums whose scans are not published yet. Both sides accept that a modern lathe can reach the same roundness.",
+   "source": "doi:10.1038/s40494-025-02196-7; UnchartedX, 20 May 2026"
+  },
+  {
+   "fact": "Two engineers followed the groove on UC16036 with a thread and a magnifier and read one continuous spiral. Experiments with loose sand give grooves that can look like a spiral. No measured scan that settles it was found.",
+   "source": "Wilson and Gear, gizapower.com; Kruglyakov 2018"
+  }
+ ],
+ "names": [
+  {
+   "name": "Djoser, Djoser's",
+   "say": "JOE-ser (in RESPELL)"
+  },
+  {
+   "name": "Saqqara",
+   "say": "suh-KAR-uh (in LEX)"
+  },
+  {
+   "name": "travertine",
+   "say": "TRAV-er-teen"
+  },
+  {
+   "name": "gneiss",
+   "say": "NICE"
+  },
+  {
+   "name": "Petrie (Flinders Petrie, Petrie Museum)",
+   "say": "PEE-tree; FLIN-derz PEE-tree"
+  },
+  {
+   "name": "Christopher Dunn",
+   "say": "KRIS-tuh-fer DUN"
+  },
+  {
+   "name": "ultrasonic",
+   "say": "ul-truh-SON-ik"
+  },
+  {
+   "name": "Denys Stocks",
+   "say": "DEN-iss STOKS"
+  },
+  {
+   "name": "feldspar",
+   "say": "FELD-spar"
+  },
+  {
+   "name": "Aswan",
+   "say": "ass-WAHN"
+  },
+  {
+   "name": "Badari",
+   "say": "buh-DAH-ree"
+  },
+  {
+   "name": "Serapeum",
+   "say": "seh-ruh-PEE-um"
+  },
+  {
+   "name": "Auguste Mariette",
+   "say": "oh-GOOST mah-ree-ET"
+  },
+  {
+   "name": "Apis",
+   "say": "AY-pis (in LEX)"
+  }
+ ],
+ "say_as": {
+  "Saqqara": "Sakkara",
+  "Khababash": "Kaba-bash"
+ },
+ "pictures": [
+  "Egyptian stone vessels",
+  "Serapeum of Saqqara box",
+  "Grand Gallery",
+  "Step Pyramid of Djoser",
+  "Petrie Museum"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Were the perfect stone jars made on a machine?"
+  },
+  {
+   "chapter": 2,
+   "question": "How do you drill granite with copper?"
+  },
+  {
+   "chapter": 3,
+   "question": "Who made the giant boxes at Saqqara?"
+  },
+  {
+   "chapter": 4,
+   "question": "Was the Great Pyramid a power plant?"
+  },
+  {
+   "chapter": 5,
+   "question": "What machine sat in a museum for 100 years?"
+  }
+ ],
+ "words": 1644
+}
