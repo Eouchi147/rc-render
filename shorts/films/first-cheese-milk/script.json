@@ -1,0 +1,75 @@
+{
+ "id": "first-cheese-milk",
+ "code": "22.50",
+ "series": "Which Came First?",
+ "engine": "engine-quiz",
+ "title": "Cheese, or Milk Drinkers?",
+ "hook": "Cheese first, or milk drinkers?",
+ "claim": "Were people making cheese before most adults could digest milk?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Can you drink this? Most of the adults on Earth cannot digest it properly."
+  },
+  {
+   "say": "Milk is full of a sugar called lactose. Babies have an enzyme that cuts it up. In most people, that switches off as they grow."
+  },
+  {
+   "say": "So which came first? Is it A, adults who can digest milk? Or B, cheese?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Cheese, by thousands of years."
+  },
+  {
+   "say": "Over {7,000|seven thousand} years ago, farmers in Poland made pots full of holes. In {2012|twenty twelve}, chemists found milk fat soaked into the clay. They were cheese strainers."
+  },
+  {
+   "say": "And it is a clever trick. The curds stay in the pot. The whey runs out, and takes a lot of the milk sugar with it."
+  },
+  {
+   "say": "The gene that lets grown ups digest milk was not common until about {1000 BCE|one thousand B C E}, some four thousand years later."
+  },
+  {
+   "say": "Strong evidence. And the odd part? Europeans had been drinking milk all along, gene or no gene."
+  },
+  {
+   "say": "So, be honest. A whole glass of milk: are you fine, or are you running?"
+  }
+ ],
+ "caption": "Cheese, or adults who can digest milk: which came first? Farmers in Poland strained cheese over 7,000 years ago, long before the milk gene was common. Be honest: can you drink a whole glass?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Cheese #Milk #Archaeology #WhichCameFirst #WeighItYourself",
+ "sources": "Salque et al. 2013, Nature (doi:10.1038/nature11698) · Evershed et al. 2022, Nature (doi:10.1038/s41586-022-05010-7)",
+ "checks": [
+  {
+   "claim": "Sieves over 7,000 years old from Kuyavia, Poland, with milk residues in the clay: made for straining cheese",
+   "source": "https://bristol.ac.uk/news/2012/9008.html",
+   "quote": "more than 7,000 years ago / unglazed pottery pierced with small holes excavated from archaeological sites in Poland / The presence of milk residues in sieves (which look like modern cheese-strainers)"
+  },
+  {
+   "claim": "Straining curds from whey takes lactose out of the food",
+   "source": "https://bristol.ac.uk/news/2012/9008.html",
+   "quote": "Making cheese allowed them to reduce the lactose content of milk"
+  },
+  {
+   "claim": "About two thirds of the world's adults are not lactase persistent",
+   "source": "https://www.bristol.ac.uk/news/2022/july/genetic-dairystudy.html",
+   "quote": "Two thirds of people in the world today can have problems if they drink too much milk (about one third of adults are lactase persistent)"
+  },
+  {
+   "claim": "The gene for digesting milk as an adult was first seen about 4700 to 4600 BCE and was not common until about 1000 BCE",
+   "source": "https://www.bristol.ac.uk/news/2022/july/genetic-dairystudy.html",
+   "quote": "first detected around 4,700-4,600 BC / not common until around 1,000 BC"
+  },
+  {
+   "claim": "Europeans drank milk thousands of years before that",
+   "source": "https://www.bristol.ac.uk/news/2022/july/genetic-dairystudy.html",
+   "quote": "Prehistoric Europeans drank milk thousands of years before adult lactase persistence evolved"
+  }
+ ],
+ "ask": "Can you drink a whole glass of milk?"
+}
