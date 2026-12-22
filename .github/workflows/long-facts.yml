@@ -1,0 +1,7 @@
+# Fact check of the long films (shorts/long/facts/facts.py): every DOI against Crossref, and the pages in ask.json. Push ask.json to run it; read the log.
+name: long-facts
+on:
+  push: {paths: ['shorts/long/facts/ask.json']}
+permissions: {contents: read}
+jobs:
+  check: {runs-on: ubuntu-24.04, timeout-minutes: 15, steps: [{uses: actions/checkout@v4}, {run: python3 -u shorts/long/facts/facts.py}]}
