@@ -23,7 +23,7 @@
    "say": "C. Chewing gum. It is birch pitch: a black tar cooked from birch bark. Stone Age people used it as glue. And they chewed it."
   },
   {
-   "say": "In {2019|twenty nineteen}, a team in Copenhagen searched this piece for DNA. They found a whole human genome: the first ancient one ever read from anything but bone."
+   "say": "In {2019|twenty nineteen}, a team in Copenhagen searched this piece for DNA. And they found a whole human genome, at a site where no human bones have turned up."
   },
   {
    "say": "The chewer was female. She probably had dark skin, dark hair and blue eyes. They named her Lola."
@@ -35,7 +35,7 @@
    "say": "So, gum with its chewer still in it? Strong evidence. Why she chewed is open: to soften glue, to soothe a tooth, or just because."
   },
   {
-   "say": "No bones. No grave. One piece of gum, and we know the colour of her eyes. What would your gum say about you?"
+   "say": "No bones. No grave. Just one piece of gum, and we can guess the colour of her eyes. What would your gum say about you?"
   }
  ],
  "caption": "A dark lump from the mud of a Danish island, 5,700 years old. A pebble, burnt food, or chewing gum? A team in Copenhagen read a whole human genome from it: her likely skin, hair and eye colour, and perhaps her last snack. What would your gum say about you?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
@@ -58,9 +58,14 @@
    "quote": "propose that the hazelnut and mallard DNA may derive from a recent meal"
   },
   {
-   "claim": "The first complete ancient human genome from anything other than bone; nicknamed Lola; why pitch was chewed is debated (glue, toothache, toothbrush, hunger, or gum)",
+   "claim": "No human remains from the site so far. (The release calls this the first ancient genome from anything other than bone; not used, because the Saqqaq genome of 2010 came from hair, doi:10.1038/nature08835)",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6917805",
+   "quote": "so far, no human remains have been recovered from the site"
+  },
+  {
+   "claim": "Nicknamed Lola; why pitch was chewed is debated (glue, toothache, toothbrush, hunger, or gum)",
    "source": "https://www.cpr.ku.dk/cpr-news/2019/ancient-chewing-gum-yields-insights-into-people-and-bacteria-of-the-past_kopi",
-   "quote": "amazing to have gotten a complete ancient human genome from anything other than bone"
+   "quote": "she probably had dark skin, dark hair and blue eyes / She has been named Lola"
   },
   {
    "claim": "Birch pitch as glue, and chewing to make it pliable",
