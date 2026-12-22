@@ -1,0 +1,41 @@
+{
+ "id": "lightning-twice",
+ "code": "21.84",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Lightning Never Strikes Twice?",
+ "hook": "25 hits a year. Same building.",
+ "claim": "Is it true that lightning never strikes the same place twice?",
+ "verdict": "Ruled out",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Lightning never strikes the same place twice. True, or not? Answer before the thunder."
+  },
+  {
+   "say": "The Empire State Building is hit about {25|twenty-five} times a year."
+  },
+  {
+   "say": "And one flash is usually three to five strokes, typically down the same path, within about a second. That is the flicker you see."
+  },
+  {
+   "say": "Taller things get hit more often. And they stay tall."
+  },
+  {
+   "say": "Roy Sullivan, a park ranger, was struck seven times between {1942|nineteen forty-two} and {1977|nineteen seventy-seven}. It cost him a toenail, and set his hair on fire."
+  },
+  {
+   "say": "The saying is older. A newspaper quoted a version in {1830|eighteen thirty}."
+  },
+  {
+   "say": "So, never twice? Ruled out. But one square metre of open field in Florida is hit about once in {100,000|a hundred thousand} years."
+  },
+  {
+   "say": "The saying works for a patch of grass. It never worked for a skyscraper."
+  }
+ ],
+ "caption": "The Empire State Building is hit by lightning about 25 times a year, and one flash is usually three to five strokes, typically down the same path. But one square metre of open field in Florida waits about 100,000 years between hits, on average. What is the closest lightning has ever come to you?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Lightning #EmpireStateBuilding #Weather #RoySullivan #WeighItYourself",
+ "sources": "Rakov 2016, Fundamentals of Lightning (doi:10.1017/CBO9781139680370.015) · NOAA, 5 striking facts versus myths about lightning · Guinness World Records 2023, Roy Sullivan · Popik, The Big Apple"
+}

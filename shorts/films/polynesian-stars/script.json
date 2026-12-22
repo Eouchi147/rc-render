@@ -1,0 +1,41 @@
+{
+ "id": "polynesian-stars",
+ "code": "21.81",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "A Compass Made of Stars",
+ "hook": "No instruments. No stars, mostly.",
+ "claim": "Can a navigator cross the Pacific with no instruments at all?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Pacific navigators cross open ocean with no instruments. Yet the stars are hidden about {80|eighty} per cent of the time."
+  },
+  {
+   "say": "In Hawaii, {Nainoa Thompson|Nye-no-ah Thompson} made a star compass you carry in your head. The horizon becomes {32|thirty-two} houses."
+  },
+  {
+   "say": "A star rises in one house, and sets in another of the same name. Navigators learn about {220|two hundred and twenty}."
+  },
+  {
+   "say": "But when cloud comes in, the canoe is the instrument. Swells lift one hull, then the other. A skilled navigator can feel four or five."
+  },
+  {
+   "say": "A low atoll shows from ten miles at best. But noddies fish {40|forty} miles out, and fly home at dusk. Follow them."
+  },
+  {
+   "say": "It is old knowledge. In {1774|seventeen seventy-four}, a visitor wrote that Tahitians split the horizon into sixteen, and steered by a star to a harbour mouth."
+  },
+  {
+   "say": "So, can you find an island without instruments? Established. How the first settlers did it? Still open."
+  },
+  {
+   "say": "One house on the compass is {Noio|No-ee-oh}, the noddy. The bird that goes home."
+  }
+ ],
+ "caption": "Daylight and cloud hide the stars from a Pacific navigator about 80 per cent of the time. The rest is done by the Sun, by swells felt through the hull, and by birds that fly home at dusk. Hawaiian navigators such as Nainoa Thompson, who learned from Mau Piailug, use and teach it today. With no phone and no map, which way is north from where you are sitting?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Wayfinding #StarCompass #Hawaii #Polynesia #WeighItYourself",
+ "sources": "Polynesian Voyaging Society, The Star Compass; Holding a Course; Locating Land; Ancient Tahitian Navigation (hokulea.com) · Finney 1993, Journal of Navigation (doi:10.1017/S0373463300011838)"
+}

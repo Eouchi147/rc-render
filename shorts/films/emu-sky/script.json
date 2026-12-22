@@ -1,0 +1,44 @@
+{
+ "id": "emu-sky",
+ "code": "21.83",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "The Emu Made of Darkness",
+ "hook": "No stars. Look between them.",
+ "claim": "Does the emu in the Milky Way keep time with the real bird?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "There is an emu in the Milky Way with almost no stars in it. It is the dark between them."
+  },
+  {
+   "say": "The {Kamilaroi|Gah-mil-uh-roy} and {Euahlayi|You-ah-lay-eye} peoples of Australia call it {Gawarrgay|Gow-uh-guy}. The fullest account is from Michael Anderson, a {Euahlayi|You-ah-lay-eye} law man."
+  },
+  {
+   "say": "Its head is a dark patch by the Southern Cross. It is dust, blocking the starlight behind."
+  },
+  {
+   "say": "In April and May, the emu has legs, and runs after a mate. On the ground, there are eggs."
+  },
+  {
+   "say": "By June, the legs are gone. Now it is the father, sitting on the nest. Eggs can still be taken."
+  },
+  {
+   "say": "Real emu fathers do that. They sit for about eight weeks, and don't eat."
+  },
+  {
+   "say": "By August the neck fades, and the body looks like an egg. The chicks are hatching. Egg season is over."
+  },
+  {
+   "say": "So, does the sky emu keep time with the bird? Strong evidence. How old is the knowledge? Still open."
+  },
+  {
+   "say": "Most constellations join the dots. This one is the gap."
+  }
+ ],
+ "caption": "In June, the emu in the Milky Way loses its legs, because now it is the father, sitting on the nest. Kamilaroi and Euahlayi people read this dark shape between the stars to know when emu eggs can be collected, and when to leave them. Where is the darkest sky you have ever stood under?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#EmuInTheSky #AboriginalAstronomy #MilkyWay #Euahlayi #WeighItYourself",
+ "sources": "Fuller, Anderson, Norris & Trudgett 2014, J. Astronomical History and Heritage 17 (arXiv:1403.0304) · Australian Museum, Emu · ESO 2015, eso1539 (Coalsack) · University of Melbourne, Pursuit"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "sn1054",
+ "code": "21.79",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "The Star That Shone in Daylight for 23 Days",
+ "hook": "A new star, in broad daylight.",
+ "claim": "Is the Crab Nebula the wreck of the guest star of 1054?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "In {1054|ten fifty-four}, a new star could be seen in daylight for {23|twenty-three} days."
+  },
+  {
+   "say": "The emperor's astronomers in China saw it before dawn, in the east. Their record starts on the fourth of July."
+  },
+  {
+   "say": "They called it a guest star. Like Venus, they wrote, reddish white, with rays pointing four ways."
+  },
+  {
+   "say": "They noted where it stood, in Taurus. They watched it fade for nearly two years. Then the guest was gone."
+  },
+  {
+   "say": "In {1731|seventeen thirty-one}, John Bevis found a cloud in that patch of sky, now called the Crab Nebula."
+  },
+  {
+   "say": "The cloud is growing. In {1928|nineteen twenty-eight}, Edwin Hubble ran the growth backwards. It started about nine hundred years earlier."
+  },
+  {
+   "say": "In the middle sits the star's crushed core, spinning thirty times a second."
+  },
+  {
+   "say": "Is the Crab the wreck of the guest star? Established. Is it painted on a rock in Chaco Canyon, New Mexico? Open question."
+  },
+  {
+   "say": "They could not know what it was. They wrote down where it was. That was enough."
+  }
+ ],
+ "caption": "In 1054, astronomers in China recorded a new star, visible in daylight for 23 days. They noted where it stood. Almost nine centuries later, that note helped match it to the Crab Nebula, the wreck of an exploded star. Painters in Chaco Canyon may have seen it too, but that link is weaker than it looks: is the crescent and star on that rock the supernova, or Venus?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#CrabNebula #Supernova #ChinaHistory #Astronomy #WeighItYourself",
+ "sources": "Song huiyao and Song shi, translated (JILA, Univ. of Colorado) · NASA, Hubble mosaic of the Crab Nebula · Krupp 2015, J. Skyscape Archaeology (doi:10.1558/jsa.v1i2.28255) · EARTH Magazine"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "crop-circles",
+ "code": "21.80",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Who Makes Crop Circles?",
+ "hook": "No human could do this. Two did.",
+ "claim": "Are crop circles made by people?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A neat pattern appears in a wheat field overnight. Made by people, or not? Choose your suspect."
+  },
+  {
+   "say": "In the {1970s|nineteen seventies}, Doug Bower and Dave Chorley left an English pub with a plan. Make it look like a flying saucer had landed."
+  },
+  {
+   "say": "Their tools: a plank, some string, and a wire sight on a cap."
+  },
+  {
+   "say": "Then the weather took the credit. A physicist blamed whirling winds. So the pair added straight lines."
+  },
+  {
+   "say": "In {1991|nineteen ninety-one}, they made one with a reporter watching. A leading circle expert said no human could have done it."
+  },
+  {
+   "say": "Then he met the two humans."
+  },
+  {
+   "say": "So, do people make them? Established. Who made each one? Often unknown. Few makers sign."
+  },
+  {
+   "say": "When the press blamed aliens for one, they laughed so hard they had to stop the car."
+  }
+ ],
+ "caption": "In 1991 a leading crop circle expert looked at a fresh pattern in Kent and said no human could have done it. Doug Bower and Dave Chorley, both in their sixties, had made it with a plank and some string, while a reporter watched. If you had one night, one field and one plank, what would you draw?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#CropCircles #Wiltshire #Hoax #UFO #WeighItYourself",
+ "sources": "Jaroff 1991, Time, It Happens in the Best Circles · Taylor 2011, Physics World, Coming soon to a field near you · Smithsonian Magazine, Crop Circles: The Art of the Hoax"
+}

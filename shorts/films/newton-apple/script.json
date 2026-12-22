@@ -1,0 +1,41 @@
+{
+ "id": "newton-apple",
+ "code": "21.92",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Did an Apple Really Fall on Newton?",
+ "hook": "The apple fell. Not on his head.",
+ "claim": "Did a falling apple really set Isaac Newton thinking about gravity?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "An apple fell on Newton's head, and he discovered gravity. True, or not? Weigh it up."
+  },
+  {
+   "say": "At {83|eighty-three}, Newton drank tea with a friend under some apple trees. He had been sitting just like this, he said, when an apple fell and gravity came to mind."
+  },
+  {
+   "say": "Why straight down? Why not sideways, or up?"
+  },
+  {
+   "say": "That was some {60|sixty} years earlier. Plague had closed his university, and he had gone home."
+  },
+  {
+   "say": "He told at least four people. He never said it hit his head. A later writer added that."
+  },
+  {
+   "say": "And the full theory took about twenty more years."
+  },
+  {
+   "say": "So, did an apple set him thinking? Strong evidence. His own story, told in old age."
+  },
+  {
+   "say": "Later, gravity got the tree too. It blew down in a storm, took root again, and still grows there."
+  }
+ ],
+ "caption": "Newton told the apple story himself, at 83, over tea under some apple trees. He never said it hit him on the head: a later writer added that. The tree blew down about two hundred years ago, took root again, and still grows at his old home in Lincolnshire. Where were you when your best idea arrived?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#IsaacNewton #Gravity #Physics #Lincolnshire #WeighItYourself",
+ "sources": "Stukeley 1752, Memoirs of Newton (The Newton Project, Oxford) · Linda Hall Library, Isaac Newton · Oxford University Press blog 2014, Ten myths about Isaac Newton · University of York, Newton's Apple Tree"
+}

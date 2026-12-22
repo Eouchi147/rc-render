@@ -1,0 +1,44 @@
+{
+ "id": "maya-venus",
+ "code": "21.74",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "The Maya Book That Tracked Venus",
+ "hook": "It ran late. They had a fix.",
+ "claim": "Did Maya scribes track Venus for a century at a time?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "A Maya book, painted on bark paper, follows Venus for more than a century. And it can be corrected."
+  },
+  {
+   "say": "It is the Dresden Codex, now in Germany. One of only four Maya books known to survive."
+  },
+  {
+   "say": "The book gives Venus {236|two hundred and thirty-six} days before dawn. Then {90|ninety} hidden. {250|Two hundred and fifty} after sunset. Eight hidden."
+  },
+  {
+   "say": "Together, {584|five hundred and eighty-four} days. Five rounds fill exactly eight years of {365|three hundred and sixty-five} days."
+  },
+  {
+   "say": "But Venus is a touch faster: {583.92|five hundred and eighty-three point nine two}, on average. After {65|sixty-five} rounds, the book runs five days late."
+  },
+  {
+   "say": "The scribes had an answer. The page before the table holds numbers for putting the count right."
+  },
+  {
+   "say": "In the pictures, gods of the morning star strike down their victims."
+  },
+  {
+   "say": "So, did they track Venus? Established. For precision, or for ceremony? Scholars still argue."
+  },
+  {
+   "say": "Venus is still on that count. Every {584|five hundred and eighty-four} days, near enough."
+  }
+ ],
+ "caption": "A Maya book made of fig bark follows Venus for more than a century. Its count slips by only about five days in all that time, and the scribes wrote in numbers for putting it right. It is one of only four Maya books known to survive. More than seven million Maya people live today, in Mexico, Guatemala and beyond. When did you last see Venus: before dawn, or after sunset?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Maya #Venus #DresdenCodex #Astronomy #WeighItYourself",
+ "sources": "Aldana 2016, Journal of Astronomy in Culture 1(1) · Maya Calendar and Mesoamerican Astronomy, Carnegie Mellon (ethos) · CSMC, University of Hamburg, Artefact of the Month 23 · Getty 2022"
+}

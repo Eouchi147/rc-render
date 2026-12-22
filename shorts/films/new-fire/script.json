@@ -1,0 +1,44 @@
+{
+ "id": "new-fire",
+ "code": "21.77",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "Every 52 Years, the Aztecs Put Out Every Fire",
+ "hook": "One night. A city without fire.",
+ "claim": "Did the Aztecs really put out their fires and wait for a star cluster?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Once every {52|fifty-two} years, the Aztecs put out their fires, and sat in the dark."
+  },
+  {
+   "say": "The {Mexica|Meh-shee-kah}, as they are also known, ran two calendars: {365|three hundred and sixty-five} days, and {260|two hundred and sixty}. Every {52|fifty-two} years, the two fell back into step."
+  },
+  {
+   "say": "Families swept out the hearth, and broke their own pots."
+  },
+  {
+   "say": "On a hill near the capital, priests watched the {Pleiades|Plee-uh-deez}. If that star cluster stood overhead by midnight, the world would go on."
+  },
+  {
+   "say": "It did. On the chest of a captive they had killed, the priests drilled a new flame."
+  },
+  {
+   "say": "Torches took it to the temples, then to every home."
+  },
+  {
+   "say": "Nahua writers and artists recorded the rite. And at {Chiconautla|Chee-koh-now-tlah}, archaeologists found a patio heaped with ash and broken household pots."
+  },
+  {
+   "say": "So, did the fires go out? Established. How old the ceremony is, scholars still argue."
+  },
+  {
+   "say": "The last before the Spanish came was in {1507|fifteen oh seven}. The hill is in Mexico City now. The cluster still climbs overhead, every November."
+  }
+ ],
+ "caption": "Every 52 years the Mexica, or Aztecs, put out their fires, broke their own pots and waited in the dark for the Pleiades to cross overhead at midnight. Archaeologists have found what looks like one of the clear-outs: ash and broken household pots, heaped in a patio. If you had to replace everything in your kitchen every 52 years, what would you be sorry to break?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Aztec #Mexica #NewFire #Pleiades #WeighItYourself",
+ "sources": "Helmke, Nielsen & Rivera Guzmán 2023, The PARI Journal 23(4) · American Museum of Natural History, Chiconautla · INAH, Cerro de la Estrella · Limón Olvera, El dios del fuego (UNAM)"
+}

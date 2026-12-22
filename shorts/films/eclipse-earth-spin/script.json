@@ -1,0 +1,44 @@
+{
+ "id": "eclipse-earth-spin",
+ "code": "21.64",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "A Clay Tablet Clocked the Slowing Earth",
+ "hook": "Your day is getting longer.",
+ "claim": "Do ancient eclipse records show that the day is getting longer?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "Your day is getting longer. One of the best witnesses is a clay tablet from Babylon."
+  },
+  {
+   "say": "One spring morning in {136|one thirty-six} BCE, the Sun went dark there. A sky watcher wrote it down. Venus and Mercury came out."
+  },
+  {
+   "say": "Eclipses run like clockwork. Wind the sky backwards, and see where the Moon's shadow fell."
+  },
+  {
+   "say": "Try it with the Earth turning at today's speed. The shadow misses Babylon. It crosses {Mallorca|my-yorka}, in Spain."
+  },
+  {
+   "say": "But the tablet says Babylon went dark. The Moon was on time. The Earth was off."
+  },
+  {
+   "say": "The gap is three and a quarter hours. Days were a tiny bit shorter then, and it adds up."
+  },
+  {
+   "say": "Hundreds of old eclipse timings, from Babylon to China, give the rate: {1.8|one point eight} thousandths of a second a century."
+  },
+  {
+   "say": "Is the day getting longer? Established. Tides are the main brake. The rest is still being worked out."
+  },
+  {
+   "say": "One morning, day turned to night, and somebody took notes. We are still using them."
+  }
+ ],
+ "caption": "In 136 BCE the Sun went dark over Babylon, and somebody wrote it down on clay. Run the sky backwards with today's 24 hour day and that shadow lands on Mallorca instead. The gap, three and a quarter hours, is the Earth slowing down. The day grows by about 1.8 thousandths of a second a century: what would you do with a 25 hour day?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Babylon #SolarEclipse #EarthRotation #Astronomy #WeighItYourself",
+ "sources": "Stephenson, Morrison & Hohenkerk 2016, Proc. R. Soc. A (PMC5247521) · Spektrum der Wissenschaft, Der Schatten des Mondes bringt es an den Tag · The Irish Times, Days getting longer, eclipse records show"
+}
