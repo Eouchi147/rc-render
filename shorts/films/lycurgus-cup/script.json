@@ -1,0 +1,41 @@
+{
+ "id": "lycurgus-cup",
+ "code": "19.02",
+ "series": "Lost Recipe",
+ "title": "The Roman Cup That Changes Colour",
+ "hook": "Green. Add light. Red.",
+ "claim": "Does the Lycurgus Cup change colour because of gold and silver nanoparticles in its glass?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This Roman cup is green. Put a light inside it, and it turns red."
+  },
+  {
+   "say": "The Lycurgus Cup, in the British Museum, is about {1,700|seventeen hundred} years old. On it, a king is trapped in a vine. And for a long time, nobody could explain the colours."
+  },
+  {
+   "say": "In {1990|nineteen ninety}, an electron microscope found the answer: specks of silver and gold in the glass, each about {70|seventy} nanometres across. Less than a thousandth of a grain of salt."
+  },
+  {
+   "say": "Light bouncing off the specks looks green. Light passing through them comes out red."
+  },
+  {
+   "say": "And it took almost nothing: a few hundred parts per million of silver, about {40|forty} of gold."
+  },
+  {
+   "say": "Skill, or luck? One researcher calls it an amazing feat. But only a few broken pieces like it survive, and their colours differ."
+  },
+  {
+   "say": "So, gold and silver nanoparticles in Roman glass? Established. Whether the makers could do it twice, nobody knows."
+  },
+  {
+   "say": "Seventeen centuries before the word nanotechnology, somebody made this, and carved a king into it. Lucky accident, or lost skill? Which do you think?"
+  }
+ ],
+ "caption": "The Lycurgus Cup is green in ordinary light and red when it is lit from behind. In 1990 an electron microscope found why: specks of silver and gold about 70 nanometres across, in Roman glass about 1,700 years old. Lucky accident or lost skill: which do you think?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#RomanEmpire #LycurgusCup #Nanotechnology #BritishMuseum #WeighItYourself",
+ "sources": "Barber & Freestone 1990, Archaeometry 32 · Freestone et al. 2007, Gold Bulletin 40 (doi:10.1007/BF03215599) · British Museum, object 1958,1202.1",
+ "engine": "engine-19"
+}

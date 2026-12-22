@@ -1,0 +1,25 @@
+{
+ "id": "x19-demo",
+ "code": "19.00",
+ "series": "How It Worked",
+ "title": "Kit test (not a film)",
+ "hook": "Kit test",
+ "claim": "Does the batch 19 kit work?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "bright",
+ "engine": "engine-19",
+ "beats": [
+  {"say": "This is a test film for the batch nineteen kit. Three gears turn together, and never slip."},
+  {"say": "Water runs down the channel and fills the tank. A person stands beside it for scale, about two metres tall."},
+  {"say": "What is it? Is it A, a board game? B, a voting machine? Or C, a lottery machine? Pick one. The answer is C."},
+  {"say": "The old ship was {44|forty-four} metres long. A modern bus is {12|twelve}. So the claim is checked."},
+  {"say": "The wall rises block by block, under a turning sun. An arrow shows the load coming down."},
+  {"say": "At night the stars come out. The flame burns, steam rises, the wheel starts to spin, and the pendulum swings."},
+  {"say": "Under the lens, tiny particles of gold appear."},
+  {"say": "So, does the kit work? Strong evidence. That is the end of the test."}
+ ],
+ "caption": "Kit test. Not for posting.\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#test #WeighItYourself",
+ "sources": "Kit test, not a film"
+}

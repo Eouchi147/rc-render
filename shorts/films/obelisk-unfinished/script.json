@@ -1,0 +1,44 @@
+{
+ "id": "obelisk-unfinished",
+ "code": "19.17",
+ "series": "Built to Last",
+ "title": "The Giant Obelisk That Cracked",
+ "hook": "42 metres. One crack. Abandoned.",
+ "claim": "Were Egypt's obelisks pounded out of the granite with balls of stone?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "The biggest obelisk Egypt ever attempted never left the quarry. It cracked. That failure shows how obelisks were made."
+  },
+  {
+   "say": "Aswan, southern Egypt. One piece of granite, nearly {42|forty-two} metres long, still joined to the bedrock."
+  },
+  {
+   "say": "Finished, it would have weighed an estimated {1,168|eleven hundred and sixty-eight} tons, more than twice the largest obelisk that survives."
+  },
+  {
+   "say": "The trench around it is all shallow scoops. And nearby lay the tools: balls of dolerite, a tough dark stone, about five kilos each."
+  },
+  {
+   "say": "The workers pounded the granite to dust. In {1922|nineteen twenty-two}, the engineer Reginald Engelbach tried it. One hour took off five millimetres."
+  },
+  {
+   "say": "By his sums, the trench alone took over seven months."
+  },
+  {
+   "say": "Then cracks opened. The masons marked out a smaller obelisk inside the big one, and gave that up too."
+  },
+  {
+   "say": "It is usually linked to the pharaoh Hatshepsut, though the date is uncertain. So, were obelisks pounded out with balls of stone? Strong evidence."
+  },
+  {
+   "say": "A finished obelisk hides its making. This one shows every blow. What would you do with a thousand ton mistake?"
+  }
+ ],
+ "caption": "Nearly 42 metres of granite, an estimated 1,168 tons if it had ever been finished, still lying in the quarry at Aswan because it cracked. The failure shows how obelisks were made: pounded out with balls of stone, about five millimetres an hour. What would you do with a thousand ton mistake?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientEgypt #Aswan #Obelisk #AncientEngineering #WeighItYourself",
+ "sources": "Engelbach 1922, The Aswân Obelisk · NOVA 1999, Mysteries of the Nile · Egyptian Ministry of Tourism and Antiquities",
+ "engine": "engine-19"
+}

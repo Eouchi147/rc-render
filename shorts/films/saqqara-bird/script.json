@@ -1,0 +1,44 @@
+{
+ "id": "saqqara-bird",
+ "code": "19.25",
+ "series": "What Is It?",
+ "title": "The Wooden Bird Some Call a Plane",
+ "hook": "Toy, glider or sacred falcon?",
+ "claim": "Was the Saqqara bird a falcon for the mast of a sacred boat?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This wooden bird is about {2,200|two thousand two hundred} years old. And its tail stands upright, like a plane's. What is it?"
+  },
+  {
+   "say": "It turned up at Saqqara in {1898|eighteen ninety-eight}. Sycamore wood, {18|eighteen} centimetres across, {39|thirty-nine} grams."
+  },
+  {
+   "say": "Is it A, a child's toy? B, a model glider? Or C, a sacred falcon for a boat's mast? Choose."
+  },
+  {
+   "say": "B made it famous. Around {1970|nineteen seventy}, an Egyptian doctor called it a model glider. But the copies that glide have an added tailplane. The original has none."
+  },
+  {
+   "say": "In {2023|twenty twenty-three}, researchers ran its shape through a flow simulation. It glides poorly, it is unstable, and it rolls."
+  },
+  {
+   "say": "Now see it as a bird. A falcon, sacred to Horus. Karnak carvings show birds like it on the masts of sacred boats."
+  },
+  {
+   "say": "A model aircraft? The tests say no. A falcon for a sacred boat? Plausible."
+  },
+  {
+   "say": "It may still be a toy. Sometimes a bird is just a bird. What did you pick?"
+  }
+ ],
+ "caption": "A sycamore bird from Saqqara, found in 1898: 18 centimetres across, 39 grams, about 2,200 years old, with a tail that stands upright like the fin of a plane. A 2023 flow simulation found that it glides poorly and rolls. Toy, glider or sacred falcon: which did you pick?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientEgypt #Saqqara #SaqqaraBird #AncientMysteries #WeighItYourself",
+ "sources": "Lesemann & Zierow 2023, Acta Mechanica et Automatica 17 (doi:10.2478/ama-2023-0046) · Hallion 2003, Taking Flight · Epigraphic Survey 1979, The Temple of Khonsu I",
+ "engine": "engine-19",
+ "say_as": {
+  "Saqqara": "Sakkara"
+ }
+}

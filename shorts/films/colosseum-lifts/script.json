@@ -1,0 +1,44 @@
+{
+ "id": "colosseum-lifts",
+ "code": "19.11",
+ "series": "How It Worked",
+ "title": "The Colosseum Had Lifts for Lions",
+ "hook": "The lions came up by lift.",
+ "claim": "Did the Colosseum have working lifts that raised wild animals through the arena floor?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "In the Colosseum, the lions came up through the floor. By lift."
+  },
+  {
+   "say": "Under the arena lay a hidden basement, two storeys deep. At first it held {28|twenty-eight} lifts for wild animals."
+  },
+  {
+   "say": "Each lift was a wooden cage on ropes. Eight men pushed a tall winch round, and up it went."
+  },
+  {
+   "say": "At the top waited a ramp and a trapdoor. Up ran the animal, into the light and the roar."
+  },
+  {
+   "say": "Raising all {28|twenty-eight} at once took {224|two hundred and twenty-four} people, heaving out of sight. Twenty bigger platforms brought up the scenery."
+  },
+  {
+   "say": "The timber is long gone. An archaeologist read the system from holes and grooves in the walls. In {2015|twenty fifteen}, a film crew built a working copy, seven metres tall."
+  },
+  {
+   "say": "The trapdoor opened, and out came a wolf, the first wild animal raised into that arena in over {1,500|fifteen hundred} years. Its reward: a biscuit."
+  },
+  {
+   "say": "So, did the Colosseum have working lifts? Established."
+  },
+  {
+   "say": "Later there were sixty. Picture that sand, not knowing which trapdoor opens next. Would you have watched, or looked away?"
+  }
+ ],
+ "caption": "Under the Colosseum's arena, 28 lifts raised lions, bears and leopards through trapdoors in the floor, each one worked by eight people. In 2015 a working copy lifted a wolf into the arena, the first wild animal raised there in over 1,500 years. Would you have watched, or looked away?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Colosseum #AncientRome #RomanEngineering #Gladiators #WeighItYourself",
+ "sources": "Parco archeologico del Colosseo, Elevators and platforms · Beste, German Archaeological Institute, in Smithsonian Magazine 2011 and 2015 · PBS NOVA 2015, Colosseum: Roman Death Trap",
+ "engine": "engine-19"
+}

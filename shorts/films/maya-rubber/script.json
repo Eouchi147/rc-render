@@ -1,0 +1,41 @@
+{
+ "id": "maya-rubber",
+ "code": "19.18",
+ "series": "Lost Recipe",
+ "title": "The 3,600-Year-Old Rubber Ball",
+ "hook": "Tree sap. Vine juice. Bounce.",
+ "claim": "Did Mesoamericans cure rubber with morning glory juice more than 3,000 years before Goodyear?",
+ "verdict": "Mixed record",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "This rubber ball is about {3,600|three thousand six hundred} years old. That is more than {3,000|three thousand} years before Charles Goodyear."
+  },
+  {
+   "say": "It came out of a swamp in Mexico, with over a dozen more. The Olmec left them there as offerings."
+  },
+  {
+   "say": "Rubber starts as latex, the milky sap of a tree. On its own, it does not bounce well."
+  },
+  {
+   "say": "In {1999|nineteen ninety-nine}, a team at MIT tested a traditional recipe: add the juice of a morning glory vine. The sap set into tough, springy rubber."
+  },
+  {
+   "say": "Half sap, half juice gave the most bounce. Three parts sap to one of juice wore longest, good for sandal soles."
+  },
+  {
+   "say": "But in {2024|twenty twenty-four}, a team X-rayed {14|fourteen} of the oldest balls. They saw strips of rubber, wound up like wool. They found no trace of the vine."
+  },
+  {
+   "say": "So, did the Olmec have the recipe? Mixed record. The rubber is that old. The recipe may not be."
+  },
+  {
+   "say": "Somebody looked at a tree and saw a ball. Clever chemistry, or a lucky spill? Your guess."
+  }
+ ],
+ "caption": "The oldest rubber balls in the world came out of a swamp in Mexico and are about 3,600 years old. An MIT team showed that latex plus morning glory juice makes real rubber, but a 2024 study of 14 of the oldest balls found no trace of the vine. Clever chemistry, or a lucky spill?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Olmec #Mesoamerica #AncientScience #Rubber #WeighItYourself",
+ "sources": "Hosler, Burkett & Tarkanian 1999, Science · Tarkanian & Hosler 2011, Latin American Antiquity (doi:10.7183/1045-6635.22.4.469) · Pérez et al. 2024, Archaeological and Anthropological Sciences (doi:10.1007/s12520-023-01930-1)",
+ "engine": "engine-19"
+}

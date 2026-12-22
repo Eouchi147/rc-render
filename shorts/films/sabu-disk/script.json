@@ -1,0 +1,45 @@
+{
+ "id": "sabu-disk",
+ "code": "19.12",
+ "series": "What Is It?",
+ "title": "Propeller, Lamp or Bowl? The Sabu Disc",
+ "hook": "Three lobes. One hole. No label.",
+ "claim": "What was the Sabu disc for?",
+ "verdict": "Open question",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Carved from stone about {5,000|five thousand} years ago, and buried in an Egyptian tomb. It looks like a machine part. What is it?"
+  },
+  {
+   "say": "Found at Saqqara in {1936|nineteen thirty-six}, in the tomb of an official called Sabu. {61|Sixty-one} centimetres wide. Three thin lobes fold in towards a hollow hub."
+  },
+  {
+   "say": "Is it A, a propeller from a lost machine? B, an oil lamp? Or C, an ornamental bowl? Pick one."
+  },
+  {
+   "say": "Start with A. The stone is thin and fragile. The lobes are folded, not angled like blades. And it lay among dozens of bowls and jars."
+  },
+  {
+   "say": "B, a lamp, was an early guess. Nothing settles it."
+  },
+  {
+   "say": "C was the excavator's answer. Walter Emery called it a bowl, perhaps copying one made in metal, its hub made to fit a stand."
+  },
+  {
+   "say": "So what was it for? Open question. Egyptologists lean to C. Only the machine has nothing behind it."
+  },
+  {
+   "say": "{5,000|Five thousand} years on, it still has no label. Which did you pick?"
+  }
+ ],
+ "caption": "Found at Saqqara in 1936, in the tomb of an official called Sabu: a stone disc 61 centimetres wide, with three folded lobes and a hollow hub, about 5,000 years old. A propeller, an oil lamp or an ornamental bowl? Which did you pick?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientEgypt #Saqqara #SabuDisk #AncientMysteries #WeighItYourself",
+ "sources": "Emery 1949, Great Tombs of the First Dynasty I · El-Khouli 1978, Egyptian Stone Vessels · Killgrove, Live Science · Egyptian Museum, Cairo, JE 71295",
+ "engine": "engine-19",
+ "say_as": {
+  "Saqqara": "Sakkara",
+  "Sabu": "Sah-boo"
+ }
+}

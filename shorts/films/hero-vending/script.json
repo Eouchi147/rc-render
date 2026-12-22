@@ -1,0 +1,44 @@
+{
+ "id": "hero-vending",
+ "code": "19.01",
+ "series": "How It Worked",
+ "title": "The 2,000-Year-Old Vending Machine",
+ "hook": "Coin in. Water out. No electricity.",
+ "claim": "Did the ancient world have a coin-operated vending machine?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Drop in a coin. Out comes what you paid for. Designed almost {2,000|two thousand} years ago."
+  },
+  {
+   "say": "Hero of Alexandria described it, in Roman Egypt, probably in the first century. It sold a splash of water, for washing at a temple."
+  },
+  {
+   "say": "Inside, a jar of water with a plug in its spout. The plug hangs from one end of a beam, like a seesaw."
+  },
+  {
+   "say": "At the other end, a small pan, under the slot. The coin lands. The pan dips, the plug lifts, the water runs."
+  },
+  {
+   "say": "But now the pan is tilted. The coin slides off. The plug drops. The water stops."
+  },
+  {
+   "say": "Hero even names the coin, {5|five} drachmas, and says how heavy to make the plug."
+  },
+  {
+   "say": "None has been found so far. Only the book survives. Museums have rebuilt it from his words."
+  },
+  {
+   "say": "Did the ancient world have a vending machine? Plausible. The design is real. Whether any temple used one, nobody knows."
+  },
+  {
+   "say": "Coin machines only caught on in the {1880s|eighteen eighties}. Hero was about {18|eighteen} centuries early. What would you have sold with it?"
+  }
+ ],
+ "caption": "Drop in a five-drachma coin, and a hidden seesaw lifts a plug and pours you a measure of temple water. Hero of Alexandria described it in Roman Egypt, probably in the first century, about 18 centuries before coin machines caught on in London. No example has been found so far, only his instructions. What would you have sold with it?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientTechnology #HeroOfAlexandria #RomanEgypt #Engineering #WeighItYourself",
+ "sources": "Hero of Alexandria, Pneumatica, section 21 (Woodcroft edition, 1851) · MacTutor History of Mathematics, University of St Andrews · Kotsanas Museum of Ancient Greek Technology",
+ "engine": "engine-19"
+}

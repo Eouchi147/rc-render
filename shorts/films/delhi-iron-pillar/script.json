@@ -1,0 +1,44 @@
+{
+ "id": "delhi-iron-pillar",
+ "code": "19.26",
+ "series": "Lost Recipe",
+ "title": "The Pillar Protected by Its Own Rust",
+ "hook": "1,600 years outdoors. Still standing.",
+ "claim": "Does a film of its own rust, made possible by phosphorus, protect the Delhi iron pillar?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "This iron pillar has stood outdoors for about {1,600|sixteen hundred} years. It should have rusted away. It hasn't."
+  },
+  {
+   "say": "It stands in Delhi: {7|seven} metres of iron, over {6|six} tonnes. Its inscription praises a king called Chandra, around the year {400|four hundred}."
+  },
+  {
+   "say": "It was not cast. Smiths hammered it together, hot, from lumps of about {20|twenty} kilos."
+  },
+  {
+   "say": "Many guessed at a lost super metal. Then an Indian metallurgist studied the rust itself."
+  },
+  {
+   "say": "Here is the surprise: the pillar does rust. But its iron is rich in phosphorus, at least {5|five} times as much as modern iron."
+  },
+  {
+   "say": "So the rust does not flake off. It settles into a thin, tight film that seals the metal."
+  },
+  {
+   "say": "After {1,600|sixteen hundred} years, that film is about a twentieth of a millimetre thick. And the phosphorus is there because the smiths smelted without limestone."
+  },
+  {
+   "say": "So, does its own rust protect it? Strong evidence. A lost super metal? No."
+  },
+  {
+   "say": "The best rust protection in history turned out to be rust. What do we build today that will last {1,600|sixteen hundred} years?"
+  }
+ ],
+ "caption": "Delhi's iron pillar is about 7 metres tall, weighs more than 6 tonnes and has stood in the open for about 1,600 years. It does rust: but phosphorus in the iron turns that rust into a sealing film about a twentieth of a millimetre thick. What do we build today that will last as long?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Delhi #IronPillar #Metallurgy #AncientIndia #WeighItYourself",
+ "sources": "Balasubramaniam 2000, Corrosion Science 42, 2103 to 2129 · Balasubramaniam 2002, Current Science 82 · Veazey 2005, Chemistry International 27(6)",
+ "engine": "engine-19"
+}

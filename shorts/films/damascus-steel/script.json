@@ -1,0 +1,47 @@
+{
+ "id": "damascus-steel",
+ "code": "19.09",
+ "series": "Lost Recipe",
+ "title": "Why Damascus Steel Stopped Working",
+ "hook": "The recipe stopped working.",
+ "claim": "Has the lost recipe for Damascus steel been worked out?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Legend says this steel could slice a falling silk scarf. Then, around {1750|seventeen fifty}, the recipe stopped working."
+  },
+  {
+   "say": "Damascus steel: sword blades with a pattern like flowing water, forged in the Middle East from cakes of Indian steel called wootz."
+  },
+  {
+   "say": "The pattern is not paint. It is bands of hard carbide, inside the metal."
+  },
+  {
+   "say": "In {2006|two thousand and six}, a German team reported carbon nanotubes in a seventeenth century blade. Other scientists doubt it."
+  },
+  {
+   "say": "A metallurgist and a bladesmith took the slow road. For about {10|ten} years, they forged test blades. The pattern came back."
+  },
+  {
+   "say": "The key was a trace of vanadium in the iron: as little as {40|forty} parts per million. An ingot with it looks exactly like one without."
+  },
+  {
+   "say": "Their idea is simple. The right ore ran out. The smiths did everything as before, and it failed."
+  },
+  {
+   "say": "Has the lost recipe been worked out? Strong evidence. Better than modern steel? No. That part is legend."
+  },
+  {
+   "say": "They knew every step, and never knew the one thing that mattered. Which lost craft would you bring back?"
+  }
+ ],
+ "caption": "Damascus blades were forged from Indian wootz steel until about 1750, and then the craft died. A metallurgist and a bladesmith, John Verhoeven and Alfred Pendray, spent about ten years bringing the pattern back. The key was a trace of vanadium, as little as 40 parts per million, that no smith could see. Which lost craft would you bring back?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#DamascusSteel #Swords #Metallurgy #LostTechnology #WeighItYourself",
+ "sources": "Verhoeven, Pendray & Dauksch 1998, JOM 50(9) (doi:10.1007/s11837-998-0419-y) · Reibold et al. 2006, Nature 444 (doi:10.1038/444286a) · Chemistry World, Raiders of the lost steel",
+ "engine": "engine-19",
+ "say_as": {
+  "wootz": "woots"
+ }
+}

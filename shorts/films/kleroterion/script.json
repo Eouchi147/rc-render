@@ -1,0 +1,47 @@
+{
+ "id": "kleroterion",
+ "code": "19.06",
+ "series": "What Is It?",
+ "title": "Athens Trusted This Stone Over Elections",
+ "hook": "Rows of slots. One tube. What is it?",
+ "claim": "Was this slotted stone a lottery machine for picking the jurors and officials of Athens?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A stone slab from ancient Athens. Rows of thin slots, and fixings for a tube. What is it?"
+  },
+  {
+   "say": "Is it A, a board game? B, a calculator? Or C, a lottery machine? Pick one."
+  },
+  {
+   "say": "It is C. A kleroterion. Machines like this picked the juries of Athens, by pure chance."
+  },
+  {
+   "say": "Every juror had a ticket with his name on it. Each morning, the tickets went into the slots."
+  },
+  {
+   "say": "Then black and white balls ran down the tube, one at a time. White: that whole row serves today. Black: that row goes home."
+  },
+  {
+   "say": "Why bother? A jury was {200|two hundred} men or more, picked that same morning. So nobody could be bribed the night before."
+  },
+  {
+   "say": "Aristotle's school wrote the routine down. The stone machines found in Athens came a century or two later."
+  },
+  {
+   "say": "A machine for picking juries by lottery? Established."
+  },
+  {
+   "say": "Athens filled many of its highest offices the same way. No campaigns. Just a white ball. Would you trust it?"
+  }
+ ],
+ "say_as": {
+  "kleroterion": "klairo-teerion"
+ },
+ "caption": "A stone slab with rows of slots and a tube down one side. In ancient Athens, machines like it picked juries of 200 or more on the morning of the trial, with black and white balls, so there was nobody to bribe the night before. Many of the highest offices were filled the same way. Would you trust a lottery to pick a jury, or a government?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientGreece #Athens #Democracy #AncientTechnology #WeighItYourself",
+ "sources": "Aristotle, Constitution of the Athenians 63 to 64 · Lang & Camp 2004, The Athenian Citizen (American School of Classical Studies at Athens) · Agora Excavations, object I 3967",
+ "engine": "engine-19"
+}

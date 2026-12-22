@@ -1,0 +1,47 @@
+{
+ "id": "yakhchal",
+ "code": "19.05",
+ "series": "How It Worked",
+ "title": "The Desert Freezer Made of Mud",
+ "hook": "A freezer made of mud.",
+ "claim": "Could people in the Persian desert make ice and keep it through the summer, with no machines?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This mud dome in the Iranian desert is a freezer. It kept ice all summer, with no power."
+  },
+  {
+   "say": "It is called a yakhchal, an ice pit. This one is about {400|four hundred} years old. The idea may be far older."
+  },
+  {
+   "say": "Here is the trick. The ice was made in winter, at night."
+  },
+  {
+   "say": "At dusk, a shallow pool was filled with {10|ten} centimetres of water. A high wall kept the sun off by day."
+  },
+  {
+   "say": "Under a clear, dry sky, that thin sheet of water shed its heat straight into space. By dawn, it was ice."
+  },
+  {
+   "say": "The ice was broken up and packed into a pit under the dome, behind mud walls two metres thick."
+  },
+  {
+   "say": "In {2017|twenty seventeen}, engineers in London ran the numbers. One pool: about three million ice cubes a winter. Four fifths of a full store would last the year."
+  },
+  {
+   "say": "So, ice through a desert summer, with no machine? Established. Some still worked in the {1960s|nineteen sixties}."
+  },
+  {
+   "say": "A wall, a pool, and a clear night sky. Could you keep one ice cube until September?"
+  }
+ ],
+ "caption": "A mud dome about 15 metres tall, walls two metres thick at the base, and a shallow pool that freezes under the winter night sky. Iran's yakhchals kept ice through the desert summer with no power at all, and some were still in use in the 1960s. Could you keep one ice cube until September?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Iran #Persia #AncientEngineering #Yakhchal #WeighItYourself",
+ "sources": "Pochee, Gunstone & Wilton 2017, PLEA conference (Max Fordham and UCL) · Hosseini & Namazian 2012, METU Journal of the Faculty of Architecture",
+ "engine": "engine-19",
+ "say_as": {
+  "yakhchal": "yahk-chahl"
+ }
+}
