@@ -16,7 +16,7 @@
   {"say": "The hull is about {35|thirty-five} metres long. About {7|seven} wide. Flat bottomed. Built for oars. On a central timber, someone scratched words in Greek."},
   {"say": "Why it matters. The Greek writer Strabo described boats like this: cabins, flute players, dancing day and night. No one had ever found one in Egypt."},
   {"say": "Now the caution. The Greek words are still unread. And the team itself has a second idea: a sacred barge for the temple of Isis, which stood close by."},
-  {"say": "So far this is a statement from the team, not a published study. What would settle it? Reading those Greek words."},
+  {"say": "So far there is a statement from the team. We found no published study of the boat. What would settle it? Reading those Greek words."},
   {"say": "So, a pleasure barge like the ones Strabo saw? Plausible."},
   {"say": "By the team's dating it was built decades after Cleopatra died, so it was never hers. Party boat, or sacred barge? Too early to call? Tell us."}
  ],
@@ -26,7 +26,7 @@
   "The hull drawn in plan from above with measure lines that count up: '35 m' along it, '7 m' across it. Under it the cross section: a flat bottom. A row of oars folds out along each side. Then a push in on one long central timber with scratched letters, drawn as worn scratches, not as readable words. Label: 'Greek graffiti'.",
   "A papyrus roll opens with the name 'Strabo' and the line 'Geography, about 2,000 years ago'. Beside it a small drawing builds piece by piece: a river boat with a cabin, a flute player, two dancers, lamps for night. Stamp across the drawing: 'never found in Egypt, until now?'",
   "Caution card. Top line: 'graffiti: not yet read'. Below, two drawings side by side from the same hull: left 'pleasure boat' (cabin, dancers), right 'sacred barge' (a shrine on deck, a priest). On the island plan behind, a small temple marked 'temple of Isis' sits close to the wreck pin.",
-  "Claimed and checked, two columns. Claimed: 'a pleasure barge like Strabo's'. Checked: 'hull measured by the team', 'published study: not yet', 'graffiti: not yet read'. A single line lights up under them: 'what would settle it: read the graffiti'.",
+  "Claimed and checked, two columns. Claimed: 'a pleasure barge like Strabo's'. Checked: 'hull measured by the team', 'published study: none found', 'graffiti: not yet read'. A single line lights up under them: 'what would settle it: read the graffiti'.",
   "Verdict ladder: Plausible. Question line: 'A pleasure barge like the ones Strabo saw?'",
   "A short timeline: 'Cleopatra dies, 30 BCE' on the left, then a gap marked 'decades', then the boat on the right, 'first half of the first century CE (team's dating)'. Closing question card: 'Party boat or sacred barge?' with 'Too early to call? Tell us.'"
  ],
@@ -40,11 +40,11 @@
   "dated": "first half of the first century CE (team's dating)",
   "cleopatra_died": "30 BCE",
   "claimed": ["a pleasure barge of the kind Strabo described", "the first of its kind found in Egypt", "built in the first half of the first century CE"],
-  "checked": ["hull measured by the team", "published study: not yet", "graffiti: not yet read", "second reading from the team: a sacred barge of the temple of Isis"],
+  "checked": ["hull measured by the team", "published study: none found", "graffiti: not yet read", "second reading from the team: a sacred barge of the temple of Isis"],
   "map_labels": ["Alexandria", "the Great Harbour (Portus Magnus)", "Antirhodos, sunken island", "temple of Isis", "Mediterranean Sea"]
  },
  "caption": "A 2,000-year-old party boat, found under Alexandria's harbour. In December 2025 Franck Goddio's team announced a hull about 35 metres long beside the sunken island of Antirhodos, with Greek graffiti on a central timber. The writer Strabo described boats like it. Party boat, or sacred barge? Too early to call?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#Alexandria #AncientEgypt #Shipwreck #Archaeology #WeighItYourself",
- "sources": "IEASM (European Institute for Underwater Archaeology), statement of December 2025 · The Guardian, Dec 2025 · Smithsonian Magazine, Dec 2025 · Strabo, Geography, book 17",
+ "sources": "Smithsonian Magazine and Live Science, Dec 2025, after the IEASM statement (Franck Goddio) · GreekReporter, 2025 and 2026 · Strabo, Geography, book 17",
  "say_as": {"Antirhodos": "Anti-roadoss", "Strabo": "Stray-bo"}
 }

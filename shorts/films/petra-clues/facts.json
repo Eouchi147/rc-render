@@ -1,19 +1,111 @@
 {
  "checked": "2026-12-22",
  "facts": [
-  {"claim": "Petra was a Nabataean caravan city between the Red Sea and the Dead Sea", "source": "UNESCO World Heritage Centre, Petra (page opened)", "url": "https://whc.unesco.org/en/list/326/", "quote": "Inhabited since prehistoric times, this Nabataean caravan-city, situated between the Red Sea and the Dead Sea,"},
-  {"claim": "Half of it is carved into the rock", "source": "UNESCO World Heritage Centre, Petra (page opened)", "url": "https://whc.unesco.org/en/list/326/", "quote": "Petra is half-built, half-carved into the rock, and is surrounded by mountains riddled with passages and gorges."},
-  {"claim": "Its builders caught rain in channels, cisterns and reservoirs in an arid land", "source": "UNESCO World Heritage Centre, Petra (page opened)", "url": "https://whc.unesco.org/en/list/326/", "quote": "An ingenious water management system allowed extensive settlement of an essentially arid area [...] a vast network of cisterns and reservoirs which controlled and conserved seasonal rains"},
-  {"claim": "A tomb with 12 skeletons was found under the Treasury in 2024", "source": "NBC News (headline in search results; page NOT opened, fetch budget exhausted)", "url": "https://www.nbcnews.com/news/world/secret-underground-tomb-12-skeletons-found-jordans-petra-rcna175428", "quote": "Secret underground tomb with 12 skeletons is found in Jordan's Petra"},
-  {"claim": "The tomb is about 2,000 years old", "source": "Archaeology News (headline in search results; page NOT opened)", "url": "https://archaeologymag.com/2024/10/2000-year-old-hidden-tomb-discovered-in-petra/", "quote": "2,000-year-old hidden tomb discovered in Petra, Jordan"},
-  {"claim": "It lies beneath the Treasury and was found by researchers including a University of St Andrews team (ground-penetrating radar: from the writer's knowledge of the reports)", "source": "University of St Andrews news and Phys.org (headlines in search results; pages NOT opened)", "url": "https://news.st-andrews.ac.uk/archive/st-andrews-researchers-make-historic-discovery-underneath-one-of-the-seven-wonders-of-the-world/", "quote": "St Andrews researchers discover hidden tomb at Petra, Jordan / Researchers discover hidden tomb beneath Petra's Treasury World Heritage Site"},
-  {"claim": "Johann Ludwig Burckhardt, a Swiss traveller in disguise, reached Petra in 1812", "source": "History Today and Swiss National Museum blog (titles in search results; pages NOT opened)", "url": "https://www.historytoday.com/archive/months-past/discovery-petra", "quote": "The discovery of Petra / Johan Ludwig Burckhardt: an intrepid Swiss explorer / Petra, the pink city of eternity, was rediscovered 200 years ago (published 2012)"},
-  {"claim": "The entrance gorge (the Siq) is about 1.2 km long; the Treasury front is about 39 m high; its urn carries bullet marks from people who believed it held treasure; it stood for the Grail temple in Indiana Jones and the Last Crusade (1989)", "source": "Writer's knowledge; pages NOT opened (fetch budget exhausted). To confirm at Petra Development and Tourism Region Authority and National Geographic", "url": "https://www.nationalgeographic.com/history/history-magazine/article/petra", "quote": "NOT OPENED this session: confirm before posting"}
+  {
+   "claim": "Petra was a Nabataean caravan city between the Red Sea and the Dead Sea",
+   "source": "UNESCO World Heritage Centre, Petra",
+   "url": "https://whc.unesco.org/en/list/326/",
+   "quote": "Inhabited since prehistoric times, this Nabataean caravan-city, situated between the Red Sea and the Dead Sea,",
+   "verified": true
+  },
+  {
+   "claim": "Half of it is carved into the rock",
+   "source": "UNESCO World Heritage Centre, Petra",
+   "url": "https://whc.unesco.org/en/list/326/",
+   "quote": "Petra is half-built, half-carved into the rock, and is surrounded by mountains riddled with passages and gorges.",
+   "verified": true
+  },
+  {
+   "claim": "Its builders caught rain in channels, cisterns and reservoirs in an arid land",
+   "source": "UNESCO World Heritage Centre, Petra",
+   "url": "https://whc.unesco.org/en/list/326/",
+   "quote": "An ingenious water management system allowed extensive settlement of an essentially arid area / a vast network of cisterns and reservoirs which controlled and conserved seasonal rains",
+   "verified": true
+  },
+  {
+   "claim": "12 skeletons in a tomb beneath the Treasury, found in 2024",
+   "source": "NPR, 15 October 2024",
+   "url": "https://www.npr.org/2024/10/15/nx-s1-5153719/petra-jordan-tomb-discovery-treasury",
+   "quote": "12 full skeletons in a tomb beneath one of Jordan's biggest tourist attractions",
+   "verified": true
+  },
+  {
+   "claim": "About 2,000 years old",
+   "source": "NPR, 15 October 2024",
+   "url": "https://www.npr.org/2024/10/15/nx-s1-5153719/petra-jordan-tomb-discovery-treasury",
+   "quote": "preliminary dating puts it from around the first century B.C. to the first century A.D.",
+   "verified": true
+  },
+  {
+   "claim": "Found with ground-penetrating radar",
+   "source": "University of St Andrews news, 15 October 2024",
+   "url": "https://news.st-andrews.ac.uk/archive/st-andrews-researchers-make-historic-discovery-underneath-one-of-the-seven-wonders-of-the-world/",
+   "quote": "The non-invasive survey was conducted with electromagnetic conductivity and ground penetrating radar.",
+   "verified": true
+  },
+  {
+   "claim": "Two more tombs were found on the left side in 2003; the new one is on the right",
+   "source": "CNN, 12 October 2024",
+   "url": "https://amp.cnn.com/cnn/2024/10/12/science/petra-tomb-indiana-jones-discovery",
+   "quote": "two tombs found below the left side of the monument in 2003",
+   "verified": true
+  },
+  {
+   "claim": "The Treasury is thought to be a tomb",
+   "source": "NPR, 15 October 2024",
+   "url": "https://www.npr.org/2024/10/15/nx-s1-5153719/petra-jordan-tomb-discovery-treasury",
+   "quote": "believed to be a mausoleum",
+   "verified": true
+  },
+  {
+   "claim": "The entrance gorge is more than a kilometre long",
+   "source": "Visit Petra (official site), the Siq",
+   "url": "https://visitpetra.jo/en/Location/25",
+   "quote": "just over 1 km long",
+   "verified": true
+  },
+  {
+   "claim": "Johann Ludwig Burckhardt, Swiss, in disguise, 1812",
+   "source": "National Geographic, Petra",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/petra",
+   "quote": "In 1812, Swiss scholar Johann Ludwig Burckhardt found himself standing at the entrance to a wadi. / paraphrase: in Bedouin dress, posing as Sheikh Ibrahim ibn Abdallah",
+   "verified": true
+  },
+  {
+   "claim": "People shot at the urn, hoping for treasure",
+   "source": "Wikipedia, Khazneh",
+   "url": "https://en.wikipedia.org/wiki/Khazneh",
+   "quote": "Significant damage from bullets can be seen on the urn. / had believed it contained treasures",
+   "verified": true
+  },
+  {
+   "claim": "The same legend, and a height of about 39.5 m",
+   "source": "Petra Development and Tourism Region Authority",
+   "url": "https://pdtra.gov.jo/EN/ListDetails/Historical_Location/1234/2",
+   "quote": "rises to approximately 39.5 meters / paraphrase: locals fired at the urn hoping to break it open",
+   "verified": true
+  },
+  {
+   "claim": "Its front is the way to the Holy Grail in the 1989 Indiana Jones film",
+   "source": "Wikipedia, Khazneh",
+   "url": "https://en.wikipedia.org/wiki/Khazneh",
+   "quote": "in which its façade is represented as the entrance to the final resting place of the Holy Grail",
+   "verified": true
+  },
+  {
+   "claim": "No name has been found",
+   "source": "Inference from CNN and St Andrews: neither reports an inscription; CNN says it is hard to tell if the tombs were royal",
+   "url": "https://amp.cnn.com/cnn/2024/10/12/science/petra-tomb-indiana-jones-discovery",
+   "quote": "it's difficult to say whether the recently discovered tombs below the Treasury were designed for royalty",
+   "verified": false
+  }
  ],
  "unsure": [
-  "The shared page-reading budget ran out at about 16:00 UTC after the first film. Only the UNESCO page was opened for this film. The 2024 tomb is carried by headlines from NBC, Archaeology News, Phys.org and St Andrews; the Siq length, the Treasury height, the urn legend, the 1989 film, the 1812 date and the use of radar come from the writer's knowledge and need one page read each before posting.",
-  "The verdict 'Strong evidence' rests on burials found under both sides of the facade (2003 and 2024) and on the usual scholarly reading of the building as a mausoleum; no inscription names an owner.",
-  "The 2016 satellite platform (Parcak and Tuttle) is left out: one twist is enough."
+  "Whose tomb: St Andrews and the Petra authority both name King Aretas IV as the likely owner. That is a scholarly guess, not a name found in the tomb, so 'No name has been found' stands.",
+  "CNN says 'at least 12' skeletons; NPR and St Andrews say 12.",
+  "St Andrews' release also says the true purpose of the Treasury 'remains a mystery': the verdict stays Strong evidence, not Established.",
+  "The gorge: 'just over 1 km' on the official site, about 1.2 km on Wikipedia. The film says more than a kilometre."
  ],
- "overlap": "none. No existing film covers Petra."
+ "overlap": "none. No existing film covers Petra.",
+ "note": "Every page was opened with the page reader on 22 Dec 2026. Quotes are the excerpts it returned."
 }

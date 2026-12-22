@@ -1,79 +1,112 @@
 {
  "checked": "2026-12-22",
- "verified": false,
- "verify_at": [
-  "https://press.uni-mainz.de/lost-since-1362-researchers-discover-the-church-of-a-sunken-medieval-trading-place",
-  "https://idw-online.de/en/news814879",
-  "https://link.springer.com/article/10.1038/s41598-024-66245-0"
- ],
+ "note": "Every page was opened with the page reader on 22 Dec 2026. Quotes are the excerpts it returned.",
  "facts": [
   {
-   "claim": "Rungholt was lost in 1362 and its church was found by researchers",
-   "source": "JGU Mainz press office (title of the release, as shown in the search results)",
+   "claim": "Rungholt, a trading place in North Frisia, Germany, drowned in 1362",
+   "source": "Johannes Gutenberg University Mainz, press release, 24 May 2023",
    "url": "https://press.uni-mainz.de/lost-since-1362-researchers-discover-the-church-of-a-sunken-medieval-trading-place",
-   "quote": "Lost since 1362: Researchers discover the church of a sunken medieval trading place"
+   "quote": "drowned in a storm surge in 1362",
+   "verified": true
   },
   {
-   "claim": "It lies in the North Frisian Wadden Sea in Germany; a joint project located the church",
-   "source": "idw, Informationsdienst Wissenschaft (title of the release, as shown in the search results)",
-   "url": "https://idw-online.de/de/news814879",
-   "quote": "Joint scientific project locates the sunken church of Rungholt in the North Frisian Wadden Sea in Germany"
+   "claim": "The storm tide came in mid January 1362",
+   "source": "Wikipedia, Rungholt",
+   "url": "https://en.wikipedia.org/wiki/Rungholt",
+   "quote": "15 or 16 January 1362",
+   "verified": true
   },
   {
-   "claim": "The settlement was mapped in the mudflats; reported 25 May 2023",
-   "source": "Archaeology magazine news (title, as shown in the search results)",
-   "url": "https://archaeology.org/news/2023/05/25/230526-germany-rungholt-medieval/",
-   "quote": "Medieval Settlement Mapped in Northern Germany's Mudflats"
+   "claim": "The flood is the Grote Mandrenke, the great drowning of men",
+   "source": "Cultural Heritage Agency of the Netherlands, MaSS: Rungholt 1362",
+   "url": "https://mass.cultureelerfgoed.nl/rungholt-1362",
+   "quote": "the Great Man Drowning",
+   "verified": true
   },
   {
-   "claim": "The storm flood of January 1362 is called the Grote Mandrenke, the great drowning of men",
-   "source": "press release",
+   "claim": "54 dwelling mounds (terps) in the WHOLE surveyed area of more than ten square km, not in the chain",
+   "source": "Johannes Gutenberg University Mainz, press release, 24 May 2023",
    "url": "https://press.uni-mainz.de/lost-since-1362-researchers-discover-the-church-of-a-sunken-medieval-trading-place",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory of this press release; open the url and confirm before voicing"
+   "quote": "54 terps / covers more than ten square kilometers",
+   "verified": true
   },
   {
-   "claim": "54 dwelling mounds (terps) in a chain about 2 km long, with drainage and a harbour",
-   "source": "press release",
+   "claim": "A newly found chain of mounds is two kilometres long, near Hallig Südfall",
+   "source": "Johannes Gutenberg University Mainz, press release, 24 May 2023",
    "url": "https://press.uni-mainz.de/lost-since-1362-researchers-discover-the-church-of-a-sunken-medieval-trading-place",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory of this press release; open the url and confirm before voicing"
+   "quote": "previously unknown two kilometer long chain of medieval terps",
+   "verified": true
   },
   {
-   "claim": "Church foundations 40 m by 15 m, announced in May 2023",
-   "source": "press release",
+   "claim": "Drainage systems and a tidal gate harbour",
+   "source": "Johannes Gutenberg University Mainz, press release, 24 May 2023",
    "url": "https://press.uni-mainz.de/lost-since-1362-researchers-discover-the-church-of-a-sunken-medieval-trading-place",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory of this press release; open the url and confirm before voicing"
+   "quote": "systematic drainage systems / a sea dike with a tidal gate harbor",
+   "verified": true
   },
   {
-   "claim": "Method: magnetic gradiometry and other geophysics on the mudflats at low tide",
-   "source": "press release",
+   "claim": "Church footings 40 m by 15 m, announced May 2023",
+   "source": "Johannes Gutenberg University Mainz, press release, 24 May 2023",
    "url": "https://press.uni-mainz.de/lost-since-1362-researchers-discover-the-church-of-a-sunken-medieval-trading-place",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory of this press release; open the url and confirm before voicing"
+   "quote": "the foundations of a church 40 meters to 15 meters in size",
+   "verified": true
   },
   {
-   "claim": "The remains are being eroded by the tides",
-   "source": "press release",
+   "claim": "The church was a main church serving more than its own settlement",
+   "source": "Johannes Gutenberg University Mainz, press release, 24 May 2023",
    "url": "https://press.uni-mainz.de/lost-since-1362-researchers-discover-the-church-of-a-sunken-medieval-trading-place",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory of this press release; open the url and confirm before voicing"
+   "quote": "paraphrase: Dr Ruth Blankenfeldt says its size means it must be read as a parish with a superordinate function",
+   "verified": true
   },
   {
-   "claim": "A church of this size was the centre of a parish with a wider function (the team's argument that this is Rungholt)",
-   "source": "press release",
-   "url": "https://press.uni-mainz.de/lost-since-1362-researchers-discover-the-church-of-a-sunken-medieval-trading-place",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory of this press release; open the url and confirm before voicing"
+   "claim": "Mapped with magnetic sensors at low tide",
+   "source": "Scientific Reports, 2024, doi:10.1038/s41598-024-66245-0",
+   "url": "https://link.springer.com/article/10.1038/s41598-024-66245-0",
+   "quote": "multi-channel magnetic gradiometry, which is applied during low tide",
+   "verified": true
   },
   {
-   "claim": "The legend of bells ringing under the water",
-   "source": "general knowledge of the Rungholt legend",
+   "claim": "The site is commonly identified as Rungholt",
+   "source": "Scientific Reports, 2024, doi:10.1038/s41598-024-66245-0",
+   "url": "https://link.springer.com/article/10.1038/s41598-024-66245-0",
+   "quote": "commonly associated with Edomsharde's medieval trading centre Rungholt",
+   "verified": true
+  },
+  {
+   "claim": "The sea is wearing the remains away",
+   "source": "Johannes Gutenberg University Mainz, press release, 24 May 2023",
    "url": "https://press.uni-mainz.de/lost-since-1362-researchers-discover-the-church-of-a-sunken-medieval-trading-place",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory of this press release; open the url and confirm before voicing"
+   "quote": "already heavily eroded and often only detectable as negative imprints",
+   "verified": true
+  },
+  {
+   "claim": "Legend: a rich town punished for its sins, its bells still ringing under water",
+   "source": "Wikipedia, Rungholt",
+   "url": "https://en.wikipedia.org/wiki/Rungholt",
+   "quote": "a large, rich town / for the sins of its inhabitants / one can still hear the church bells of Rungholt ringing underwater",
+   "verified": true
+  },
+  {
+   "claim": "The storm tide broke through the dykes",
+   "source": "No opened page says it in these words; the Mainz release lists a sea dike among the finds",
+   "url": "https://press.uni-mainz.de/lost-since-1362-researchers-discover-the-church-of-a-sunken-medieval-trading-place",
+   "quote": "not found on an opened page; standard account of the flood",
+   "verified": false
+  },
+  {
+   "claim": "Nothing found in the mud carries the town's name",
+   "source": "Inference: neither the release nor the study reports an inscription",
+   "url": "https://link.springer.com/article/10.1038/s41598-024-66245-0",
+   "quote": "no quote: an absence, not a statement by the authors",
+   "verified": false
   }
  ],
  "unsure": [
-  "NOT VERIFIED TODAY. The web-fetch budget (100 page reads an hour, shared by all agents) was exhausted on every attempt for this film. Only three facts rest on text I actually saw (the titles of the releases in the search results). The numbers 54, 2 km and 40 m by 15 m are from my memory of the May 2023 release and must be confirmed at the url before the voice is recorded.",
-  "'In a single storm': the flood lasted about two days in mid January 1362. 'More than six centuries' is 1362 to 2023.",
-  "Whether the site is Rungholt itself is the team's interpretation; no inscription names it. Hence Strong evidence, not Established.",
-  "geo is the position of Hallig Südfall, from memory.",
-  "The DOI in the sources line was seen only as a search result link (s41598-024-66245-0); its title and authors were not opened."
+  "Fixed on 22 Dec 2026: the first script put all 54 mounds in the 2 km chain. The release counts 54 in the whole area. The line and the survey picture were changed.",
+  "The 2024 study counts 64 mounds so far. The film keeps the 54 of the May 2023 release, which goes with the church announcement.",
+  "'A whole district' stands for the release's 'superordinate function' in the medieval district of Edomsharde.",
+  "The two rows marked false: dykes breaking, and no inscription.",
+  "geo is the position of Hallig Südfall, approximate."
  ],
  "overlap": "none (drowned-coasts covers Ice Age coasts, not medieval towns)"
 }

@@ -24,13 +24,13 @@
    "say": "The fleet gathered in Imari Bay, off the island of Takashima. Then a typhoon struck. Hulls smashed together and sank. Japan called it kamikaze, the divine wind."
   },
   {
-   "say": "For centuries, fishermen there hauled up old pots and anchor stones. Then, in {2011|twenty eleven}, archaeologist Yoshifumi Ikeda found a hull under a metre of mud."
+   "say": "For centuries, fishermen there hauled up old pots and weapons. Then, in {2011|twenty eleven}, archaeologist Yoshifumi Ikeda found a hull under a metre of seabed."
   },
   {
-   "say": "In {2026|twenty twenty-six}, his team reported a third wreck, about {30|thirty} metres long. Inside: {5|five} dice and {29|twenty-nine} playing cards. Even invaders got bored."
+   "say": "In {2023|twenty twenty-three}, a third wreck turned up, about {30|thirty} metres long. Inside, reported in {2026|twenty twenty-six}: {5|five} dice and {29|twenty-nine} playing cards. Even invaders got bored."
   },
   {
-   "say": "Are these really Kublai's ships? Strong evidence. They lie in the very bay the chronicles name."
+   "say": "Are these really Kublai's ships? Strong evidence. They lie in the very bay where the storm struck."
   },
   {
    "say": "Most of the fleet has never been found. Should Japan raise a ship, or leave them all in the mud?"
@@ -41,9 +41,9 @@
   "Map: China and Korea on the left, Japan's island of Kyushu on the right; two dotted fleet routes (one from Korea, one from southern China) converge on north-west Kyushu. Date '1281'. Counters: '4,400 ships' and '140,000 men' with the small tag 'as the old chronicles count them'.",
   "A round ceramic bomb in cutaway (a clay ball about the size of a melon, hollow): gunpowder inside, iron scraps drawn as small dark flecks, a fuse hole on top. Label 'tetsuhau: ceramic bomb'. Small tag 'among the oldest ever found'.",
   "Close map of Imari Bay with the island of Takashima; ship icons crowd the bay. A spiral typhoon symbol sweeps across; the ship icons tumble and sink one by one. Word card 'kamikaze = divine wind'.",
-  "Seabed cross-section: water above, a metre of mud, and inside the mud a wooden keel with planks to either side (the hull lies flat, like an open book). A diver with a light above. Labels '2011', 'Yoshifumi Ikeda', '1 m of mud'. In the corner, a fishing net holding an old pot and an anchor stone.",
-  "The third wreck in plan on the seabed, a long hull about 30 m (label 'third wreck, about 30 m, reported 2026', small tag 'perhaps the fleet's mother ship'). Pop-out circle: 5 small dice and a fan of 29 small plain game tiles (thin cards for a Chinese game called koppai: draw plain slips with dots, NOT modern playing cards with suits). Counters '5 dice' and '29 cards'.",
-  "Verdict ladder: 'Strong evidence'. Question line: 'Are these really Kublai's ships?' Sub lines: 'They lie in the very bay' / 'the chronicles name.' Behind it, faint: the bay map with three wreck pins labelled 2011, 2015, 2026.",
+  "Seabed cross-section: water above, a metre of mud, and inside the mud a wooden keel with planks to either side (the hull lies flat, like an open book). A diver with a light above. Labels '2011', 'Yoshifumi Ikeda', '1 m of seabed'. In the corner, a fishing net holding an old pot and a sword.",
+  "The third wreck in plan on the seabed, a long hull about 30 m (label 'third wreck, about 30 m, found 2023, finds reported 2026', small tag 'perhaps the fleet's mother ship'). Pop-out circle: 5 small dice and a fan of 29 small plain game tiles (thin cards for a Chinese game called koppai: draw plain slips with dots, NOT modern playing cards with suits). Counters '5 dice' and '29 cards'.",
+  "Verdict ladder: 'Strong evidence'. Question line: 'Are these really Kublai's ships?' Sub lines: 'They lie in the very bay' / 'where the storm struck.' Behind it, faint: the bay map with three wreck pins labelled 2011, 2015, 2023.",
   "The calm bay at dusk from above; under the water, faint outlines of many hulls that fade away, only three stay lit. Closing question card: 'Raise a ship, or leave them in the mud?'"
  ],
  "geo": {
@@ -62,7 +62,7 @@
   "wrecks_identified": [
    2011,
    2015,
-   2026
+   2023
   ],
   "third_wreck_length": "about 100 feet (about 30 m)",
   "dice": 5,
@@ -73,7 +73,7 @@
  },
  "caption": "In 1281 a typhoon wrecked Kublai Khan's invasion fleet off Japan, and for seven hundred years nobody could find a ship. Now there are three wrecks, and the newest held five dice and 29 playing cards. Should Japan raise one, or leave them in the mud?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#KublaiKhan #Shipwreck #Japan #Archaeology #WeighItYourself",
- "sources": "Archaeology magazine news, 6 Nov 2026 (after The Mainichi) · Ikeda, Kokugakuin University, with Matsuura City",
+ "sources": "Archaeology magazine, 6 Nov 2026 (after The Mainichi) and Jan 2003 · Nippon.com, Ships on the Seabed · The Conversation, 2011",
  "say_as": {
   "Kublai": "Koo-bly",
   "Takashima": "Tah-kah-shee-mah",

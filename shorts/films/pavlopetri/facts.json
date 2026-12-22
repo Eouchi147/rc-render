@@ -1,69 +1,114 @@
 {
  "checked": "2026-12-22",
- "note": "Only headlines returned by search could be read for this film: the session's web-fetch budget (100 an hour, shared by all workers) was used up. Rows marked 'unchecked' are from the writer's memory and need one read of the page named before the film is voiced or posted.",
+ "verified": true,
+ "verification": "Pages opened with a reader tool that quotes short passages; rows it only summarised are marked paraphrase.",
  "facts": [
   {
-   "status": "headline only",
-   "claim": "Pavlopetri is about 5,000 years old and is called the world's oldest submerged town by the teams that surveyed it",
-   "source": "Phys.org, 2009 (University of Nottingham release)",
-   "url": "https://phys.org/news174906146.html",
-   "quote": "Headline as returned by search: World's oldest submerged town dates back 5,000 years"
-  },
-  {
-   "status": "headline only",
-   "claim": "The universities describe it as the world's oldest known submerged town",
-   "source": "University of Southampton news, October 2009",
-   "url": "https://www.southampton.ac.uk/news/2009/10/secrets-of-the-worlds-oldest-known-submerged-town.page",
-   "quote": "Page address as returned by search: secrets of the worlds oldest known submerged town"
-  },
-  {
-   "status": "unchecked",
-   "claim": "Found in 1967 by the oceanographer Nicholas Flemming (the 1968 Cambridge mapping is in data only, not spoken)",
-   "source": "University of Nottingham, Pavlopetri project",
-   "url": "https://nottingham.ac.uk/pavlopetri/projectoverview2009-2013.aspx",
-   "quote": "NOT CHECKED (fetch budget ran out): from memory, to verify on this page"
-  },
-  {
-   "status": "unchecked",
-   "claim": "At least 15 buildings, streets, courtyards, cist graves and chamber tombs, in 3 to 4 m of water",
-   "source": "Wikipedia, Pavlopetri",
-   "url": "https://en.wikipedia.org/wiki/Pavlopetri",
-   "quote": "NOT CHECKED (fetch budget ran out): from memory, to verify on this page"
-  },
-  {
-   "status": "unchecked",
-   "claim": "Submerged around 1000 BCE, probably by earthquakes",
-   "source": "Wikipedia, Pavlopetri",
-   "url": "https://en.wikipedia.org/wiki/Pavlopetri",
-   "quote": "NOT CHECKED (fetch budget ran out): from memory, to verify on this page"
-  },
-  {
-   "status": "unchecked",
-   "claim": "2009: University of Nottingham (Jon Henderson) with the Greek underwater antiquities service surveyed it with sonar; pottery showed occupation from about 3000 BCE, over 1,000 years before the Mycenaean date first given (1600 to 1100 BCE)",
-   "source": "ScienceDaily, October 2009 (University of Nottingham release)",
+   "claim": "People lived there about 5,000 years ago",
+   "verified": true,
+   "source": "University of Nottingham release, Oct 2009 (ScienceDaily)",
    "url": "https://www.sciencedaily.com/releases/2009/10/091016101809.htm",
-   "quote": "NOT CHECKED (fetch budget ran out): from memory, to verify on this page"
+   "quote": "was occupied some 5,000 years ago"
   },
   {
-   "status": "unchecked",
-   "claim": "Threats from boats and anchors in the bay",
-   "source": "REF impact case study, University of Nottingham",
-   "url": "https://impact.ref.ac.uk/casestudies/CaseStudy.aspx?Id=28862",
-   "quote": "NOT CHECKED (fetch budget ran out): from memory, to verify on this page"
+   "claim": "Its surveyors call it the oldest sunken town",
+   "verified": true,
+   "source": "University of Southampton news, Oct 2009",
+   "url": "https://www.southampton.ac.uk/news/2009/10/secrets-of-the-worlds-oldest-known-submerged-town.page",
+   "quote": "The world's oldest known submerged town has been revealed through the discovery of late Neolithic pottery."
   },
   {
-   "status": "unchecked",
-   "claim": "Coordinates 36 31 N, 22 59 E",
-   "source": "Wikipedia, Pavlopetri",
+   "claim": "Streets, courtyards, at least 15 buildings, stone-lined graves",
+   "verified": true,
+   "source": "University of Nottingham release, Oct 2009 (ScienceDaily)",
+   "url": "https://www.sciencedaily.com/releases/2009/10/091016101809.htm",
+   "quote": "at least 15 separate buildings, courtyards, streets, two chamber tombs and at least 37 cist graves"
+  },
+  {
+   "claim": "A working port",
+   "verified": true,
+   "source": "University of Southampton news, Oct 2009, quoting Nicholas Flemming",
+   "url": "https://www.southampton.ac.uk/news/2009/10/secrets-of-the-worlds-oldest-known-submerged-town.page",
+   "quote": "We can study how it was used as a port, where ships came in and how trade was managed."
+  },
+  {
+   "claim": "Sank around 1000 BCE, probably in earthquakes",
+   "verified": true,
+   "source": "Wikipedia; GreekReporter says the same",
    "url": "https://en.wikipedia.org/wiki/Pavlopetri",
-   "quote": "NOT CHECKED (fetch budget ran out): from memory, to verify on this page"
+   "quote": "It is now believed that the town was submerged around 1000 BCE by the first of three earthquakes that the area suffered."
+  },
+  {
+   "claim": "A ridge of rock sheltered it",
+   "verified": true,
+   "source": "University of Southampton news, Oct 2009",
+   "url": "https://www.southampton.ac.uk/news/2009/10/secrets-of-the-worlds-oldest-known-submerged-town.page",
+   "quote": "a submerged ridge of rock protected it from erosion"
+  },
+  {
+   "claim": "In 1967 Nicholas Flemming, surveying the coast, found it",
+   "verified": true,
+   "source": "Nicholas Flemming, Gresham College lecture",
+   "url": "https://www.gresham.ac.uk/node/12806",
+   "quote": "In 1967, during my survey of southern Greece, I found the submerged Bronze Age town of Pavlopetri."
+  },
+  {
+   "claim": "He was an oceanographer",
+   "verified": true,
+   "source": "University of Southampton news, Oct 2009",
+   "url": "https://www.southampton.ac.uk/news/2009/10/secrets-of-the-worlds-oldest-known-submerged-town.page",
+   "quote": "was discovered by Flemming, then at the National Institute of Oceanography"
+  },
+  {
+   "claim": "Mapped with sonar in 2009",
+   "verified": true,
+   "source": "University of Southampton news, Oct 2009",
+   "url": "https://www.southampton.ac.uk/news/2009/10/secrets-of-the-worlds-oldest-known-submerged-town.page",
+   "quote": "The survey methods include laser range-finding on the surface and high-frequency sector-scanning sonar underwater."
+  },
+  {
+   "claim": "Pottery moved its beginning back by more than a thousand years",
+   "verified": true,
+   "source": "University of Nottingham release, Oct 2009 (ScienceDaily)",
+   "url": "https://www.sciencedaily.com/releases/2009/10/091016101809.htm",
+   "quote": "at least 1,200 years earlier than originally thought"
+  },
+  {
+   "claim": "Older drowned villages exist (Atlit Yam)",
+   "verified": true,
+   "source": "Wikipedia, Atlit Yam",
+   "url": "https://en.wikipedia.org/wiki/Atlit_Yam",
+   "quote": "Dating from the late 7th to the early 6th millennia BCE"
+  },
+  {
+   "claim": "None laid out like this",
+   "verified": true,
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pavlopetri",
+   "quote": "Pavlopetri is unique in having an almost complete town plan, including streets, buildings, and tombs."
+  },
+  {
+   "claim": "Three to four metres down",
+   "verified": true,
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pavlopetri",
+   "quote": "The city has at least 15 buildings submerged in 3 to 4 metres (9.8 to 13.1 ft) of water. (hyphen in the original range written as to)"
+  },
+  {
+   "claim": "Boats drop anchor there",
+   "verified": true,
+   "source": "Wikipedia; GreekReporter cites a UNESCO warning",
+   "url": "https://en.wikipedia.org/wiki/Pavlopetri",
+   "quote": "The site is under threat of damage by boats dragging anchors, as well as by tourists and souvenir hunters."
   }
  ],
  "unsure": [
-  "'Oldest sunken town' is the surveying universities' own claim; older submerged villages exist (Atlit Yam, about 9,000 years), which is why the script says 'town' with a plan and gives Strong evidence, not Established.",
-  "'More than a thousand years' rests on the old Mycenaean date (from about 1600 BCE) against the 2009 pottery (about 3000 to 2800 BCE): verify both numbers.",
-  "The 1969 paper in the sources line (Harding, Cadogan and Howell, BSA 64) is cited from memory; confirm the reference or drop it.",
-  "Whether swimming over the site is permitted today was not checked; the last beat asks it as an open question and does not state the rule."
+  "Submerged walls were first noted in 1904 by the geologist Fokion Negris (Wikipedia). The film gives 1967 for Flemming, who found the town, and does not say he was first to see walls.",
+  "How he first saw it is told differently: GreekReporter says aerial photographs. The old line 'swam across the bay' had no source and is gone; the drawing still shows a swimmer (he took underwater photographs there).",
+  "The date and cause of the sinking are thin: Wikipedia also gives a later drop, 480 to 650 CE, and neither university page gives a cause. The script says 'probably'.",
+  "Depth: Flemming's lecture says about 5 m, Wikipedia 3 to 4 m.",
+  "'About 1800 BCE' (old estimate, on screen) is 3000 BCE less the 1,200 years of the release. Southampton gives Flemming's first date as about 2000 BC, Wikipedia the older range 1600 to 1100 BC.",
+  "Whether swimming over the site is allowed today was not confirmed; the last beat only asks."
  ],
  "overlap": "none: 'drowned-coasts' covers Ice Age coastlines in general, not this town"
 }

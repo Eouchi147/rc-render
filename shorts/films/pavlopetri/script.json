@@ -21,10 +21,10 @@
    "say": "Streets. Courtyards. At least {15|fifteen} buildings. Stone-lined graves. This was a working port."
   },
   {
-   "say": "Around {1000|one thousand} BCE, the ground dropped, probably in earthquakes. The town slipped under the waves, and sand kept it."
+   "say": "Around {1000|one thousand} BCE, the ground dropped, probably in earthquakes. The town slipped under the waves, and a ridge of rock sheltered it."
   },
   {
-   "say": "In {1967|nineteen sixty-seven}, the oceanographer Nicholas Flemming swam across the bay and saw walls on the sea floor."
+   "say": "In {1967|nineteen sixty-seven}, the oceanographer Nicholas Flemming, surveying this coast, found walls on the sea floor."
   },
   {
    "say": "In {2009|two thousand and nine}, a Nottingham team mapped it with sonar. Their pottery finds pushed the town's beginning back by more than a thousand years."
@@ -33,16 +33,16 @@
    "say": "So, the oldest sunken town with a plan you can still follow? Strong evidence. Older drowned villages exist, but none laid out like this."
   },
   {
-   "say": "It lies {3 to 4|three to four} metres down, in a bay full of boats. Should swimmers be allowed over it, or kept away to protect it?"
+   "say": "It lies {3 to 4|three to four} metres down, in a bay where boats drop anchor. Should swimmers be allowed over it, or kept away to protect it?"
   }
  ],
  "shots": [
   "Thumbnail: view straight down through clear turquoise water onto a street plan of pale stone walls on sand, a snorkeller's shadow crossing it. Hook huge: 'Streets.' then 'Under four metres of sea.' Series badge 'Lost and Found'.",
   "Map of southern Greece: pin at Pavlopetri (36.517 N, 22.989 E) between the mainland at Pounta and the island of Elafonisos, label 'Pavlopetri, Laconia'. Count up to 5,000 with 'years old'. Small quote tag 'oldest sunken town: its surveyors'.",
   "Plan view of the town drawn as white lines on sea-blue: two or three streets, courtyards, a count of 15 buildings ticking up, small rectangles for stone-lined graves along the edge. Label 'a working port'.",
-  "Side section: the town on its shore, then the ground line drops and the sea level line now sits a little above the wall tops; sand drifts across. Label 'around 1000 BCE' and 'earthquakes: likely'.",
+  "Side section: the town on its shore, then the ground line drops and the sea level line now sits a little above the wall tops; a ridge of rock stands guard on the seaward side. Label 'around 1000 BCE' and 'earthquakes: likely'.",
   "A swimmer silhouette at the surface above the wall lines on the sea floor, year 1967, label 'Nicholas Flemming, oceanographer'.",
-  "Sonar sweep: a fan of fine lines passes over the plan and the walls sharpen into a detailed 3D-looking relief. Year 2009, label 'University of Nottingham'. A timeline bar extends leftward from 'about 1600 BCE (old estimate)' to 'about 3000 BCE', text 'more than 1,000 years older'.",
+  "Sonar sweep: a fan of fine lines passes over the plan and the walls sharpen into a detailed 3D-looking relief. Year 2009, label 'University of Nottingham'. A timeline bar extends leftward from 'about 1800 BCE (old estimate)' to 'about 3000 BCE', text 'at least 1,200 years older'.",
   "Verdict ladder: Strong evidence. Question: 'The oldest sunken town ever found?' Sub lines: 'Older drowned villages exist,' / 'none planned like this.'",
   "Depth gauge '3 to 4 m' beside boat hulls and anchors seen from below, hanging over the wall lines. Closing question card: 'Open to swimmers,' / 'or kept away to protect it?'"
  ],
@@ -58,15 +58,16 @@
   "buildings_at_least": 15,
   "year_lost": "around 1000 BCE",
   "year_found": 1967,
+  "first_noted": "1904, submerged walls noted by the geologist Fokion Negris (Wikipedia); not spoken",
   "found_by": "Nicholas Flemming",
   "mapped": "1968, University of Cambridge team",
   "resurveyed": "2009, University of Nottingham (Jon Henderson) with the Greek Ephorate of Underwater Antiquities, sonar mapping",
-  "old_estimate": "Mycenaean, about 1600 to 1100 BCE",
-  "new_start": "about 3000 BCE (no later than 2800 BCE)"
+  "old_estimate": "about 1800 BCE (3000 BCE less the 1,200 years of the 2009 release)",
+  "new_start": "about 3000 BCE (occupied some 5,000 years ago)"
  },
  "caption": "There is a town in Greece where the streets are still laid out, three to four metres under the sea. Pavlopetri is about 5,000 years old, and the teams who mapped it call it the oldest sunken town ever found. Should swimmers be allowed over it, or kept away to protect it?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#Pavlopetri #Greece #SunkenCity #Archaeology #WeighItYourself",
- "sources": "University of Nottingham, Pavlopetri Underwater Archaeology Project · Harding, Cadogan and Howell 1969, Annual of the British School at Athens 64 · University of Southampton news, Oct 2009",
+ "sources": "University of Nottingham release, Oct 2009 (ScienceDaily) · University of Southampton news, Oct 2009 · N. Flemming, Gresham College lecture",
  "say_as": {
   "Pavlopetri": "Pavlo-petree",
   "Peloponnese": "Pelo-po-neez"

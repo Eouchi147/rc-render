@@ -1,23 +1,118 @@
 {
  "checked": "2026-12-22",
- "verification": "NOT VERIFIED ON LIVE PAGES. The session's WebFetch budget ran out at about 16:00 UTC (100 an hour, shared by all workers). One search ran; no page could be opened. Every row is from the model's memory of the standard histories and must be opened and checked before the film is published.",
+ "note": "Every page was opened with the page reader on 22 Dec 2026. Quotes are the excerpts it returned.",
  "facts": [
-  {"claim": "Vilcabamba was the last capital of the Incas (the Neo-Inca state), ruled from 1537/1539 until 1572: more than 30 years after the Spanish took Cusco (1533)", "status": "memory", "source": "John Hemming, The Conquest of the Incas; overview page", "url": "https://en.wikipedia.org/wiki/Vilcabamba,_Peru", "quote": "NOT OPENED (fetch budget exhausted). To verify: capital of the Neo-Inca State until it fell to the Spanish in 1572."},
-  {"claim": "In 1572 the Incas burned and abandoned the city before the Spanish force arrived", "status": "memory", "source": "John Hemming, The Conquest of the Incas", "url": "https://en.wikipedia.org/wiki/Vilcabamba,_Peru", "quote": "NOT OPENED (fetch budget exhausted). To verify: the Spanish entered Vilcabamba in June 1572 and found it burned and deserted."},
-  {"claim": "The Incas at Vilcabamba used Spanish-style clay roof tiles; tiles were seen at Espíritu Pampa by Bingham and became a key clue", "status": "memory", "source": "John Hemming, The Conquest of the Incas; Hiram Bingham, Lost City of the Incas", "url": "https://en.wikipedia.org/wiki/Vilcabamba,_Peru", "quote": "NOT OPENED (fetch budget exhausted). To verify: Bingham noted roofing tiles at Espíritu Pampa; Hemming argued they match the chroniclers' description of the Inca's tiled palace."},
-  {"claim": "Hiram Bingham reached Machu Picchu in July 1911 and Espíritu Pampa in August 1911, saw only part of the ruins and did not take it for Vilcabamba; he held that Machu Picchu was Vilcabamba", "status": "memory", "source": "Hiram Bingham, Lost City of the Incas (1948)", "url": "https://en.wikipedia.org/wiki/Vilcabamba,_Peru", "quote": "NOT OPENED (fetch budget exhausted). To verify: Bingham visited Espíritu Pampa in 1911 but saw only a small part of the site."},
-  {"claim": "Gene Savoy explored Espíritu Pampa in 1964 and showed it was a large city", "status": "search title", "source": "Time magazine, 1964; Gene Savoy, Antisuyo", "url": "https://time.com/archive/6813822/peru-the-lost-city", "quote": "search result title: Peru: The Lost City (Time archive). NOT OPENED."},
-  {"claim": "John Hemming matched the site to the Spanish accounts (a low, hot place with tiled roofs), and the identification is now accepted", "status": "memory", "source": "John Hemming, The Conquest of the Incas (1970)", "url": "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/vilcabamba", "quote": "NOT OPENED (fetch budget exhausted). To verify: Hemming's argument from altitude, climate and the roof tiles."},
-  {"claim": "A Wari tomb (the 'Lord of Wari') was found at Espíritu Pampa by Peru's Ministry of Culture (reported 2011), showing occupation centuries before the Incas", "status": "memory", "source": "Ministerio de Cultura del Perú, Dirección Desconcentrada de Cultura de Cusco", "url": "https://en.wikipedia.org/wiki/Vilcabamba,_Peru", "quote": "NOT OPENED (fetch budget exhausted). To verify: the Wari burial with a silver pectoral and mask, excavated 2010 to 2011 under Javier Fonseca Santa Cruz."},
-  {"claim": "geo: Espíritu Pampa about 12.90 S, 73.21 W; Machu Picchu 13.163 S, 72.545 W; Cusco 13.53 S, 71.97 W", "status": "memory", "source": "standard coordinates", "url": "https://en.wikipedia.org/wiki/Vilcabamba,_Peru", "quote": "NOT OPENED (fetch budget exhausted). Coordinates from memory, good enough for locator pins; check before drawing a close map."}
+  {
+   "claim": "Vilcabamba was the Inca capital from 1539 to 1572, more than 30 years after the Spanish took Cusco",
+   "source": "Wikipedia, Vilcabamba, Peru",
+   "url": "https://en.wikipedia.org/wiki/Vilcabamba,_Peru",
+   "quote": "Vilcabamba was the capital of the Neo-Inca State from 1539 to 1572.",
+   "verified": true
+  },
+  {
+   "claim": "In 1572 the Incas burned the city and fled",
+   "source": "Voices from Vilcabamba, University Press of Colorado (sample)",
+   "url": "https://upcolorado.com/media/acfupload/9781607324263_sample.pdf",
+   "quote": "The royal court and the townspeople had abandoned the settlement, set it on fire, and fled into the surrounding mountains.",
+   "verified": true
+  },
+  {
+   "claim": "Some buildings had Spanish-style roof tiles",
+   "source": "P. Deyermenjian, 1985, Vilcabamba report",
+   "url": "https://www.apus-peru.com/wp-content/uploads/2018/03/Vilcabamba-Deyermenjian-1985.pdf",
+   "quote": "Spanish-style roofing tiles atop some of its buildings",
+   "verified": true
+  },
+  {
+   "claim": "Bingham saw the tiles himself, and the valley was hot",
+   "source": "Hiram Bingham, Inca Land, chapter XV",
+   "url": "https://kellscraft.com/IncaLand/incalands15.html",
+   "quote": "half a dozen crude Spanish roofing tiles, baked red / The temperature was so high that candles could easily be tied in knots.",
+   "verified": true
+  },
+  {
+   "claim": "Bingham reached Machu Picchu on 24 July 1911",
+   "source": "Wikipedia, Hiram Bingham III",
+   "url": "https://en.wikipedia.org/wiki/Hiram_Bingham_III",
+   "quote": "On July 24, 1911, Melchor Arteaga led Bingham to Machu Picchu.",
+   "verified": true
+  },
+  {
+   "claim": "He came to Espíritu Pampa weeks later: his party entered the Vilcabamba valley only on 6 August 1911",
+   "source": "H. Bingham, Proceedings of the American Antiquarian Society",
+   "url": "https://americanantiquarian.org/sites/default/files/proceedings/45647892.pdf",
+   "quote": "On August 6th we passed the bridge called Choquechaca or Chuquichaca",
+   "verified": true
+  },
+  {
+   "claim": "He saw only a few buildings",
+   "source": "American Heritage, on Hiram Bingham, by his son",
+   "url": "https://www.americanheritage.com/content/raiders-lost-city",
+   "quote": "the remains of a few buildings thickly overgrown with jungle",
+   "verified": true
+  },
+  {
+   "claim": "He did not recognise the last capital, and moved on; he later held Machu Picchu to be Vilcabamba",
+   "source": "Wikipedia, Hiram Bingham III",
+   "url": "https://en.wikipedia.org/wiki/Hiram_Bingham_III",
+   "quote": "did not correctly recognize Vilcabamba as the last capital, instead continuing onward",
+   "verified": true
+  },
+  {
+   "claim": "The same, in the Vilcabamba article",
+   "source": "Wikipedia, Vilcabamba, Peru",
+   "url": "https://en.wikipedia.org/wiki/Vilcabamba,_Peru",
+   "quote": "concluded that Machu Picchu was the Incan Vilcabamba",
+   "verified": true
+  },
+  {
+   "claim": "Gene Savoy in 1964 showed it was an extensive city",
+   "source": "American Heritage, on Hiram Bingham, by his son",
+   "url": "https://www.americanheritage.com/content/raiders-lost-city",
+   "quote": "at the edge of what had been an extensive Inca city",
+   "verified": true
+  },
+  {
+   "claim": "Savoy named it as Vilcabamba in 1964",
+   "source": "Wikipedia, Vilcabamba, Peru",
+   "url": "https://en.wikipedia.org/wiki/Vilcabamba,_Peru",
+   "quote": "Savoy concluded that Espiritu Pampa was Vilcabamba, contradicting Bingham.",
+   "verified": true
+  },
+  {
+   "claim": "John Hemming matched the site to the Spanish documents",
+   "source": "American Heritage, on Hiram Bingham, by his son",
+   "url": "https://www.americanheritage.com/content/raiders-lost-city",
+   "quote": "cites documents that have clearly established",
+   "verified": true
+  },
+  {
+   "claim": "The place is low: about 1,450 m",
+   "source": "Wikipedia, Vilcabamba, Peru",
+   "url": "https://en.wikipedia.org/wiki/Vilcabamba,_Peru",
+   "quote": "1,450 metres (4,760 ft)",
+   "verified": true
+  },
+  {
+   "claim": "A Wari tomb found there shows people centuries before the Incas",
+   "source": "Dawn, February 2011",
+   "url": "https://www.dawn.com/news/608795",
+   "quote": "in the tomb of a high-ranking personality dubbed the Lord of Wari / proof that the Waris were in the area much earlier than the Incas",
+   "verified": true
+  },
+  {
+   "claim": "Wari finds dated to about 700 AD",
+   "source": "Wikipedia, Vilcabamba, Peru",
+   "url": "https://en.wikipedia.org/wiki/Vilcabamba,_Peru",
+   "quote": "radiocarbon dated to about 700 AD were found at Espiritu Pampa",
+   "verified": true
+  }
  ],
  "unsure": [
-  "No page was opened for this film: treat all of it as a careful draft from memory. The story itself (Bingham at Espíritu Pampa in 1911, Savoy in 1964, Hemming's identification, the Wari tomb) is standard and I am confident of it; the small figures need the check.",
-  "'More than 30 years': the Inca court withdrew to the Vilcabamba region in 1537 and the city fell in 1572 (35 years; from the founding of the town in 1539, 33). 'More than 30' is safe either way.",
-  "'Weeks later': Machu Picchu on 24 July 1911, Espíritu Pampa in mid August 1911, as remembered.",
-  "The Wari tomb: the year is left out of the narration on purpose (dug 2010, announced 2011).",
-  "The working angle mentioned Tupac Amaru's capture and execution; left out to keep the film light and short.",
-  "The last line ('a prettier one in his head') is a turn of phrase for Bingham's belief that Machu Picchu was Vilcabamba; if it reads as unfair to him, change to 'and another one in his head'."
- ],
- "overlap": "none. The catalogue has no Inca refuge film; sacsayhuaman and the Machu Picchu quiz in this batch (18.03) are different stories. This film mentions Machu Picchu only as Bingham's distraction."
+  "Bingham's view changed with time. American Heritage and encyclopedia.com say he first took the site for Vilcabamba, then gave the title to Machu Picchu. In Inca Land he grants it may be Tupac Amaru's Vilcabamba but doubts it was the capital. So the script now says he LATER decided it was not the one.",
+  "Tiles: only some buildings had them. One page (ancient-history-sites.com) says few tiles were found and that they were decoration. The script now says 'some roofs'.",
+  "Low, hot, tiled: true of the site. That the Spanish reports use all three words was not confirmed (a page of lower quality quotes Murúa on a palace 'covered in roof tiles'), so the script now says them of the place itself.",
+  "The 1572 scene shows three tiled roofs burning: a picture, not a count.",
+  "The closing card names Hemming's book; it was read about, not opened."
+ ]
 }

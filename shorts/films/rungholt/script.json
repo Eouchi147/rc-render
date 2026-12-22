@@ -4,7 +4,6 @@
  "series": "Lost and Found",
  "format": "LF",
  "engine": "engine-lw",
- "verified": false,
  "title": "The Church Under the Mudflats",
  "hook": "A church. Under the mud.",
  "claim": "Have researchers found Rungholt, the town the North Sea took in 1362?",
@@ -28,7 +27,7 @@
    "say": "The truth lay in mudflats that only show at low tide. So researchers walked out with magnetic sensors and mapped what the mud was hiding."
   },
   {
-   "say": "They found {54|fifty-four} dwelling mounds in a chain two kilometres long. Drains. A harbour. And in {2023|twenty twenty-three}, the footings of a church: {40|forty} metres by {15|fifteen}."
+   "say": "They found {54|fifty-four} dwelling mounds, one chain of them two kilometres long. Drains. A harbour. And in {2023|twenty twenty-three}, the footings of a church: {40|forty} metres by {15|fifteen}."
   },
   {
    "say": "So, is this Rungholt? Strong evidence. A church that size served a whole district. But nothing in the mud carries the name."
@@ -43,7 +42,7 @@
   "The same coast after the flood: the land shape redrawn smaller, islands left where there was mainland. Text 'Grote Mandrenke' large, with the translation under it: 'the great drowning of men'. A dot marked Rungholt fades out under the blue on 'gone'.",
   "Legend scene in a different, softer drawing style (so it reads as a tale, not as evidence): a town silhouette with a church tower under wavy water lines, a bell shape with rings of sound rising to a small boat on the surface. Tag: 'the legend'.",
   "Low tide: the sea drawn back, wet mudflat with tidal channels. Two small figures pull a wheeled frame with sensors across the mud (a cart with a row of upright tubes); behind them a mapped strip appears in the hot colour, like a scanner revealing lines under the mud. Label: 'magnetic survey, at low tide only'.",
-  "The survey map from above: a chain of round mounds appears one by one along a 2 km line (counter 1 to 54, label '54 dwelling mounds', a scale bar '2 km'). Then small labels 'drains', 'harbour'. Then the hero: a long rectangle with a rounded east end draws itself, dimension lines '40 m' and '15 m', label 'church, found 2023'. For scale, a small human figure and a tennis-court-sized block beside it (a tennis court is about 24 m long).",
+  "The survey map from above: round mounds appear one by one across the surveyed mudflats (counter 1 to 54, label '54 dwelling mounds'); one chain of them lights up along a 2 km scale bar. Then small labels 'drains', 'harbour'. Then the hero: a long rectangle with a rounded east end draws itself, dimension lines '40 m' and '15 m', label 'church, found 2023'. For scale, a small human figure and a tennis-court-sized block beside it (a tennis court is about 24 m long).",
   "Verdict ladder at 'Strong evidence'. Question line: 'Is this Rungholt?'. Sub lines: 'A church this size served a whole district.' and 'No inscription names the town.'",
   "Last image: the church rectangle in the mud with water creeping back over it, tide lines advancing with each second. The question card: 'Dig it now, or leave it to the sea?'"
  ],
@@ -60,6 +59,7 @@
   "found_by": "Kiel University, Johannes Gutenberg University Mainz, the Centre for Baltic and Scandinavian Archaeology (ZBSA) and the State Archaeology Department of Schleswig-Holstein (ALSH)",
   "method": "magnetic gradiometry, electromagnetic induction and seismics, then cores and small excavations at low tide",
   "mounds": 54,
+  "mounds_note": "54 in the whole surveyed area of more than 10 square km; the newly found chain is 2 km long",
   "chain_km": 2,
   "church_m": [
    40,
@@ -69,7 +69,7 @@
  },
  "caption": "A medieval town went under the North Sea in the storm of 1362 and turned into a legend of bells ringing under the water. In 2023 researchers mapping the mudflats at low tide found the footings of its church, 40 metres long. The tides are wearing it away. Dig it now, or leave it to the sea?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#Rungholt #NorthSea #LostCity #Archaeology #WeighItYourself",
- "sources": "Kiel University, JGU Mainz, ZBSA and ALSH, joint press release, May 2023 · Wilken et al. 2024, Scientific Reports (doi:10.1038/s41598-024-66245-0)",
+ "sources": "Johannes Gutenberg University Mainz and partners, press release, 24 May 2023 · Scientific Reports, 2024 (doi:10.1038/s41598-024-66245-0) · Cultural Heritage Agency of the Netherlands, MaSS: Rungholt",
  "say_as": {
   "Rungholt": "ROONG-holt",
   "Frisia": "FREE-zhia",

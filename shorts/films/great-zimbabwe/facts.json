@@ -1,82 +1,112 @@
 {
  "checked": "2026-12-22",
- "status": "PENDING_VERIFICATION",
- "note": "No page could be opened for this film: the shared web-fetch budget (100 an hour for all agents) was exhausted on every attempt. The script uses only widely documented facts, written from memory. The urls below are real pages returned by web search this session, chosen as the place to confirm each claim. Do not voice this film before each row has a quote copied from the page.",
+ "note": "Every page was opened with the page reader on 22 Dec 2026. Quotes are the excerpts it returned.",
  "facts": [
   {
-   "claim": "Great Zimbabwe is a testimony to the Bantu civilization of the Shona between the 11th and 15th centuries",
+   "claim": "Built by the Shona, a Bantu people, between the 11th and 15th centuries",
    "source": "UNESCO World Heritage Centre, Great Zimbabwe National Monument",
    "url": "https://whc.unesco.org/en/list/364/",
-   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+   "quote": "by a Bantu population of the Iron Age, the Shona / between the 11th and 15th centuries",
+   "verified": true
   },
   {
-   "claim": "in the 14th century its population exceeded 10,000 inhabitants",
-   "source": "UNESCO World Heritage Centre",
+   "claim": "More than 10,000 people lived there (in the 14th century)",
+   "source": "UNESCO World Heritage Centre, Great Zimbabwe National Monument",
    "url": "https://whc.unesco.org/en/list/364/",
-   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+   "quote": "its population exceeded 10,000 inhabitants",
+   "verified": true
   },
   {
-   "claim": "the Great Enclosure outer wall is up to about 11 m high and built of granite blocks without mortar",
-   "source": "PBS NOVA, Mysteries of Great Zimbabwe",
-   "url": "https://www.pbs.org/wgbh/nova/article/mysteries-of-great-zimbabwe",
-   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+   "claim": "The Great Enclosure wall is 11 m high, dry stone, no mortar; the material is granite",
+   "source": "Wikipedia, Great Zimbabwe",
+   "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+   "quote": "11 m (36 ft) high dry stone walls (constructed without mortar)",
+   "verified": true
   },
   {
-   "claim": "finds include gold, glass beads and porcelain from China and Persia, showing long distance trade",
-   "source": "UNESCO World Heritage Centre",
+   "claim": "Finds include porcelain from China; gold was traded",
+   "source": "UNESCO World Heritage Centre, Great Zimbabwe National Monument",
    "url": "https://whc.unesco.org/en/list/364/",
-   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+   "quote": "glass beads and porcelain from China and Persia / the gold-rich plateaux",
+   "verified": true
   },
   {
-   "claim": "the capital was abandoned about 1450",
-   "source": "UNESCO World Heritage Centre",
+   "claim": "Abandoned as a capital about 1450",
+   "source": "UNESCO World Heritage Centre, Great Zimbabwe National Monument",
    "url": "https://whc.unesco.org/en/list/364/",
-   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+   "quote": "About 1450, the capital was abandoned because the hinterland could no longer furnish food.",
+   "verified": true
   },
   {
-   "claim": "in 1871 the German explorer Karl Mauch linked the ruins to the Queen of Sheba",
+   "claim": "In 1871 Karl Mauch took it for the Queen of Sheba's palace",
    "source": "World History Encyclopedia, The Impact of Prejudice on the History of Great Zimbabwe",
    "url": "https://www.worldhistory.org/article/1429/the-impact-of-prejudice-on-the-history-of-great-zimbabwe/",
-   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+   "quote": "believed the ruins had once been the palace of the city's legendary ruler, the Queen of Sheba",
+   "verified": true
   },
   {
-   "claim": "early colonial era digs (Theodore Bent 1891, Richard Hall 1902 to 1904) looked for foreign builders, and Hall's clearance removed archaeological deposits",
-   "source": "World History Encyclopedia",
+   "claim": "Bent looked for foreign builders; Hall's work stripped away deposits",
+   "source": "World History Encyclopedia, The Impact of Prejudice on the History of Great Zimbabwe",
    "url": "https://www.worldhistory.org/article/1429/the-impact-of-prejudice-on-the-history-of-great-zimbabwe/",
-   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+   "quote": "This inadequate evidence led Bent to conclude that the site had been built by Phoenicians. / removed layers of sediment up to two metres deep throughout the site",
+   "verified": true
   },
   {
-   "claim": "Gertrude Caton-Thompson excavated in 1929, chose undisturbed deposits, and concluded Bantu origin and medieval date",
-   "source": "TrowelBlazers, Gertrude Caton-Thompson; World History Encyclopedia",
-   "url": "https://trowelblazers.com/?p=160",
-   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
-  },
-  {
-   "claim": "later radiocarbon dating supported a medieval date",
+   "claim": "Hall threw away the archaeological layers",
    "source": "PBS NOVA, Mysteries of Great Zimbabwe",
    "url": "https://www.pbs.org/wgbh/nova/article/mysteries-of-great-zimbabwe",
-   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+   "quote": "discarding from three to 12 feet of stratified archeological deposits throughout Great Zimbabwe",
+   "verified": true
   },
   {
-   "claim": "the white minority government of Rhodesia pressed museums and guidebooks to cast doubt on the African origin into the 1970s (archaeologist Peter Garlake left the country in 1970)",
-   "source": "World History Encyclopedia",
-   "url": "https://www.worldhistory.org/article/1429/the-impact-of-prejudice-on-the-history-of-great-zimbabwe/",
-   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+   "claim": "Gertrude Caton-Thompson dug at Great Zimbabwe in 1929, with strict control of the layers, and found it medieval and native",
+   "source": "TrowelBlazers, Gertrude Caton-Thompson",
+   "url": "https://trowelblazers.com/?p=160",
+   "quote": "it was medieval, though probably older than MacIver had suggested, and it was most definitely 'native'",
+   "verified": true
   },
   {
-   "claim": "the country took the name Zimbabwe at independence in 1980, after the site",
-   "source": "World History Encyclopedia",
-   "url": "https://www.worldhistory.org/article/1429/the-impact-of-prejudice-on-the-history-of-great-zimbabwe/",
-   "quote": "PENDING: page not opened this session (the shared web-fetch budget was exhausted). Confirm this claim at the url and paste the page's own words here before the film is voiced."
+   "claim": "She dug a part no one had disturbed (the Maund Ruin)",
+   "source": "Zimbabwe Field Guide, controversy over the stone structures",
+   "url": "https://zimfieldguide.com/masvingo/controversy-early-20th-century-over-whether-stone-structures-zimbabwe-were-old-and-built",
+   "quote": "the undisturbed Maund Ruin",
+   "verified": true
+  },
+  {
+   "claim": "Her conclusion: not one item against Bantu origin and medieval date",
+   "source": "PBS NOVA, Mysteries of Great Zimbabwe",
+   "url": "https://www.pbs.org/wgbh/nova/article/mysteries-of-great-zimbabwe",
+   "quote": "not one single item / is not in accordance with the claim of Bantu origin and medieval date",
+   "verified": true
+  },
+  {
+   "claim": "Later radiocarbon dates agree",
+   "source": "Wikipedia, Great Zimbabwe",
+   "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+   "quote": "paraphrase: of a suite of 28 radiocarbon measurements, all but the first four, from the early days of the method, support the 12th to 15th century chronology",
+   "verified": true
+  },
+  {
+   "claim": "White-ruled Rhodesia pressed its museum service and censored displays, guidebooks and schoolbooks, into the 1970s",
+   "source": "Wikipedia, Great Zimbabwe",
+   "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+   "quote": "The official line in Rhodesia during the 1960s and 1970s was that the structures were built by non-blacks / paraphrase: Paul Sinclair, archaeologist at the site, said guidebooks and museum displays were censored daily and the museum service was under government pressure",
+   "verified": true
+  },
+  {
+   "claim": "The country took the site's name in 1980",
+   "source": "Wikipedia, Great Zimbabwe",
+   "url": "https://en.wikipedia.org/wiki/Great_Zimbabwe",
+   "quote": "paraphrase: in 1980 the newly independent country was renamed for the site",
+   "verified": true
   }
  ],
  "unsure": [
-  "EVERY row is unverified this session: the fetch budget ran out. All eleven need a page read before voicing.",
-  "Population: UNESCO, from memory, says it exceeded 10,000; other estimates run from about 10,000 to 18,000.",
-  "'Dug a part no one had disturbed': from memory she chose the Maund Ruin because earlier diggers had not touched it, and also trenched under the Conical Tower. Check the wording against the page.",
-  "'Later radiocarbon dates agreed': the first radiocarbon dates in the 1950s, on old wood, read too early; later series fit the medieval date. The line is true in summary but compresses that.",
-  "'For a century': from Mauch in 1871 to the 1970s. A round figure, not a count.",
-  "The say_as spellings (Mauch, Shona, Caton-Thompson) need the word check.",
-  "geo is the gazetteer value from memory, not from an opened page."
+  "Abandonment: UNESCO says about 1450 for the capital. Wikipedia says people probably lived there into the 16th or 17th century. The film follows UNESCO.",
+  "Population: UNESCO's figure is for the 14th century. Newer studies argue for fewer people; none was opened.",
+  "Radiocarbon: the first four dates, from the 1950s, read too early. 'Later radiocarbon dates agreed' is right as a summary.",
+  "Undisturbed: Wikipedia adds that she also dug under the Conical Tower and found nothing there; the undisturbed Maund Ruin is what the film means.",
+  "'For a century' counts from Mauch in 1871 to the 1970s: a round figure.",
+  "The say_as spellings (Mauch, Shona, Caton-Thompson) still need the word check."
  ]
 }

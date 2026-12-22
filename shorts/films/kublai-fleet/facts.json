@@ -1,68 +1,120 @@
 {
  "checked": "2026-12-22",
- "status": "PART VERIFIED: one page opened (Archaeology magazine news, 6 Nov 2026). Rows marked UNVERIFIED still need a page read before this film is posted.",
+ "verified": true,
+ "verification": "Pages opened with a reader tool that quotes short passages; rows it only summarised are marked paraphrase.",
  "facts": [
   {
-   "claim": "A third 13th-century wreck off Takashima was reported in 2026; the earlier two were identified in 2011 and 2015",
-   "source": "Archaeology magazine news, Playing Cards Found in Mongol Invasion Shipwreck Off Japan, 6 Nov 2026",
-   "url": "https://archaeology.org/news/2026/11/06/playing-cards-found-in-mongol-invasion-shipwreck-off-japan/",
-   "quote": "paraphrase of the page (the fetch tool returned a summary, not the wording): a third thirteenth-century shipwreck off Takashima Island, first reported by The Mainichi; two earlier wrecks were identified in 2011 and 2015"
+   "claim": "4,400 ships and 140,000 men in 1281",
+   "verified": true,
+   "source": "Japanese Archaeological Association, Takashima page by Yoshifumi Ikeda",
+   "url": "https://archaeology.jp/sites/2012/takashima.htm",
+   "quote": "It was a great armed force with as many as 4,400 ships and a total of 140,000 men."
   },
   {
-   "claim": "The third wreck held 5 dice and 29 small game cards (koppai, a game from China)",
-   "source": "Archaeology magazine news, 6 Nov 2026",
-   "url": "https://archaeology.org/news/2026/11/06/playing-cards-found-in-mongol-invasion-shipwreck-off-japan/",
-   "quote": "paraphrase of the page (the fetch tool returned a summary, not the wording): archaeologists recovered five dice and 29 small cards used to play koppai, a game that originated in China"
+   "claim": "The ship count comes from old chronicles",
+   "verified": true,
+   "source": "Archaeology magazine, Jan/Feb 2003",
+   "url": "https://archive.archaeology.org/0301/etc/kamikaze.html",
+   "quote": "paraphrase: Chinese records give 4,400 ships; two specialists think the number exaggerated"
   },
   {
-   "claim": "The third ship was about 100 feet (about 30 m) long, likely the fleet's mother ship",
-   "source": "Archaeology magazine news, 6 Nov 2026",
-   "url": "https://archaeology.org/news/2026/11/06/playing-cards-found-in-mongol-invasion-shipwreck-off-japan/",
-   "quote": "paraphrase of the page (the fetch tool returned a summary, not the wording): the ship was about 100 feet long and likely served as the fleet's mother ship"
+   "claim": "Ceramic bombs with gunpowder and iron scraps, among the oldest exploding shells found",
+   "verified": true,
+   "source": "Archaeology magazine, Jan/Feb 2003",
+   "url": "https://archive.archaeology.org/0301/etc/kamikaze.html",
+   "quote": "paraphrase: six recovered, called the world's earliest known exploding projectiles; an X-ray showed gunpowder and more than a dozen pieces of iron in one"
   },
   {
-   "claim": "Yoshifumi Ikeda (Kokugakuin University) led the work with the Matsuura Municipal Government",
-   "source": "Archaeology magazine news, 6 Nov 2026",
-   "url": "https://archaeology.org/news/2026/11/06/playing-cards-found-in-mongol-invasion-shipwreck-off-japan/",
-   "quote": "paraphrase of the page (the fetch tool returned a summary, not the wording): Yoshifumi Ikeda, an archaeology professor at Kokugakuin University, led the investigation jointly with the Matsuura Municipal Government"
+   "claim": "A typhoon wrecked the fleet in Imari Bay, off Takashima",
+   "verified": true,
+   "source": "Japanese Archaeological Association",
+   "url": "https://archaeology.jp/sites/2012/takashima.htm",
+   "quote": "many of the ships that took refuge from a typhoon at Imari bay in northern Kyushu met with disaster"
   },
   {
-   "claim": "The three wrecks are linked to the 1281 invasion by the Mongol-led Yuan dynasty (the Battle of Koan)",
-   "source": "Archaeology magazine news, 6 Nov 2026",
-   "url": "https://archaeology.org/news/2026/11/06/playing-cards-found-in-mongol-invasion-shipwreck-off-japan/",
-   "quote": "paraphrase of the page (the fetch tool returned a summary, not the wording): the article links the three wrecks to the 1281 Battle of Koan, when the Mongol-led Yuan Dynasty tried to invade Japan"
+   "claim": "Hulls smashed together",
+   "verified": true,
+   "source": "Marco Polo as quoted by HistoryNet; Ikeda says the same of the crowded fleet (Nippon.com)",
+   "url": "https://historynet.com/kublai-khan-vs-kamikaze/",
+   "quote": "there was such a crowd of ships that many of them were smashed by colliding with one another"
   },
   {
-   "claim": "A typhoon wrecked the 1281 fleet in Imari Bay (the 'kamikaze', divine wind)",
-   "source": "Archaeology magazine, Second 'Kamikaze' Shipwreck Discovered, 3 Jul 2015 (title seen in search results); nippon.com, Ships on the Seabed (title seen)",
+   "claim": "Kamikaze means divine wind and was used of this storm",
+   "verified": true,
+   "source": "The Conversation, 2011",
+   "url": "https://theconversation.com/the-original-kamikaze-kublai-khans-invasion-shipwreck-found-4132",
+   "quote": "paraphrase: a two-day typhoon, called a kamikaze ('divine wind'), destroyed most of the fleet"
+  },
+  {
+   "claim": "Fishermen had long hauled up pots and weapons there",
+   "verified": true,
+   "source": "Nippon.com",
    "url": "https://nippon.com/en/japan-topics/c13704",
-   "quote": "UNVERIFIED (fetch budget ran out, page not opened; written from memory): the 1281 fleet was destroyed by a typhoon at anchor off Takashima; the page opened for this film does NOT mention the typhoon"
+   "quote": "paraphrase: fishermen had long found pots, weapons and other items that seemed to come from the Yuan invaders"
   },
   {
-   "claim": "The chronicles count about 4,400 ships and 140,000 men for 1281",
-   "source": "nippon.com (title seen)",
+   "claim": "In 2011 Yoshifumi Ikeda identified a hull",
+   "verified": true,
+   "source": "Nippon.com",
    "url": "https://nippon.com/en/japan-topics/c13704",
-   "quote": "UNVERIFIED (fetch budget ran out, page not opened; written from memory): traditional figures: 900 ships and 40,000 men from Korea plus 3,500 ships and 100,000 men from southern China"
+   "quote": "paraphrase: wood found in 2010; in 2011 Ikeda confirmed a ship with an estimated length of 27 m"
   },
   {
-   "claim": "Ceramic bombs (tetsuhau) holding gunpowder and iron scraps were recovered at Takashima",
-   "source": "The Conversation, The original kamikaze: Kublai Khan's invasion shipwreck found? (title seen)",
-   "url": "https://theconversation.com/the-original-kamikaze-kublai-khans-invasion-shipwreck-found-4069",
-   "quote": "UNVERIFIED (fetch budget ran out, page not opened; written from memory): ceramic shells (tetsuhau) found in 2001, some shown by X-ray to hold iron fragments"
+   "claim": "The hull lay under a metre of seabed",
+   "verified": true,
+   "source": "The Conversation, 2011",
+   "url": "https://theconversation.com/the-original-kamikaze-kublai-khans-invasion-shipwreck-found-4132",
+   "quote": "paraphrase: under 1 metre of sand, in 25 metres of water"
   },
   {
-   "claim": "The 2011 hull lay under about 1 m of seabed mud; fishermen had long hauled up pots and anchor stones",
-   "source": "phys.org, October 2011 (title seen)",
-   "url": "https://phys.org/news/2011-10-japan-13th-century-mongol-shipwreck.html",
-   "quote": "UNVERIFIED (fetch budget ran out, page not opened; written from memory): keel and planking found about 1 m below the seabed, 20 to 25 m down, off Takashima"
+   "claim": "A third wreck turned up in 2023",
+   "verified": true,
+   "source": "AOL, 25 Mar 2026; Nippon.com also gives 2023",
+   "url": "https://www.aol.com/articles/archaeologists-found-745-old-shipwreck-123000882.html",
+   "quote": "located Ship No. 3 in 2023"
+  },
+  {
+   "claim": "It was about 30 m long",
+   "verified": true,
+   "source": "Archaeology magazine news, 6 Nov 2026",
+   "url": "https://archaeology.org/news/2026/11/06/playing-cards-found-in-mongol-invasion-shipwreck-off-japan/",
+   "quote": "originally measured around 100 feet long"
+  },
+  {
+   "claim": "Five dice",
+   "verified": true,
+   "source": "Archaeology magazine news, 6 Nov 2026",
+   "url": "https://archaeology.org/news/2026/11/06/playing-cards-found-in-mongol-invasion-shipwreck-off-japan/",
+   "quote": "five dice"
+  },
+  {
+   "claim": "29 playing cards, reported in 2026",
+   "verified": true,
+   "source": "Archaeology magazine news, 6 Nov 2026",
+   "url": "https://archaeology.org/news/2026/11/06/playing-cards-found-in-mongol-invasion-shipwreck-off-japan/",
+   "quote": "29 small cards used to play koppai"
+  },
+  {
+   "claim": "The two earlier wrecks were identified in 2011 and 2015",
+   "verified": true,
+   "source": "Archaeology magazine news, 6 Nov 2026",
+   "url": "https://archaeology.org/news/2026/11/06/playing-cards-found-in-mongol-invasion-shipwreck-off-japan/",
+   "quote": "two others had previously been identified in 2011 and 2015"
+  },
+  {
+   "claim": "Most of the fleet has never been found",
+   "verified": true,
+   "source": "Nippon.com",
+   "url": "https://nippon.com/en/japan-topics/c13704",
+   "quote": "paraphrase: three ships located so far, against a Southern Route fleet said to have had 3,500"
   }
  ],
  "unsure": [
-  "Verified on an opened page: the three wrecks (2011, 2015, the third reported 2026), Ikeda's name, the 100 foot length, the 5 dice and 29 cards, the link to 1281. The fetch tool gave a summary, so the quotes are paraphrases.",
-  "NOT verified on an opened page (shared web-fetch budget ran out): the typhoon and the word kamikaze (beats 1 and 4), the chronicle figures 4,400 ships and 140,000 men (beat 2, probably inflated, script says 'Old chronicles count'), the ceramic bombs (beat 3), the metre of mud and the fishermen's finds (beat 5), Imari Bay as the fleet's anchorage. All are widely reported; open nippon.com or the Matsuura City pages before posting. The phys.org and The Conversation URLs are as recalled from search results and should be confirmed.",
-  "The 2026 article was published 6 Nov 2026; the dive season of the find is not known to me. The script says 'In 2026, his team reported'.",
-  "The cards are koppai game pieces, not modern playing cards: the shot note says not to draw suits.",
-  "'Among the oldest exploding shells ever found' is a hedge for a claim usually put more strongly."
+  "'For seven hundred years, nobody could find a single ship': our reading. The first survey was in 1980 and 1981, and broken ship remains were dug before 2003; the first hull identified as such is 2011.",
+  "The fleet figures are traditional and probably inflated; the film says 'old chronicles count'.",
+  "'Hulls smashed together' rests on Marco Polo, who was not there, and on Ikeda's reasoning.",
+  "Some pages date the second wreck to 2014 (found) and others to 2015 (identified). The map label says 2015.",
+  "The cards are koppai slips from a Chinese game, not modern playing cards; the film's note says so."
  ],
  "overlap": "none"
 }

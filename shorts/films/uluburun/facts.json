@@ -1,80 +1,133 @@
 {
  "checked": "2026-12-22",
- "verified": false,
- "verify_at": [
-  "https://en.wikipedia.org/wiki/Uluburun_shipwreck",
-  "https://worldhistory.org/Uluburun_Shipwreck",
-  "https://cgs.la.psu.edu/wp-content/uploads/sites/27/2020/12/Pulak-2008-Reading.pdf"
- ],
+ "verified": true,
+ "verification": "Pages opened with a reader tool that quotes short passages; rows it only summarised are marked paraphrase.",
  "facts": [
   {
-   "claim": "The wreck was found by accident by a sponge diver",
-   "source": "Fox News (seen only as the address of a search result; its title was mismatched)",
-   "url": "https://www.foxnews.com/world/how-uluburun-shipwreck-discovered-accidentally-sponge-diver",
-   "quote": "how-uluburun-shipwreck-discovered-accidentally-sponge-diver"
-  },
-  {
-   "claim": "Found in 1982 by Mehmed Çakir, who described 'metal biscuits with ears'",
-   "source": "Wikipedia, Uluburun shipwreck",
+   "claim": "Found in 1982 by the sponge diver Mehmed Çakir, who spoke of 'metal biscuits with ears'",
+   "verified": true,
+   "source": "Wikipedia; the Institute of Nautical Archaeology page also gives 1982, a Turkish sponge diver and the phrase",
    "url": "https://en.wikipedia.org/wiki/Uluburun_shipwreck",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory; open the url and confirm before voicing"
+   "quote": "The shipwreck was discovered in the summer of 1982 by Mehmed Çakir, a local sponge diver from Yalıkavak."
   },
   {
-   "claim": "Depth 44 to 52 m on a steep slope (finds scattered down to about 61 m)",
-   "source": "Wikipedia, Uluburun shipwreck",
+   "claim": "44 to 52 m down on a steep slope",
+   "verified": true,
+   "source": "Wikipedia (World History Encyclopedia gives 44 to 61 m for the whole spread)",
    "url": "https://en.wikipedia.org/wiki/Uluburun_shipwreck",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory; open the url and confirm before voicing"
+   "quote": "The wreck lay between 44 and 52 meters deep on a steep, rocky slope riddled with sand pockets."
   },
   {
-   "claim": "Sank in the late 14th century BCE, about 3,300 years ago",
-   "source": "Wikipedia, Uluburun shipwreck",
+   "claim": "The Statue of Liberty is about 46 m tall",
+   "verified": true,
+   "source": "US National Park Service",
+   "url": "https://home.nps.gov/stli/learn/statue-of-liberty-facts.htm",
+   "quote": "151 feet, 1 inch (46.05 m)"
+  },
+  {
+   "claim": "Sank about 3,300 years ago",
+   "verified": true,
+   "source": "Powell et al. 2022, Science Advances",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710885",
+   "quote": "ca. 1320 BCE"
+  },
+  {
+   "claim": "Ten tonnes of copper",
+   "verified": true,
+   "source": "Powell et al. 2022, Science Advances",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710885",
+   "quote": "The ship's primary cargo consisted of 10 metric tons (MT) of Cypriot copper ingots"
+  },
+  {
+   "claim": "One tonne of tin",
+   "verified": true,
+   "source": "Powell et al. 2022, Science Advances",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710885",
+   "quote": "a staggering 1 MT of tin ingots"
+  },
+  {
+   "claim": "Oxhide ingots weighed up to 29 kilos each (on screen)",
+   "verified": true,
+   "source": "Wikipedia, Oxhide ingot",
+   "url": "https://en.wikipedia.org/wiki/Oxhide_ingot",
+   "quote": "paraphrase: the Uluburun ingots weigh 20.1 to 29.5 kg after cleaning"
+  },
+  {
+   "claim": "Blue glass",
+   "verified": true,
+   "source": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Uluburun_shipwreck",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory; open the url and confirm before voicing"
+   "quote": "approximately 175 ingots of raw glass, cobalt blue, turquoise, and lavender in color"
   },
   {
-   "claim": "About 10 tonnes of copper (354 oxhide ingots) and about 1 tonne of tin",
-   "source": "Pulak 2008 (reading copy hosted by Penn State)",
-   "url": "https://cgs.la.psu.edu/wp-content/uploads/sites/27/2020/12/Pulak-2008-Reading.pdf",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory; open the url and confirm before voicing"
-  },
-  {
-   "claim": "Cargo included cobalt blue glass ingots, African blackwood (ebony), elephant ivory, Baltic amber and a gold scarab with the name of Nefertiti",
-   "source": "Wikipedia, Uluburun shipwreck",
+   "claim": "African ebony",
+   "verified": true,
+   "source": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Uluburun_shipwreck",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory; open the url and confirm before voicing"
+   "quote": "Eighteen small logs of african blackwood"
   },
   {
-   "claim": "Excavated 1984 to 1994 by the Institute of Nautical Archaeology in 11 campaigns and 22,413 dives",
-   "source": "Wikipedia, Uluburun shipwreck",
+   "claim": "Elephant ivory",
+   "verified": true,
+   "source": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Uluburun_shipwreck",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory; open the url and confirm before voicing"
+   "quote": "a large piece of elephant tusk and fourteen hippopotamus teeth"
   },
   {
-   "claim": "Finds are shown in the Bodrum Museum of Underwater Archaeology",
-   "source": "Wikipedia, Uluburun shipwreck",
+   "claim": "Amber from the Baltic",
+   "verified": true,
+   "source": "World History Encyclopedia",
+   "url": "https://worldhistory.org/Uluburun_Shipwreck",
+   "quote": "paraphrase: Baltic amber is listed among the more exotic items"
+  },
+  {
+   "claim": "A gold scarab naming Nefertiti",
+   "verified": true,
+   "source": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/Uluburun_shipwreck",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory; open the url and confirm before voicing"
+   "quote": "a small Egyptian gold scarab bearing the name of Queen Nefertiti"
   },
   {
-   "claim": "A 2022 study traced about one third of the tin to Central Asia and the rest to the Taurus mountains of Turkey",
-   "source": "Powell et al. 2022, Science Advances (not opened; no url seen this session)",
+   "claim": "In 2022, about a third of the tin was traced to Central Asia",
+   "verified": true,
+   "source": "Powell et al. 2022, Science Advances",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710885",
+   "quote": "ores from Central Asia (Uzbekistan and Tajikistan) were used to produce one-third of the Uluburun tin ingots"
+  },
+  {
+   "claim": "Thousands of kilometres away",
+   "verified": true,
+   "source": "Powell et al. 2022, Science Advances",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9710885",
+   "quote": "over 3000 km east of their final resting place"
+  },
+  {
+   "claim": "Eleven summers and over 22,000 dives",
+   "verified": true,
+   "source": "Wikipedia; the Institute of Nautical Archaeology gives 11 seasons and more than 22,000 dives",
    "url": "https://en.wikipedia.org/wiki/Uluburun_shipwreck",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory; open the url and confirm before voicing"
+   "quote": "Eleven consecutive campaigns of three to four months' duration took place from 1984 to 1994 totaling 22,413 dives."
   },
   {
-   "claim": "Statue of Liberty is about 46 m from heel to torch",
-   "source": "general knowledge",
-   "url": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
-   "quote": "NOT OPENED (page-read budget ran out): from the worker's memory; open the url and confirm before voicing"
+   "claim": "Why she sank is not known",
+   "verified": true,
+   "source": "World History Encyclopedia",
+   "url": "https://worldhistory.org/Uluburun_Shipwreck",
+   "quote": "paraphrase: the cause will probably never be known; winds may have driven the ship onto the rocks"
+  },
+  {
+   "claim": "The cargo is on show in Bodrum",
+   "verified": true,
+   "source": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Uluburun_shipwreck",
+   "quote": "Bodrum Museum of Underwater Archaeology, housed within the Castle of St. Peter"
   }
  ],
  "unsure": [
-  "NOT VERIFIED TODAY. The web-fetch budget (100 page reads an hour, shared by all agents) was exhausted on every attempt for this film. Every number here is from my memory of the standard accounts (Pulak; Wikipedia) and must be confirmed before the voice is recorded.",
-  "Highest risk line: beat 6, the 2022 tin study ('about a third', 'Central Asia'). I did not see that paper or any page about it this session. If it cannot be confirmed quickly, cut beat 6; the film still passes at 8 beats only if the word count stays at 145 or more (it would drop to about 159).",
-  "'Three continents' rests on African ebony (Africa), Baltic amber and Mycenaean goods (Europe) and the Levantine, Cypriot and Mesopotamian goods (Asia). Elephant ivory is given no origin on purpose.",
-  "The Statue of Liberty comparison uses 46 m (heel to torch, without the pedestal).",
-  "Exact date of the wreck is debated (about 1330 to 1300 BCE); the film says only 'about 3,300 years ago'.",
-  "geo is from memory."
+  "Who owned her: the pages discuss where the ship came from (probably the Levantine coast) and who may have been aboard, and name no owner. 'Nobody knows' is our reading.",
+  "The two popular accounts differ on small counts (ebony logs, copper ingots). None of those counts are in the film.",
+  "The tin study places the mine in Tajikistan; the university's press page says Uzbekistan. The film says only Central Asia.",
+  "The museum display was not checked with the museum itself."
  ],
  "overlap": "none found in my check of the existing films list in the brief"
 }

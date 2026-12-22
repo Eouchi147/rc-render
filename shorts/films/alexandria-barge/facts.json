@@ -1,28 +1,120 @@
 {
  "checked": "2026-12-22",
- "verification": "PARTIAL AND WEAK. The session's WebFetch budget ran out at about 16:00 UTC (100 an hour, shared by all workers), so no page was opened for this film. Two live searches ran and returned titles only. Rows marked 'search title' are confirmed only by the title of a live search result; rows marked 'memory' come from the model's memory of the December 2025 coverage and MUST be opened and checked before this film is voiced or published. The brief asked for confirmation from IEASM: that was not possible in this session.",
+ "verified": false,
+ "verification": "Pages opened with a reader tool that quotes short passages; rows it only summarised are marked paraphrase.",
  "facts": [
-  {"claim": "A 2,000-year-old pleasure boat was found off Alexandria (announced December 2025)", "status": "search title", "source": "CBS News", "url": "https://www.cbsnews.com/news/shipwreck-ancient-pleasure-boat-discovered-egypt-coast", "quote": "search result title: Wreck of 2,000-year-old pleasure boat discovered off Egypt's coast. NOT OPENED."},
-  {"claim": "The coverage dates from 8 and 9 December 2025 and mentions Greek graffiti", "status": "search title", "source": "Greek City Times, 9 Dec 2025 (reprinting Newsweek)", "url": "https://greekcitytimes.com/2025/12/09/alexandria-pleasure-barge-greek-graffiti/", "quote": "search result URL and title: /2025/12/09/alexandria-pleasure-barge-greek-graffiti/ ; By Soo Kim, Newsweek, December 2025. NOT OPENED."},
-  {"claim": "The find is tied to Strabo's description of such boats", "status": "search title", "source": "GreekReporter", "url": "https://greekreporter.com/2026/12/06/egyptian-pleasure-boat-alexandria-ancient-greek-historian-strabo/", "quote": "search result title: Egyptian Pleasure Boat Found off Alexandria Proves Ancient Greek Historian Strabo Right. NOT OPENED. Note the 2026 date in the URL: see unsure."},
-  {"claim": "The boat belongs to Roman Egypt, after Cleopatra; the wreck lies near palace ruins linked to her", "status": "search title", "source": "Discover Magazine; Fox News", "url": "https://www.discovermagazine.com/a-2-000-year-old-pleasure-barge-resurfaces-in-cleopatra-s-harbor-telling-us-of-life-in-roman-egypt-48377", "quote": "search result titles: A 2,000-Year-Old Pleasure Barge Resurfaces in Cleopatra's Harbor, Telling Us of Life in Roman Egypt ; Ancient pleasure boat found near palace ruins tied [to] history's most controversial queen. NOT OPENED."},
-  {"claim": "Found by IEASM under Franck Goddio beside the sunken island of Antirhodos in the Portus Magnus (Great Harbour)", "status": "memory", "source": "The Guardian, Dec 2025", "url": "https://www.smithsonianmag.com/smart-news/archaeologists-discover-2000-year-old-ancient-egyptian-pleasure-boat-that-may-have-once-made-luxurious-voyages-along-the-nile-180987835/", "quote": "NOT OPENED (fetch budget exhausted). To verify: excavations by the European Institute for Underwater Archaeology under Franck Goddio, off the submerged island of Antirhodos in Alexandria's Portus Magnus."},
-  {"claim": "The hull is about 35 m long and about 7 m wide; flat bottomed; propelled by oars", "status": "memory", "source": "The Guardian, Dec 2025; IEASM statement", "url": "https://maritime-executive.com/editorials/archaeologists-unearth-ancient-party-boat-in-alexandria-s-harbor", "quote": "NOT OPENED (fetch budget exhausted). To verify: more than 35 metres long, about 7 metres in breadth; flat bow and round stern for shallow water; seems to have been propelled only by oars."},
-  {"claim": "Greek graffiti on the central carling (a central timber), not yet deciphered; the team dates it to the first half of the first century CE", "status": "memory", "source": "The Guardian, Dec 2025; IEASM statement", "url": "https://archaeology.org/?p=55218", "quote": "NOT OPENED (fetch budget exhausted). To verify: graffiti in Greek on the central carling, yet to be deciphered, which may date to the first half of the 1st century AD."},
-  {"claim": "Strabo (Geography 17.1.15 to 17) describes cabin boats (thalamegoi) and boats full of people who play the flute and dance day and night on the canal to Canopus", "status": "memory", "source": "Strabo, Geography, book 17, chapter 1", "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/17A1*.html", "quote": "NOT OPENED (fetch budget exhausted). To verify: 'every day and every night is crowded with people on the boats who play the flute and dance without restraint'; and the feasts held in cabin boats."},
-  {"claim": "No such boat had been found in Egypt before (the excavator's statement)", "status": "memory", "source": "The Guardian, Dec 2025, quoting Franck Goddio", "url": "https://www.cbsnews.com/news/shipwreck-ancient-pleasure-boat-discovered-egypt-coast", "quote": "NOT OPENED (fetch budget exhausted). To verify: Goddio: it is the first time ever that such a boat has been discovered in Egypt."},
-  {"claim": "The team's second reading: a ritual barge of the temple of Isis on Antirhodos, which stood close by (possibly lost when the temple was destroyed around 50 CE)", "status": "memory", "source": "The Guardian, Dec 2025; IEASM statement", "url": "https://www.marineinsight.com/ancient-2000-year-old-egyptian-pleasure-boat-found-off-alexandrias-coast/", "quote": "NOT OPENED (fetch budget exhausted). To verify: the wreck lay close to the temple of Isis; it could have been used in the naval ceremony of Isis (navigium Isidis)."},
-  {"claim": "Cleopatra died in 30 BCE; a boat of the first half of the first century CE was built decades after her death", "status": "memory", "source": "standard chronology", "url": "https://www.britannica.com/biography/Cleopatra-queen-of-Egypt", "quote": "NOT OPENED (fetch budget exhausted). To verify: Cleopatra died in August 30 BCE."},
-  {"claim": "geo: Antirhodos lay in the eastern part of Alexandria's Eastern Harbour, about 31.207 N, 29.900 E", "status": "memory", "source": "IEASM maps of the Portus Magnus", "url": "https://www.franckgoddio.org/projects/sunken-civilizations/alexandria/", "quote": "NOT OPENED (fetch budget exhausted). Position approximate, good enough for a locator pin; check against the IEASM harbour map before drawing the island."}
+  {
+   "claim": "Announced in December 2025 by Franck Goddio's team (IEASM)",
+   "verified": true,
+   "source": "Greek City Times, 9 Dec 2025, after Newsweek",
+   "url": "https://greekcitytimes.com/2025/12/09/alexandria-pleasure-barge-greek-graffiti/",
+   "quote": "paraphrase: underwater excavations led by Franck Goddio and the European Institute for Underwater Archaeology; article dated 9 December 2025"
+  },
+  {
+   "claim": "The wreck lies beside Antirhodos, a sunken island",
+   "verified": true,
+   "source": "Live Science",
+   "url": "https://www.livescience.com/archaeology/ancient-egyptians/2-000-year-old-shipwreck-may-be-egyptian-pleasure-barge-from-last-dynasty-of-pharaohs",
+   "quote": "once sat on the island of Antirhodos, which now lies underwater"
+  },
+  {
+   "claim": "A royal palace stood on Antirhodos",
+   "verified": true,
+   "source": "Strabo, Geography 17.1.9 (Loeb translation, LacusCurtius)",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/17A1*.html",
+   "quote": "Antirrhodos, an isle lying off the artificial harbour, which has both a royal palace and a small harbour"
+  },
+  {
+   "claim": "About 35 m long and 7 m wide",
+   "verified": true,
+   "source": "Live Science",
+   "url": "https://www.livescience.com/archaeology/ancient-egyptians/2-000-year-old-shipwreck-may-be-egyptian-pleasure-barge-from-last-dynasty-of-pharaohs",
+   "quote": "had been about 115 feet (35 m) long and 22 feet (7 m) wide"
+  },
+  {
+   "claim": "Flat bottomed",
+   "verified": true,
+   "source": "Greek City Times, 9 Dec 2025",
+   "url": "https://greekcitytimes.com/2025/12/09/alexandria-pleasure-barge-greek-graffiti/",
+   "quote": "flat-bottomed barge"
+  },
+  {
+   "claim": "Built for oars",
+   "verified": true,
+   "source": "Live Science",
+   "url": "https://www.livescience.com/archaeology/ancient-egyptians/2-000-year-old-shipwreck-may-be-egyptian-pleasure-barge-from-last-dynasty-of-pharaohs",
+   "quote": "would have carried a luxuriously decorated central cabin and been propelled by oars"
+  },
+  {
+   "claim": "Greek graffiti on a central timber (the central carling), still unread",
+   "verified": true,
+   "source": "GreekReporter, page dated 6 Dec 2026",
+   "url": "https://greekreporter.com/2026/12/06/egyptian-pleasure-boat-alexandria-ancient-greek-historian-strabo/",
+   "quote": "was found on the central carling but has not yet been deciphered"
+  },
+  {
+   "claim": "Strabo describes cabin boats",
+   "verified": true,
+   "source": "Strabo, Geography 17.1.15 to 16 (Loeb translation, LacusCurtius)",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/17A2*.html",
+   "quote": "They hold feasts in cabin-boats"
+  },
+  {
+   "claim": "Strabo describes flute players and dancing day and night",
+   "verified": true,
+   "source": "Strabo, Geography 17.1.17 (Loeb translation, LacusCurtius)",
+   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/17A2*.html",
+   "quote": "for every day and every night is crowded with people on the boats who play the flute and dance without restraint"
+  },
+  {
+   "claim": "No such boat had been found in Egypt before",
+   "verified": true,
+   "source": "Smithsonian Magazine, quoting Franck Goddio",
+   "url": "https://www.smithsonianmag.com/smart-news/archaeologists-discover-2000-year-old-ancient-egyptian-pleasure-boat-that-may-have-once-made-luxurious-voyages-along-the-nile-180987835/",
+   "quote": "the first time ever that such a boat has been discovered in Egypt"
+  },
+  {
+   "claim": "Second idea: a sacred barge of Isis",
+   "verified": true,
+   "source": "GreekReporter",
+   "url": "https://greekreporter.com/2026/12/06/egyptian-pleasure-boat-alexandria-ancient-greek-historian-strabo/",
+   "quote": "Another theory suggests the vessel may have been a sacred barge used during the navigium Isidis ceremony."
+  },
+  {
+   "claim": "The temple of Isis stood close by",
+   "verified": true,
+   "source": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/archaeologists-discover-2000-year-old-ancient-egyptian-pleasure-boat-that-may-have-once-made-luxurious-voyages-along-the-nile-180987835/",
+   "quote": "paraphrase: the boat was found near the Temple of Isis on Antirhodos"
+  },
+  {
+   "claim": "Built in the first half of the first century CE, by the team",
+   "verified": true,
+   "source": "GreekReporter",
+   "url": "https://greekreporter.com/2026/12/06/egyptian-pleasure-boat-alexandria-ancient-greek-historian-strabo/",
+   "quote": "Researchers date the vessel to the first half of the first century AD."
+  },
+  {
+   "claim": "Cleopatra was gone by 30 BCE",
+   "verified": true,
+   "source": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/archaeologists-discover-2000-year-old-ancient-egyptian-pleasure-boat-that-may-have-once-made-luxurious-voyages-along-the-nile-180987835/",
+   "quote": "paraphrase: Augustus conquered Egypt in 30 BCE, defeating Cleopatra and Mark Antony and ending the Ptolemaic dynasty"
+  },
+  {
+   "claim": "No published study of the boat",
+   "verified": false,
+   "source": "our own search, 22 Dec 2026; Live Science calls the research very early",
+   "url": "https://www.livescience.com/archaeology/ancient-egyptians/2-000-year-old-shipwreck-may-be-egyptian-pleasure-barge-from-last-dynasty-of-pharaohs",
+   "quote": "is at a very early stage"
+  }
  ],
  "unsure": [
-  "NOTHING here was confirmed on an opened page. The brief said 'Confirm from IEASM': not done. Open the IEASM or Guardian report and check 35 m, 7 m, the date, the graffiti and the Isis reading before voicing.",
-  "The caution beats say the graffiti is 'still unread' and that there is no published study. That was true in December 2025 as remembered. A GreekReporter piece with 2026/12/06 in its URL turned up in search: it may be a reprint, or it may report something newer. If the graffiti has since been read or a study has appeared, beats 5 and 6 must change.",
-  "'Party boat' is the press nickname (Maritime Executive headline); the scholarly term is thalamegos, a cabin boat. Kept out of narration because it is hard to hear.",
-  "'A royal palace stood' on Antirhodos: from Strabo and the IEASM harbour survey, as remembered.",
-  "'Decades after Cleopatra died' depends on the team's dating (first half of the first century CE), which, as remembered, rests partly on the style of the graffiti. If the date moves, the last beat moves.",
-  "'More than 20 rowers' and the depth (about 7 m of water, 1.5 m of sediment) are remembered from the coverage but left out as unchecked.",
-  "Exact day of the announcement not confirmed: coverage is dated 8 and 9 December 2025. The data field says so."
+  "'We found no published study of the boat' is a statement about our search, not proof that none exists. GreekReporter says results from the temple of Isis dig have been published in Oxford; that volume was not opened and could mention the boat.",
+  "The IEASM statement itself was not opened. Everything comes through press reports of it.",
+  "Dating: Smithsonian ties the first century CE date to the graffiti, GreekReporter to the vessel. Live Science calls the boat Ptolemaic (before 30 BCE) in its headline. The script says 'by the team's dating'. If the hull proves older, 'it was never hers' falls.",
+  "The preserved timbers run about 28 m; 35 m is the team's estimate for the whole boat.",
+  "The GreekReporter page dated December 2026 looks like an updated reprint of its December 2025 story, so 'still unread' may be a year old."
  ],
  "overlap": "The catalogue and this batch have other Alexandria and Goddio subjects (Thonis-Heracleion, the Pharos). This film is only about the boat announced in December 2025. No repeated facts."
 }

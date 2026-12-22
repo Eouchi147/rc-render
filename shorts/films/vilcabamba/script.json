@@ -11,37 +11,37 @@
  "narrator": "f",
  "mood": "warm",
  "beats": [
-  {"say": "In {1911|nineteen eleven}, an explorer walked into the last city of the Incas. He looked around, and decided it was not the one."},
+  {"say": "In {1911|nineteen eleven}, an explorer walked into the last city of the Incas. He looked around, left, and later decided it was not the one."},
   {"say": "Vilcabamba. For more than {30|thirty} years after the Spanish took Cusco, Inca kings ruled from here, hidden in hot forest."},
-  {"say": "They even copied their enemy. Roofs of clay tiles, in the Spanish style. Remember the tiles."},
+  {"say": "They even copied their enemy. Some roofs had clay tiles, in the Spanish style. Remember the tiles."},
   {"say": "In {1572|fifteen seventy-two} the Spanish came. The Incas burned the city and fled. The forest took the rest."},
   {"say": "Hiram Bingham came looking. He found Machu Picchu first. Weeks later he stood here, at Espiritu Pampa, saw a few ruins and some tiles, and moved on."},
-  {"say": "In {1964|nineteen sixty-four}, Gene Savoy cut through the forest and found a whole city. The historian John Hemming matched it to Spanish reports. Low. Hot. Tiled."},
+  {"say": "In {1964|nineteen sixty-four}, Gene Savoy cut through the forest and found a whole city. The historian John Hemming matched it to Spanish reports. And the place itself? Low. Hot. Tiled."},
   {"say": "So is Espiritu Pampa the lost Vilcabamba? Established. A tomb found there since shows the Wari people lived here centuries earlier."},
   {"say": "He had the right city under his boots, and a prettier one in his head. What are you walking past?"}
  ],
  "shots": [
   "HERO, works as a thumbnail: thick green forest; the small silhouette of an explorer in a brimmed hat stands among low stone walls wrapped in roots. Hook text huge: 'He found it. Then left.' Badge: Lost and Found. The year 1911 counts in.",
   "Map of southern Peru (span about 4 degrees): three pins. 'Cusco' (the old Inca capital), 'Machu Picchu', and far to the north west, low in the forest, 'Vilcabamba' in the hot colour. Label under it: 'last Inca capital, until 1572'. A dotted retreat line runs from Cusco to Vilcabamba. Figure on screen: 'more than 30 years'.",
-  "One Inca stone building with trapezoid doorway, roofed not with thatch but with curved clay roof tiles. One tile drawn very large beside it, label 'clay roof tiles, Spanish style'. A small marker fixes on the tile ('remember this').",
+  "One Inca stone building with trapezoid doorway, roofed not with thatch but with curved clay roof tiles (only some buildings had them). One tile drawn very large beside it, label 'clay roof tiles, Spanish style'. A small marker fixes on the tile ('remember this').",
   "1572 counts in. Flames run along the tiled roofs, small figures leave to the left; then the forest closes over the walls from both sides (a green wipe), leaving only a few stones showing.",
-  "Route on the map: a line from 'Machu Picchu, July 1911' (drawn bright, with a little star) on to 'Espíritu Pampa, August 1911'. At the end of the line a small notebook page with a sketch of two walls and three roof tiles, and a pencil cross through it: 'not it'.",
-  "1964 counts in. A blade cuts a diagonal through the green and the plan of a whole city spreads out from the cut, building after building. Beside it a checklist headed 'Spanish reports': 'low', 'hot', 'tiled roofs', each ticked as it is said. Names: 'Gene Savoy, 1964', 'John Hemming, historian'.",
+  "Route on the map: a line from 'Machu Picchu, July 1911' (drawn bright, with a little star) on to 'Espíritu Pampa, weeks later'. At the end of the line a small notebook page with a sketch of two walls and three roof tiles, and a pencil cross through it: 'not it'.",
+  "1964 counts in. A blade cuts a diagonal through the green and the plan of a whole city spreads out from the cut, building after building. Then John Hemming, 'matched it to Spanish reports', and a checklist headed 'The place itself': 'low', 'hot', 'tiled', each ticked as it is said. Names: 'Gene Savoy, 1964', 'John Hemming, historian'.",
   "Verdict ladder: Established. Question line: 'Is Espíritu Pampa the lost Vilcabamba?' Sub line: 'And a Wari tomb shows people lived here centuries before the Incas.'",
   "Last image: boot prints crossing a forest floor where curved roof tiles lie half buried under leaves. Closing question card: 'What are you walking past?'"
  ],
- "geo": {"lat": -12.9, "lon": -73.21, "label": "Vilcabamba (Espíritu Pampa)", "region": "Cusco region, Peru"},
+ "geo": {"lat": -12.904, "lon": -73.203, "label": "Vilcabamba (Espíritu Pampa)", "region": "Cusco region, Peru"},
  "data": {
   "year_lost": 1572,
   "first_visit": 1911,
   "year_found": 1964,
-  "years_ruled": "more than 30 (the Inca court in Vilcabamba, 1537 to 1572)",
+  "years_ruled": "more than 30 (the Inca court in Vilcabamba, 1539 to 1572)",
   "pins": [{"name": "Cusco", "lat": -13.53, "lon": -71.97}, {"name": "Machu Picchu", "lat": -13.163, "lon": -72.545}, {"name": "Vilcabamba (Espíritu Pampa)", "lat": -12.9, "lon": -73.21}],
-  "checklist": ["low", "hot", "tiled roofs"],
+  "checklist": ["low", "hot", "tiled"],
   "people": ["Hiram Bingham, 1911", "Gene Savoy, 1964", "John Hemming, historian"]
  },
- "caption": "In 1911 Hiram Bingham walked into Vilcabamba, the last capital of the Incas, saw a few ruins and some roof tiles, and moved on. He had just found Machu Picchu and took that for the lost city. Gene Savoy came back in 1964 and found a whole city under the forest. What are you walking past?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "caption": "In 1911 Hiram Bingham walked into Vilcabamba, the last capital of the Incas, saw a few ruins and some roof tiles, and moved on. He later gave the title to Machu Picchu instead. Gene Savoy followed in 1964 and found a whole city under the forest. What are you walking past?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#Inca #Peru #LostCity #Archaeology #WeighItYourself",
- "sources": "John Hemming, The Conquest of the Incas (1970) · Hiram Bingham, Lost City of the Incas (1948) · Gene Savoy, Antisuyo (1970) · Ministerio de Cultura del Perú",
+ "sources": "Hiram Bingham, Inca Land (1922) · John Hemming, The Conquest of the Incas (1970) · Voices from Vilcabamba, University Press of Colorado · American Heritage, Raiders of the Lost City · Dawn, 2011",
  "say_as": {"Wari": "Wah-ree"}
 }
