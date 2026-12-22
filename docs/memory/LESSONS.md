@@ -21,3 +21,9 @@ L7 · 22 Dec 2026 · A film's last word ("guess") lost its soft ending to the tr
 L8 · 22 Dec 2026 · While applying the Palestine rule, a cited paper's real title (Galili et al. 1993) was reworded in the Atlantis source list. Rule: never reword a citation; keep the title exact, or name only the author, year and journal.
 
 L9 · 22 Dec 2026 · Runs failed in several batches at the install step: a slow mirror, then `timeout sudo sh -c apt-get` stopped the shell and left apt-get holding the lock, so every retry failed. ubuntu-latest also moved to 26.04, which Playwright 1.56 does not know. Rule: install with shorts/tools/apt.sh, pin ubuntu-24.04, and end an install step with a check that the program is there.
+
+L10 · 22 Dec 2026 · Two job files in one push started only the last one (voices and renders alike). Rule: one job file per push.
+
+L11 · 22 Dec 2026 · All batches share the free voice models' 1,000 requests a day; 14 of 24 films failed when they ran out at about 21:08 UTC. Rule: queue voices early in the UTC day, and after the limit wait for 00:00 UTC instead of retrying.
+
+L12 · 22 Dec 2026 · Two batches made the same four topics, seen only when both were rendered. Rule: compare the topic list with every other batch's branch before writing, not only with the published films.

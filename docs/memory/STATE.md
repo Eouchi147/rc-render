@@ -22,6 +22,12 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 - narrators/: the three narrators the owner picked on 6 Dec 2026 (A, D, F, free OpenRouter models). The secret OPENROUTER_API_KEY is not in this repo, so takes come from KINOFORGE's voice lane (D8).
 - assets/ finds pictures on Commons (public domain, CC0, CC BY; no share-alike), research/ reads public view counts.
 
+## Daily life and quizzes, 22.01 to 22.100 (added 22 Dec 2026)
+
+- 100 shorts on branch claude/project-thread-n0vlhp: shorts/films/<id>/, own look in shorts/engine-quiz/, guide shorts/b22/README.md, sources shorts/b22/s_<film>.py. All written, drawn and looked at.
+- 22 Dec 2026, 22:40 UTC: 59 have voices, 22.01 to 22.26 are rendered and checked (59.7 to 72.6 s, 30 to 54 MB, -15.0 to -14.3 LUFS), jobs b22-02 and b22-03 are rendering, 41 wait for a voice. Output in the draft release rc-shorts. Not approved by the owner.
+- shorts/tools/review.py builds the review page from the finished films.
+
 ## Not verified on 17 Nov
 
 - The runner queue and the latest runs.
