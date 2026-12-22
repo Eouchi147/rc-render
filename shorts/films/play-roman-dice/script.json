@@ -14,7 +14,7 @@
    "say": "Roman dice are a mess. Squashed, stretched, lopsided. And Romans gambled with them."
   },
   {
-   "say": "A team measured {28|twenty-eight} of them, dug up in the Netherlands. {24|Twenty-four} were visibly off. On the worst, one side was half as long again as another."
+   "say": "A team measured {28|twenty-eight}, dug up in the Netherlands. {24|Twenty-four} were visibly off. On the worst, one side was half as long again as another."
   },
   {
    "say": "So why? Is it A, to cheat? B, nobody cared? Or C, clumsy tools?"
@@ -26,44 +26,44 @@
    "say": "B. Nobody cared. If it were cheating, the crooked dice would be a type of their own. They are not. They run from nearly square to hopeless."
   },
   {
-   "say": "One pattern did show up. On the flat ones, the one and the six tend to sit on the big faces. So the team gave blank lopsided dice to {23|twenty-three} students. Most did the same."
+   "say": "One pattern did show up. On flat dice, the one and the six tend to sit on the big faces. So the team had students mark blank dice. On the usual layout, the six went big {63|sixty-three} times out of {72|seventy-two}."
   },
   {
-   "say": "Six dots need room. That is habit, not a trick. And to a Roman, a throw was not chance. It was fate."
+   "say": "Six dots need room. That is habit, not a trick. And to a Roman, the gods decided the throw."
   },
   {
    "say": "So, nobody cared? Plausible. We can measure the dice. We cannot ask the makers."
   },
   {
-   "say": "The mathematics of chance only arrived in {1654|sixteen fifty-four}. Until then, the gods rolled. Would you bet on a wonky die?"
+   "say": "The mathematics of chance took shape in {1654|sixteen fifty-four}. In Rome, the gods rolled. Would you bet on a wonky die?"
   }
  ],
- "caption": "Roman dice are squashed, stretched and lopsided: 24 of the 28 measured in one study were visibly off. Cheating, clumsy tools, or did nobody care? To a Roman a throw was fate, not chance. Would you bet on a wonky die?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "caption": "Roman dice are squashed, stretched and lopsided: 24 of the 28 measured in one study were visibly off. Cheating, clumsy tools, or did nobody care? To a Roman, the gods decided the throw. Would you bet on a wonky die?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#AncientRome #Dice #Archaeology #BoardGames #WeighItYourself",
  "sources": "Eerkens & de Voogt 2022, Archaeological and Anthropological Sciences 14:134 (doi:10.1007/s12520-022-01599-y)",
  "checks": [
   {
-   "claim": "28 Roman-period dice from 13 sites in the Netherlands; 24 visibly non-cubic; on the worst the longest side is over 50% larger",
+   "claim": "28 Roman-period dice from 13 sites in the Netherlands, 8 to 17 mm, 21 of them bone or antler; 24 visibly non-cubic; on the worst the longest side is over 50% larger",
    "source": "https://link.springer.com/article/10.1007/s12520-022-01599-y",
-   "quote": "28 securely dated Roman-period dice from 13 sites in the modern-day Netherlands / 24 of 28 dice were visibly non-cubic / In extreme cases the longest side was over 50% larger"
+   "quote": "we measured a sample of 28 securely dated Roman-period dice that have been found across 13 sites in the Netherlands / the majority (24 of the 28) are visibly non-cubic / In extreme cases, the longest side is over 50% larger than the shortest side"
   },
   {
-   "claim": "Not cheating and not a type of their own: a continuous spread; 1 and 6 on the most favoured sides of 10 of 17 flattened dice",
+   "claim": "Not cheating and not a type of their own: a continuous spread; the shape was not seen as essential",
    "source": "https://link.springer.com/article/10.1007/s12520-022-01599-y",
-   "quote": "a more-or-less continuous distribution with no clear bi- or tri-modal grouping / Of 17 flattened dice, 10 had 1 and 6 opposite each other on the most-favored sides / not intentional cheating and not a distinct die type"
+   "quote": "asymmetrical dice were not intentionally produced to manipulate die rolls / die shape varies along a continuum, with no clear divisions in shape type / Conformity to a true symmetrical cube was not perceived as essential to die function"
   },
   {
-   "claim": "23 students given blank dice put the 6 on one of the two largest faces on 63 of 72 dice",
+   "claim": "1 and 6 on the most favoured sides of 10 of 17 flattened dice; students given blank dice put the 6 on one of the two largest faces on 63 of the 72 dice whose opposite sides add to seven (the layout of most Roman dice)",
    "source": "https://link.springer.com/article/10.1007/s12520-022-01599-y",
-   "quote": "23 psychology majors / Of the 72 dice made in the Sevens configuration, 63 (87.5%) had the 6 on one of the two largest faces"
+   "quote": "of the 17 flattened dice, 10 have the 1 and 6 pips opposite one another on sides that are most favored to be rolled / 63 (87.5%) had the 6 on one of the two largest sides / This so-called Sevens configuration is also found on most Roman dice"
   },
   {
-   "claim": "Romans put a throw down to fate, and the makers were saving themselves trouble, not cheating",
-   "source": "https://phys.org/news/2022-08-early-romans-lopsided-dice.html",
-   "quote": "probably not cheating but trying to make life easier for themselves / they believed random events such as dice throws were governed by the fates"
+   "claim": "Six dots need room; Romans put a throw down to the gods",
+   "source": "https://link.springer.com/article/10.1007/s12520-022-01599-y",
+   "quote": "a perceived need to reserve a larger surface to fit all the dots of a 6 / Romans generally believed that the outcome of die rolls was influenced by the will of supernatural entities, or gods"
   },
   {
-   "claim": "The mathematics of chance dates from the Pascal and Fermat letters of 1654",
+   "claim": "The mathematics of chance took shape in the Pascal and Fermat letters of 1654",
    "source": "https://www.aps.org/apsnews/2009/07/pascal-letters-fermat-points",
    "quote": "The letters between Pascal and Fermat date from 1654 / laid the foundation for modern probability theory"
   }
