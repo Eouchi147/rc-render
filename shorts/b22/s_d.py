@@ -27,7 +27,7 @@ film("first-cleopatra-pyramid", 13, "Which Came First?", "Cleopatra Is Closer to
  "Think about it. Pharaohs, pyramids, Cleopatra: one long ancient world. And then a rocket, in {1969|nineteen sixty-nine}.",
  "Is it A, the pyramid? Or B, the Moon?",
  "Three. Two. One.",
- "B. The Moon. And it is not even close.",
+ "B. The Moon. By about {500|five hundred} years.",
  "The Great Pyramid was finished around {2560|twenty-five sixty} BCE. Cleopatra was born in {69|sixty-nine} BCE. That is a gap of about {2,500|two and a half thousand} years.",
  "She died in {30|thirty} BCE. From there to Apollo {11|eleven}, in {1969|nineteen sixty-nine}: about {2,000|two thousand} years.",
  "So the pyramid was older to Cleopatra than Cleopatra is to us. To her, it was already ancient history.",
