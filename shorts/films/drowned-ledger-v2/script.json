@@ -1,0 +1,43 @@
+{
+ "id": "drowned-ledger-v2",
+ "code": "04.10",
+ "series": "Drowned Worlds",
+ "title": "Drowned Worlds: The Ledger",
+ "hook": "Nine places under the sea. Nine verdicts.",
+ "claim": "What stands, what waits, and what the sea never hid?",
+ "verdict": "Mixed record",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Nine places under the sea, or said to be. One question for each: is it real?"
+  },
+  {
+   "say": "The drowned coasts. A village off Palestine, a stone wall in the Baltic. Important sites out there? Plausible."
+  },
+  {
+   "say": "The eye of the Sahara, as Atlantis? Ruled out. It is eight times too big, and natural rock. The Bimini road? Ruled out. It is beach rock, cracked in place."
+  },
+  {
+   "say": "Australia. Old stories say the sea came in, and the deeper the land, the older the drowning. Memories more than seven thousand years old? Plausible."
+  },
+  {
+   "say": "Yonaguni, Japan. Giant steps in the sea. Carved by people? Open. The dry cliffs next door have the same shapes."
+  },
+  {
+   "say": "A lost Ice Age civilisation? Krishna's golden city off Dwarka? A bridge built by an army, from India to Sri Lanka? Nobody has dug up the evidence. Not yet."
+  },
+  {
+   "say": "And Atlantis itself? Ruled out. There is one source, Plato. And the ocean floor has no room for a continent."
+  },
+  {
+   "say": "So, the whole ledger: mixed record. The drowned world is real. Where a lost city was tested, it turned out to be rock. Where it was not, somebody still has to dive."
+  }
+ ],
+ "caption": "Nine places under the sea, nine verdicts: what is plausible, what is still open, and what is ruled out, from the drowned coasts to Atlantis.\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Atlantis #Underwater #Yonaguni #Archaeology #WeighItYourself",
+ "sources": "Geersen et al. 2024, PNAS (doi:10.1073/pnas.2312008121) · Nunn & Reid 2016, Australian Geographer (doi:10.1080/00049182.2015.1077539) · Matton & Jébrak 2014, Journal of African Earth Sciences · Every source in the nine case files of Drowned Worlds",
+ "say_as": {
+  "Yonaguni": "Yo-na-goony"
+ }
+}

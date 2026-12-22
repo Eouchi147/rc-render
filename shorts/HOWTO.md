@@ -14,6 +14,7 @@ beats [{"say": ...}], caption, hashtags, sources. Optional: `say_as` {"Sceptics"
 - Beats: 7 to 9, 150 to 175 words in all gives 58 to 65 s. Short sentences. The first beat is the hook, the last one stays with you.
 - `{1837|eighteen thirty-seven}`: shown | spoken. Every number and year needs it. No em dash, no en dash, no "...".
 - One beat says the verdict in words: "Strong evidence." The ladder: Open question, Awaiting discovery, Mixed record, Plausible, Strong evidence, Established.
+- The land around Jerusalem is Palestine, never Israel, in words, captions and on maps (owner, 22 Dec 2026).
 - Facts come from the original study or a museum, not from the site's daily posts. Put DOIs in `sources` and check that each one resolves.
 
 ## 2. Pictures (optional; drawn films work well)
@@ -50,3 +51,6 @@ all at once on the runners. Then `python3 shorts/tools/final.py <id> ...`: lengt
 Copy `shorts/engine/` to `shorts/engine-<name>/` and set `"engine": "engine-<name>"` in script.json. The page must offer `boot(FILM, timeline, picsUrl, credits)`
 returning {duration, miss, events, scenes} and `seek(t)`, which draws any moment on its own. For 16:9 or 4:5 set `size` and change the sizes in page.html, kit.js (W, H, svg viewBox, verdict, lockup).
 Keep the closing lockup at the last word's end + 0.55 s: the music's last chord lands there. thin.mjs knows the vertical look only.
+
+## 8. After the owner approves
+Push `shorts/publish/<name>.json` {"films": [...], "approved": "date, by the owner"}: it copies the films to the release `films`. Then add their entries to studio/plan.json in residual-continuum. Never before the approval.
