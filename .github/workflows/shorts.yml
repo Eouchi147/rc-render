@@ -15,6 +15,8 @@ jobs:
         with: {fetch-depth: 2}
       - id: p
         run: |
+          # a merge brings in other branches' job files: they already ran there, so a merge commit starts nothing
+          if git rev-parse -q --verify HEAD^2 > /dev/null; then echo 'merge commit: nothing to run'; echo 'ids=[]' >> "$GITHUB_OUTPUT"; exit 0; fi
           f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- shorts/jobs/ | grep '\.json$' | tail -1); echo "$f"
           python3 -c "import json,sys;j=json.load(open(sys.argv[1]));print('ids='+json.dumps(j['films']));print('voice='+str(j.get('voice',False)).lower())" "$f" >> "$GITHUB_OUTPUT"
       - env: {GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
@@ -32,6 +34,7 @@ jobs:
           rm -rf .git; du -sh .
   film:
     needs: plan
+    if: needs.plan.outputs.ids != '[]'
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     strategy: {fail-fast: false, matrix: {id: '${{ fromJSON(needs.plan.outputs.ids) }}'}}
