@@ -1,0 +1,74 @@
+{
+ "id": "words-oldest-joke",
+ "code": "22.79",
+ "series": "In Their Own Words",
+ "engine": "engine-quiz",
+ "title": "The Oldest Joke in the World Is Rude",
+ "hook": "Guess the punchline of a joke nearly 4,000 years old.",
+ "claim": "Is this Sumerian line really the oldest joke in the world?",
+ "verdict": "Mixed record",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "They call this the oldest joke in the world. It is nearly {4,000|four thousand} years old. Can you guess the punchline?"
+  },
+  {
+   "say": "It comes from Sumer, now southern Iraq, pressed into clay around {1900 BCE|nineteen hundred B C E}. Ready? Here is the set-up."
+  },
+  {
+   "say": "Something that has never happened since time began: a young woman did not do this in her husband's lap."
+  },
+  {
+   "say": "Did not what? A, laugh? B, fall asleep? Or C, fart?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. Fart. A young woman did not fart in her husband's lap. Never happened, says the joke. Not once."
+  },
+  {
+   "say": "Who gave it the crown? In {2008|two thousand and eight}, a British comedy channel asked the University of Wolverhampton. Their test: a set-up, then a punchline."
+  },
+  {
+   "say": "But the line survives as a proverb. And jokes told aloud, long before writing, left no trace."
+  },
+  {
+   "say": "The oldest joke? Mixed record. The words are real. The crown is shaky."
+  },
+  {
+   "say": "Second place was a joke about a pharaoh. So, what is the oldest joke your family still tells?"
+  }
+ ],
+ "caption": "A Sumerian one liner about a young wife is often called the oldest joke in the world. It was crowned in 2008, in a study paid for by a comedy channel, and it survives as a proverb. What is the oldest joke your family still tells?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Sumer #Mesopotamia #HistoryOfComedy #History #WeighItYourself",
+ "sources": "University of Wolverhampton, 1 August 2008, The world's ten oldest jokes revealed (Paul McDonald, for the TV channel Dave)",
+ "checks": [
+  {
+   "claim": "The oldest joke of the study is a Sumerian proverb of 1900 BC, perhaps as old as 2300 BC",
+   "source": "https://wlv.ac.uk/news-and-events/latest-news/2008/august-2008/the-worlds-ten-oldest-jokes-revealed.php",
+   "quote": "an ancient Sumerian proverb from 1900 BC about a young woman not farting in her husband's lap; it may date to 2,300 BC (the reader's summary)"
+  },
+  {
+   "claim": "Commissioned by the TV channel Dave; led by Dr Paul McDonald, University of Wolverhampton, 2008",
+   "source": "https://wlv.ac.uk/news-and-events/latest-news/2008/august-2008/the-worlds-ten-oldest-jokes-revealed.php",
+   "quote": "The study was commissioned for Dave, for a night of stand-up on Live at the Apollo on Saturday 2 August 2008 (the reader's summary)"
+  },
+  {
+   "claim": "The test for a joke: a set-up and a punchline",
+   "source": "https://wlv.ac.uk/news-and-events/latest-news/2008/august-2008/the-worlds-ten-oldest-jokes-revealed.php",
+   "quote": "a clear set-up and punch line structure"
+  },
+  {
+   "claim": "Second place: a joke about a pharaoh, 1600 BC, Westcar Papyrus",
+   "source": "https://wlv.ac.uk/news-and-events/latest-news/2008/august-2008/the-worlds-ten-oldest-jokes-revealed.php",
+   "quote": "A pharaoh joke from 1600 BC, featured on the Westcar Papyrus (the reader's summary)"
+  }
+ ],
+ "say_as": {
+  "Sumer": "Soomer",
+  "Sumerian": "Soomerian"
+ },
+ "ask": "What is the oldest joke your family still tells?"
+}
