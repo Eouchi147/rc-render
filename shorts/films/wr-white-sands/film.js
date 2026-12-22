@@ -1,0 +1,21 @@
+// 9. Out With a Child, Back Alone
+const FILM = () => {
+  const flats = { set: 'land', kind: ['mountains', 'plain', 'plain'], n: 3, amp: .55, hz: 830, gy: 1060 };
+  const W1 = { wear: 'tunic', c1: '#8a6240', skin: '#8a5a3c', hair: 'long', lit: .6 };
+  const mud = (o = {}) => ({ set: 'desk', plain: 1, wood: '#8d8878', light: [560, 620, 1050], ...o });
+  const pale = { c: '#f2e4c6', li: '#ffffff', ea: .42 };
+  const ink = { c: '#1c1a16', li: '#f6ecd2' };
+  return { photo: { src: 'wr/whitesands', pos: [.5, .5], note: 'fossil footprints at White Sands' }, scenes: [
+    { b: 0, ...mud({ grade: 'dawn' }), cam: 'in', focus: [560, 800], front: (c, lt, t) => { trail(c, [200, 1160], [470, 900], 2, 200, 230, 1, ink); const u = cl((t - ref('@slips', { b: 0 })) / .35), w = E.io(cl((t - ref('@twists', { b: 0 })) / .5)); if (u > 0) { c.fillStyle = `rgba(28,26,22,${.42 * u})`; c.beginPath(); c.ellipse(590, 760, 60 + 14 * w, 170 * u, .62, 0, TAU); c.fill(); foot(c, 600 + 20 * w, 740 - 30 * w, 300, 28 + 26 * w, { ...ink, e: u }); } const p = cl((t - ref('@pushes', { b: 0 })) / .3); if (p > 0) foot(c, 850, 520, 290, 42, { ...ink, e: p, f: -1 }); } },
+    { b: 1, ...flats, grade: 'dawn', sun: [820, 700, 40], cam: 'left', slug: ['White Sands, New Mexico', 'more than 10,000 years ago'], items: [['mammoth', { x: 830, y: 990, h: 110, v: -8, d: .5 }], ['woman', { x: 300, y: 1130, h: 400, p: 'walk', hold: 'child', v: 26, ...W1 }]], glow: [] },
+    { b: 2, ...mud({ grade: 'day' }), cam: 'down', front: both((c, lt, t) => { const e = cl(lt / 4); trail(c, [330, 1250], [560, 330], 13, 92, 66, e, ink); const k = cl((t - ref('@tiny', { b: 2 })) / 1.6); [[650, 1010, 1], [664, 720, 4], [690, 470, 7]].forEach(([x, y, d]) => { for (let i = 0; i < 4; i++) foot(c, x + (i % 2) * 26, y - i * 42, 36, 12, { ...ink, f: i % 2 ? 1 : -1, e: cl(k * 10 - d - i * .5) }); }); }, count('@half', 2, 1.5, { dec: 1, post: ' km', y: 420, x: 64, size: 130, lead: .2 })) },
+    { b: 3, ...flats, grade: 'dusk', sun: [250, 760, 46], cam: 'in', focus: [520, 980], items: [['woman', { x: 480, y: 1140, h: 520, p: 'stoop', p2: 'walk', on: '@up', hold: 'child', sp: .7, ...W1 }]], mid: (c, lt) => trail(c, [80, 1170], [430, 1150], 5, 60, 64, 1, { ...pale, sq: .4 }) },
+    { b: 4, ...flats, grade: 'desert', sun: [760, 520, 44], cam: 'right', fx: 'dust', mid: c => trail(c, [240, 1290], [560, 1030], 11, 90, 26, 1, { ...pale, sq: .5 }), items: [['woman', { x: 570, y: 1010, h: 60, p: 'walk', to: [600, 985], dur: 3, ...W1, d: .72, out: '@Hours' }], ['mammoth', { x: 1150, y: 1170, h: 460, v: 0, to: [470, 1170], go: '@Hours', dur: 5, f: -1, lit: .8, d: .86 }]] },
+    { b: 5, ...flats, grade: 'dusk', sun: [240, 740, 46], cam: 'in', focus: [560, 950], mid: c => trail(c, [140, 1230], [520, 1140], 7, 80, 60, 1, { ...pale, sq: .45 }), items: [['sloth', { x: 1000, y: 1180, h: 440, f: -1, to: [640, 1180], dur: 2.6, rise: '@rearing', lit: .7 }]] },
+    { b: 6, ...flats, grade: 'day', sun: [820, 560, 44], cam: 'left', items: [['woman', { x: 780, y: 1130, h: 420, f: -1, p: 'walk', v: -30, ...W1 }]], mid: c => trail(c, [1060, 1160], [820, 1150], 4, 60, 60, 1, { ...pale, sq: .4 }) },
+    { b: 6, at: '@across-0.2', ...mud({ grade: 'dawn' }), cam: 'in', focus: [540, 760], front: (c, lt, t) => { foot(c, 540, 760, 620, 0, { k: 'm', c: '#1c1a16', li: '#f6ecd2', e: .9 }); const e = cl((t - ref('@mammoth\'s-0.2', { b: 6 })) / .3); foot(c, 700, 640, 270, -160, { ...ink, e }); foot(c, 420, 1080, 250, -164, { ...ink, f: -1, e: cl(e * 2 - .6) }); } },
+    { b: 7, set: 'record', grade: 'night', bg: { ...flats, grade: 'night', moon: [780, 420, 36], stars: 1 } },
+    { b: 7, at: '@427-0.4', ...mud({ grade: 'cold' }), cam: 'down', front: both((c, lt) => { const e = cl(lt / 2.4); [[300, 420], [560, 700], [820, 980]].forEach(([x0, x1], j) => trail(c, [x0 - 60, 1280], [x0 + 130, 560], 10, 84, 60, cl(e * 1.6 - j * .25), { c: '#a8d8f0', li: '#ffffff', ea: .55 })); }, count('@427', 7, 427, { size: 190, sub: 'HUMAN PRINTS' })) },
+    { b: 8, set: 'land', kind: ['mountains', 'dunes', 'plain'], n: 3, amp: .5, hz: 830, gy: 1060, grade: 'day', sun: [250, 520, 40], cam: 'in', focus: [520, 1000], mid: (c, lt, t) => trail(c, [230, 1300], [620, 1040], 12, 96, 22, 1, { ...pale, sq: .5, ea: .06 + .5 * cl((t - ref('@visible', { b: 8 })) / 1.4) }) },
+    finish(8, 'dawn', { at: '@Where-0.4' }) ] };
+};
