@@ -1,0 +1,30 @@
+# assets.yml with the patient finder (assets/findr.py), for busy hours. Push assets/rjobs/<name>.json: {"per": 4, "topics": {"titanic": ["Titanic 1912 photograph", ...]}}.
+# One runner per topic (Commons answers 429 to a busy address). Each topic lands in the release rc-assets as pics_<topic>.tgz.
+name: assets-r
+on:
+  push: {paths: ['assets/rjobs/*.json']}
+permissions: {contents: write}
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: {topics: '${{ steps.p.outputs.topics }}', file: '${{ steps.p.outputs.file }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - id: p
+        run: |
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- assets/rjobs/ | grep '\.json$' | tail -1); echo "file=$f" >> "$GITHUB_OUTPUT"
+          python3 -c "import json,sys;print('topics='+json.dumps(list(json.load(open(sys.argv[1]))['topics'])))" "$f" >> "$GITHUB_OUTPUT"
+  fetch:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy: {fail-fast: false, max-parallel: 5, matrix: {topic: '${{ fromJSON(needs.plan.outputs.topics) }}'}}
+    env: {T: '${{ matrix.topic }}', JOB: '${{ needs.plan.outputs.file }}', GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - run: for k in 1 2 3; do timeout 150 sudo sh -c 'apt-get update -qq && apt-get install -y -qq imagemagick > /dev/null' && break; done
+      - run: python3 assets/findr.py "$JOB" out "$T"
+      - run: |
+          mv out/meta.json "out/meta_$T.json"; tar czf "pics_$T.tgz" -C out .
+          gh release upload rc-assets "pics_$T.tgz" --clobber
