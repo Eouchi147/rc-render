@@ -1,0 +1,46 @@
+{
+ "id": "olmec-heads",
+ "code": "19.77",
+ "series": "What Is It?",
+ "title": "Who Are These Giant Stone Faces?",
+ "hook": "Seventeen heads. No bodies.",
+ "claim": "Are the giant Olmec heads portraits of real rulers?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Seventeen giant heads, found in the jungle of Mexico. No necks. No bodies. And they never had any."
+  },
+  {
+   "say": "The Olmecs carved them about three thousand years ago. The biggest is taller than a door, and weighs around {40|forty} tonnes."
+  },
+  {
+   "say": "Look at the faces. No two are the same. One frowns. One almost smiles. Each has its own sign on the headdress."
+  },
+  {
+   "say": "So these are not gods. They look like people. Rulers, most likely."
+  },
+  {
+   "say": "Now the hard part. The stone comes from the Tuxtla mountains. Some heads ended up {150|a hundred and fifty} kilometres away. No wheels. No horses."
+  },
+  {
+   "say": "On rollers? On rafts, down the rivers? The honest answer: nobody knows."
+  },
+  {
+   "say": "And here is a twist. At least two of the heads used to be thrones. The king's seat became the king's face."
+  },
+  {
+   "say": "Portraits of rulers? Strong evidence. But their names are gone. If your face lasted three thousand years, and your name did not, would you be happy?"
+  }
+ ],
+ "caption": "Seventeen giant stone heads, carved in Mexico about 3,000 years ago, and every face is different. Some were thrones first: the king's seat became the king's face. If your face lasted 3,000 years and your name did not, would you be happy?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Olmec #Mexico #Archaeology #Mystery #WeighItYourself",
+ "sources": "Diehl 2004, The Olmecs · Porter 1989 on recarved thrones, Research Reports on Ancient Maya Writing 23",
+ "engine": "engine-19",
+ "say_as": {
+  "Olmecs": "Ol-mecks",
+  "Olmec": "Ol-meck",
+  "Tuxtla": "Toosht-lah"
+ }
+}

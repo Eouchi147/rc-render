@@ -1,0 +1,47 @@
+{
+ "id": "maya-blue",
+ "code": "19.55",
+ "series": "Lost Recipe",
+ "title": "The Blue That Nothing Can Destroy",
+ "hook": "Acid can't kill it. Time can't either.",
+ "claim": "Was the famous Maya blue made by heating indigo, clay and incense together?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Pour acid on this blue. Nothing. Leave it in the jungle for a thousand years. Still blue. The Maya knew a secret about colour."
+  },
+  {
+   "say": "Blue from plants fades. Indigo, the blue of your jeans, washes out in the sun. This one does not."
+  },
+  {
+   "say": "In {1904|nineteen oh four}, a small bowl came out of the sacred well at Chichén Itzá, in Mexico. It sat in a museum for a century."
+  },
+  {
+   "say": "Then somebody looked properly. In the bowl were lumps of incense. And in the incense, specks of white clay, and blue."
+  },
+  {
+   "say": "There was the recipe. Indigo leaf. A rare white clay. Heat them gently with burning incense, and the blue slips inside the clay, and locks."
+  },
+  {
+   "say": "And why so much of it? At the bottom of the well lies a layer of blue mud, more than four metres deep."
+  },
+  {
+   "say": "It washed off the offerings. Pots, and people too, painted blue for Chaak, the god of rain."
+  },
+  {
+   "say": "Cooked in incense? Strong evidence. A colour made for a god, and it outlived his temple. What colour will we leave behind?"
+  }
+ ],
+ "caption": "Acid, sun, a thousand years of jungle: nothing kills Maya blue. The recipe was hiding in a small bowl that sat in a museum for a century: indigo, white clay and burning incense. It was made for the god of rain. What colour will we leave behind?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Maya #Blue #Mexico #LostRecipe #WeighItYourself",
+ "sources": "Arnold et al. 2008, Antiquity 82 · Field Museum, Chicago",
+ "engine": "engine-19",
+ "say_as": {
+  "Chichén": "Chee-chen",
+  "Itzá": "Eet-sah",
+  "Chaak": "Chahk",
+  "Maya": "My-uh"
+ }
+}

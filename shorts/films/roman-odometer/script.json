@@ -1,0 +1,45 @@
+{
+ "id": "roman-odometer",
+ "code": "19.58",
+ "series": "How It Worked",
+ "title": "The Cart That Counted Its Own Miles",
+ "hook": "One pebble. One mile.",
+ "claim": "Did the Romans have a cart that counted the miles by dropping pebbles?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Your car counts the miles. So did a Roman cart. With pebbles."
+  },
+  {
+   "say": "The engineer Vitruvius wrote down the design about two thousand years ago. It is simple, and it is brilliant."
+  },
+  {
+   "say": "One. The wheel is four Roman feet across. Four hundred turns make exactly one Roman mile."
+  },
+  {
+   "say": "Two. On the axle is a single peg. Each turn, it pushes a big gear along by one tooth. That gear has four hundred teeth."
+  },
+  {
+   "say": "Three. So after one mile, the big gear has gone round once. It nudges the next wheel, a hole lines up, and a pebble drops into a bronze box. Clack."
+  },
+  {
+   "say": "At the end of the day, open the box and count. That is how far you came."
+  },
+  {
+   "say": "Leonardo da Vinci tried to make it work, and could not. But in {1981|nineteen eighty-one}, a Dutch engineer built one, with pointed teeth. It worked."
+  },
+  {
+   "say": "Did a Roman ever ride in it? Plausible. We have the words, but no cart. How many pebbles was your trip today?"
+  }
+ ],
+ "caption": "A Roman mile was 400 turns of the wheel. So Vitruvius described a cart that dropped one pebble in a box for every mile. Leonardo could not make it work. In 1981 a Dutch engineer did. How many pebbles was your trip today?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Rome #Engineering #Vitruvius #HowItWorked #WeighItYourself",
+ "sources": "Vitruvius, On Architecture 10.9 · Sleeswyk 1981, Scientific American 245",
+ "engine": "engine-19",
+ "say_as": {
+  "Vitruvius": "Vih-troo-vee-us",
+  "Leonardo": "Lee-oh-nar-doh"
+ }
+}

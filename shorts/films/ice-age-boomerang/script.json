@@ -1,0 +1,44 @@
+{
+ "id": "ice-age-boomerang",
+ "code": "19.66",
+ "series": "What Is It?",
+ "title": "The 40,000-Year-Old Boomerang From Poland",
+ "hook": "Not wood. Not Australia.",
+ "claim": "Is a curved mammoth tusk from a Polish cave a boomerang about 40,000 years old?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This is a boomerang. It is not from Australia. It is not made of wood. And it may be the oldest one ever found."
+  },
+  {
+   "say": "It is {72|seventy-two} centimetres of mammoth tusk. Somebody split it, and shaved it into a wing: one side round, one side flat."
+  },
+  {
+   "say": "It lay in Obłazowa Cave, in the south of Poland. Inside a ring of stones. Beside it, a human thumb bone."
+  },
+  {
+   "say": "How old? In {2025|twenty twenty-five}, scientists dated the bones around it. Between {39,000|thirty-nine thousand} and {42,000|forty-two thousand} years."
+  },
+  {
+   "say": "That is the ice age. Outside, there were real mammoths."
+  },
+  {
+   "say": "Would it come back? No. Most boomerangs do not. This is the hunting kind: it flies straight, and it hits hard."
+  },
+  {
+   "say": "Or was it ever thrown? It has scratched lines, and traces of red paint. It looks loved, not lost."
+  },
+  {
+   "say": "A boomerang? Strong evidence, by its shape. A weapon, or something sacred? Why would you put a thumb next to it?"
+  }
+ ],
+ "caption": "A 72 cm boomerang, carved from mammoth tusk, about 40,000 years old. It was found in a Polish cave inside a ring of stones, next to a human thumb bone. It would not come back if you threw it. So why would you put a thumb beside it?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#IceAge #Poland #Boomerang #Mammoth #WeighItYourself",
+ "sources": "Talamo et al. 2025, PLOS ONE 20 · Valde-Nowak et al. 1987, Nature 329",
+ "engine": "engine-19",
+ "say_as": {
+  "Obłazowa": "Ob-wah-zoh-vah"
+ }
+}

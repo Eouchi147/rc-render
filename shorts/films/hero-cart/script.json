@@ -1,0 +1,44 @@
+{
+ "id": "hero-cart",
+ "code": "19.70",
+ "series": "How It Worked",
+ "title": "The Robot You Program With String",
+ "hook": "Code. Before electricity.",
+ "claim": "Did Hero of Alexandria describe a self-driving cart programmed with string?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This little cart drives itself. Forward, stop, turn, back. It has no battery and no chip. Its program is a piece of string."
+  },
+  {
+   "say": "Hero of Alexandria, in Egypt, wrote down how to build it, almost two thousand years ago."
+  },
+  {
+   "say": "One. The engine. A lead weight sits on a pile of grain. The grain runs out slowly through a hole, and the weight sinks."
+  },
+  {
+   "say": "Two. The weight pulls a string. The string is wound around the axle. So the wheels turn."
+  },
+  {
+   "say": "Three. The code. Put a peg in the axle, and wind the string the other way. Now the cart goes backwards."
+  },
+  {
+   "say": "Leave some string loose, and it waits. Give each back wheel its own string, and it turns corners."
+  },
+  {
+   "say": "It was made for the theatre. It rolled out alone, lit a fire, poured wine, and rolled home."
+  },
+  {
+   "say": "Did he describe it? Established. The book survives, and people have built it. Did anyone call it magic? What would you make it do first?"
+  }
+ ],
+ "caption": "Forward, stop, turn, back: a cart that follows a program made of string and pegs, written down almost 2,000 years ago by Hero of Alexandria. No battery, no chip. What would you make it do first?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Robots #Coding #Alexandria #Greece #WeighItYourself",
+ "sources": "Hero of Alexandria, On Automata-Making · Sharkey 2007, New Scientist 2611",
+ "engine": "engine-19",
+ "say_as": {
+  "Hero": "Heer-oh"
+ }
+}

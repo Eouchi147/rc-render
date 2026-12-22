@@ -1,0 +1,44 @@
+{
+ "id": "benin-walls",
+ "code": "19.60",
+ "series": "Myth Check",
+ "title": "Longer Than the Great Wall of China?",
+ "hook": "The giant earthworks nobody taught you.",
+ "claim": "Were the walls of Benin really about 16,000 kilometres long?",
+ "verdict": "Mixed record",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Have you heard of the walls of Benin? In {1974|nineteen seventy-four}, they went into the Guinness book as the largest earthworks ever made before machines."
+  },
+  {
+   "say": "They stand in southern Nigeria. Not one wall, but a giant web: ditches and banks around a royal city and hundreds of villages."
+  },
+  {
+   "say": "At the city, from the bottom of the ditch to the top of the bank, it was about {17|seventeen} metres. A building of five floors."
+  },
+  {
+   "say": "Then comes the famous number. One archaeologist, Patrick Darling, walked the forest for years. His guess for all of it: {16,000|sixteen thousand} kilometres."
+  },
+  {
+   "say": "But that is a guess, from the parts he measured. Other experts, like the Metropolitan Museum, say about {1,200|twelve hundred}."
+  },
+  {
+   "say": "And beating the Great Wall? That depends on how you measure both of them."
+  },
+  {
+   "say": "So the length has a mixed record. The achievement does not. All that earth was moved by hand."
+  },
+  {
+   "say": "Much of it has been lost since the nineteen sixties, to houses and roads. Did they teach you this at school?"
+  }
+ ],
+ "caption": "A web of ditches and banks in Nigeria, up to 17 metres from bottom to top, all dug by hand. The famous claim says 16,000 km. The careful answers go from there down to about 1,200. Did anyone teach you about the walls of Benin at school?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Benin #Nigeria #AfricanHistory #MythCheck #WeighItYourself",
+ "sources": "Darling 1984, Archaeology and History in Southern Nigeria · The Met · Guinness Book of Records 1974",
+ "engine": "engine-19",
+ "say_as": {
+  "Benin": "Beh-neen"
+ }
+}

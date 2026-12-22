@@ -1,0 +1,46 @@
+{
+ "id": "moai-hats",
+ "code": "19.54",
+ "series": "How It Worked",
+ "title": "How Do You Put a 12-Tonne Hat on a Statue?",
+ "hook": "No crane. One rope trick.",
+ "claim": "Did islanders roll giant stone hats up a ramp with a rope trick called parbuckling?",
+ "verdict": "Plausible",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Some statues on Easter Island wear a red stone hat. The biggest weighs about twelve tonnes. So how did it get up there?"
+  },
+  {
+   "say": "The hats are called pukao. They were cut from soft red rock, in a different quarry, far from the statues."
+  },
+  {
+   "say": "First, the road. The hat is a cylinder. So they rolled it."
+  },
+  {
+   "say": "Then the hard part: up. One team thinks they built a ramp of earth and stones, right up to the head."
+  },
+  {
+   "say": "Now the trick. Tie a rope at the top, pass it under the hat, and bring it back up. Pull. The hat rolls, and you lift only half its weight."
+  },
+  {
+   "say": "Sailors call this parbuckling. In {2013|twenty thirteen}, it turned a sunken cruise ship upright."
+  },
+  {
+   "say": "By the team's sums, about fifteen people could do it. And one hat still lies at the foot of a slope."
+  },
+  {
+   "say": "Is that how they did it? Plausible. It fits the clues, but nobody has seen the rope. How would you do it?"
+  }
+ ],
+ "caption": "A 12-tonne hat, on top of a statue, on an island with no cranes. One team thinks it took a ramp, a loop of rope and about 15 people. The same trick righted a sunken cruise ship in 2013. How would you get it up there?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#EasterIsland #RapaNui #Moai #Engineering #WeighItYourself",
+ "sources": "Hixon, Lipo, McMorran & Hunt 2018, Journal of Archaeological Science 100",
+ "engine": "engine-19",
+ "say_as": {
+  "pukao": "poo-cow",
+  "moai": "mo-eye",
+  "parbuckling": "par-buckling"
+ }
+}

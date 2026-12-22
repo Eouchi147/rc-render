@@ -1,0 +1,45 @@
+{
+ "id": "flying-throne",
+ "code": "19.82",
+ "series": "Myth Check",
+ "title": "The Throne That Flew to the Ceiling",
+ "hook": "Bow once. Look up. He is gone.",
+ "claim": "Did the emperor in Constantinople have a throne that rose to the ceiling?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "You bow to the emperor. Three times, face on the floor. You look up. And he is on the ceiling."
+  },
+  {
+   "say": "The year is {949|nine forty-nine}. The city is Constantinople. The man on the floor is Liutprand, an ambassador from Italy."
+  },
+  {
+   "say": "He wrote it all down. In front of the throne stood a tree of gilded bronze, full of birds. Each bird sang its own song."
+  },
+  {
+   "say": "Beside it, golden lions. They beat the ground with their tails, and roared, with their mouths open."
+  },
+  {
+   "say": "When he raised his head, the emperor sat near the roof. In different clothes. He could not see how. A winch, perhaps, like the ones for a wine press."
+  },
+  {
+   "say": "The singing birds are easy. Greek engineers had made birds sing with air and water a thousand years before."
+  },
+  {
+   "say": "But the flying throne? Plausible. One guest saw it, and he liked a good story. No part of it survives."
+  },
+  {
+   "say": "It was theatre, made to leave you speechless. Would it work on you?"
+  }
+ ],
+ "caption": "You bow three times. You look up, and the emperor is on the ceiling, in different clothes. That is what an ambassador wrote after visiting Constantinople in 949, with roaring golden lions and singing bronze birds. Would it work on you?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Byzantium #Constantinople #Automata #MythCheck #WeighItYourself",
+ "sources": "Liutprand of Cremona, Antapodosis 6.5 · Brett 1954, Speculum 29",
+ "engine": "engine-19",
+ "say_as": {
+  "Liutprand": "Lee-oot-prahnd",
+  "Constantinople": "Con-stan-tin-oh-pull"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "schoningen-spears",
+ "code": "19.65",
+ "series": "What Is It?",
+ "title": "The Oldest Spears Are Not Ours",
+ "hook": "Wood that beat 200,000 years.",
+ "claim": "Were the wooden Schöningen spears made by early Neanderthals to hunt horses?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Somebody sharpened this spear about two hundred thousand years ago. It is made of wood. And it was probably not one of us."
+  },
+  {
+   "say": "Schöningen, Germany. In the nineteen nineties, miners were digging for coal. Archaeologists got there just in time."
+  },
+  {
+   "say": "In the mud beside an ancient lake lay a set of wooden spears. And around them, the bones of more than fifty horses."
+  },
+  {
+   "say": "Wood should rot. But wet mud kept the air out, so it waited."
+  },
+  {
+   "say": "Look how clever it is. They took a small tree, and put the hard wood from the base at the tip. The weight sits towards the front, like a sports javelin."
+  },
+  {
+   "say": "So athletes threw copies. They hit the target from twenty metres away. That is twice what experts had expected."
+  },
+  {
+   "say": "For years we said three hundred thousand. In {2025|twenty twenty-five}, tiny snail shells gave a new date: about two hundred thousand."
+  },
+  {
+   "say": "Neanderthals, hunting horses together? Strong evidence. Planning, tools, teamwork. So what exactly makes us special?"
+  }
+ ],
+ "caption": "Wooden spears, about 200,000 years old, lying among the bones of more than 50 horses. They fly like modern javelins, and they were probably made by early Neanderthals. Planning, tools, teamwork: so what exactly makes us special?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Neanderthals #Schöningen #Archaeology #StoneAge #WeighItYourself",
+ "sources": "Hutson et al. 2025, Science Advances 11 · Milks et al. 2019, Scientific Reports 9",
+ "engine": "engine-19",
+ "say_as": {
+  "Schöningen": "Shur-ning-en"
+ }
+}

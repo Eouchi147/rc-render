@@ -1,0 +1,45 @@
+{
+ "id": "ollantaytambo",
+ "code": "19.78",
+ "series": "How It Worked",
+ "title": "The Tired Stones of the Incas",
+ "hook": "They crossed a river. Then stopped.",
+ "claim": "Did the Incas drag giant blocks across a valley to Ollantaytambo?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "In a valley in Peru, giant stones lie beside the road, going nowhere. The local people call them the tired stones."
+  },
+  {
+   "say": "They were on their way to Ollantaytambo. At the top of its temple stand six huge slabs of pink rock, side by side."
+  },
+  {
+   "say": "But the quarry is on another mountain, about five kilometres away. On the far side of a river."
+  },
+  {
+   "say": "One. Slide the block down the mountain, on long stone ramps. You can still see them."
+  },
+  {
+   "say": "Two. The river. How? Perhaps they moved the river: dug a new bed, crossed the dry one, then let it back. That is an idea, not a fact."
+  },
+  {
+   "say": "Three. Ropes, hundreds of people, a road of clay and gravel. Then one last ramp, straight up to the temple."
+  },
+  {
+   "say": "Dragged by hand? Established. The road is still there, and so are the stones that never arrived."
+  },
+  {
+   "say": "And then, one day, everybody stopped. Civil war, or the Spanish, nobody is sure. What do you think the last worker said?"
+  }
+ ],
+ "caption": "Giant stones lie beside the road to Ollantaytambo in Peru. They came down one mountain, crossed a river, and never arrived. People call them the tired stones. One day everybody just stopped. What do you think the last worker said?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Peru #Inca #Ollantaytambo #Engineering #WeighItYourself",
+ "sources": "Protzen 1993, Inca Architecture and Construction at Ollantaytambo",
+ "engine": "engine-19",
+ "say_as": {
+  "Ollantaytambo": "Oh-yahn-tie-tahm-boh",
+  "Incas": "Ink-uhs"
+ }
+}

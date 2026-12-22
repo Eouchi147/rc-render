@@ -1,0 +1,44 @@
+{
+ "id": "temple-doors",
+ "code": "19.84",
+ "series": "How It Worked",
+ "title": "The Temple That Opened When You Lit a Fire",
+ "hook": "Automatic doors. No electricity.",
+ "claim": "Did Hero of Alexandria design temple doors that open by fire?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "The priest lights a fire on the altar. And slowly, with nobody touching them, the doors of the temple open. A miracle?"
+  },
+  {
+   "say": "No. A bucket."
+  },
+  {
+   "say": "Hero of Alexandria, in Egypt, explained the trick almost two thousand years ago. It is all under the floor."
+  },
+  {
+   "say": "One. The fire heats the air inside the hollow altar. Hot air needs more room."
+  },
+  {
+   "say": "Two. So it pushes down into a ball full of water. The water has to go somewhere. It climbs out through a pipe, into a hanging bucket."
+  },
+  {
+   "say": "Three. The bucket gets heavy, and sinks. It pulls two ropes. The ropes are wound around the door posts. Open."
+  },
+  {
+   "say": "Put out the fire. The air cools and shrinks, the water is sucked back, and a weight closes the doors again."
+  },
+  {
+   "say": "Did he design it? Established: his drawing instructions survive. Did a temple ever use it? Nobody knows. If you saw it happen, would you look for the bucket?"
+  }
+ ],
+ "caption": "Light the fire on the altar and the temple doors open by themselves. Hero of Alexandria wrote down the trick almost 2,000 years ago: hot air, a ball of water and a bucket under the floor. If you saw it happen, would you look for the bucket?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Alexandria #Temple #Physics #HowItWorked #WeighItYourself",
+ "sources": "Hero of Alexandria, Pneumatics 1.38 · McGill Office for Science and Society",
+ "engine": "engine-19",
+ "say_as": {
+  "Hero": "Heer-oh"
+ }
+}

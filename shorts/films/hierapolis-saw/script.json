@@ -1,0 +1,48 @@
+{
+ "id": "hierapolis-saw",
+ "code": "19.67",
+ "series": "How It Worked",
+ "title": "The Machine Carved on a Roman Tomb",
+ "hook": "He took his invention to the grave.",
+ "claim": "Did a Roman water mill turn round motion into sawing motion 1,700 years ago?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A Roman miller loved his machine so much that he had it carved on his coffin. That carving changed the history of engineering."
+  },
+  {
+   "say": "His name was Marcus Aurelius Ammianos. He lived in Hierapolis, in Turkey, about {1,700|seventeen hundred} years ago."
+  },
+  {
+   "say": "Look at the picture. On the right, a wheel, turned by water. It goes round and round. Useful, if you want to grind flour."
+  },
+  {
+   "say": "But he wanted to cut stone. And a saw does not go round. It goes back and forth."
+  },
+  {
+   "say": "The answer: a crank. Fix a rod to the edge of a turning wheel, and the other end moves back and forth. Two rods, two saws, two blocks of marble."
+  },
+  {
+   "say": "It is the same trick, the other way round, that turns the wheels of your car."
+  },
+  {
+   "say": "Is that really what it shows? Strong evidence. The carving is clear, and mills of the same kind have been dug up at Ephesus and at Jerash."
+  },
+  {
+   "say": "It is the oldest one we know. What would you put on your gravestone?"
+  }
+ ],
+ "caption": "A Roman miller had his favourite machine carved on his coffin: a water wheel that drives two stone saws. It is the oldest crank and rod we know, the same trick that is in a car engine. What would you put on your gravestone?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Rome #Turkey #Engineering #Machines #WeighItYourself",
+ "sources": "Ritti, Grewe & Kessener 2007, Journal of Roman Archaeology 20",
+ "engine": "engine-19",
+ "say_as": {
+  "Ammianos": "Ah-mee-ah-noss",
+  "Hierapolis": "Higher-ap-oh-liss",
+  "Jerash": "Jeh-rahsh",
+  "Aurelius": "Aw-ree-lee-us",
+  "Ephesus": "Eff-ess-us"
+ }
+}

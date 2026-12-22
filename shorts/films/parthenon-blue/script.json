@@ -1,0 +1,45 @@
+{
+ "id": "parthenon-blue",
+ "code": "19.56",
+ "series": "What Is It?",
+ "title": "The Parthenon Glows. You Just Can't See It.",
+ "hook": "White marble? Switch off the light.",
+ "claim": "Were the Parthenon sculptures once painted, with Egyptian blue among the colours?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "The Parthenon sculptures look white. Now shine a red light on them, and look with a special camera. They glow."
+  },
+  {
+   "say": "What you are seeing is Egyptian blue. The Egyptians cooked it from sand, lime and copper, more than four thousand years ago."
+  },
+  {
+   "say": "It has a strange habit. Give it visible light, and it gives back infrared, a light your eyes cannot see. A camera can."
+  },
+  {
+   "say": "So in the British Museum, a scientist called Giovanni Verri pointed a camera at the marble."
+  },
+  {
+   "say": "Tiny bright dots. On a belt. On a robe. On the sea around the sun god. He found the blue on eleven figures from the front and back of the temple."
+  },
+  {
+   "say": "Purple and white too. The carvers even left some stone rough, so it would look like wool, or skin."
+  },
+  {
+   "say": "So were they painted? Established. How bright they looked, nobody can say."
+  },
+  {
+   "say": "For two hundred years, we built white banks and white museums to copy them. Would you paint the Parthenon again?"
+  }
+ ],
+ "caption": "We think of Greek temples as white. Then a scientist pointed an infrared camera at the Parthenon sculptures, and they glowed: Egyptian blue, on eleven figures, invisible to the eye. Would you paint the Parthenon again, or leave it white?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Parthenon #Greece #EgyptianBlue #Art #WeighItYourself",
+ "sources": "Verri, Granger-Taylor, Jenkins et al. 2023, Antiquity 97 · British Museum",
+ "engine": "engine-19",
+ "say_as": {
+  "Verri": "Vair-ee",
+  "Parthenon": "Par-thuh-non"
+ }
+}

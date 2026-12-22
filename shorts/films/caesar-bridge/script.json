@@ -1,0 +1,45 @@
+{
+ "id": "caesar-bridge",
+ "code": "19.69",
+ "series": "How It Worked",
+ "title": "He Built a Bridge Just to Scare Them",
+ "hook": "Ten days to build. Then he broke it.",
+ "claim": "Did Julius Caesar really bridge the Rhine in ten days?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "Caesar built a bridge over one of the biggest rivers in Europe. In ten days. He used it for eighteen. Then he tore it down."
+  },
+  {
+   "say": "{55|fifty-five} BCE. On the far side of the Rhine live the German tribes. They think the river keeps them safe."
+  },
+  {
+   "say": "Friendly tribes offered him boats. No, said Caesar. Boats are beneath the dignity of Rome."
+  },
+  {
+   "say": "So, piles. Tree trunks, driven into the river bed with a heavy stone, dropped from a raft again and again."
+  },
+  {
+   "say": "And here is the clever part. The piles lean. The harder the river pushes, the tighter the joints lock."
+  },
+  {
+   "say": "More posts upstream, to catch any logs the enemy might send down. Then forty thousand men walked across."
+  },
+  {
+   "say": "Ten days? Strong evidence, but the witness is Caesar himself. Old piles have been found in the river, near Neuwied."
+  },
+  {
+   "say": "He fought no great battle there. The bridge was the message. Two years later, he did it again. Best bluff in history?"
+  }
+ ],
+ "caption": "Ten days to build a bridge over the Rhine, 18 days on the other side, then he pulled it down. Caesar did not need to fight: the bridge was the message. And our main witness is Caesar himself. Best bluff in history?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Caesar #Rome #Rhine #Bridges #WeighItYourself",
+ "sources": "Caesar, Gallic War 4.16 to 19 and 6.9 · O'Connor 1993, Roman Bridges",
+ "engine": "engine-19",
+ "say_as": {
+  "Neuwied": "Noy-veed",
+  "Rhine": "Rine"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "nazca-puquios",
+ "code": "19.75",
+ "series": "How It Worked",
+ "title": "The Spiral Wells of Nazca",
+ "hook": "Not aliens. Plumbing.",
+ "claim": "Do the spiral wells near Nazca belong to an ancient water system?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Everyone knows the giant drawings at Nazca. Hardly anyone knows about the spirals. And the spirals kept people alive."
+  },
+  {
+   "say": "In one of the driest places on Earth, in Peru, stone paths wind down into the ground, like the inside of a shell."
+  },
+  {
+   "say": "At the bottom: running water. Cool, clean, and still there today."
+  },
+  {
+   "say": "The water comes from the mountains, hidden under the dry land. A tunnel catches it, and leads it out to the fields."
+  },
+  {
+   "say": "So why the spirals? They are the way in, to clean the tunnel. And one Italian scientist says there is more."
+  },
+  {
+   "say": "Seen from space, she says, they work like funnels. The wind blows in, and helps push the water along. That part is still debated."
+  },
+  {
+   "say": "In the year {2000|two thousand}, {43|forty-three} of them still worked."
+  },
+  {
+   "say": "Are they ancient? Strong evidence. Most experts say around {500|five hundred} CE. A few say the Spanish did it. Which would you rather have: the drawings, or the water?"
+  }
+ ],
+ "caption": "Forget the giant drawings for a minute. Near Nazca, in Peru, stone spirals lead down to running water under one of the driest places on Earth. In 2000, 43 of these systems still worked. Which would you rather have: the drawings, or the water?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Nazca #Peru #Water #Archaeology #WeighItYourself",
+ "sources": "Lasaponara, Rojas & Masini 2016, The Ancient Nasca World · Schreiber & Lancho Rojas 2003",
+ "engine": "engine-19",
+ "say_as": {
+  "Nazca": "Nass-kah"
+ }
+}

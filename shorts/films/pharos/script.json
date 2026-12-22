@@ -1,0 +1,44 @@
+{
+ "id": "pharos",
+ "code": "19.79",
+ "series": "Built to Last",
+ "title": "They Just Lifted a Wonder Out of the Sea",
+ "hook": "80-tonne blocks. 700 years underwater.",
+ "claim": "Have stones of the Lighthouse of Alexandria been raised from the sea?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "It was one of the Seven Wonders of the World. It fell into the sea. And in {2025|twenty twenty-five}, it started to come back out."
+  },
+  {
+   "say": "The Lighthouse of Alexandria, in Egypt. About a hundred metres tall, with a fire on top. It was built more than {2,200|two thousand two hundred} years ago."
+  },
+  {
+   "say": "Three towers in one. A square one, then one with eight sides, then a round one. And a statue at the very top."
+  },
+  {
+   "say": "It stood through earthquake after earthquake, for more than a thousand years. The one in {1303|thirteen oh three} was too much."
+  },
+  {
+   "say": "Then in {2025|twenty twenty-five}, a crane lifted {22|twenty-two} blocks from the harbour. Pieces of a giant door. Some weigh as much as a dozen elephants."
+  },
+  {
+   "say": "Each one is scanned, to rebuild the lighthouse inside a computer."
+  },
+  {
+   "say": "Is it really the lighthouse? Strong evidence. The place is right, and the size is right."
+  },
+  {
+   "say": "One story says the builder hid his own name under plaster with the king's name. The plaster fell off. Would you have signed it?"
+  }
+ ],
+ "caption": "The Lighthouse of Alexandria fell into the sea after the earthquake of 1303. In 2025, a team lifted 22 blocks back out, some of 70 to 80 tonnes, to rebuild it in 3D. The story says its builder hid his own name under the king's. Would you have signed it?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Alexandria #SevenWonders #Egypt #Lighthouse #WeighItYourself",
+ "sources": "CNRS and Fondation Dassault Systèmes, PHAROS project 2025 · Archaeology Magazine · Lucian, How to Write History 62",
+ "engine": "engine-19",
+ "say_as": {
+  "Pharos": "Fair-oss"
+ }
+}

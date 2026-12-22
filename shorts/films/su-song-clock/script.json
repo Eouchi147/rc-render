@@ -1,0 +1,45 @@
+{
+ "id": "su-song-clock",
+ "code": "19.71",
+ "series": "How It Worked",
+ "title": "The Clock as Tall as a House",
+ "hook": "133 puppets. One water wheel.",
+ "claim": "Did Su Song build a giant water-driven clock tower in China around 1094?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "It was as tall as a house of four floors. It ran on water. And {133|a hundred and thirty-three} little puppets came out to tell you the time."
+  },
+  {
+   "say": "China, the city of Kaifeng, in {1094|ten ninety-four}. The emperor's clock tower, built by an official called Su Song."
+  },
+  {
+   "say": "One. Inside turns a great wheel with buckets. Water fills one bucket, and only one."
+  },
+  {
+   "say": "Two. When it is heavy enough, it tips a lever. The wheel jumps forward one step. Then a stop catches it. Tick."
+  },
+  {
+   "say": "That stop is the secret of every mechanical clock. Europe's own clocks came about two centuries later."
+  },
+  {
+   "say": "Three. The wheel drives everything. Puppets with bells and drums. A globe of the stars. And on the roof, an instrument that follows the sky."
+  },
+  {
+   "say": "In {1127|eleven twenty-seven}, invaders took the city, and carried the clock away in pieces. Nobody could put it back together."
+  },
+  {
+   "say": "Was it real? Established. His book survives, with drawings. His son thought he had left a secret out on purpose. Would you have?"
+  }
+ ],
+ "caption": "About 12 metres tall, driven by water, with 133 puppets that rang the time. Su Song's clock ticked in China in 1094. When invaders took it away in pieces, nobody could rebuild it. His son thought he had left a secret out of the book. Would you have?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#China #Clock #SuSong #Inventions #WeighItYourself",
+ "sources": "Su Song, Xinyi Xiangfayao (1092) · Needham, Wang & Price 1960, Heavenly Clockwork",
+ "engine": "engine-19",
+ "say_as": {
+  "Su Song": "Soo Soong",
+  "Kaifeng": "Kye-fung"
+ }
+}

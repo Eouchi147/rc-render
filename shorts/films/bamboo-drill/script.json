@@ -1,0 +1,45 @@
+{
+ "id": "bamboo-drill",
+ "code": "19.72",
+ "series": "How It Worked",
+ "title": "They Drilled 1,000 Metres With Bamboo",
+ "hook": "No engine. A kilometre down.",
+ "claim": "Did Chinese salt workers drill past one kilometre in 1835 with bamboo tools?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "In {1835|eighteen thirty-five}, people in China drilled a hole one kilometre deep. With bamboo."
+  },
+  {
+   "say": "They were looking for salt. In Zigong, far from any sea, there is salty water, but it hides very deep under the rock."
+  },
+  {
+   "say": "One. Hang a heavy iron bit from a cable made of bamboo strips. Light, and very strong."
+  },
+  {
+   "say": "Two. Men step on a board, like a seesaw. The bit goes up. They step off. It drops, and smashes the rock."
+  },
+  {
+   "say": "Three. Again. And again. All day, for a few centimetres. One well could take years. Children finished what their fathers began."
+  },
+  {
+   "say": "Then bamboo tubes brought up the salty water. And sometimes gas came too. So they piped it, in bamboo, and burned it to boil the water dry."
+  },
+  {
+   "say": "The Shenhai well: {1,001|a thousand and one} metres. The first ever past a kilometre? Established."
+  },
+  {
+   "say": "The idea was already many centuries old. Who would start a hole that only their children will finish?"
+  }
+ ],
+ "caption": "1,001 metres deep, drilled in 1835 with an iron bit, a bamboo cable and people stepping on a board. The salt wells of Zigong took years, a few centimetres a day. Would you start a hole that only your children will finish?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#China #Drilling #Salt #Engineering #WeighItYourself",
+ "sources": "Vogel 1993, Naturwissenschaften 80 · Kuhn 2004, GSA Today · Zigong Salt Museum",
+ "engine": "engine-19",
+ "say_as": {
+  "Zigong": "Dzuh-gong",
+  "Shenhai": "Shun-high"
+ }
+}

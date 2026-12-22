@@ -1,0 +1,44 @@
+{
+ "id": "mexico-wheels",
+ "code": "19.52",
+ "series": "Myth Check",
+ "title": "They Had Wheels. Only on the Toys.",
+ "hook": "A dog on wheels. No carts anywhere.",
+ "claim": "Did people in ancient Mexico know the wheel before Europeans arrived?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "You may have heard that ancient America never invented the wheel. So what is this dog doing on four of them?"
+  },
+  {
+   "say": "It is made of clay. It comes from Veracruz, in Mexico, and it is more than a thousand years old."
+  },
+  {
+   "say": "Axles through the feet. Four round wheels. It rolls. And it is not alone: archaeologists have found dogs, deer and jaguars."
+  },
+  {
+   "say": "So they had the idea. Then why no carts? Start with who would pull one. No horses, no oxen. Their biggest farm animals were dogs and turkeys."
+  },
+  {
+   "say": "Then look at the ground. Mountains. Forest. Swamp. A porter with a good pack goes where a cart gets stuck."
+  },
+  {
+   "say": "And maybe they were never toys. Some were buried in special offerings, under mounds. A little animal that moves by itself might have been sacred."
+  },
+  {
+   "say": "Did they know the wheel? Established. Why they never made it bigger is still an open argument."
+  },
+  {
+   "say": "An invention is only as good as the place it lands in. What do we have today that we only use as a toy?"
+  }
+ ],
+ "caption": "Ancient America never had the wheel? This clay dog rolls on four of them, and it was made in Mexico more than 1,000 years ago. No horses, no oxen, and mountains everywhere: maybe a cart was just a bad idea. What do we have today that we only use as a toy?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Mexico #Archaeology #Wheel #MythCheck #WeighItYourself",
+ "sources": "Princeton University Art Museum · Diehl & Mandeville 1987, Antiquity 61 · Bowers Museum",
+ "engine": "engine-19",
+ "say_as": {
+  "Veracruz": "Vera-crooz"
+ }
+}

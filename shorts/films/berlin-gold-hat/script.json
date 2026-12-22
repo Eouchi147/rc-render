@@ -1,0 +1,45 @@
+{
+ "id": "berlin-gold-hat",
+ "code": "19.51",
+ "series": "What Is It?",
+ "title": "The Wizard Hat Made of Real Gold",
+ "hook": "Pure bling, or a calendar?",
+ "claim": "Is the Berlin Gold Hat a Bronze Age calendar of the Sun and Moon?",
+ "verdict": "Plausible",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "This is a real hat. It is made of gold, it is three thousand years old, and it may be a calendar."
+  },
+  {
+   "say": "The Berlin Gold Hat. About {74|seventy-four} centimetres tall. One sheet of gold, hammered thin, without a single seam."
+  },
+  {
+   "say": "Only four like it are known, from Germany and France. And nobody knows where this one was buried. A museum bought it from a dealer in {1996|nineteen ninety-six}."
+  },
+  {
+   "say": "Look closer. {21|twenty-one} bands of circles, stamped in rows. Little suns. Crescent moons. Even an eye shape."
+  },
+  {
+   "say": "One archaeologist, Wilfried Menghin, started counting. He found numbers that match the days of the Sun and the Moon, month after month."
+  },
+  {
+   "say": "Why count both? A year of moons is eleven days too short. To keep the seasons in place, someone has to do the sums."
+  },
+  {
+   "say": "So, a calendar you can wear? Plausible. The counts fit. But when you count enough circles, something always fits."
+  },
+  {
+   "say": "Picture it at sunrise, on the head of whoever knew what day it was. Priest, king, or show-off. Who wore it?"
+  }
+ ],
+ "caption": "A 3,000-year-old hat made from one sheet of gold, with 21 bands of tiny circles. One archaeologist counted them and found a calendar of the Sun and the Moon. Others say: count enough circles and something will fit. Priest, king or show-off: who wore it?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#BronzeAge #Gold #Berlin #Calendar #WeighItYourself",
+ "sources": "Neues Museum, Berlin · Menghin 2000, Acta Praehistorica et Archaeologica 32 · Live Science",
+ "engine": "engine-19",
+ "say_as": {
+  "Wilfried": "Vil-freed",
+  "Menghin": "Men-geen"
+ }
+}

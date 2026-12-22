@@ -1,0 +1,46 @@
+{
+ "id": "plimpton-322",
+ "code": "19.81",
+ "series": "What Is It?",
+ "title": "The Clay Tablet That Beat Pythagoras",
+ "hook": "1,000 years before Pythagoras.",
+ "claim": "Did Babylonian scribes know the rule of Pythagoras 1,000 years before him?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "At school you learned about Pythagoras. This piece of clay knew his rule more than a thousand years before he was born."
+  },
+  {
+   "say": "It is called Plimpton {322|three two two}. It is the size of a postcard, about {3,800|thirty-eight hundred} years old, from Iraq."
+  },
+  {
+   "say": "Fifteen rows of numbers. For a long time it looked like a shopping list."
+  },
+  {
+   "say": "Then two scholars checked the sums. Take the first row. {119|a hundred and nineteen}, and {169|a hundred and sixty-nine}. They are two sides of a perfect right triangle."
+  },
+  {
+   "say": "Every row is another one. Square the short sides, add them, and you get the square of the long side. No decimals. Perfect."
+  },
+  {
+   "say": "Why make it? One mathematician says it is the first table of trigonometry. Others say: a teacher's list of exercises. That fight goes on."
+  },
+  {
+   "say": "But a second tablet shows a real field, divided with the same trick. Straight corners, without a ruler."
+  },
+  {
+   "say": "Did they know the rule? Established. So should we rename it?"
+  }
+ ],
+ "caption": "Fifteen rows of numbers on a clay tablet the size of a postcard, and every row is a perfect right triangle. It was written in what is now Iraq more than 1,000 years before Pythagoras. So should we rename his theorem?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Maths #Babylon #Pythagoras #Iraq #WeighItYourself",
+ "sources": "Neugebauer & Sachs 1945 · Robson 2002, American Mathematical Monthly 109 · Mansfield 2021, Foundations of Science",
+ "engine": "engine-19",
+ "say_as": {
+  "Plimpton": "Plimp-ton",
+  "Pythagoras": "Pie-thag-or-us",
+  "Babylonian": "Bab-ill-oh-nee-un"
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "id": "carnac-rows",
+ "code": "19.73",
+ "series": "What Is It?",
+ "title": "3,000 Stones in Rows. Nobody Knows Why.",
+ "hook": "Older than Stonehenge. By far.",
+ "claim": "Do we know what the stone rows of Carnac were for?",
+ "verdict": "Open question",
+ "narrator": "a",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "More than three thousand stones, standing in rows, like an army that forgot to go home. This is Carnac, in France."
+  },
+  {
+   "say": "At one place, over a thousand stones march for more than a kilometre. Ten rows, side by side. They start small, and grow taller."
+  },
+  {
+   "say": "Legend says it really was an army. Roman soldiers, turned to stone by Merlin."
+  },
+  {
+   "say": "Nice story. But the Romans came more than four thousand years too late."
+  },
+  {
+   "say": "In {2025|twenty twenty-five}, a team in Sweden published nearly fifty new dates from a site nearby. Some rows were standing by {4600|forty-six hundred} BCE."
+  },
+  {
+   "say": "That is about sixteen hundred years before the first ditch at Stonehenge. Among the oldest stone monuments in Europe."
+  },
+  {
+   "say": "Next to the rows, they found fire pits. For light? For cooking? For a feast?"
+  },
+  {
+   "say": "A calendar? A road for the dead? A border? What it was for is an open question. You are walking between the rows at night, with fires burning. Where do they lead?"
+  }
+ ],
+ "caption": "More than 3,000 stones in rows at Carnac, France, and new dates put some rows nearby at about 4600 BCE, long before Stonehenge. Beside them: fire pits. A calendar, a border, a road for the dead? You are walking between the rows at night. Where do they lead?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Carnac #France #Megaliths #Archaeology #WeighItYourself",
+ "sources": "Schulz Paulsson et al. 2025, Antiquity 99 · University of Gothenburg",
+ "engine": "engine-19",
+ "say_as": {
+  "Carnac": "Kar-nack"
+ }
+}

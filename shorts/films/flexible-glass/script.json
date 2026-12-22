@@ -1,0 +1,46 @@
+{
+ "id": "flexible-glass",
+ "code": "19.57",
+ "series": "Myth Check",
+ "title": "The Glass That Would Not Break",
+ "hook": "He showed the emperor. Big mistake.",
+ "claim": "Did a Roman craftsman really invent a glass that bends instead of breaking?",
+ "verdict": "Open question",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "A man shows the emperor a glass bowl. Then he throws it on the floor. It does not break. Soon after, he is dead."
+  },
+  {
+   "say": "So goes the story, told in Rome about the emperor Tiberius, two thousand years ago."
+  },
+  {
+   "say": "The bowl has a dent, like a metal pot. The man takes a small hammer, taps it, and the dent is gone."
+  },
+  {
+   "say": "Tiberius asks one question. Does anyone else know how to make this? No, says the man, proudly. Only me."
+  },
+  {
+   "say": "So the emperor has his head cut off. If this got out, he says, gold would be worth no more than mud."
+  },
+  {
+   "say": "Did it happen? Petronius tells it in a comic novel. Pliny repeats it, and adds that it was more often told than true."
+  },
+  {
+   "say": "No bowl. No recipe. No piece of glass that bends. As history, it stays an open question, and most experts smile at it."
+  },
+  {
+   "say": "Today your phone has glass that bends. If you invented something that could ruin the rich, who would you show first?"
+  }
+ ],
+ "caption": "He threw the glass bowl on the floor and it did not break. So the emperor had him killed, to keep gold expensive. That is the story Romans told about Tiberius. Even Pliny doubted it. If you invented something that could ruin the rich, who would you show first?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Rome #Glass #Tiberius #Inventions #WeighItYourself",
+ "sources": "Petronius, Satyricon 51 · Pliny, Natural History 36.195 · Isidore, Etymologies 16.16",
+ "engine": "engine-19",
+ "say_as": {
+  "Tiberius": "Tie-beer-ee-us",
+  "Petronius": "Peh-tro-nee-us",
+  "Pliny": "Plinny"
+ }
+}

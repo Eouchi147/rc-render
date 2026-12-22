@@ -1,0 +1,45 @@
+{
+ "id": "qanat",
+ "code": "19.74",
+ "series": "How It Worked",
+ "title": "The River They Hid Under the Desert",
+ "hook": "Holes in the sand. A river below.",
+ "claim": "Did ancient Persians bring water across the desert in hand-dug tunnels?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "From above, it looks like a line of giant ant hills across the desert. Under it runs a river, dug by hand."
+  },
+  {
+   "say": "It is called a qanat. People in Iran have dug them for around three thousand years."
+  },
+  {
+   "say": "One. Find water, high up, near the mountains. Dig down until you reach it."
+  },
+  {
+   "say": "Two. Dig a tunnel towards the town, almost flat, but always a tiny bit downhill. Too flat, and the water stands still. Too steep, and it eats the tunnel."
+  },
+  {
+   "say": "Three. Every few steps, dig a shaft to the surface. For air, and to haul out the earth. That is the line of ant hills."
+  },
+  {
+   "say": "No pump. And no sun on the water, so very little is lost on the way."
+  },
+  {
+   "say": "The one at Gonabad has more than four hundred shafts, and runs for {33|thirty-three} kilometres. It is about {2,500|twenty-five hundred} years old."
+  },
+  {
+   "say": "Does it work? Established. Many still run today. Put all of Iran's tunnels end to end, and they would almost reach the Moon. Would you go down there with a lamp?"
+  }
+ ],
+ "caption": "A river under the desert, dug by hand, with no pump: that is a qanat. The one at Gonabad in Iran is about 2,500 years old, 33 km long, with more than 400 shafts. Would you go down there with a lamp and a bucket?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Iran #Persia #Water #Engineering #WeighItYourself",
+ "sources": "UNESCO World Heritage List 1506, The Persian Qanat · National Geographic",
+ "engine": "engine-19",
+ "say_as": {
+  "qanat": "kah-naht",
+  "Gonabad": "Goh-nah-bahd"
+ }
+}
