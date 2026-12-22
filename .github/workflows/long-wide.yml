@@ -35,11 +35,14 @@ jobs:
         run: |
           curl -sSL --retry 4 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2 | tar xj -C "$RUNNER_TEMP"
           ASR="$RUNNER_TEMP/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8" python3 shorts/long-wide/voice.py join "$D"
-      - name: frames
-        run: mkdir -p out; node shorts/render.mjs "$D" shorts/pics video out/pic.mp4 4
-      - name: score and join
+      - name: frames and score, side by side (a fault in the music stops the job in minutes, before the frames are done)
         run: |
+          mkdir -p out; node shorts/render.mjs "$D" shorts/pics video out/pic.mp4 4 & R=$!
+          until [ -s out/pic.events.json ]; do kill -0 $R || exit 1; sleep 2; done; sleep 1
           python3 shorts/long-wide/sound.py "$D" out/pic.events.json out/mix.wav
+          wait $R
+      - name: join
+        run: |
           ffmpeg -nostdin -loglevel error -y -i out/pic.mp4 -i out/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest "out/$ID.mp4"
           ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of compact "out/$ID.mp4"
           ffmpeg -nostdin -hide_banner -i "out/$ID.mp4" -af ebur128=peak=true -f null - 2>&1 | tail -14
