@@ -14,7 +14,7 @@
    "say": "A Roman snack bar, shut in a hurry in {79|seventy-nine} CE. And nobody emptied the pots."
   },
   {
-   "say": "Romans called it a thermopolium: a street counter with big jars sunk into the top, for hot food. Pompeii alone had {80|eighty}. This is the first one dug out complete."
+   "say": "Romans called it a thermopolium: a street counter for hot food and drinks, with big jars sunk into the top. Pompeii had {80|eighty}. This is the first dug out complete."
   },
   {
    "say": "The counter is painted. Two ducks, hanging upside down. A rooster. A dog on a lead. So is that A, decoration? B, the owner's pets? Or C, the menu?"
@@ -23,19 +23,19 @@
    "say": "Three. Two. One."
   },
   {
-   "say": "C. The menu. Well, not the dog. In one jar, the lab found a piece of duck bone. In others: pig, goat, fish and land snails, sometimes in the same pot."
+   "say": "C. The menu, most likely. Not the dog: he is the beware sign. The jars held a piece of duck bone, pig, goat, fish and land snails, sometimes in the same pot."
   },
   {
    "say": "And the wine jar had crushed beans at the bottom. A Roman cookbook explains why: beans change the taste of wine, and bleach its colour."
   },
   {
-   "say": "So, do we know what Roman fast food was? Strong evidence. These are first lab results, and they come from the leftovers themselves."
+   "say": "So, do we know what Roman fast food was? Strong evidence. It comes from the leftovers themselves."
   },
   {
-   "say": "Duck, goat, snails, and wine with beans in it. Two thousand years later, the counter is open again. What are you ordering?"
+   "say": "Duck, goat, snails, and wine with beans in it. Two thousand years later, you can still read the menu. What are you ordering?"
   }
  ],
- "caption": "A Roman street food counter, buried in 79 CE with food still in its jars: duck, pig, goat, fish and land snails, and a wine jar with crushed beans at the bottom. The ducks painted on the front turned out to be the menu. What would you order?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "caption": "A Roman street food counter, buried in 79 CE with food still in its jars: duck, pig, goat, fish and land snails, and a wine jar with crushed beans at the bottom. The ducks painted on the front look like the menu. What would you order?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#AncientRome #StreetFood #FoodHistory #Archaeology #WeighItYourself",
  "sources": "Archaeological Park of Pompeii, release of 26 Dec 2020 · Apicius, De re coquinaria 1.5",
  "checks": [
@@ -47,7 +47,7 @@
   {
    "claim": "The counter is painted with two mallard ducks upside down, a rooster and a dog on a lead",
    "source": "https://pompeiisites.org/en/?p=26830",
-   "quote": "two mallard ducks shown upside down, a rooster, and a dog on a lead"
+   "quote": "two mallard ducks shown upside down, a rooster, and a dog on a lead / a warning, like the famed Cave Canem / animals likely butchered and sold here"
   },
   {
    "claim": "Remains in the jars: a fragment of duck bone, plus pig, goat, fish and land snails, sometimes in the same dish",
@@ -65,5 +65,9 @@
    "quote": "The counter seems to have been closed in a hurry and abandoned by its owners"
   }
  ],
+ "say_as": {
+  "thermopolium": "thermo polium",
+  "Apicius": "Apikius"
+ },
  "ask": "What are you ordering?"
 }
