@@ -44,7 +44,7 @@
    "mood": "warm",
    "beats": [
     {
-     "say": "The world calls it Easter Island. The people who live there call it Rapa Nui. It is only twenty-four kilometres long. The nearest neighbours are almost two thousand kilometres away. If you run out of milk here, you have a problem.",
+     "say": "The world calls it Easter Island. The people who live there call it Rapa Nui. It is only twenty-four kilometres long. The nearest neighbours are more than two thousand kilometres away. If you run out of milk here, you have a problem.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
@@ -236,7 +236,7 @@
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "Here is another way to tell it. A tiny island. No trees. Not much rain. And nobody to call for help. And they are still there, eight hundred years later. Which story will you tell? Weigh it yourself.",
+     "say": "Here is another way to tell it. A tiny island. No trees. No rivers. And nobody to call for help. And they are still there, eight hundred years later. Which story will you tell? Weigh it yourself.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     }
    ]
