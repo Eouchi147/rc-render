@@ -1,0 +1,75 @@
+{
+ "id": "price-cacao-money",
+ "code": "22.17",
+ "series": "Price Check",
+ "engine": "engine-quiz",
+ "title": "The People Who Forged Chocolate Money",
+ "hook": "Guess the price of a turkey.",
+ "claim": "Did people in Mexico really forge money made of cacao beans?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This is fake money. A cacao bean, emptied out, and refilled with something like chalk."
+  },
+  {
+   "say": "In Mexico, the beans we make chocolate from were small change. And a price list survives from Tlaxcala, in {1545|fifteen forty-five}."
+  },
+  {
+   "say": "One bean buys a large tomato. Three beans, a turkey egg. Thirty, a small rabbit. So what about a good turkey hen? A, forty beans. B, one hundred. Or C, three hundred?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. One hundred. But only if your beans were full. Shrunken ones? {120|a hundred and twenty}. And three hundred bought you the turkey cock."
+  },
+  {
+   "say": "Where there is money, there are forgers. The Florentine Codex describes the crooked cacao seller. His recipe: amaranth dough, wax, and avocado stones."
+  },
+  {
+   "say": "Some fakes were so good that in {1537|fifteen thirty-seven}, the viceroy sent samples to the king of Spain."
+  },
+  {
+   "say": "Forged chocolate money: Established. Real beans still worked as small change in the early {1800s|eighteen hundreds}."
+  },
+  {
+   "say": "So, money did grow on trees. You have a hundred beans. One turkey, or a hundred tomatoes?"
+  }
+ ],
+ "caption": "In Mexico, cacao beans were small change, and people forged them. A price list from Tlaxcala in 1545: a large tomato 1 bean, a turkey egg 3, a small rabbit 30, a good turkey hen 100. You have a hundred beans in your pocket. One turkey, or a hundred tomatoes?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Chocolate #Mexico #MoneyHistory #History #WeighItYourself",
+ "sources": "Tlaxcala price list, 1545, quoted by Frances Berdan (Mexicolore) · Florentine Codex, book 10 · Seeger, Media of Exchange in 16th Century New Spain, The Americas (Cambridge)",
+ "checks": [
+  {
+   "claim": "The Tlaxcala list of 1545: large tomato 1 bean, turkey egg 3, small rabbit 30, good turkey hen 100 full or 120 shrunken beans, turkey cock 300",
+   "source": "https://www.mexicolore.co.uk/maya/chocolate/beanz-meanz-money",
+   "quote": "1545 Tlaxcala market price list (quoted by Frances Berdan): one small rabbit = 30 beans / one turkey egg = 3 beans / one turkey cock = 300 beans / one good turkey hen = 100 'full' beans, or 120 'shrunken' ones / one large tomato = 1 bean"
+  },
+  {
+   "claim": "The Florentine Codex on the dishonest cacao seller: amaranth seed dough, wax and avocado pits",
+   "source": "https://www.mexicolore.co.uk/maya/chocolate/beanz-meanz-money",
+   "quote": "counterfeits cacao / amaranth seed dough, wax, avocado pits / to deceive the people (Florentine Codex, as cited in Carrasco, Daily Life of the Aztecs, p. 158)"
+  },
+  {
+   "claim": "The same passage, book 10, folios 46r to 47r, in a second translation",
+   "source": "https://anxiousbench.substack.com/p/charlie-and-the-xocolatl-seller",
+   "quote": "The bad cacao seller, [the bad] cacao dealer, the deluder counterfeits cacao."
+  },
+  {
+   "claim": "Husks refilled with something like chalk; Viceroy Mendoza sent samples to the king in 1537; beans used as money into the early nineteenth century",
+   "source": "https://usmex.org/wp-content/uploads/2015/12/Media-of-Exchange-in-16th-Century-New-Spain-and-the-Spanish-Response.pdf",
+   "quote": "Cacao husks were filled with a chalk-like substance and the false bean was difficult to recognize. / So expert were some of the counterfeit beans that Viceroy Mendoza sent examples to the king in 1537. / until the first years of the nineteenth century (p. 173)"
+  },
+  {
+   "claim": "Full and shrunken beans had two rates in Tlaxcala in 1545 too: 200 full or 230 shrunken to the tomin",
+   "source": "https://nahuatl.wired-humanities.org/node/172987",
+   "quote": "Un tomín vale 200 cacaos llenos o 230 desinflados"
+  }
+ ],
+ "say_as": {
+  "Tlaxcala": "Tlaskala"
+ },
+ "ask": "One turkey, or a hundred tomatoes?"
+}
