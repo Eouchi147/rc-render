@@ -22,6 +22,12 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 - narrators/: the three narrators the owner picked on 6 Dec 2026 (A, D, F, free OpenRouter models). The secret OPENROUTER_API_KEY is not in this repo, so takes come from KINOFORGE's voice lane (D8).
 - assets/ finds pictures on Commons (public domain, CC0, CC BY; no share-alike), research/ reads public view counts.
 
+## Lost Worlds shorts, codes 18.01 to 18.100 (added 22 Dec 2026)
+
+- 100 vertical shorts on lost cities, buried sites, wrecks and new finds, branch claude/project-thread-oou3hf. List: shorts/lw/topics.json. Films: shorts/films/<id>/ (script.json, facts.json with a source per claim, film.js). Kit: shorts/engine-lw/, guides in shorts/lw/. Twelve formats: Wreck Dive, Lost and Found, Three Clues, Your Call, Pick One, Last Day, Found by Accident, What Sank It?, What's Under, Just In, Two Truths One Lie, By the Numbers.
+- On 22 Dec 2026, 20:45 UTC: 100 scripts, 100 drawn films, second fact check done; 26 voiced and word-checked, 74 in the voice queue (kinoforge rc-voices.yml, jobs lw-batch-03 to 10); render jobs lw-01 and lw-02 (26 films) queued. Output goes to the draft release rc-shorts. None approved by the owner.
+- shorts/lw/review.py builds the owner's review page (films, opening frames, captions, sources).
+
 ## Not verified on 17 Nov
 
 - The runner queue and the latest runs.
