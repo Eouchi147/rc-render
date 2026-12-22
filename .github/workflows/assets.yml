@@ -1,17 +1,30 @@
+# Openly licensed pictures from Wikimedia Commons (assets/find.py). Push assets/jobs/<name>.json: {"per": 4, "topics": {"titanic": ["Titanic 1912 photograph", ...]}}.
+# One runner per topic (Commons answers 429 to a busy address). Each topic lands in the release rc-assets as pics_<topic>.tgz.
 name: assets
 on:
-  push: {paths: ['assets/queries.json']}
+  push: {paths: ['assets/jobs/*.json']}
 permissions: {contents: write}
 jobs:
-  fetch:
+  plan:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
-    strategy: {fail-fast: false, matrix: {topic: [otzi, nazca, emperor, sanxing, texture]}}
+    outputs: {topics: '${{ steps.p.outputs.topics }}', file: '${{ steps.p.outputs.file }}'}
     steps:
       - uses: actions/checkout@v4
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick > /dev/null
-      - run: python3 assets/find.py assets/queries.json out ${{ matrix.topic }}
-      - env: {GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
+        with: {fetch-depth: 2}
+      - id: p
         run: |
-          mv out/meta.json out/meta_${{ matrix.topic }}.json; tar czf more_${{ matrix.topic }}.tgz -C out .
-          gh release upload rc-assets more_${{ matrix.topic }}.tgz --clobber
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- assets/jobs/ | grep '\.json$' | tail -1); echo "file=$f" >> "$GITHUB_OUTPUT"
+          python3 -c "import json,sys;print('topics='+json.dumps(list(json.load(open(sys.argv[1]))['topics'])))" "$f" >> "$GITHUB_OUTPUT"
+  fetch:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy: {fail-fast: false, max-parallel: 8, matrix: {topic: '${{ fromJSON(needs.plan.outputs.topics) }}'}}
+    env: {T: '${{ matrix.topic }}', JOB: '${{ needs.plan.outputs.file }}', GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - run: for k in 1 2 3; do timeout 150 sudo sh -c 'apt-get update -qq && apt-get install -y -qq imagemagick > /dev/null' && break; done
+      - run: python3 assets/find.py "$JOB" out "$T"
+      - run: |
+          mv out/meta.json "out/meta_$T.json"; tar czf "pics_$T.tgz" -C out .
+          gh release upload rc-assets "pics_$T.tgz" --clobber
