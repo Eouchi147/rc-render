@@ -1,0 +1,469 @@
+{
+ "id": "lf-under-giza-v2",
+ "code": "23.51",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Which door would you open?",
+ "title": "What Is Giza Still Hiding?",
+ "yt_title": "What Is Giza Still Hiding? We Tried Six Locked Doors",
+ "hook": "Nobody has ever been inside.",
+ "claim": "Are there still hidden rooms at Giza?",
+ "verdict": "Mixed record",
+ "narrator": "a",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "There is an empty space inside the Great Pyramid, as long as three buses. Nobody has ever been inside it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Under the road to the next pyramid, a stone coffin sits on an island. And at the end of a tunnel too small for a child, there is a little stone door, with two copper pins.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Giza is the most famous place on Earth. Millions of people walk over it every year. And it still has doors that nobody has opened.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So what is Giza still hiding? We are going to try six doors. Some are real. Some are only rumours.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Door one: the empty space",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "How do you look inside a mountain of stone, without moving a single block? You use rain. Not water. Rain from space.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "All day and all night, tiny particles called muons fall out of the sky. A few of them are going through your hand right now. They go through rock, too. But thick rock stops more of them than thin rock.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So put a detector inside the pyramid, and count. For months. Where more muons arrive than you expected, there is less stone in the way. A hole shows up like a bright patch on an X-ray.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2017|twenty seventeen}, three teams, with three different kinds of detector, saw the same bright patch. A space, at least {30|thirty} metres long, above the great sloping hall that visitors climb.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But a patch is not a room. Could the muons be wrong? In {2023|twenty twenty-three}, they got an exam. Muons pointed to a second, smaller space, just behind the north face. Nine metres long, they said. Two metres wide.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So a team found a gap between the blocks, and pushed in a camera thinner than a pencil. And there it was. An empty corridor, with a pointed roof, exactly where the muons said. Nobody had seen it for about {4,500|four and a half thousand} years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The bigger space has not had its camera yet. It may be one room, or several. It may be a gap to take weight off the roof below. In November {2026|twenty twenty-six}, a team began to test it with sound.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Door one is real. We can see light under it. We just do not have the key.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Door two: the island",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Between the Sphinx and the second pyramid runs an old stone road. And under that road, there is a hole.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It drops straight down through the rock, in three levels, to about {30|thirty} metres. That is a ten-storey building, upside down.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "On the second level, there are small rooms, cut into the walls. In them were stone coffins, bones, and little charms for the dead. They are from around {600|six hundred} BCE.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then it goes down again, and at the bottom there is water. For years, that water kept a secret.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1999|nineteen ninety-nine}, a team led by Zahi Hawass brought pumps, and kept them running. The water dropped. And out of it came an island. A square of rock, with a channel around it, and what is left of four pillars. In the middle was a huge granite coffin, with its lid pushed aside.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In Egyptian stories, the god Osiris is buried on an island, with water all around. So this may be a grave for a god. A pretend one. A place to visit him.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Is it older than the pharaohs, as some people say? Hawass dated the bottom room by the objects in it, to about three and a half thousand years ago. But objects tell you who used a hole, not who dug it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Every single thing found down there is Egyptian. And no carbon date has been published. So door two is open. Only the date on the door is missing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Door three: two copper pins",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Back in the Great Pyramid, there is a room called the Queen's Chamber. No queen was ever found in it. But in {1872|eighteen seventy-two}, a British engineer noticed a crack in the wall, and pushed a wire into it. The wire went in, and in, and in.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Behind the wall was a tunnel. It is about {20|twenty} centimetres square. A cat would fit. It climbs up through the pyramid, for more than sixty metres. Nobody had seen the end of it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1993|nineteen ninety-three}, a German engineer called Rudolf Gantenbrink sent up a small robot, with a lamp and a camera. Up it went, past sixty metres. And then the lamp lit up a little stone door. With two copper pins in it, like handles.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The whole world wanted to know what was behind it. It took nine years. In {2002|two thousand and two}, another robot drilled a hole through the door, live on television. The camera went in. People all over the world held their breath.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And behind the door was another door.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2011|twenty eleven}, a third robot had a better idea. It carried a camera that could bend, like a snake. It looked around the corner, at the back of the first door. And it saw something very human.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "One pin ends in a small, neat loop. The back of the door is polished smooth. And on the floor, there are marks in red paint. The builders left marks like that all over the pyramid. Probably numbers, like a carpenter's pencil on a plank.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Somebody made something beautiful, in a place where nobody could ever see it. Why? Maybe the tunnel was a road for the king's soul. That is one idea. And behind the second stone? As far as we know, nobody has looked.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Door four: the giant shafts",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "This is the door that broke the internet. In March {2025|twenty twenty-five}, an Italian team said that there are eight giant shafts under the second pyramid. And under them, two cubes, each about eighty metres wide.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "How deep? {648|Six hundred and forty-eight} metres. Take the pyramid itself. Now stack four of them, one under the other, down into the rock. You are still not there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They found them, they said, with radar from space. Radar is very good at some things. In {1981|nineteen eighty-one}, from the Space Shuttle, it looked through the sand of the Sahara, and saw rivers that had been dry for thousands of years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But those rivers were a metre or two down. In sand, that is about as deep as radar from space can see. The team agrees. They say they use something else.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The ground is always trembling, very slightly. They say they can read those trembles from space, and turn them into a picture of what is below. It is a clever idea. But a clever idea needs an exam, like the muons had.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Here is how the exam is going. There is no scientific paper about the shafts. And in August {2026|twenty twenty-six}, a journal withdrew the team's earlier paper, about the Great Pyramid. It listed serious flaws in the method. The authors disagree.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So is there nothing down there? We cannot say that. We found no drill hole that deep at Giza. But today, door four is a drawing of a door.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Five and six: fresh doors",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "The last two doors are new. And they were not found by treasure hunters. They were found by people with patience, and something like a lawn mower.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Next to the Great Pyramid is a graveyard for the royal family and their officials. It is packed with tombs, in neat rows, like a small town. But in the middle there is an empty patch. Just flat sand.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Why would you leave that empty? A team from Japan and Egypt walked over it, with radar that looks into the ground. In {2024|twenty twenty-four}, they published what they saw. A shape like the letter L, about ten metres long, not far under the sand.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Nature does not like to draw the letter L. And under it, something else, five to ten metres down. The team thinks the L may have been an entrance, filled with sand. We found no report yet of what a shovel says.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Door six is on the smallest of the three pyramids. It belongs to Menkaure. On its east side, there is a patch of granite, polished as smooth as a kitchen top. The only other patch like it is around the front door.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So is there a second front door? In {2025|twenty twenty-five}, a team checked, with radar, sound and electricity. Right behind the smooth stone, they found two pockets of air. Each is about a metre high.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It could be an entrance, or just two gaps between blocks. But look how these two doors were found. Somebody noticed something small and odd. Then they measured it. Then they told everyone exactly how.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So let us try the handles. A hidden space above the great hall? Strong evidence. The corridor behind the north face? Established. A camera has been there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The flooded tomb with the island? Established. Older than the pharaohs? Awaiting discovery. The little door with the copper pins? Established. What is behind the second one? Open question.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Giant shafts under the second pyramid? Awaiting discovery. The L in the sand, and the air behind the granite? Plausible doors. Nobody has knocked yet.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Put it all together, and the story of hidden Giza is a mixed record. Real doors and painted ones, side by side, and the painted ones get more clicks.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? For the big space, one small hole and a camera. For the giant shafts, one drill, or a test that another team can repeat. For the L, a shovel, and a free afternoon.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Tonight, the rain from space will fall on Giza again. It will go through the stone, through the empty space, and out of the other side. It is the only visitor that room has ever had.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "If you could open just one of the six, which one would you choose? Tell us below. Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "A hidden space, Great Pyramid",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "The flooded tomb",
+   "grade": "Established"
+  },
+  {
+   "claim": "Behind the second stone door",
+   "grade": "Open question"
+  },
+  {
+   "claim": "Giant shafts, 648 metres deep",
+   "grade": "Awaiting discovery"
+  },
+  {
+   "claim": "Two fresh doors",
+   "grade": "Plausible"
+  }
+ ],
+ "comment_prompt": "Six doors: the empty space, the island, the copper pins, the giant shafts, the L in the sand, the air behind the granite. You may open one. Which?",
+ "description": "An empty space as long as three buses. A coffin on an island, thirty metres down. A little stone door with two copper pins. Giza is the most famous place on Earth, and it still has doors that nobody has opened.\n\nWe try six of them, one by one: the big space inside the Great Pyramid, the flooded tomb, the door with the copper pins, the giant shafts that went round the world in 2025, the L in the sand, and the air behind the granite. Which are real, which are rumours, and which one would you open?\n\nChapters\n{chapters}\n\nSources\nMorishima, K. et al. 2017, doi:10.1038/nature24647\nProcureur, S. et al. 2023, doi:10.1038/s41467-023-36351-0\nElkarmoty, M. et al. 2023, doi:10.1016/j.ndteint.2023.102809\nScanPyramids announcement of the endoscope images of the North Face Corridor, 2 March 2023 (as reported by archaeology.wiki, 3 March 2023)\nAlvarez, L. W. et al. 1970, doi:10.1126/science.167.3919.832\nMcCauley, J. F. et al. 1982, doi:10.1126/science.218.4576.1004\nBiondi, F. & Malanga, C. 2022, doi:10.3390/rs14205231\nRemote Sensing Editorial Office 2026, doi:10.3390/rs18162679\nRetraction Watch, 31 August 2026, Journal retracts paper claiming network of corridors inside the Great Pyramid of Giza (Conyers and Parcak comments)\nEgyptian Streets, 26 March 2025, and AFP report of March 2025 (claims of the 'Khafre Project'; Conyers: 'huge exaggeration'; Hawass: 'completely wrong\nOpen (open.online), 31 March 2025 (details of the March 2025 presentation: eight helical shafts to 648 m, two cubic structures of about 80 m a side)\nSmithsonian Magazine, 2 November 2017, report on the Big Void (Mark Lehner: a possible weight-relieving space; Salima Ikram: a possible working space)\nGantenbrink, R. 1993, Upuaut Project: robot exploration of the southern shaft of the Queen's Chamber (door found 22 March 1993)\nRichardson, R., Whitehead, S., Ng, T. C., Hawass, Z., Pickering, A. et al. 2013, doi:10.1002/rob.21451\nLehner, M. & Hawass, Z. 2017, Giza and the Pyramids, Thames & Hudson (shafts, 1872 discovery, 2002 exploration, Khafre as Khufu's son)\nMiatello, L. 2021, doi:10.5913/jarce.56.2020.a008\nBross, A. et al. 2022, doi:10.48550/arXiv.2202.08184\nBordeau, 'Age of the Sphinx', Hall of Maat (summary of Reader's argument: runoff before Khufu's works; only a few hundred years earlier)\nAERA (Ancient Egypt Research Associates), 'How old are the pyramids?' (the 1984 and 1995 radiocarbon projects: 374 years and 100 to 200 years older th\nHawass, Z. 2007, The Discovery of the Osiris Shaft at Giza, in The Archaeology and Art of Ancient Egypt, vol. I, 379-397 (Digital Giza, Harvard Univer\nSato, M. et al. 2024, doi:10.1002/arp.1940\nCairo University and Technical University of Munich, ScanPyramids 2025, Detection of two anomalies behind the Eastern face of the Menkaure Pyramid, ND\nEgypt Independent, 29 November 2026, on the acoustic campaign of ScanPyramids at the Big Void",
+ "caption": "A space as long as three buses, a coffin on an island, a tiny stone door with two copper pins. Giza still has doors that nobody has opened. We tried six of them. Verdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Giza #GreatPyramid #AncientEgypt #Archaeology #Muons #WeighItYourself",
+ "sources": [
+  "Morishima, K. et al. 2017, Discovery of a big void in Khufu's Pyramid by observation of cosmic-ray muons, Nature 552: 386-390, doi:10.1038/nature24647 (also arXiv:1711.01576)",
+  "Procureur, S. et al. 2023, Precise characterization of a corridor-shaped structure in Khufu's Pyramid by observation of cosmic-ray muons, Nature Communications 14: 1144, doi:10.1038/s41467-023-36351-0",
+  "Elkarmoty, M. et al. 2023, Localization and shape determination of a hidden corridor in the Great Pyramid of Giza using non-destructive testing, NDT & E International, article 102809, doi:10.1016/j.ndteint.2023.102809",
+  "ScanPyramids announcement of the endoscope images of the North Face Corridor, 2 March 2023 (as reported by archaeology.wiki, 3 March 2023)",
+  "Alvarez, L. W. et al. 1970, Search for hidden chambers in the pyramids, Science 167: 832-839, doi:10.1126/science.167.3919.832",
+  "McCauley, J. F. et al. 1982, Subsurface valleys and geoarcheology of the eastern Sahara revealed by shuttle radar, Science 218: 1004-1020, doi:10.1126/science.218.4576.1004",
+  "Biondi, F. & Malanga, C. 2022, Synthetic Aperture Radar Doppler Tomography Reveals Details of Undiscovered High-Resolution Internal Structure of the Great Pyramid of Giza, Remote Sensing 14(20): 5231, doi:10.3390/rs14205231 (RETRACTED 10 August 2026)",
+  "Remote Sensing Editorial Office 2026, Retraction notice for Biondi & Malanga 2022, Remote Sensing 18(16): 2679, doi:10.3390/rs18162679",
+  "Retraction Watch, 31 August 2026, Journal retracts paper claiming network of corridors inside the Great Pyramid of Giza (Conyers and Parcak comments)",
+  "Egyptian Streets, 26 March 2025, and AFP report of March 2025 (claims of the 'Khafre Project'; Conyers: 'huge exaggeration'; Hawass: 'completely wrong', no permission)",
+  "Open (open.online), 31 March 2025 (details of the March 2025 presentation: eight helical shafts to 648 m, two cubic structures of about 80 m a side)",
+  "Smithsonian Magazine, 2 November 2017, report on the Big Void (Mark Lehner: a possible weight-relieving space; Salima Ikram: a possible working space)",
+  "Gantenbrink, R. 1993, Upuaut Project: robot exploration of the southern shaft of the Queen's Chamber (door found 22 March 1993)",
+  "Richardson, R., Whitehead, S., Ng, T. C., Hawass, Z., Pickering, A. et al. 2013, The 'Djedi' robot exploration of the southern shaft of the Queen's Chamber in the Great Pyramid of Giza, Egypt, Journal of Field Robotics 30(3): 323-348, doi:10.1002/rob.21451",
+  "Lehner, M. & Hawass, Z. 2017, Giza and the Pyramids, Thames & Hudson (shafts, 1872 discovery, 2002 exploration, Khafre as Khufu's son)",
+  "Miatello, L. 2021, On the pairs of shafts in the Pyramid of Khufu as means for the ascent to the akhet, Journal of the American Research Center in Egypt 56: 115-141, doi:10.5913/jarce.56.2020.a008",
+  "Bross, A. et al. 2022, Tomographic muon imaging of the Great Pyramid of Giza, arXiv:2202.08184, doi:10.48550/arXiv.2202.08184",
+  "Bordeau, 'Age of the Sphinx', Hall of Maat (summary of Reader's argument: runoff before Khufu's works; only a few hundred years earlier)",
+  "AERA (Ancient Egypt Research Associates), 'How old are the pyramids?' (the 1984 and 1995 radiocarbon projects: 374 years and 100 to 200 years older than the historical dates)",
+  "Hawass, Z. 2007, The Discovery of the Osiris Shaft at Giza, in The Archaeology and Art of Ancient Egypt, vol. I, 379-397 (Digital Giza, Harvard University)",
+  "Sato, M. et al. 2024, GPR and ERT Exploration in the Western Cemetery in Giza, Egypt, Archaeological Prospection, doi:10.1002/arp.1940",
+  "Cairo University and Technical University of Munich, ScanPyramids 2025, Detection of two anomalies behind the Eastern face of the Menkaure Pyramid, NDT & E International 155: 103331",
+  "Egypt Independent, 29 November 2026, on the acoustic campaign of ScanPyramids at the Big Void"
+ ],
+ "facts": [
+  {
+   "fact": "The Big Void's cross-section is similar to the Grand Gallery's; it could be one or several adjacent structures, inclined or horizontal; the paper states there is no information yet about its role.",
+   "source": "Morishima et al. 2017, Nature, doi:10.1038/nature24647 (arXiv:1711.01576)"
+  },
+  {
+   "fact": "The 2017 void signal was detected at high significance by each technique: nuclear emulsions above 10 sigma (13.7 and 12.7 at the two positions), scintillator hodoscopes about 5 to over 10 sigma by slice, gas detectors 5.8 sigma; 5 sigma is the usual discovery threshold in particle physics.",
+   "source": "Morishima et al. 2017, Nature, doi:10.1038/nature24647 (arXiv:1711.01576)"
+  },
+  {
+   "fact": "Detector exposure ran for months: emulsions from December 2015, scintillators from August 2016, gas detectors 4 May to 3 July 2017; the project was ScanPyramids.",
+   "source": "Morishima et al. 2017, Nature, doi:10.1038/nature24647"
+  },
+  {
+   "fact": "Mark Lehner suggested the void may be a weight-relieving space between the Gallery's roof and the core; Salima Ikram suggested a working space for moving blocks.",
+   "source": "Smithsonian Magazine, 2 November 2017"
+  },
+  {
+   "fact": "The North Face Corridor is about 9 m long (9.06 +/- 0.07 m, Nagoya; 9.23 +/- 0.48 m, CEA) with a cross-section of about 2.0 m by 2.0 m, roughly horizontal, 0.84 m behind the chevron blocks above the entrance, detected at over 10 sigma.",
+   "source": "Procureur et al. 2023, Nature Communications, doi:10.1038/s41467-023-36351-0"
+  },
+  {
+   "fact": "Ground-penetrating radar and ultrasonic testing localised the corridor and its geometry and proposed where a small borehole could reach it.",
+   "source": "Elkarmoty et al. 2023, NDT & E International, doi:10.1016/j.ndteint.2023.102809"
+  },
+  {
+   "fact": "An endoscope about 5 mm across was passed through a joint behind the lower chevron blocks; the images were announced on 2 March 2023 (after a review by a committee headed by Zahi Hawass on 24 February 2023).",
+   "source": "ScanPyramids announcement, 2 March 2023, as reported by archaeology.wiki"
+  },
+  {
+   "fact": "Khafre was Khufu's son.",
+   "source": "Lehner & Hawass 2017, Giza and the Pyramids"
+  },
+  {
+   "fact": "The Khafre claims were presented in March 2025 at a press event in Italy by Corrado Malanga (an organic chemist at the University of Pisa) and Filippo Biondi (a telecommunications and radar engineer); they described eight vertical cylindrical structures with helical paths reaching about 648 m and two cubic structures about 80 m a side; the work was not peer reviewed.",
+   "source": "Open (open.online), 31 March 2025; Egyptian Streets, 26 March 2025; Retraction Watch, 31 August 2026 (affiliations)"
+  },
+  {
+   "fact": "The team's method (Biondi & Malanga 2022) acknowledges that radar penetrates solid bodies poorly and instead claims to image structure from micro-movements of the surface caused by background seismic waves, using COSMO-SkyMed satellite radar.",
+   "source": "Biondi & Malanga 2022, Remote Sensing, doi:10.3390/rs14205231 (retracted)"
+  },
+  {
+   "fact": "Shuttle Imaging Radar (SIR-A, flown in November 1981) revealed buried river valleys in the eastern Sahara; field checks found penetration of at least 1 m in sand sheets and 2 m or more in dunes; lab measurements gave at least 5 m. 648 m is more than 100 times 5 m.",
+   "source": "McCauley et al. 1982, Science, doi:10.1126/science.218.4576.1004"
+  },
+  {
+   "fact": "Lawrence Conyers (University of Denver, radar specialist) called the underground-city claims a 'huge exaggeration' and argued the claimed vibrations would be undetectably small; Zahi Hawass said the work had no authorisation from Egypt's antiquities ministry and no scientific basis.",
+   "source": "Egyptian Streets 2025 / AFP 2025; Newsweek 2026; Retraction Watch 2026"
+  },
+  {
+   "fact": "Muon detectors were installed in the Belzoni Chamber of Khafre's pyramid in spring 1967; more than a million muons were measured; about 19 percent of the pyramid's volume was explored, with no chambers of the size known in the large Fourth Dynasty pyramids in the field of view.",
+   "source": "Alvarez et al. 1970, Science, doi:10.1126/science.167.3919.832"
+  },
+  {
+   "fact": "On 10 August 2026 Remote Sensing retracted Biondi & Malanga 2022 for 'serious methodological flaws and statistical errors' that undermine its conclusions; the authors disagree with the retraction.",
+   "source": "Retraction notice, Remote Sensing 18(16): 2679, doi:10.3390/rs18162679"
+  },
+  {
+   "fact": "Upuaut is named after the Egyptian god Wepwawet, 'opener of the ways'; the door was found on 22 March 1993.",
+   "source": "Gantenbrink 1993, Upuaut Project"
+  },
+  {
+   "fact": "In 2002 the camera passed through the drilled hole found a second, rough stone about 21 cm beyond the southern door; the northern shaft was found to end at a similar door at about the same distance from the Queen's Chamber.",
+   "source": "Lehner & Hawass 2017; summary in Ancient Egypt Online, 'Great Pyramid: Queen's Chamber'"
+  },
+  {
+   "fact": "Djedi (University of Leeds) filmed behind the first slab: its back is polished; the back of one copper pin forms a neat loop; red marks lie on the floor of the small space.",
+   "source": "Richardson et al. 2013, Journal of Field Robotics, doi:10.1002/rob.21451; Djedi team report as summarised by Payne 2012"
+  },
+  {
+   "fact": "One Egyptological reading takes the shafts as ritual paths along which the king's immaterial components would ascend to the akhet (the horizon), and the masons' marks as recording shaft measurements.",
+   "source": "Miatello 2021, JARCE 56: 115-141, doi:10.5913/jarce.56.2020.a008"
+  },
+  {
+   "fact": "Physicists have proposed large muon telescopes outside the Great Pyramid to image its whole interior in three dimensions.",
+   "source": "Bross et al. 2022, arXiv:2202.08184"
+  },
+  {
+   "fact": "The Osiris Shaft lies under the causeway of Khafre, has three levels and reaches about 30 metres; the second level held coffins, bones and amulets of about 600 BCE; the third, cleared of water in 1999, has an island of rock with a channel and remains of four pillars around a large granite sarcophagus with its lid pushed aside; Hawass dates that room by its objects to about 1550 BCE and reads it as a symbolic tomb of Osiris.",
+   "source": "Hawass 2007 (Digital Giza, Harvard), as in the short under-giza-v2"
+  },
+  {
+   "fact": "Ground radar in an empty part of the Western Cemetery shows an L-shaped structure about 10 m by 10 m, up to 2 m deep, probably backfilled with sand; resistivity shows a further anomaly about 10 m by 10 m at about 5 to 10 m; the team suggests the first may have been an entrance to the second.",
+   "source": "Sato et al. 2024, doi:10.1002/arp.1940 (summary, archaeology.wiki, 15 May 2024)"
+  },
+  {
+   "fact": "Radar, ultrasound and electrical resistivity show two probably air-filled voids behind the polished granite of the east side of the pyramid of Menkaure: about 1.4 m behind the face, about 1 m high by 1.5 m wide, and about 1.1 m behind the face, about 0.9 m by 0.7 m; similar polished blocks are otherwise known only at the entrance on the north side.",
+   "source": "NDT & E International 155: 103331, October 2025; Technical University of Munich, 7 November 2025; Archaeology Magazine, 13 November 2025"
+  },
+  {
+   "fact": "In late November 2026 ScanPyramids (Cairo University, Technical University of Munich and partners) began acoustic measurements on the outer surfaces of the Great Pyramid to refine the place, size and extent of the Big Void; no results are published yet.",
+   "source": "Egypt Independent, 29 November 2026"
+  }
+ ],
+ "names": [
+  {
+   "name": "Khufu",
+   "say": "KOO-foo (in LEX)"
+  },
+  {
+   "name": "Khafre",
+   "say": "KAF-ray (in LEX)"
+  },
+  {
+   "name": "Zahi Hawass",
+   "say": "ZAH-hee ha-WAHSS (in LEX)"
+  },
+  {
+   "name": "Rudolf Gantenbrink",
+   "say": "ROO-dolf GAHN-ten-brink (in LEX)"
+  },
+  {
+   "name": "Menkaure",
+   "say": "Men-KOW-ray"
+  },
+  {
+   "name": "muons",
+   "say": "MYOO-onz"
+  },
+  {
+   "name": "Osiris",
+   "say": "oh-SY-ris"
+  }
+ ],
+ "say_as": {
+  "Menkaure": "Men-cow-ray"
+ },
+ "pictures": [
+  "Osiris Shaft Giza",
+  "Pyramid of Menkaure east face granite",
+  "Queens Chamber Great Pyramid shaft",
+  "Great Pyramid entrance chevron blocks",
+  "Giza Western Cemetery mastaba",
+  "Grand Gallery",
+  "Giza pyramids night"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "How do you X-ray a pyramid?"
+  },
+  {
+   "chapter": 2,
+   "question": "What is on the island under Giza?"
+  },
+  {
+   "chapter": 3,
+   "question": "What is behind the door with the copper pins?"
+  },
+  {
+   "chapter": 4,
+   "question": "Are there giant shafts under the pyramid?"
+  },
+  {
+   "chapter": 5,
+   "question": "What is the L in the sand?"
+  }
+ ],
+ "words": 1635
+}
