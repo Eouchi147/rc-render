@@ -1,0 +1,45 @@
+{
+ "id": "oklo-v2",
+ "code": "23.16",
+ "series": "Second Look",
+ "title": "The Nuclear Reactor Nobody Built",
+ "hook": "Used fuel. Two billion years old.",
+ "claim": "Who, or what, ran nuclear reactors in Gabon two billion years ago?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "warm",
+ "remake_of": "oklo",
+ "format": "one number",
+ "beats": [
+  {
+   "say": "This uranium had already been through a nuclear reactor. Two billion years ago."
+  },
+  {
+   "say": "It came from Oklo, in Gabon. In {1972|nineteen seventy-two}, a French plant found one number off. Uranium that can split is always {0.7202|zero point seven two} percent. Here: {0.7171|zero point seven one seven}."
+  },
+  {
+   "say": "Something had burned those atoms. Only a chain reaction does that."
+  },
+  {
+   "say": "So who built it? Nobody. Two billion years ago, natural uranium was about five times richer. As rich as reactor fuel today."
+  },
+  {
+   "say": "Then groundwater seeped in. Water slows neutrons, and slow neutrons split atoms better. The rock went critical. By itself."
+  },
+  {
+   "say": "And it pulsed. Heat boiled the water away, and it stopped. Water crept back, and it started again. Thirty minutes on, two and a half hours off, for many thousands of years."
+  },
+  {
+   "say": "The chemist Paul Kuroda predicted it in {1956|nineteen fifty-six}, sixteen years before anyone found one."
+  },
+  {
+   "say": "Built by someone? Not a trace of a builder. A natural reactor? Established."
+  },
+  {
+   "say": "It even locked away some of its own waste. Nature got there first, by two billion years."
+  }
+ ],
+ "caption": "In 1972 a French plant found uranium ore short of its fissile kind by three thousandths of a percent. The missing atoms had been burned in natural nuclear reactors that ran in Gabon about two billion years ago, switching on and off with groundwater: 30 minutes on, two and a half hours off. If rock can do this by itself, what else have we assumed needs a builder?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Oklo #NuclearPhysics #Geology #Gabon #WeighItYourself",
+ "sources": "Kuroda 1956, Journal of Chemical Physics (doi:10.1063/1.1743058) · Meshik et al. 2004, Physical Review Letters (doi:10.1103/PhysRevLett.93.182302) · Groopman et al. 2018, PNAS (doi:10.1073/pnas.1807267115) · Meshik 2005, Scientific American"
+}

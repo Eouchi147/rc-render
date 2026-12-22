@@ -1,0 +1,42 @@
+{
+ "id": "where-we-stand-v2",
+ "code": "23.04",
+ "series": "Second Look",
+ "title": "Where Is the Rock Going?",
+ "hook": "You just moved 100 kilometres.",
+ "claim": "Can physics say where the Earth is heading, and will our galaxy really hit Andromeda?",
+ "verdict": "Open question",
+ "narrator": "f",
+ "mood": "bright",
+ "remake_of": "where-we-stand",
+ "format": "the itinerary: a departures board for the planet",
+ "beats": [
+  {
+   "say": "Since this sentence began, you have travelled a hundred kilometres. And you felt nothing."
+  },
+  {
+   "say": "You are riding a rock around the Sun at thirty kilometres a second. The Sun drags it around the galaxy, more than seven times faster. So where is the rock going?"
+  },
+  {
+   "say": "The near road, we can calculate. Next stop: Friday the thirteenth of April, {2029|twenty twenty-nine}. Apophis, an asteroid {340|three hundred and forty} metres wide, passes closer than our TV satellites. It misses."
+  },
+  {
+   "say": "In about a billion years, one model says, the brightening Sun starves the plants, and the oxygen goes."
+  },
+  {
+   "say": "In about five billion, the Sun swells into a red giant."
+  },
+  {
+   "say": "Then it blurs. Andromeda, the nearest big galaxy, is falling towards us. Textbooks called the crash certain. In {2025|twenty twenty-five}, astronomers ran the future thousands of times. Within ten billion years, the galaxies merged in about half."
+  },
+  {
+   "say": "Apophis missing us? Established. A crash with Andromeda? Open question. Even odds."
+  },
+  {
+   "say": "Physics can map the road. It cannot say what the trip is for. So where do you stand?"
+  }
+ ],
+ "caption": "Since you started reading this, the Earth has carried you a few hundred kilometres around the Sun. Next stops for the rock: an asteroid passing closer than our TV satellites on Friday 13 April 2029, then a coin toss with the Andromeda galaxy. If we have a billion good years left on board, what should we do with them?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Space #Earth #Andromeda #Apophis #WeighItYourself",
+ "sources": "NASA, Apophis facts (science.nasa.gov) · Ozaki & Reinhard 2021, Nature Geoscience (doi:10.1038/s41561-021-00693-5) · Sawala et al. 2025, Nature Astronomy (doi:10.1038/s41550-025-02563-1)"
+}

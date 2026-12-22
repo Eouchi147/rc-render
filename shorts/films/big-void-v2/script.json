@@ -1,0 +1,42 @@
+{
+ "id": "big-void-v2",
+ "code": "23.03",
+ "series": "Second Look",
+ "title": "How Do You X-Ray a Pyramid?",
+ "hook": "Nobody has ever seen it.",
+ "claim": "Is there a large hidden space above the Grand Gallery of the Great Pyramid?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "bright",
+ "format": "how do we know",
+ "remake_of": "lf-under-giza-c1 (clip, 829 views), big-void",
+ "beats": [
+  {
+   "say": "There is an empty space inside the Great Pyramid, at least {30|thirty} metres long. Nobody has ever seen it."
+  },
+  {
+   "say": "So how do we know? Something is passing through your hand right now."
+  },
+  {
+   "say": "Muons. Particles made when cosmic rays hit the air. They fall day and night, straight through stone."
+  },
+  {
+   "say": "Thick stone stops some of them. It works like an X-ray: count the muons for months, and a hollow shows up as a bright patch."
+  },
+  {
+   "say": "In {2017|twenty seventeen}, three teams with three kinds of detector saw the same patch, above the Grand Gallery."
+  },
+  {
+   "say": "Then came a test. In {2023|twenty twenty-three}, muons pinned down a smaller space behind the north face. A camera thinner than a pencil slid between the stones. A corridor, nine metres long. Right where the muons said."
+  },
+  {
+   "say": "So, a big hidden space in the Great Pyramid? Strong evidence. What is it for? An open question."
+  },
+  {
+   "say": "In November {2026|twenty twenty-six}, a new test began: sound waves, sent through the stone. One small hole would show us the inside. Would you drill it?"
+  }
+ ],
+ "caption": "A sealed space at least 30 metres long sits above the Grand Gallery of the Great Pyramid. It was found in 2017 by counting particles from space, and no one has seen inside. In November 2026 a new test began, this time with sound. One small hole would show what is in there. Would you drill it?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#GreatPyramid #Giza #AncientEgypt #Physics #WeighItYourself",
+ "sources": "Morishima et al. 2017, Nature (doi:10.1038/nature24647) · Procureur et al. 2023, Nature Communications (doi:10.1038/s41467-023-36351-0) · Egypt's Ministry of Tourism and Antiquities, ScanPyramids acoustic campaign, November 2026"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "sphinx-v2",
+ "code": "23.07",
+ "series": "Second Look",
+ "title": "Rain on the Sphinx: Older Than the Pharaohs?",
+ "hook": "Rain damage. In a desert.",
+ "claim": "Was the Great Sphinx carved thousands of years before the pharaohs?",
+ "verdict": "Awaiting discovery",
+ "narrator": "f",
+ "mood": "tense",
+ "remake_of": "lf-sphinx-teaser, sphinx-erosion",
+ "format": "claim on trial",
+ "say_as": {
+  "Schoch": "Shock",
+  "Khafre": "Kaf-ray"
+ },
+ "beats": [
+  {
+   "say": "A geologist looked at the Great Sphinx and saw rain damage. In a desert."
+  },
+  {
+   "say": "In {1990|nineteen ninety}, Robert Schoch stood in the pit that was dug to carve the Sphinx. The walls are rounded, and cracked from the top down. To him, that is what rain does."
+  },
+  {
+   "say": "But Egypt has been desert for about five thousand years. So he dated the carving to at least seven thousand years ago."
+  },
+  {
+   "say": "Other geologists saw salt. Damp soaks into this soft limestone, dries, and the crystals flake the rock away. Flakes still blow off on windy days."
+  },
+  {
+   "say": "And the stone cut out of the pit? It became the temple in front. The layers still match. And that temple fits King Khafre's works, around four and a half thousand years ago."
+  },
+  {
+   "say": "Nobody has found older builders. The rubbish in the pit, pottery and stone hammers, is pyramid-age."
+  },
+  {
+   "say": "A Sphinx thousands of years older than the pharaohs? Awaiting discovery. The worn walls are real. But rock is a poor clock."
+  },
+  {
+   "say": "So which do you trust: the weathering, or the rubbish?"
+  }
+ ],
+ "caption": "A Boston geologist saw rain damage on the walls around the Great Sphinx, in a land that has been desert for about 5,000 years. Other geologists see salt, and the stone cut from the pit sits in a temple of the pyramid age. Which clock would you trust?\n\nVerdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Sphinx #AncientEgypt #Giza #Geology #WeighItYourself",
+ "sources": "Schoch 1992, KMT 3(2) · Gauri et al. 1995, Geoarchaeology (doi:10.1002/gea.3340100203) · Harrell 1994, KMT 5(2) · Ancient Egypt Research Associates, Geology of the Sphinx"
+}

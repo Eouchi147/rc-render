@@ -1,0 +1,16 @@
+arthur-v2 · picture plan (format: cold case file, the witness line-up). Palette idea: parchment and ink, one hot red; dark scene for the "dark age" beat.
+Picture key: rarthur (Tintagel headland, a manuscript page, Glastonbury ruins if they came back; all optional, the film works drawn).
+
+b0  Hook. A case file folder fills the frame, stamped MISSING. Three empty evidence boxes tick shut one by one as he says them: "Inscription: none", "Grave: none known", "Witness: none". A crown outline with nothing under it. Big type: "No inscription. No grave. No witness."
+b1  The case. Map of Britain (rmap box about -8..2.5 E, 49.5..56 N): Rome's eagle slides off to the south-east at "Rome gone"; Saxon ships (three small hulls) come in from the east; a battle mark "Badon, about 500" in the south-west (place uncertain: draw it as a dotted circle over southern Britain, not a pin). Number 500 counts. Question in italic: "Was his name Arthur?"
+b2  Witness one. A timeline bar starts here: 500 at the left. Card "WITNESS 1 · Gildas · alive at the time". Drawn hooded figure with a quill. Words he gives appear as lines of a page: "the victory" (tick), "Ambrosius" (tick), then an empty line where "Arthur" should be, circled in red at "never says Arthur".
+b3  Witness two. The timeline stretches right: a gap of about 300 years opens between 500 and 829 (ten small generation figures step across the gap). Card "WITNESS 2 · History of the Britons · about 829". Number 12 (battles) pops, then 960 counts up fast with one small sword: "in a single charge".
+b4  Witness three. Timeline again: 1130s, six centuries from 500. Card "WITNESS 3 · Geoffrey of Monmouth · 1130s". A crown, a round hall and a pointed hat drop onto the plain war-leader silhouette one by one: the legend being dressed.
+b5  The ground. Photo of the Tintagel headland if we have one (else a drawn headland with sea). Mediterranean jars (three amphorae) slide in: "wine jars from the Mediterranean". Then a slate drawn as a grey slab with scratched letters ARTOGNOU; the letters ART light up red, then the rest: "Close. Not Arthur."
+b6  Verdict: verdict('Open question', {q: 'A real war-leader called Arthur?', sub: ['Somebody won at Badon.']}).
+b7  Close. One blank standing stone in a field, a chisel line draws the first stroke of a name and stops. Question in big type: "Is it still out there?"
+
+On screen numbers and labels: 500 · Badon · 829 · 12 battles · 960 · 1130s · ARTOGNOU. Captions carry the rest.
+say_as: Gildas -> Gill-dass (hard G) · Badon -> Baydon · Tintagel -> Tintajel (tin-TAJ-el) · Artognou -> Artog-noo.
+Pronunciation risks: "Ambrosius" (am-BROH-zee-us, should be fine); "Saxons"; check both takes for Tintagel and Artognou.
+Facts not used but checked, for the caption or a pinned comment: King Arthur's Hall on Bodmin Moor was dated in 2024 by luminescence to about 5,500 years ago (it had been listed as early medieval, about AD 1000).

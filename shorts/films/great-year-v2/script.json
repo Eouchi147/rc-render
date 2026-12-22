@@ -1,0 +1,46 @@
+{
+ "id": "great-year-v2",
+ "code": "23.10",
+ "series": "Second Look",
+ "title": "One Number, Three Mythologies",
+ "hook": "One number. Three mythologies.",
+ "claim": "Do ancient myths encode the slow turning of the sky, long before Hipparchus measured it?",
+ "verdict": "Awaiting discovery",
+ "narrator": "d",
+ "mood": "warm",
+ "remake_of": "great-year",
+ "format": "one number",
+ "say_as": {
+  "Göbekli Tepe": "Go-beck-lee Teh-peh",
+  "Hipparchus": "Hip-par-kus"
+ },
+ "beats": [
+  {
+   "say": "India, Babylon and a Norse poem share one strange number: {432,000|four hundred and thirty-two thousand}."
+  },
+  {
+   "say": "In India, it is an age of the world, in years. In Babylon, the reign of the kings before the flood. Valhalla has {540|five hundred and forty} doors, {800|eight hundred} warriors through each. Multiply."
+  },
+  {
+   "say": "Some call it a code. The whole sky slowly turns, one degree in about {72|seventy-two} years. And {72|seventy-two} goes into our number six thousand times."
+  },
+  {
+   "say": "Did a lost culture measure that turning, and hide it in myth? In {2024|twenty twenty-four}, one researcher argued it is carved at Göbekli Tepe."
+  },
+  {
+   "say": "But the first measurement we can read is Greek. Around {130|one thirty} BCE, Hipparchus compared his stars with older records. Everything had slid."
+  },
+  {
+   "say": "Babylon logged the sky on clay for centuries, with no sign of it. But Babylon counted in sixties. Two, times sixty, times sixty, times sixty. Our number."
+  },
+  {
+   "say": "A turning sky hidden in myth before Hipparchus? Awaiting discovery. One dated text describing the drift would change that."
+  },
+  {
+   "say": "The sky really turns. Who noticed first?"
+  }
+ ],
+ "caption": "India's age of the world, Babylon's kings before the flood and the doors of Valhalla all land on 432,000. A code for the slow turning of the sky, or simply what happens when you count in sixties? What would convince you?\n\nVerdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Precession #Mythology #Astronomy #Babylon #WeighItYourself",
+ "sources": "Ptolemy, Almagest VII.2 (trans. Toomer 1984) · Neugebauer 1950, Journal of the American Oriental Society 70 · Sweatman 2024, Time and Mind · University of Edinburgh, 7 Aug 2024"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "arthur-v2",
+ "code": "23.09",
+ "series": "Second Look",
+ "title": "King Arthur: The Witness Who Never Said His Name",
+ "hook": "No inscription. No grave. No witness.",
+ "claim": "Did a real war-leader called Arthur fight the Saxons around 500 CE?",
+ "verdict": "Open question",
+ "narrator": "f",
+ "mood": "tense",
+ "remake_of": "lf-arthur-teaser, arthur",
+ "format": "cold case file: the witness line-up",
+ "say_as": {
+  "Gildas": "Gill-dass",
+  "Badon": "Baydon",
+  "Tintagel": "Tintajel",
+  "Artognou": "Artog-noo"
+ },
+ "beats": [
+  {
+   "say": "Britain's most famous king left no inscription, no known grave, and not one witness."
+  },
+  {
+   "say": "The case. Around the year {500|five hundred}, with Rome gone, a war-leader beats the Saxons at Badon. Was his name Arthur?"
+  },
+  {
+   "say": "Witness one: Gildas, a churchman born the year of the battle. He describes the victory. He names a hero called Ambrosius. He never says Arthur."
+  },
+  {
+   "say": "Witness two arrives about three hundred years late. A history written around {829|eight twenty-nine} gives Arthur twelve battles, and {960|nine hundred and sixty} kills in a single charge."
+  },
+  {
+   "say": "Witness three, in the {1130s|eleven thirties}, adds the crown, the court and Merlin. Six centuries after the fact."
+  },
+  {
+   "say": "And the ground? At Tintagel, his birthplace in legend, archaeologists found a rich settlement from the right century, and a slate scratched with a name: Artognou. Close. Not Arthur."
+  },
+  {
+   "say": "So, a real war-leader called Arthur? Open question. Somebody won at Badon. The name is what nobody can pin down."
+  },
+  {
+   "say": "One stone from his own time, carrying his name, would change everything. Do you think it is out there?"
+  }
+ ],
+ "caption": "Three witnesses tell us about King Arthur. Only one was alive at the time, and he never says the name. The first text that does was written about 300 years after the battle. Even \"King Arthur's Hall\" in Cornwall, dated in 2024, turned out to be about 5,500 years old. Would one inscription change your mind?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#KingArthur #Camelot #DarkAges #MedievalHistory #WeighItYourself",
+ "sources": "Gildas, De Excidio Britanniae 25 to 26 · Historia Brittonum 56 (about 829) · Geoffrey of Monmouth, Historia Regum Britanniae (1130s) · English Heritage, Tintagel Castle research · University of St Andrews 2024 (King Arthur's Hall)"
+}

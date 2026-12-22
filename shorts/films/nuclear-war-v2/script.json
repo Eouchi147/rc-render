@@ -1,0 +1,45 @@
+{
+ "id": "nuclear-war-v2",
+ "code": "23.02",
+ "series": "Second Look",
+ "title": "An Ancient Nuclear War? Five Clues, Sixty Seconds",
+ "hook": "Five clues. Sixty seconds.",
+ "claim": "Do five famous clues show a nuclear war before history?",
+ "verdict": "Ruled out",
+ "narrator": "f",
+ "mood": "tense",
+ "remake_of": "lf-nuclear-war",
+ "format": "five clues, one breath each",
+ "beats": [
+  {
+   "say": "Was there a nuclear war before history? Five famous clues. Sixty seconds."
+  },
+  {
+   "say": "One. Yellow glass across the Sahara, as if the desert melted. It did. {29|Twenty-nine} million years ago, by a blast from space."
+  },
+  {
+   "say": "Two. Skeletons in the streets of Mohenjo-daro, said to be radioactive. Excavators recorded about {37|thirty-seven}, at different levels. No radiation reading was ever published."
+  },
+  {
+   "say": "Three. Scottish forts with walls melted into glass. In {1937|nineteen thirty-seven}, researchers built a timber-laced wall and burned it. The stones fused."
+  },
+  {
+   "say": "Four. A nuclear reactor in Gabon, two billion years old. Real. And natural: rich uranium, groundwater, and no one on Earth to build it."
+  },
+  {
+   "say": "Five. Verses in ancient epics that some read as weapons. Those are sacred. We weigh stones, not scripture."
+  },
+  {
+   "say": "So, an ancient nuclear war? Ruled out."
+  },
+  {
+   "say": "Here is why. Bomb tests in the nineteen fifties left plutonium in the ice of both poles. It lasts tens of thousands of years. Nobody has reported it in any ancient layer."
+  },
+  {
+   "say": "Find it, and we weigh it again. Which clue did you believe?"
+  }
+ ],
+ "caption": "Yellow glass in the Sahara, skeletons at Mohenjo-daro, melted forts in Scotland, a reactor in Gabon, verses in an epic. Five clues for a nuclear war before history, each weighed in one breath. One of them is 29 million years old. Which one did you believe the longest?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientMysteries #MohenjoDaro #DesertGlass #Archaeology #WeighItYourself",
+ "sources": "Cavosie & Koeberl 2019, Geology (doi:10.1130/G45974.1) · Dales 1964, Expedition 6(3), Penn Museum · Childe & Thorneycroft 1938, Proc. Soc. Antiq. Scotland 72 · Meshik et al. 2004, Physical Review Letters (doi:10.1103/PhysRevLett.93.182302) · Arienzo et al. 2016, Environmental Science & Technology (doi:10.1021/acs.est.6b01108)"
+}

@@ -1,0 +1,48 @@
+{
+ "id": "taurids-v2",
+ "code": "23.01",
+ "series": "Second Look",
+ "title": "The Comet That Keeps Coming Back. Next Date: 2032",
+ "hook": "Earth has an appointment.",
+ "claim": "Is the Taurid stream the wreck of a giant comet, still breaking up over our heads?",
+ "verdict": "Awaiting discovery",
+ "narrator": "a",
+ "mood": "tense",
+ "remake_of": "taurids",
+ "format": "countdown to the next test",
+ "say_as": {
+  "Encke": "Enka"
+ },
+ "beats": [
+  {
+   "say": "Earth has an appointment with the wreckage of a comet. We already know the date."
+  },
+  {
+   "say": "Twice a year, we cross the dust of comet Encke: the Taurid meteors, slow fireballs around Halloween."
+  },
+  {
+   "say": "Part of that trail is bunched into a swarm, herded by Jupiter. In {2015|twenty fifteen}, cameras caught {144|a hundred and forty-four} fireballs, and two asteroids hundreds of metres wide."
+  },
+  {
+   "say": "In June {1975|nineteen seventy-five}, as it passed, Apollo's seismometers on the Moon recorded a storm of impacts."
+  },
+  {
+   "say": "In June {1908|nineteen oh eight}, something flattened a forest bigger than London at Tunguska. In Taurid season."
+  },
+  {
+   "say": "So is a giant comet breaking up overhead? In {2025|twenty twenty-five}, a survey hunted its big pieces. At most fourteen could be hiding there. That fits a parent ten kilometres wide, not a hundred."
+  },
+  {
+   "say": "A giant comet? Awaiting discovery. The swarm of fireballs is real. Whether big rocks hide in it: open question."
+  },
+  {
+   "say": "It returns in November {2032|twenty thirty-two}, then June {2036|twenty thirty-six}. The odds of a hit stay very low. Astronomers want telescopes ready."
+  },
+  {
+   "say": "The next test has a date."
+  }
+ ],
+ "caption": "Twice a year Earth crosses the dust of comet Encke. Part of it is bunched into a swarm: in 2015 cameras caught 144 fireballs from it, and in 1975 the Moon's seismometers felt it pass. It comes close again in November 2032 and June 2036. Should we point every telescope at it, or is this one worry too many?\n\nVerdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Taurids #Comet #Asteroids #Tunguska #WeighItYourself",
+ "sources": "Spurný et al. 2017, Astronomy & Astrophysics (doi:10.1051/0004-6361/201730787) · Li et al. 2025, Planetary Science Journal (doi:10.3847/PSJ/adbe74) · Boslough et al. 2026, Acta Astronautica (doi:10.1016/j.actaastro.2025.09.069)"
+}
