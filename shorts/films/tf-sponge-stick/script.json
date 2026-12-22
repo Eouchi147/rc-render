@@ -1,0 +1,84 @@
+{
+ "id": "tf-sponge-stick",
+ "code": "22.40",
+ "series": "True or False?",
+ "engine": "engine-quiz",
+ "title": "Did Romans Share a Sponge to Wipe?",
+ "hook": "One sponge. Everybody's turn.",
+ "claim": "Did Romans really wipe with a shared sponge on a stick?",
+ "verdict": "Mixed record",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "One stick. One sponge. And, so they say, a whole row of Roman bottoms."
+  },
+  {
+   "say": "The story goes that Romans wiped with it, rinsed it, and passed it along. True, or false?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "Not proven. The sponge on a stick was real. But what was it for? Let us call the witnesses."
+  },
+  {
+   "say": "Witness one: Seneca. In a letter, he says it was kept for the vilest uses. Which ones? He does not say."
+  },
+  {
+   "say": "Witness two: a painted wall in a bath at Ostia. Nobody lectures you, it says, as long as you use the sponge stick. Use it how? No answer."
+  },
+  {
+   "say": "Witness three: a soldier, writing to his father. He paid me no more attention, he says, than a sponge stick."
+  },
+  {
+   "say": "Then the archaeologist Gilbert Wiplinger had an idea. What if nobody wiped with it? What if it was the toilet brush?"
+  },
+  {
+   "say": "A shared wiping sponge? Mixed record. Many scholars still say wiping, and some reject his brush."
+  },
+  {
+   "say": "One day, someone will dig up your toilet brush. What will they think it was for?"
+  }
+ ],
+ "caption": "The Romans had a sponge on a stick in the toilet. Did they wipe with it, and share it? The witnesses are oddly shy, and one archaeologist thinks it was the toilet brush. Others disagree. If someone digs up yours in 2,000 years, what will they think it was for?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientRome #TrueOrFalse #HistoryMyths #Ostia #WeighItYourself",
+ "sources": "Seneca, Letters 70.20 · Baths of the Seven Sages, Ostia · Letter of Claudius Terentianus · Wiplinger 2012, in SPA: Sanitas per Aquam · Seldeslachts 2021, Les Études Classiques 89",
+ "checks": [
+  {
+   "claim": "Seneca, Letter 70: the stick with a sponge was devoted to the vilest uses",
+   "source": "https://roger-pearse.com/weblog/2014/01/24/the-roman-sponge-on-a-stick",
+   "quote": "he seized the stick of wood, tipped with a sponge, which was devoted to the vilest uses"
+  },
+  {
+   "claim": "Ostia, Baths of the Seven Sages: a wall text of the 2nd century, (u)taris xylosphongio",
+   "source": "https://www.ostia-antica.org/regio3/10/10-2.htm",
+   "quote": "No one gives you a long lecture, Priscianus, as long as you use the sponge on a stick"
+  },
+  {
+   "claim": "The letter of Claudius Terentianus to his father",
+   "source": "https://en.wikipedia.org/wiki/Xylospongium",
+   "quote": "He paid no more attention to me than to a sponge stick."
+  },
+  {
+   "claim": "The usual view: the sponge was for wiping, and probably shared",
+   "source": "https://www.smithsonianmag.com/history/how-the-ancient-romans-went-to-the-bathroom-180979056/",
+   "quote": "the tersoria were probably reused and shared by all fellow butt-wipers who came and went throughout the day"
+  },
+  {
+   "claim": "Wiplinger argues it was a kind of toilet brush; Thüry says texts and finds contradict him",
+   "source": "https://pure.unamur.be/ws/files/73301097/Seldeslachts_De_xylesphongio_et_quibusdam_aliis_rebus._LEC_89._2021.pdf",
+   "quote": "tente de démontrer que cet objet faisait office d'une sorte de brosse de toilettes / est contredite par les données philologiques et surtout archéologiques"
+  },
+  {
+   "claim": "Terentianus served in the Roman fleet and army and wrote to his father",
+   "source": "https://en.wikipedia.org/wiki/Claudius_Terentianus",
+   "quote": "Claudius Terentianus was an Egyptian enrolled in the Roman army sometime before 136 AD."
+  }
+ ],
+ "say_as": {
+  "Ostia": "Ostya",
+  "Wiplinger": "Vip linger"
+ },
+ "ask": "What will they think it was for?"
+}
