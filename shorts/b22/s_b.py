@@ -3,7 +3,7 @@ from lib import film
 
 film("tf-vomitorium", 2, "True or False?", "Did Romans Have a Vomiting Room?", "A room for being sick. True or false?",
  "Did rich Romans have a room, the vomitorium, for being sick between courses?", "Established", "d", "bright", [
- "You know this one. Rich Romans ate their fill, slipped off to a special room to be sick, and came back for more.",
+ "Rich Romans ate their fill, slipped off to a special room to be sick, and came back for more.",
  "It even has a name: the vomitorium. True, or false?",
  "Three. Two. One.",
  "False. The vomitorium is real. But it is a corridor, not a sick room.",
@@ -31,7 +31,7 @@ film("tf-viking-horns", 12, "True or False?", "Did Vikings Wear Horned Helmets?"
  "False. Not one horned helmet from the Viking Age has ever been found.",
  "Only two nearly complete Viking helmets are known. The best comes from a warrior's grave in Norway: a rounded iron cap, with a guard like a pair of spectacles. No horns.",
  "So where do the horns come from? The opera. In {1876|eighteen seventy-six}, Richard Wagner staged his Ring cycle, and his costume designer put horns on the helmets.",
- "The twist: Scandinavia does have horned helmets. Two, from a bog in Denmark. But tar inside one horn dates them to about {900|nine hundred} BCE.",
+ "The twist: Scandinavia does have horned helmets. Two, from a bog in Denmark. But tar on one horn dates them to about {900|nine hundred} BCE.",
  "That is the Bronze Age. Nearly two thousand years before the first Viking raid.",
  "Horned Vikings? False. Established. The real horns came too early, and the famous ones came from the theatre.",
  "Besides, in a fight, horns only give the other man something to grab. Which myth should we test next?"],

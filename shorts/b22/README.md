@@ -31,3 +31,17 @@ The goal is engagement: every film asks the viewer something, and ends on a ques
 - Music notes (`ev`): tap, thud, low, figure, stamp, verdict, air. A tap on each choice and each count, a figure on the answer, verdict on the verdict word.
 - The closing card rises 0.55 s after the last word from the bottom right and covers everything below a line from (0, 950) to (1080, 570): keep the last scene's words above it.
 - Look at every sheet. Fix, render again, look again, until: miss 0, no page error, every word readable, nothing collides, the choices, countdown and answer all show.
+- Light and bodies (second half of kit.js): `lg rg` gradients, `glow`, `rays`, `shade` (a soft ground shadow), `pot(profile, x, y, s, {c, bands, inner})` for anything turned or thrown (pots, jars, cups, bottles, bells), `person(x, y, s, {...})` jointed flat people,
+  `landmap({lon, lat, x, y, w})` + `pin` true coastlines (let the map bleed off the frame, or crop it in a box: its top and bottom edges are straight), `mixc(a, b, p)` to darken or lighten a colour of the palette.
+- Playful formats, each with moving parts: `chat([...])` an old letter as a phone chat, `bill(title, rows)` a receipt, menu or price list, `front(name, headline)` a newspaper front page, `tag('8 denarii', x, y)` a price tag, `meter(label, value, x, y, w)` a bar with its number.
+  Use one where it fits the story, not everywhere. Invent others in your own film.js: a shop sign, a wanted poster, a score board, a test result, a school report, a recipe card, a museum drawer, a game board, a split screen then and now.
+
+## One look per film
+A viewer who sees three of these in a row must see three different films. Choose for each: a palette of its own (not teal and gold, not navy and orange again), a leading format, a light (night lamp, noon, dusk, studio), and a way to show scale (a hand, a person, a coin).
+Depth: a background, a subject and something in front; ground shadows; two or three tones on every shape (lit side, body, dark side); small true details of the real object, looked up before drawing. The subject moves for a reason: it is poured, opened, turned, lit, put together, cut away.
+Empty lower thirds look unfinished: let the ground, the table, the water or the subject run down to y 1920 behind and below the captions.
+
+## Your steps, film by film
+1. Read this file, ../HOWTO.md, engine-quiz/kit.js, films/guess-maikop-straws/film.js and films/first-mammoths-pyramids/film.js. Existing script: check it with fresh eyes (is the hook strong, is the claim true as said, does any word go further than its source?) and fix it in its s_ file. No script yet: research and write it in `b22/s_<film id>.py`, one film a file.
+2. `python3 b22/build.py <id>`: no error with your id. 3. Look at how the real object looks (museum page, article), then draw film.js. 4. `node b22/look.mjs <id>`, read /tmp/look/<id>.jpg, fix, again: at least two rounds, then a third with T= at the countdown, the reveal and the fastest moves.
+5. Commit only your own files (`git add` by name, `git commit -m ... -- <paths>`; if the index is locked, wait and retry). Do not push, do not touch shared files; tell the coordinator what the kit lacks.

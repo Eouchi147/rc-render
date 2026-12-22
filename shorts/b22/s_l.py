@@ -29,7 +29,7 @@ film("music-marsoulas-conch", 10, "Press Play", "The Horn That Waited 18,000 Yea
  "Three. Two. One.",
  "C. A horn. But its finders chose A, a drinking cup, and blamed the hole in its tip on damage.",
  "Then a team looked again. The tip, the hardest part of the shell, was knocked off on purpose. Inside were two small holes, and traces of what may be glue for a mouthpiece.",
- "And red dots, like fingertips, like the dots on the cave's own walls.",
+ "And red dots, like those on the cave's own walls.",
  "So they asked a horn player. Three notes came out, close to C, C sharp and D.",
  "A horn from the Ice Age? Strong evidence. Only the mouthpiece is missing.",
  "{18,000|Eighteen thousand} years of silence, ended by one breath. If you could play one tune on it, what would it be?"],
