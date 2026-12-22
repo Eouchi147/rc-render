@@ -1,0 +1,44 @@
+{
+ "id": "babylon-jupiter",
+ "code": "21.54",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "Babylon Tracked Jupiter With a Graph in Words",
+ "hook": "A graph, 2,000 years early.",
+ "claim": "Did Babylonian astronomers find Jupiter's movement from the area under a graph?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "More than two thousand years ago, Babylonians tracked Jupiter with a graph. They wrote it in words."
+  },
+  {
+   "say": "In {2016|twenty sixteen}, Mathieu {Ossendrijver|Oss-en-dry-ver} explained five clay tablets in the British Museum. The key one is about four centimetres across."
+  },
+  {
+   "say": "It begins when Jupiter comes back into view. That day, it moves twelve sixtieths of a degree."
+  },
+  {
+   "say": "But it is slowing down. By day {60|sixty}, only nine and a half."
+  },
+  {
+   "say": "Now draw that. Days along the bottom, speed up the side. The top slopes. The area inside is how far Jupiter went: {10.75|ten and three quarter} degrees."
+  },
+  {
+   "say": "Here is the odd part. The tablets have no drawing. They just describe the shape, and how to cut it."
+  },
+  {
+   "say": "The cut finds when Jupiter was halfway. About day {28|twenty-eight}, not thirty, because it started faster."
+  },
+  {
+   "say": "So, was it geometry? Strong evidence. Europe's version came about fourteen centuries later."
+  },
+  {
+   "say": "Priests read Jupiter for the will of their god Marduk, and for the harvest. All that geometry, for a hint about grain."
+  }
+ ],
+ "caption": "More than 2,000 years ago, Babylonian astronomers worked out how far Jupiter moves by finding the area of a shape made of speed and time. They left no drawing, only the instructions. In Europe the method turns up about 14 centuries later. Did you ever use the area under a graph after you left school, and what for?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Babylon #Jupiter #Astronomy #HistoryOfMaths #WeighItYourself",
+ "sources": "Ossendrijver 2016, Science 351 (doi:10.1126/science.aad8085) · NPR 2016, Track Jupiter's Path Like an Ancient Babylonian · Scientific American 2016"
+}

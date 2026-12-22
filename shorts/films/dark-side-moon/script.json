@@ -1,0 +1,41 @@
+{
+ "id": "dark-side-moon",
+ "code": "21.42",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Is There a Dark Side of the Moon?",
+ "hook": "The dark side gets sunshine.",
+ "claim": "Is one side of the Moon always dark?",
+ "verdict": "Ruled out",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "The Moon has a dark side, where the Sun never shines. True, or not? Place your bet."
+  },
+  {
+   "say": "The far side gets as much sunlight as ours. Roughly two weeks of day, then two of night."
+  },
+  {
+   "say": "The Moon turns once each time it goes around us, so we see one face. At new Moon that face is dark, and the far side is in full sun."
+  },
+  {
+   "say": "In {1959|nineteen fifty-nine}, a Soviet probe flew behind the Moon and took {29|twenty-nine} photographs. By sunlight."
+  },
+  {
+   "say": "And our side has most of the dark lava plains. The far side is the brighter one."
+  },
+  {
+   "say": "So why dark? It can also mean out of contact. Back there, radio to Earth is cut off."
+  },
+  {
+   "say": "Is one side always dark? Ruled out. The far side has mornings."
+  },
+  {
+   "say": "But stand in the middle of it, and the Earth never rises."
+  }
+ ],
+ "caption": "The far side of the Moon gets as much sunlight as the side we see, and its surface is the brighter of the two. The first photographs of it were taken by a Soviet probe in 1959. If you could spend one night there, with no Earth in the sky, what would you look at first?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Moon #FarSide #Luna3 #Astronomy #WeighItYourself",
+ "sources": "NASA Science, Top Moon Questions · NASA NSSDCA, Luna 3 image catalogue · Geology and Photometric Variation of Solar System Bodies, 2014 (arXiv:1409.1051) · BBC Sky at Night Magazine, Dark side of the Moon?"
+}

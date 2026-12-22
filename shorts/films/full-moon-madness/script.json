@@ -1,0 +1,41 @@
+{
+ "id": "full-moon-madness",
+ "code": "21.55",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Does the Full Moon Change How We Behave?",
+ "hook": "Blame the Moon? Check the date.",
+ "claim": "Does the full Moon change how people behave?",
+ "verdict": "Mixed record",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "The full Moon makes people act strangely. In one survey, half the students agreed. True, or not? Make your call."
+  },
+  {
+   "say": "Two researchers pooled {37|thirty-seven} studies. The full Moon's share of odd episodes was {25.7|twenty-five point seven} per cent. Pure chance gives {25|twenty-five}."
+  },
+  {
+   "say": "Babies? In North Carolina, a study checked over half a million births. No full Moon rush."
+  },
+  {
+   "say": "Sleep is less tidy. In {2021|twenty twenty-one}, a study of Toba communities and Seattle students found shorter nights as the Moon filled out."
+  },
+  {
+   "say": "An earlier study, with {1,265|twelve hundred and sixty-five} sleepers, found no link."
+  },
+  {
+   "say": "The idea is ancient. The Roman writer Pliny blamed the full Moon's dew. It left the brain too moist."
+  },
+  {
+   "say": "Does it change us? Mixed record. Madness and births, no good sign. Sleep, perhaps."
+  },
+  {
+   "say": "And those short nights came days before full Moon. We may be blaming the wrong night."
+  }
+ ],
+ "caption": "In 37 pooled studies, the full Moon's share of odd episodes was 25.7 per cent. Chance alone gives 25. Sleep is the one place where the Moon may still have a hand on us, and there the shortest nights came days before it was full. If you have worked nights: does your workplace blame the full Moon, and for what?\n\nVerdict: Mixed record. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#FullMoon #Sleep #NightShift #Psychology #WeighItYourself",
+ "sources": "Rotton & Kelly 1985, in a Center for Inquiry review · Arliss et al. 2005 (doi:10.1016/j.ajog.2004.12.034) · Casiraghi et al. 2021, Science Advances (doi:10.1126/sciadv.abe0465) · Cordi et al. 2014, Curr. Biol."
+}

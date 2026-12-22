@@ -1,0 +1,41 @@
+{
+ "id": "dead-stars",
+ "code": "21.49",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Are the Stars You See Already Dead?",
+ "hook": "Old light. Living stars.",
+ "claim": "Are the stars we see at night already dead?",
+ "verdict": "Ruled out",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "The stars you see tonight are already dead. Only their light is left. True, or not? Pick a side."
+  },
+  {
+   "say": "Start with the brightest, Sirius. Its light left {8.6|eight point six} years ago. You may own shoes older than that."
+  },
+  {
+   "say": "The farthest stars your eyes can pick out are thousands of light years away. Perhaps {10,000|ten thousand}."
+  },
+  {
+   "say": "For a star, that is short. Even giants last a few hundred thousand years. Many stars last billions."
+  },
+  {
+   "say": "One astronomer's estimate: of the stars we can see, one dies about every {10,000|ten thousand} years."
+  },
+  {
+   "say": "The famous suspect is {Betelgeuse|Beetle-juice}, {530|five hundred and thirty} light years away. A {2020|twenty twenty} study's leader gave it around {100,000|a hundred thousand} years more."
+  },
+  {
+   "say": "So, are they already dead? Ruled out. One odd exception? Possible."
+  },
+  {
+   "say": "Starlight is an old letter. The sender is almost certainly still at home."
+  }
+ ],
+ "caption": "By one astronomer's estimate, about one of the stars we can see dies every 10,000 years. The light is old, but the stars that sent it are almost certainly still burning. The light of Sirius left 8.6 years ago: where were you when it set off?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Stars #Betelgeuse #Sirius #Astronomy #WeighItYourself",
+ "sources": "BBC Sky at Night Magazine, Are most of the stars we can see already dead? · Space.com and The Conversation, When you wish upon a star · Joyce et al. 2020, ApJ (doi:10.3847/1538-4357/abb8db) · ANU Science"
+}

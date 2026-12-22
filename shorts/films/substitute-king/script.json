@@ -1,0 +1,44 @@
+{
+ "id": "substitute-king",
+ "code": "21.59",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "They Crowned a Man to Die for an Eclipse",
+ "hook": "King for a hundred days.",
+ "claim": "Did Assyrian kings crown a substitute to die in their place after an eclipse?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "In ancient Assyria, an eclipse could mean the king must die. So they crowned somebody else, for about {100|a hundred} days."
+  },
+  {
+   "say": "This is the seventh century BCE. Some letters from the king's sky watchers survive, pressed in clay."
+  },
+  {
+   "say": "A man is dressed in the king's robes. He gets a throne, and a queen."
+  },
+  {
+   "say": "The real king stays by the river, washing off the omen. For now, he is called the farmer."
+  },
+  {
+   "say": "But the omen wants a dead king. So when the time is up, the substitute is put to death. And his queen."
+  },
+  {
+   "say": "One letter describes the funeral of a substitute called {Damqî|Dahm-kee}, a high temple official's son."
+  },
+  {
+   "say": "Long before, a chronicle says, a king of {Isin|Iss-in} crowned his gardener. Then the king sipped hot soup, and died. The gardener kept the throne."
+  },
+  {
+   "say": "So, did they crown substitutes to die? Strong evidence. The gardener did rule. The soup is a much later story."
+  },
+  {
+   "say": "The plan was to trick the sky. In that story, the sky was not fooled."
+  }
+ ],
+ "caption": "In Assyria, an eclipse could be read as a death sentence for the king. So a substitute was crowned, given a queen, and later put to death, while the real king was called the farmer. The court's own letters, on clay, describe it. If you were king for a hundred days, what would your first order be?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Assyria #Eclipse #Mesopotamia #AncientHistory #WeighItYourself",
+ "sources": "Knowledge and Power in the Neo-Assyrian Empire, Oracc (UPenn) · The Met, The Solar Eclipse and the Substitute King · CSMC, University of Hamburg 2024 · Livius, Chronicle of Early Kings (ABC 20)"
+}

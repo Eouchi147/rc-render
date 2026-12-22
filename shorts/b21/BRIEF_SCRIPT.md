@@ -35,3 +35,6 @@ Also
 - Aim for the lower half of the word range in the guide: the first set ran a little long. Do not write absolute claims a commenter can break in one line
   ("nothing", "nobody", "never", "the first"): narrow them until they hold.
 - Finished scripts of this batch to match for tone: `shorts/films/kraken/script.json`, `flat-earth-myth`, `chankillo`, `meteorites-laigle`, `mammoth-pyramid`.
+
+- Keep helper scripts in a private scratch folder named after your first film, for example `/tmp/w-<id>/`: shared folders such as `/tmp/w` and `/tmp/b21`
+  are used by others and files there get overwritten.

@@ -1,0 +1,44 @@
+{
+ "id": "sprites",
+ "code": "21.56",
+ "series": "Laughed At",
+ "engine": "engine-sky",
+ "title": "The Red Lightning Above the Storm",
+ "hook": "Pilots saw it. Who believed them?",
+ "claim": "Is there really lightning high above a thunderstorm?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Pilots saw lightning above the storm. And they were reluctant to report it."
+  },
+  {
+   "say": "The airlines, the Air Force and the scientists had doubts. And there was no film."
+  },
+  {
+   "say": "Yet back in {1925|nineteen twenty-five}, a physicist named Wilson had worked out how. After a big strike, the thin air far above can break down, and flash."
+  },
+  {
+   "say": "Then, in July {1989|nineteen eighty-nine}, a team in Minnesota was testing a camera. On the screen: a twin flash, above a storm {250|two hundred and fifty} kilometres away."
+  },
+  {
+   "say": "Four years later, one researcher recorded {248|two hundred and forty-eight} images in one night."
+  },
+  {
+   "say": "We call them sprites. Mostly red, up to {90|ninety} kilometres high, often gone in a few thousandths of a second."
+  },
+  {
+   "say": "People called it upward lightning. But a sprite starts by going down, from around {75|seventy-five} kilometres."
+  },
+  {
+   "say": "So, is there lightning above the storm? Established. Which kind did each pilot see? Still open."
+  },
+  {
+   "say": "The pilots had the best seats. A camera test backed them up."
+  }
+ ],
+ "caption": "Pilots saw flashes above thunderstorms and were reluctant to report them. Then a camera test in Minnesota in 1989 caught one by accident, above a storm about 250 km away. We call them sprites: mostly red, up to about 90 km high, and often gone in a few thousandths of a second. What is the strangest light you have seen in the sky?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Sprites #Lightning #Storm #Aviation #WeighItYourself",
+ "sources": "Franz, Nemzek & Winckler 1990, Science 249 (doi:10.1126/science.249.4964.48) · Stenbaek-Nielsen et al. 2013, Surveys in Geophysics (doi:10.1007/s10712-013-9224-4) · NASA Earthdata, Space Shuttle Videotapes"
+}

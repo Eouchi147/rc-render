@@ -48,3 +48,9 @@ Kit quirks found while drawing the first 23 (believe these)
 - Finished films of this batch to match for quality, and not to copy: look at `/tmp/st/kraken.jpg`, `/tmp/st/meteorites-laigle.jpg`,
   `/tmp/st/cascadia-1700.jpg`, `/tmp/st/continental-drift.jpg`, `/tmp/st/mammoth-pyramid.jpg` and the film.js files behind them.
 - Say Palestine, never Israel, for the land around Jerusalem, in any label.
+
+- Keep helper scripts in a private scratch folder named after your first film, for example `/tmp/w-<id>/`: shared folders such as `/tmp/w` and `/tmp/b21`
+  are used by others and files there get overwritten.
+- The small line under a verdict must be readable for at least one full second: give it an early cue such as `sat: '@established+0.3'`.
+- 9 to 16 scenes is right when each is a new picture; the first drawn films run 12 to 18 and hold up well.
+- `timer()` takes its digit colour from the scene's `bg`: pass `bg` and `fg` on a dark scene. A globe mark's label cannot be hidden on a cue: draw your own.

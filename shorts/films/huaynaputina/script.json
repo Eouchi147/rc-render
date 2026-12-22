@@ -1,0 +1,44 @@
+{
+ "id": "huaynaputina",
+ "code": "21.47",
+ "series": "The Day",
+ "engine": "engine-sky",
+ "title": "A Volcano in Peru, a Famine in Russia",
+ "hook": "143 barrels sown. One harvested.",
+ "claim": "Did a volcano in Peru ruin harvests as far away as Finland and Russia?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "beats": [
+  {
+   "say": "In {1601|sixteen oh one}, a Finnish parish sowed about {143|a hundred and forty-three} barrels of rye. It harvested one."
+  },
+  {
+   "say": "The likely culprit was half a world away. On the {19th|nineteenth} of February, {1600|sixteen hundred}, {Huaynaputina|Why-nah-poo-tee-nah} blew up in southern Peru."
+  },
+  {
+   "say": "Its cloud climbed {32|thirty-two} kilometres. It buried seven villages and killed about {1,500|fifteen hundred} people."
+  },
+  {
+   "say": "Then the cold arrived. In one tree ring record, {1601|sixteen oh one} brought the sharpest summer chill in {1,500|fifteen hundred} years."
+  },
+  {
+   "say": "In China, peach trees flowered late. In Germany, wine production collapsed."
+  },
+  {
+   "say": "In Russia, people starved for three years. By one estimate, two million died. Tsar Boris Godunov lost support. A pretender invaded."
+  },
+  {
+   "say": "Here is the odd part. The volcano seems to have sent up less sulphur than others that chilled the world as much."
+  },
+  {
+   "say": "So, did it ruin harvests that far away? Strong evidence. Did it bring down a tsar? Not on its own."
+  },
+  {
+   "say": "In Peru, it buried villages. In one Finnish parish, a single barrel was left."
+  }
+ ],
+ "caption": "In 1601 a parish in Finland sowed about 143 barrels of rye and harvested one. The likely culprit was Huaynaputina, a volcano in Peru that had erupted the year before. Russia went hungry for three years. Has the weather ever wiped out something you were growing? What was it?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Huaynaputina #Peru #Volcano #RussianHistory #WeighItYourself",
+ "sources": "White et al. 2022, Climate of the Past (doi:10.5194/cp-18-739-2022) · Prival et al. 2020, Bull. Volcanol. (doi:10.1007/s00445-019-1340-7) · Eos, Arctic Glaciers, a Peruvian Volcano, and a Russian Famine"
+}
