@@ -23,7 +23,7 @@ jobs:
     env: {T: '${{ matrix.topic }}', JOB: '${{ needs.plan.outputs.file }}', GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
     steps:
       - uses: actions/checkout@v4
-      - run: for k in 1 2 3; do timeout 150 sudo sh -c 'apt-get update -qq && apt-get install -y -qq imagemagick > /dev/null' && break; done
+      - run: bash shorts/tools/apt.sh imagemagick
       - run: python3 assets/find.py "$JOB" out "$T"
       - run: |
           mv out/meta.json "out/meta_$T.json"; tar czf "pics_$T.tgz" -C out .
