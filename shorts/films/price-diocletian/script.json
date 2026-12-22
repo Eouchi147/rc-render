@@ -1,0 +1,114 @@
+{
+ "id": "price-diocletian",
+ "code": "22.83",
+ "series": "Price Check",
+ "engine": "engine-quiz",
+ "title": "Overcharge a Roman, and You Die",
+ "hook": "One coin too many, and the penalty is death.",
+ "claim": "Did a Roman emperor fix the price of a lion, on pain of death?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Welcome to a Roman self checkout. Charge one coin too many, and the penalty is death."
+  },
+  {
+   "say": "In {301|three hundred and one}, prices were running away. So the emperor Diocletian fixed some {1,400|fourteen hundred} top prices, for goods and wages, and had the list carved in stone."
+  },
+  {
+   "say": "Let's shop. A haircut: {2|two} denarii. A pound of pork: {12|twelve}. A teacher: {50|fifty} a month, for each pupil. A farm worker's pay: {25|twenty-five} a day."
+  },
+  {
+   "say": "And a lion? {150,000|A hundred and fifty thousand}. So what cost exactly the same? A, a racehorse? B, a pound of purple silk? Or C, ten camels?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Purple silk. Our farm worker would need sixteen years, no days off, to buy one pound."
+  },
+  {
+   "say": "And if a customer agreed to pay extra? Death for the customer, too."
+  },
+  {
+   "say": "Did it work? One Roman writer says it wrecked trade, and led to bloodshed."
+  },
+  {
+   "say": "The price list, and the death penalty: Established. The stones survive, in pieces."
+  },
+  {
+   "say": "You are the emperor. You may fix one price. Which one?"
+  }
+ ],
+ "caption": "In AD 301 the emperor Diocletian fixed top prices across the Roman Empire: a haircut 2 denarii, a pound of pork 12, a lion 150,000. The penalty for overcharging was death. You are the emperor now, and may fix one price. Which one?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#RomanEmpire #History #Money #AncientRome #WeighItYourself",
+ "sources": "Edict on Maximum Prices, AD 301, translation at the University of Bergen (hist.uib.no) · University of Kansas News, on the Aphrodisias panels · Imperium Romanum, Edict of Diocletian on Maximum Prices",
+ "checks": [
+  {
+   "claim": "Some 1,400 prices, for goods and for labour, carved in marble; large pieces survive at Aphrodisias",
+   "source": "https://news.ku.edu/news/article/extensive-project-new-book-reveal-monument-to-inflation-in-roman-times",
+   "quote": "some 1,400 standard costs / over 62,000 individual carved letters / under penalty of death"
+  },
+  {
+   "claim": "Haircut 2 denarii",
+   "source": "https://www.hist.uib.no/antikk/dias/priceedict.pdf",
+   "quote": "Barber For each client 2"
+  },
+  {
+   "claim": "Pork 12 denarii a pound",
+   "source": "https://www.hist.uib.no/antikk/dias/priceedict.pdf",
+   "quote": "1a Pork 1 lb 12"
+  },
+  {
+   "claim": "Teacher 50 denarii a month for each pupil",
+   "source": "https://www.hist.uib.no/antikk/dias/priceedict.pdf",
+   "quote": "66 Elementary teacher Monthly for each pupil 50"
+  },
+  {
+   "claim": "Farm worker 25 denarii a day, with maintenance; 150,000 divided by 25 is 6,000 days, or 16.4 years",
+   "source": "https://www.hist.uib.no/antikk/dias/priceedict.pdf",
+   "quote": "1a Farm labourer, with maintenance For a day 25"
+  },
+  {
+   "claim": "Lion 150,000",
+   "source": "https://www.hist.uib.no/antikk/dias/priceedict.pdf",
+   "quote": "1 Lion, first class 150.000"
+  },
+  {
+   "claim": "Purple silk 150,000 a pound",
+   "source": "https://www.hist.uib.no/antikk/dias/priceedict.pdf",
+   "quote": "1a Unprocessed silk, dyed purple 1 lb 150.000"
+  },
+  {
+   "claim": "Racehorse 100,000",
+   "source": "https://www.hist.uib.no/antikk/dias/priceedict.pdf",
+   "quote": "1a Race horse 100.000"
+  },
+  {
+   "claim": "Ten camels would be 120,000",
+   "source": "https://imperiumromanum.pl/en/article/edict-of-diocletian-on-maximum-prices-from-301-ce/",
+   "quote": "Camel of Arabia, good quality : 12,000 denarii"
+  },
+  {
+   "claim": "Death for overcharging",
+   "source": "https://www.hist.uib.no/antikk/dias/priceedict.pdf",
+   "quote": "he shall undergo a capital penalty."
+  },
+  {
+   "claim": "Death for the buyer who agrees to pay more",
+   "source": "https://www.hist.uib.no/antikk/dias/priceedict.pdf",
+   "quote": "To the same penalty also will be subject that person who from his eagerness to buy colludes"
+  },
+  {
+   "claim": "The writer Lactantius on the result",
+   "source": "https://imperiumromanum.pl/en/article/edict-of-diocletian-on-maximum-prices-from-301-ce/",
+   "quote": "contributed to the destruction of trade and bloodshed."
+  }
+ ],
+ "say_as": {
+  "Diocletian": "Dye-oh-klee-shun",
+  "denarii": "deh-nair-ee-eye"
+ },
+ "ask": "You may fix one price. Which one?"
+}
