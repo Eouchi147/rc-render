@@ -136,7 +136,7 @@ film(49, 'fake-ulfberht', 'Myth Check', 'The Viking Sword With a Spelling Mistak
  "The name was Ulfberht. It was the best brand of the Viking age. About {170|one hundred and seventy} blades carry it, from all over Europe.",
  "They were made for some two hundred years, probably in the Rhineland, in Germany. So Ulfberht was not one man. It was a label.",
  "Good labels get copied. Some blades have letters missing, or swapped, or pure nonsense. And some of those have poor, soft metal inside.",
- "This month, in December {2026|twenty twenty-six}, a team in Helsinki published a test of {14|fourteen} swords from Finland. They read the metal itself.",
+ "In December {2026|twenty twenty-six}, a team in Helsinki published a test of {14|fourteen} swords from Finland. They read the metal itself.",
  "One had the name wrong. And its metal did not match any of the others.",
  "So, a medieval fake? Strong evidence. It may even have been made in Finland.",
  "Picture the moment. A battle, a hard blow, and your bargain bends. Have you ever bought a fake that let you down?"],
