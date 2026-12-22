@@ -3,33 +3,33 @@
  "code": "22.10",
  "series": "Press Play",
  "engine": "engine-quiz",
- "title": "The Horn That Waited 18,000 Years",
- "hook": "Filed as a cup. For 90 years.",
+ "title": "The Shell That Waited 18,000 Years",
+ "hook": "A cup, a lamp or a horn?",
  "claim": "Was the seashell from Marsoulas cave a horn, played about 18,000 years ago?",
  "verdict": "Strong evidence",
  "narrator": "a",
  "mood": "tense",
  "beats": [
   {
-   "say": "This seashell sat in a museum for ninety years. Nobody tried to play it."
+   "say": "For more than {80|eighty} years this seashell lay forgotten in a museum. Nobody saw what it was."
   },
   {
-   "say": "It was dug up in {1931|nineteen thirty-one} at Marsoulas, a painted cave in the French Pyrenees. A sea snail's shell, {31|thirty-one} centimetres long, about {18,000|eighteen thousand} years old."
+   "say": "It was dug up in {1931|nineteen thirty-one} at Marsoulas, a painted cave in the Pyrenees. {31|Thirty-one} centimetres long, about {18,000|eighteen thousand} years old."
   },
   {
-   "say": "So what was it for? A, a cup for sharing a drink? B, an oil lamp? Or C, a horn?"
+   "say": "So what was it for? Is it A, a cup for sharing a drink? B, an oil lamp? Or C, a horn?"
   },
   {
    "say": "Three. Two. One."
   },
   {
-   "say": "C. A horn. But its finders chose A, a drinking cup, and blamed the hole in its tip on damage."
+   "say": "C. A horn. But its finders chose A, a loving cup. They saw no sign of human work."
   },
   {
-   "say": "Then a team looked again. The tip, the hardest part of the shell, was knocked off on purpose. Inside were two small holes, and traces of what may be glue for a mouthpiece."
+   "say": "Then a team looked again. The tip is the toughest part, and someone had struck it off. Deeper in, a round hole, and traces of what may be glue for a mouthpiece."
   },
   {
-   "say": "And red dots, like those on the cave's own walls."
+   "say": "And inside, red dots the size of fingertips, like those on the cave walls."
   },
   {
    "say": "So they asked a horn player. Three notes came out, close to C, C sharp and D."
@@ -41,24 +41,24 @@
    "say": "{18,000|Eighteen thousand} years of silence, ended by one breath. If you could play one tune on it, what would it be?"
   }
  ],
- "caption": "Found in a painted cave in the Pyrenees in 1931 and filed as a drinking cup. Ninety years later a horn player blew into it, and three notes came out: the first in about 18,000 years. If you could play one tune on it, what would it be?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "caption": "Found in a painted cave in the Pyrenees in 1931, then forgotten in a museum for more than 80 years. A cup, a lamp or a horn? A horn player blew into it, and three notes came out. If you could play one tune on it, what would it be?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#Archaeology #IceAge #MusicHistory #CaveArt #WeighItYourself",
  "sources": "Fritz et al. 2021, Science Advances 7:eabe9510 (doi:10.1126/sciadv.abe9510) · CNRS, 10 Feb 2021",
  "checks": [
   {
-   "claim": "Found in 1931 at Marsoulas cave in the Pyrenees; about 18,000 years old; 31 cm high; three sounds close to C, C sharp and D",
+   "claim": "Found in 1931 at Marsoulas cave in the Pyrenees; about 18,000 years old; 31 cm high; three sounds close to C, C sharp and D (256, 265 and 285 Hz)",
    "source": "https://www.cnrs.fr/en/ancient-seashell-resonates-after-18000-years",
    "quote": "In Marsoulas Cave in the Pyrenees, in 1931 / About 18,000 years / 31 cm high, 18 cm wide / A horn player produced three sounds close to C, C-sharp, and D"
   },
   {
-   "claim": "Its finders took it for a shared drinking cup and the hole in the tip for damage",
-   "source": "https://www.npr.org/2021/02/10/966322717/why-a-musician-breathed-new-life-into-a-17-000-year-old-conch-shell-horn",
-   "quote": "archaeologists speculated it was a ceremonial cup for shared drinks, with the tip hole being accidental damage / sitting in a museum for decades"
+   "claim": "Its finders saw no human work on it and called it a loving cup; it was forgotten for more than 80 years",
+   "source": "https://www.vliz.be/imisdocs/publications/ocrd/358456.pdf",
+   "quote": "the paper (Fritz et al.): Begouen and Russell saw no human modification and called it a \"loving cup\"; forgotten for more than 80 years after 1931"
   },
   {
-   "claim": "The narrow end was cut off; two holes and brownish traces may have held a mouthpiece; red marks shaped like fingerprints",
-   "source": "https://www.sciencenews.org/?p=3096344",
-   "quote": "someone cut off the shell's narrow end to create a small opening / Two holes were chipped into spiral layers just beneath the opening / Brownish resin or wax traces may be from glue / Red pigment marks shaped like human fingerprints"
+   "claim": "The tip, its most solid part, was struck off, leaving an opening of about 3.5 cm; a round hole of about 1 cm further in; a brown film that may have held a mouthpiece tube; red dots the size and shape of fingerprints inside, linked to dotted figures on the cave walls",
+   "source": "https://www.vliz.be/imisdocs/publications/ocrd/358456.pdf",
+   "quote": "the paper (Fritz et al.): apex struck away, about six spires; one internal perforation about 1 cm wide; brownish layer that \"seems to be an organic compound\"; red dots like fingerprints up to the lip"
   },
   {
    "claim": "The break is not accidental because the tip is the hardest part of the shell; the paper and its DOI",
