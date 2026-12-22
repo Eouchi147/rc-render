@@ -1,0 +1,90 @@
+{
+ "id": "cure-nubian-beer",
+ "code": "22.56",
+ "series": "Would It Work?",
+ "engine": "engine-quiz",
+ "title": "The Antibiotic Beer of Nubia",
+ "hook": "Bones about 1,600 years old. Full of antibiotics.",
+ "claim": "Did antibiotic beer cure people in ancient Nubia?",
+ "verdict": "Open question",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "This bone is about {1,600|sixteen hundred} years old. And it is full of antibiotics."
+  },
+  {
+   "say": "It comes from Nubia, in what is now Sudan. In {1980|nineteen eighty}, George Armelagos found traces of a drug in bones like these: tetracycline."
+  },
+  {
+   "say": "But they had no pills. So where did it come from? Is it A, the river? B, honey? Or C, the beer?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "C. The beer, most likely. It was more of a gruel. And in its grain lived a soil germ that makes tetracycline."
+  },
+  {
+   "say": "To be sure, a chemist dissolved bone in a terrifying acid. The bones were saturated. These people had been taking it for a long time."
+  },
+  {
+   "say": "Even a four year old was full of it. Perhaps somebody was trying to save that child."
+  },
+  {
+   "say": "So would it work? Open question. A drug in the bone is no proof of a cure. Bones cannot tell us who felt better."
+  },
+  {
+   "say": "The scientists are sure the brewers knew what they were doing. Are you? Doctors, or just lucky drinkers?"
+  }
+ ],
+ "caption": "Bones from ancient Nubia are full of tetracycline, an antibiotic. It most likely came from their beer. The scientists think the brewers did it on purpose. Did it cure anyone? Nobody knows. Doctors, or lucky drinkers?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Nubia #Sudan #Beer #HistoryOfMedicine #WeighItYourself",
+ "sources": "Nelson et al. 2010, American Journal of Physical Anthropology · Bassett et al. 1980, Science 209, 1532 · Emory University 2010",
+ "checks": [
+  {
+   "claim": "Bones from Nubia dated between 350 and 550 CE held traces of tetracycline, found in 1980",
+   "source": "https://news.emory.edu/emory-report-archive/stories/2010/09/07/beer.html",
+   "quote": "In 1980, he discovered what appeared to be traces of tetracycline in human bones from Nubia dated between A.D. 350 and 550."
+  },
+  {
+   "claim": "The bones come from Sudanese Nubia (search extract)",
+   "source": "https://www.researchgate.net/publication/16196663_Tetracycline-Labeled_Human_Bone_from_Ancient_Sudanese_Nubia_AD_350",
+   "quote": "Tetracycline-Labeled Human Bone from Ancient Sudanese Nubia (A.D. 350)"
+  },
+  {
+   "claim": "The source was most likely the beer",
+   "source": "https://news.emory.edu/emory-report-archive/stories/2010/09/07/beer.html",
+   "quote": "they were regularly consuming tetracycline, most likely in their beer."
+  },
+  {
+   "claim": "The grain in the gruel carried the bacterium that makes tetracycline",
+   "source": "https://news.emory.edu/emory-report-archive/stories/2010/09/07/beer.html",
+   "quote": "The grain used to make the fermented gruel contained the soil bacteria streptomyces, which produces tetracycline."
+  },
+  {
+   "claim": "The chemist dissolved the bones in hydrogen fluoride; they were saturated, so it was taken for a long time",
+   "source": "https://news.emory.edu/emory-report-archive/stories/2010/09/07/beer.html",
+   "quote": "I had to dissolve the bones in hydrogen fluoride, the most dangerous acid on the planet. / The bones of these ancient people were saturated with tetracycline, showing that they had been taking it for a long time,"
+  },
+  {
+   "claim": "A four year old was full of it, perhaps from high doses given to cure an illness",
+   "source": "https://news.emory.edu/emory-report-archive/stories/2010/09/07/beer.html",
+   "quote": "Even the tibia and skull belonging to a 4-year-old were full of tetracycline, / to try and cure him of illness"
+  },
+  {
+   "claim": "The scientists think it was on purpose",
+   "source": "https://news.emory.edu/emory-report-archive/stories/2010/09/07/beer.html",
+   "quote": "I'm convinced that they had the science of fermentation under control and were purposely producing the drug. / I have no doubt that they knew what they were doing."
+  },
+  {
+   "claim": "The bacteria grow as a golden colony",
+   "source": "https://news.emory.edu/emory-report-archive/stories/2010/09/07/beer.html",
+   "quote": "Streptomyces produce a golden colony of bacteria"
+  }
+ ],
+ "say_as": {
+  "Armelagos": "Armel ah goss"
+ },
+ "ask": "Doctors, or just lucky drinkers?"
+}
