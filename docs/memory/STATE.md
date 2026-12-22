@@ -26,3 +26,4 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 
 - The runner queue and the latest runs.
 - Whether the pushtest branch holds work that main lacks.
+- Second Look (22 Dec 2026), branch claude/project-thread-njsj3l: 48 remade shorts in shorts/films/*-v2 on engine-second; a 1920x1080 long film lane in shorts/long-wide with shorts/engine-wide and long-wide.yml. Remakes are drafts: films already published keep their files.
