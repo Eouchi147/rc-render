@@ -11,10 +11,10 @@
  "mood": "bright",
  "beats": [
   {
-   "say": "Someone in ancient Egypt kept a list of who skipped work, and why. It is more than {3,200|three thousand two hundred} years old."
+   "say": "Absent from work. Reason given: drinking with Khonsu. That excuse is more than {3,200|three thousand two hundred} years old."
   },
   {
-   "say": "A flake of limestone, now in the British Museum. Forty tomb builders. Dates in black, excuses in red."
+   "say": "It is on a flake of limestone, now in the British Museum: a register of forty tomb builders. Dates in black, excuses in red."
   },
   {
    "say": "Two of these are really on it. Which one did I make up? A, brewing beer. B, the scorpion stung him. Or C, at a wedding."
@@ -29,7 +29,7 @@
    "say": "The top excuse is one word: ill, over a hundred times. Next: away with the boss, doing his private jobs."
   },
   {
-   "say": "Ten men stayed home because a wife or daughter had her period. One was building his house. And one entry just says: drinking with Khonsu."
+   "say": "Ten men stayed home because a wife or daughter had her period. And one man was off building his house."
   },
   {
    "say": "Skipping work to brew beer, in ancient Egypt? Established. Of {280|two hundred and eighty} days on the list, only about {70|seventy} look like full working days."
@@ -65,7 +65,7 @@
   {
    "claim": "Brewing beer is a recorded reason, several times",
    "source": "https://www.thecollector.com/ancient-egyptian-builders-excuses-skip-work/",
-   "quote": "'brewing beer' (16 times) / Seba: 'the scorpion stung him' / Penduauu: 'drinking with Khonsu'"
+   "quote": "'brewing beer' (16 times) / 'with his boss' (nearly 60 times) / Seba: 'the scorpion stung him' / Penduauu: 'drinking with Khonsu'"
   }
  ],
  "ask": "What is the best excuse you have ever used?"

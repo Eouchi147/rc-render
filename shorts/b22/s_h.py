@@ -3,13 +3,13 @@ from lib import film
 
 film("words-sick-notes", 6, "In Their Own Words", "The 3,200 Year Old List of Excuses", "Which excuse is made up?",
  "Did Egyptian tomb builders really skip work to brew beer?", "Established", "f", "bright", [
- "Someone in ancient Egypt kept a list of who skipped work, and why. It is more than {3,200|three thousand two hundred} years old.",
- "A flake of limestone, now in the British Museum. Forty tomb builders. Dates in black, excuses in red.",
+ "Absent from work. Reason given: drinking with Khonsu. That excuse is more than {3,200|three thousand two hundred} years old.",
+ "It is on a flake of limestone, now in the British Museum: a register of forty tomb builders. Dates in black, excuses in red.",
  "Two of these are really on it. Which one did I make up? A, brewing beer. B, the scorpion stung him. Or C, at a wedding.",
  "Three. Two. One.",
  "C. No wedding. Brewing beer is there, more than once. And a man called Seba really was stung by a scorpion.",
  "The top excuse is one word: ill, over a hundred times. Next: away with the boss, doing his private jobs.",
- "Ten men stayed home because a wife or daughter had her period. One was building his house. And one entry just says: drinking with Khonsu.",
+ "Ten men stayed home because a wife or daughter had her period. And one man was off building his house.",
  "Skipping work to brew beer, in ancient Egypt? Established. Of {280|two hundred and eighty} days on the list, only about {70|seventy} look like full working days.",
  "The sick note is three thousand years old. What is the best excuse you have ever used?"],
  "A flake of limestone in the British Museum lists 40 Egyptian tomb builders, the days they missed work about 3,250 years ago, and why: ill, brewing beer, stung by a scorpion, drinking with Khonsu. What is the best excuse you have ever used?",
@@ -18,7 +18,7 @@ film("words-sick-notes", 6, "In Their Own Words", "The 3,200 Year Old List of Ex
   ("Illness is the most frequent reason, over a hundred times, including eye trouble and a scorpion sting; next is being away with a superior doing private work", "https://www.britishmuseum.org/collection/object/Y_EA5634", "illness, recorded over a hundred times, including 'eye trouble' and 'the scorpion stung him' / being away with one's superior doing private work for him"),
   ("Seba was stung by a scorpion; ten workers cite a wife's or daughter's menstruation; limestone, 38.5 x 33 cm, bought by the museum in 1823", "https://www.csmc.uni-hamburg.de/publications/aom/mom/54-en.html", "Seba was stung by a scorpion / Simut: His wife menstruated / Neferabu: His daughter was in menstruation / a total of ten workers / 40 workers are named"),
   ("Other reasons in the museum's own text: building his house, his festival, drinking with Khonsu", "https://artsandculture.google.com/asset/limestone-ostrakon-with-a-register-of-workmen-s-absences/NQH9qIBqeBg6Pg?hl=en", "being with his boss / building his house / his festival / drinking with Khonsu"),
-  ("Brewing beer is a recorded reason, several times", "https://www.thecollector.com/ancient-egyptian-builders-excuses-skip-work/", "'brewing beer' (16 times) / Seba: 'the scorpion stung him' / Penduauu: 'drinking with Khonsu'")],
+  ("Brewing beer is a recorded reason, several times", "https://www.thecollector.com/ancient-egyptian-builders-excuses-skip-work/", "'brewing beer' (16 times) / 'with his boss' (nearly 60 times) / Seba: 'the scorpion stung him' / Penduauu: 'drinking with Khonsu'")],
  ask="What is the best excuse you have ever used?")
 
 film("words-onfim", 16, "In Their Own Words", "The Boy Who Doodled on His Homework in 1260", "Who drew this? A, B or C.",
