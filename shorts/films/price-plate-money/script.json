@@ -1,0 +1,83 @@
+{
+ "id": "price-plate-money",
+ "code": "22.87",
+ "series": "Price Check",
+ "engine": "engine-quiz",
+ "title": "The Coin You Needed a Horse For",
+ "hook": "One coin. Almost 20 kilos.",
+ "claim": "Did Sweden's giant copper coins lead to Europe's first banknotes?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This is one coin. It weighs almost {20|twenty} kilos. Please do not drop your change."
+  },
+  {
+   "say": "It comes from Sweden, {1644|sixteen forty-four}. Ten daler, in solid copper. The Swedish central bank calls it the largest coin in the world."
+  },
+  {
+   "say": "Why so big? A coin had to be worth its own metal. Copper is worth less than silver, so you need far more of it."
+  },
+  {
+   "say": "And Sweden was digging up more copper than it could sell. So it made giant coins."
+  },
+  {
+   "say": "But try going shopping. What fixed it? A, a hole in the middle? B, a piece of paper? Or C, a wallet with wheels?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. Paper. In {1661|sixteen sixty-one}, Stockholms Banco issued the first real banknotes in Europe. The metal stayed behind. The promise fitted in a pocket."
+  },
+  {
+   "say": "People loved them. Then the bank went bust."
+  },
+  {
+   "say": "Did heavy coins bring in light money? Strong evidence. The central bank itself draws that line."
+  },
+  {
+   "say": "So, how are you paying today? Cash, card, or horse?"
+  }
+ ],
+ "caption": "In 1644 Sweden made a coin of solid copper that weighed almost 20 kilos. Money that heavy helped bring in something new: in 1661, the first real banknotes in Europe. What is the heaviest thing you ever paid with? Cash, card, or horse?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Sweden #Money #History #PriceCheck #WeighItYourself",
+ "sources": "Sveriges Riksbank, historical timeline: 1644, The world's largest coin; 1661, First banknotes in Europe",
+ "checks": [
+  {
+   "claim": "The largest plate weighed almost 20 kilos; the page is titled 1644, The world's largest coin",
+   "source": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/the-worlds-largest-coin/",
+   "quote": "The largest copper coin weighed almost 20 kilos."
+  },
+  {
+   "claim": "Copper is worth less than silver, so the coins had to be large",
+   "source": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/the-worlds-largest-coin/",
+   "quote": "As copper is worth less than silver, large plates of copper were needed to replace small silver coins."
+  },
+  {
+   "claim": "Sweden had more copper than it could sell, and that is why it struck large coins",
+   "source": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/the-worlds-largest-coin/",
+   "quote": "Sweden had problems selling all the copper produced in the country. / This was an important reason behind the minting of a great number of large copper coins up until 1644."
+  },
+  {
+   "claim": "The impractical size of the coins helped lead to the first banknotes (last sentence of the page, read in paraphrase)",
+   "source": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/the-worlds-largest-coin/",
+   "quote": "paraphrase: the large size made them impractical, which helped lead to the first banknotes"
+  },
+  {
+   "claim": "Queen Kristina, 1644, ten daler (search extract: the title of the object page of the Swedish Economic Museum)",
+   "source": "https://pengar.ekonomiskamuseet.se/object_details.php?object=9EFB6295-7451-48CA-AECF-6C79B3225985&e=no&l=en",
+   "quote": "10 daler silvermynt, Avesta, Kristina, 1644: 401540_KMK"
+  },
+  {
+   "claim": "Stockholms Banco issued the first real banknotes in Europe; the page is titled 1661, First banknotes in Europe",
+   "source": "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/first-banknotes-in-europe/",
+   "quote": "Stockholms Banco issued the first real banknotes in Europe. They were a great success, but it all ended in a bank failure."
+  }
+ ],
+ "say_as": {
+  "daler": "dahler"
+ },
+ "ask": "Cash, card, or horse?"
+}
