@@ -27,7 +27,7 @@ def variant(i):
     if not pizz: sub("for bt in (0, 2):", "for bt in ():")
     sub("sg = -19 if sec in ('body', 'hook') else -16", f"sg = (-19 if sec in ('body', 'hook') else -16) + {strings}")
     sub("HERE = os.path.dirname(os.path.abspath(__file__))", f"HERE = {os.path.abspath(H + '/..')!r}"); return s
-v, vs = sf.read(opt('--voice', d + '/voice.wav')); assert vs == SR
+v, vs = sf.read(opt('--voice', d + '/voice.wav')); assert vs == SR; QUIET = ['--novoice'] if np.abs(v).max() < .01 else []   # a preview has no voice: sound.py would raise the silence to a hiss
 def chapter(i):
     c = C[i]; t0 = c['start'] + (CARD - .1 if i else 0); t1 = C[i + 1]['start'] + CARD + .6 if i + 1 < len(C) else T['duration']; w = f'{W}/{i}'; os.makedirs(w); n = range(c['first'], c['first'] + c['n'])
     ws = [dict(q, start=q['start'] - t0, end=q['end'] - t0, beat=q['beat'] - c['first']) for q in T['words'] if q['beat'] in n]; bs = [dict(start=b['start'] - t0, end=b['end'] - t0) for b in T['beats'][n[0]:n[-1] + 1]]; bs[0]['start'] = 0
@@ -40,7 +40,7 @@ def chapter(i):
             last = t
         e.append([t - t0, k])
     json.dump(dict(events=e), open(w + '/ev.json', 'w')); sf.write(w + '/voice.wav', v[int(t0 * SR):int((c['end'] + .5) * SR)], SR); open(w + '/sound.py', 'w').write(variant(i))
-    subprocess.run([sys.executable, w + '/sound.py', w, c['mood'], '--events', w + '/ev.json', '--out', w + '/mix.wav'], check=True, env=dict(os.environ, OMP_NUM_THREADS='1')); return t0, w + '/mix.wav'
+    subprocess.run([sys.executable, w + '/sound.py', w, c['mood'], '--events', w + '/ev.json', '--out', w + '/mix.wav', *QUIET], check=True, env=dict(os.environ, OMP_NUM_THREADS='1')); return t0, w + '/mix.wav'
 full = np.zeros((int(T['duration'] * SR) + SR, 2), np.float32)
 with cf.ThreadPoolExecutor(int(opt('--jobs', '4'))) as ex:
     for t0, f in ex.map(chapter, range(len(C))): x, _ = sf.read(f, dtype='float32'); k = int(t0 * SR); x = x[:len(full) - k]; full[k:k + len(x)] += x
