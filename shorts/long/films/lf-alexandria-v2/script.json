@@ -1,0 +1,637 @@
+{
+ "id": "lf-alexandria-v2",
+ "code": "23.69",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "If you could copy one thing, what?",
+ "title": "Which Fire, Sir?",
+ "yt_title": "Which Fire, Sir? (The Library of Alexandria)",
+ "hook": "I would like to report a fire.",
+ "claim": "Did one great fire destroy the Library of Alexandria?",
+ "verdict": "Ruled out",
+ "narrator": "a",
+ "mood": "warm",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Good morning, this is the insurance company. How can I help? You want to report a fire. Oh, I am so sorry. What burned? A library. Which library? The Library of Alexandria. OK. And who is calling, please? Everybody?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Yes, we get this call a lot. Everybody says the same thing. There was one big fire, and all the books of the old world were gone in one night. It makes people really angry. It makes me angry, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So let us fill in the form. I need the date. I need the damage. And I have a small problem here. On my screen, I see five fires. So, which fire, sir?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "What was in it",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "First, what did you insure? Alexandria is in Egypt, on the sea. About {300|three hundred} BCE, the new Greek kings of Egypt opened a kind of dream job there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Clever people got a salary, a room, free food, and no tax. In return, they had to think.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A poet laughed at them. He said, it is a bird cage. The birds are fed by the king, and they fight all day. So, a university.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the kings wanted every book in the world. There is a story that they took the books from every ship. They made a copy.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And then they gave back the copy, and kept the real one! Some historians doubt that story. But if it is true, sir, some of the things in this claim were not yours.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And how did you find a book in there? A man called Callimachus made a list. The writers, their lives, the first words of each book, and how many lines.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The list alone filled {120|a hundred and twenty} rolls. It was the best search engine in the world. And the list is lost, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now I need the address. You do not have it? It was near the palace. But nobody has ever found the building. We do not know what it looked like. The pictures that you see are all guesses. Mine too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Fire number one",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "So, fire number one. The year is {48 BCE|forty-eight B C E}. And the suspect is Julius Caesar.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He is stuck in the palace, in the middle of a war between Cleopatra and her brother. The enemy has ships. So he burns the ships. And the fire jumps to the land.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Did the books burn? Let us ask Caesar. He wrote about that day. He says, I burned the ships. He does not say one word about books. That is interesting. When my son breaks a glass, he also tells me about everything else.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And one of his men wrote, this city is almost safe from fire, because the houses have no wood in them. Sir, please never write that in a letter. We keep those.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So we ask other people. About a hundred years later, Seneca says, forty thousand books burned. Later, Plutarch says, it was the great library. And later again, a Roman writer says, seven hundred thousand! The fire is out, and it is still growing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There is one more witness, Cassius Dio. He says that the stores at the harbour burned. There was grain in them, and there were books. So maybe the books were in boxes, next to the ships. Books burned, yes. But was that the library?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Because look at this. About twenty-five years after the fire, a traveller called Strabo comes to the city. The scholars are still there. They are having lunch.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And about {130|a hundred and thirty} years after the fire, the libraries in Rome burn. So the emperor sends people to Alexandria, to copy the books. You do not send people to copy ash.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "What was it worth",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "OK. How many books did you lose? You wrote, seven hundred thousand. Do you have a receipt?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A historian called Roger Bagnall did what I do. He checked. He counted all the Greek writers that we know from that time. There are about {625|six hundred and twenty-five}.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "If every one of them filled fifty rolls, that is about {31,000|thirty-one thousand} rolls. So where do the others come from? Maybe they had many copies. Or maybe somebody was generous with the zeros.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And one roll is not one book, like your book. It is more like one chapter. One long history could fill forty of them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So we do not know the number. It was big. Maybe it was the biggest of its time. But probably not seven hundred thousand, sir.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "I am not saying that you lie. People do this. They lose one old bike, and on the form, it was a very expensive bike. And after a few hundred years, the bike is made of gold.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Four more fires",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Now, the other fires. Before Caesar, there was already a bad year. In {145 BCE|one forty-five B C E}, a new king was angry with the scholars, and he threw them out.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And a list from Egypt says who got the job of head librarian after that. A man from the royal guard. A soldier with a spear. So, nobody was late with a book.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That was not a fire. Fire number two is in the {270s|two hundred seventies} CE. There was a war in the city, and the palace area was mostly destroyed.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "If the old library was still there, this was very bad. After that, nobody writes about it any more.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Number three. There was a second library, in the temple of Serapis. In {391|three ninety-one}, the temple was torn down. Many people wrote about that day.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They talk about the building, and the big statue. Not one of them talks about books. Maybe the shelves were already empty. We do not know.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Number four is a person. In the year {415|four fifteen}, a mob killed Hypatia. She was a teacher of mathematics, and it was a terrible crime. In the film, she saves the books. But no old writer puts her and the library in one story.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And number five. In the year {642|six forty-two}, Arab armies took the city. The story says that the caliph burned the books, to heat the baths, for six months.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But the first person who tells it lived more than five hundred years later. And the hero of the story was already dead before that war. Historians call it a legend. I call it a late claim.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The real damage",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "So I sent somebody to look at the damage. And I have the report here. Sir, did you know that your books were made of a plant?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Papyrus is good. But a roll was in use for about a hundred years. Some lasted two or three hundred. And Alexandria is by the sea. The air is wet.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In all of that city, nobody has ever found one old roll. Not one. The air took them. It does not need a match. It is just a little bit wet, every day.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So how do you keep a book for a thousand years? You copy it. And before that copy dies, you copy it again. Somebody has to pay for that. Somebody has to care. And at some point, there was no money, and no plan.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Look at the club of the scholars. One of the late members was a champion fighter. I am sure he was a very nice man. And in {215|two fifteen}, an emperor was angry with some of the thinkers, and he stopped their free lunch.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Think about your phone. All your photos are on it. You never made a copy. One day, it does not start. Nobody burned it. Nobody robbed you.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "You just did not copy it, for one day too long. That is what happened here, I think. It just took a few hundred years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "What was saved",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "But I also have good news. Some things are coming back. Three men wrote about three hundred plays in Athens. We have thirty-three.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But in {2022|twenty twenty-two}, in a grave in Egypt, people found a page with {97|ninety-seven} lines from two lost plays of Euripides. Most of those lines were new to us.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2026|twenty twenty-six}, a university in Belgium showed thirty new lines of Empedocles. He was a thinker who wrote about how our eyes work.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And where was he? In an archive in Cairo. Somebody already had it. They just did not know who it was. Please, everybody, look in your boxes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in April {2026|twenty twenty-six}, a team told us about a mummy with a piece of Homer on the belly. It was the Iliad, the long list of ships. Of all the good parts, he took the list! I respect that.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Old paper like this lives in the dry sand, far from the sea. And the biggest books lived because people copied them. Euclid worked in Alexandria.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "His book went into Greek copies, into Arabic, into Latin, and into your school. You had to do it, too. So you can thank a copy.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, here is our answer to your claim. Did Caesar's fire burn some books? Strong evidence. Did one big fire end the library? Ruled out.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Were books lost with the temple? Open question. Did the caliph burn them? Ruled out. And a slow end, with no money and no copies? Strong evidence. I am sorry, sir. You are insured for fire. You are not insured for, nobody did anything.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? The real rooms, under the city or under the water, with one thick black layer of ash. If somebody finds that, please call me back.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "I know that you wanted somebody to blame. It is easier to be angry with one man and a torch. But the books did not need an enemy. They needed one more person, with a pen.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Before you go, one question. If you could copy only one thing tonight, what would it be? Then go and do it. We are open all day. Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Caesar's fire burned some books",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "One great fire ended it",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "Books lost with the temple",
+   "grade": "Open question"
+  },
+  {
+   "claim": "The caliph burned the books",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "A slow end, without copies",
+   "grade": "Strong evidence"
+  }
+ ],
+ "comment_prompt": "If you could copy only one thing tonight, what would it be?",
+ "description": "Hello, this is the insurance company. You want to report a fire at the Library of Alexandria. Which one? I see five on my screen. Caesar, a war, a temple, a murder and a caliph all get the blame. The form tells another story, and it is about not making a copy.\n\n{chapters}\n\nThe verdicts\nCaesar's fire burned some books: Strong evidence\nOne great fire ended it: Ruled out\nBooks lost with the temple: Open question\nThe caliph burned the books: Ruled out\nA slow end, without copies: Strong evidence\n\nWhat would change our minds: the real rooms of the library, under the city or the harbour, with one thick layer of ash in them.\n\nSources\nMoss, C., National Geographic, 28 August 2026, What Really Destroyed the Library of Alexandria?\nUniversity of Barcelona, 20 April 2026, Iliad papyrus on the belly of a Roman-era mummy at Oxyrhynchus\nUniversity of Liege, 30 March 2026, Thirty unpublished verses by Empedocles\nGehad, B., Gibert, J. and Trnka-Amrhein, Y. 2024, ZPE 230, the new Euripides papyrus\nP.Oxy. X 1241\nThe Alexandrian War 1\nIGUR I 240\nBagnall, R. S. 2002, Alexandria\nEl-Abbadi, M. 1990, The Life and Fate of the Ancient Library of Alexandria, UNESCO/UNDP, Paris\nFraser, P. M. 1972, Ptolemaic Alexandria\nCanfora, L. 1989, The Vanished Library\nMacLeod, R.\nEl-Abbadi, M. & Fathallah, O. M.\nLewis, B. 1990, The Vanished Library\nButler, A. J. 1902, The Arab Conquest of Egypt and the Last Thirty Years of the Roman Dominion, Clarendon Press, Oxford\nPfeiffer, R. 1968, History of Classical Scholarship from the Beginnings to the End of the Hellenistic Age, Clarendon Press, Oxford\nWitty 1958, doi:10.1086/618523\nMcKenzie et al. 2004, doi:10.2307/4135011\nRowe, A. 1946, Discovery of the Famous Temple and Enclosure of Serapis at Alexandria, Supplement aux Annales du Service des Antiquites de l'\nDzielska, M. 1995, Hypatia of Alexandria, Harvard University Press\nDerda, T., Markiewicz, T. & Wipszycka, E.\nParsons, P. 2007, City of the Sharp-Nosed Fish\nToomer 1990, doi:10.1007/978-1-4613-8985-9\nHeath, T. L. 1908, The Thirteen Books of Euclid's Elements, Cambridge University Press\nReynolds, L. D. & Wilson, N. G. 2013, Scribes and Scholars\nDueck, D. 2000, Strabo of Amasia\nStrabo, Geography 17.1.8\nCaesar, Civil War 3.111\nSeneca, On Tranquillity of Mind 9.5\nPlutarch, Life of Caesar 49.6\nAulus Gellius, Attic Nights 7.17.3\nCassius Dio, Roman History 42.38.2\nAmmianus Marcellinus, Histories 22.16.12-13 and 22.16.15\nGalen, Commentary on Hippocrates' Epidemics III 2.4, Kuhn 17a.605-607\nAthenaeus, Deipnosophists 1.22d\nSuetonius, Claudius 42.2\nOrosius, Histories against the Pagans 6.15.31-32\nEpiphanius, On Weights and Measures 11\nRufinus, Ecclesiastical History 11.22-30\nLetter of Aristeas 9-10\nGoddio, F. et al. 1998, Alexandria",
+ "caption": "Hello, insurance? I want to report a fire. The Library of Alexandria. Which fire, sir? I see five on my screen. Caesar gets the blame. But he never mentions a book, and people were still copying there more than a hundred years later. So what killed it? Think about your phone, and the photos that you never copied. If you could copy only one thing tonight, what would it be? Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#LibraryOfAlexandria #AncientEgypt #Caesar #Books #History #WeighItYourself",
+ "sources": [
+  "Moss, C., National Geographic, 28 August 2026, What Really Destroyed the Library of Alexandria? (with R. Bagnall)",
+  "University of Barcelona, 20 April 2026, Iliad papyrus on the belly of a Roman-era mummy at Oxyrhynchus",
+  "University of Liege, 30 March 2026, Thirty unpublished verses by Empedocles (P.Fouad inv. 218); Carlig, Martin and Primavesi, L Empedocle du Caire",
+  "Gehad, B., Gibert, J. and Trnka-Amrhein, Y. 2024, ZPE 230, the new Euripides papyrus (Ino and Polyidus)",
+  "P.Oxy. X 1241 (list of librarians, with Cydas of the spearmen)",
+  "The Alexandrian War 1 (the city almost safe from fire); Caesar, Civil War 3.111",
+  "IGUR I 240 (M. Aurelius Asclepiades, champion and member of the Museum); Cassius Dio 78.7 (the common meals stopped)",
+  "Bagnall, R. S. 2002, Alexandria: Library of Dreams, Proceedings of the American Philosophical Society 146(4): 348-362",
+  "El-Abbadi, M. 1990, The Life and Fate of the Ancient Library of Alexandria, UNESCO/UNDP, Paris",
+  "Fraser, P. M. 1972, Ptolemaic Alexandria (3 vols), Clarendon Press, Oxford",
+  "Canfora, L. 1989, The Vanished Library: A Wonder of the Ancient World (trans. M. Ryle), University of California Press; reviewed by J. H. Gaisser, Bryn Mawr Classical Review 1991.02.04 (the fire of 48 BCE took warehouses near the harbour, after Pfeiffer)",
+  "MacLeod, R. (ed.) 2000, The Library of Alexandria: Centre of Learning in the Ancient World, I. B. Tauris, London",
+  "El-Abbadi, M. & Fathallah, O. M. (eds.) 2008, What Happened to the Ancient Library of Alexandria?, Brill, Leiden (incl. B. Lewis, The Arab Destruction of the Library of Alexandria: Anatomy of a Myth)",
+  "Lewis, B. 1990, The Vanished Library (letter), The New York Review of Books, 27 September 1990",
+  "Butler, A. J. 1902, The Arab Conquest of Egypt and the Last Thirty Years of the Roman Dominion, Clarendon Press, Oxford (appendix on the library)",
+  "Pfeiffer, R. 1968, History of Classical Scholarship from the Beginnings to the End of the Hellenistic Age, Clarendon Press, Oxford",
+  "Witty, F. J. 1958, The Pinakes of Callimachus, The Library Quarterly 28(2): 132-136, doi:10.1086/618523",
+  "McKenzie, J. S., Gibson, S. & Reyes, A. T. 2004, Reconstructing the Serapeum in Alexandria from the Archaeological Evidence, Journal of Roman Studies 94: 73-121, doi:10.2307/4135011",
+  "Rowe, A. 1946, Discovery of the Famous Temple and Enclosure of Serapis at Alexandria, Supplement aux Annales du Service des Antiquites de l'Egypte, cahier 2, Cairo (the foundation plaques of Ptolemy III)",
+  "Dzielska, M. 1995, Hypatia of Alexandria, Harvard University Press",
+  "Derda, T., Markiewicz, T. & Wipszycka, E. (eds.) 2007, Alexandria: Auditoria of Kom el-Dikka and Late Antique Education, Journal of Juristic Papyrology Supplement 8, Warsaw",
+  "Parsons, P. 2007, City of the Sharp-Nosed Fish: Greek Lives in Roman Egypt, Weidenfeld & Nicolson, London",
+  "Toomer, G. J. (ed.) 1990, Apollonius: Conics Books V to VII, The Arabic Translation of the Lost Greek Original in the Version of the Banu Musa, Springer, doi:10.1007/978-1-4613-8985-9",
+  "Heath, T. L. 1908, The Thirteen Books of Euclid's Elements, Cambridge University Press (the transmission of the text)",
+  "Reynolds, L. D. & Wilson, N. G. 2013, Scribes and Scholars: A Guide to the Transmission of Greek and Latin Literature (4th ed.), Oxford University Press",
+  "Dueck, D. 2000, Strabo of Amasia: A Greek Man of Letters in Augustan Rome, Routledge, London",
+  "Strabo, Geography 17.1.8 (the Museum, about 25 to 20 BCE)",
+  "Caesar, Civil War 3.111 (the ships burned in the harbour)",
+  "Seneca, On Tranquillity of Mind 9.5 (forty thousand books, after Livy)",
+  "Plutarch, Life of Caesar 49.6 (the fire spread from the dockyards and destroyed the great library)",
+  "Aulus Gellius, Attic Nights 7.17.3 (nearly seven hundred thousand volumes)",
+  "Cassius Dio, Roman History 42.38.2 (the docks and the storehouses of grain and of books)",
+  "Ammianus Marcellinus, Histories 22.16.12-13 and 22.16.15 (the Serapeum's libraries in the past tense; the Bruchion lost under Aurelian)",
+  "Galen, Commentary on Hippocrates' Epidemics III 2.4, Kuhn 17a.605-607 (books 'from the ships'; the Athenian originals and the fifteen talents)",
+  "Athenaeus, Deipnosophists 1.22d (Timon: the birdcage of the Muses), 4.184b-c (the purge of 145 BCE, after Menecles of Barca and Andron of Alexandria), 6.244a (an entry of Callimachus' Pinakes: 375 lines)",
+  "Suetonius, Claudius 42.2 (a new Museum named after him) and Domitian 20 (scribes sent to Alexandria)",
+  "Orosius, Histories against the Pagans 6.15.31-32 (empty book chests in temples)",
+  "Epiphanius, On Weights and Measures 11 (the daughter library); Aphthonius, Progymnasmata 12 (book rooms in the Serapeum's colonnades); Tzetzes, Prolegomena to Aristophanes (42,800 scrolls)",
+  "Rufinus, Ecclesiastical History 11.22-30; Socrates Scholasticus, Ecclesiastical History 5.16-17 and 7.15; Eunapius, Lives of the Sophists (the Serapeum in 391; Hypatia in 415)",
+  "Letter of Aristeas 9-10 (two hundred thousand scrolls, five hundred thousand hoped for)",
+  "Goddio, F. et al. 1998, Alexandria: The Submerged Royal Quarters, Periplus, London"
+ ],
+ "facts": [
+  {
+   "fact": "Alexander the Great founded Alexandria in 331 BCE; after his death his general Ptolemy ruled Egypt and took the title of king; the Pharos lighthouse of the early Ptolemies was counted among the Seven Wonders.",
+   "source": "Fraser 1972, Ptolemaic Alexandria; MacLeod (ed.) 2000"
+  },
+  {
+   "fact": "The Museum (Mouseion, 'shrine of the Muses') was part of the royal palaces: a public walk, an exedra with seats, and a large house with the common dining hall of its scholars, who held property in common under a priest formerly appointed by the kings and, in Strabo's day, by Caesar (Augustus).",
+   "source": "Strabo 17.1.8; Dueck 2000 (Strabo in Alexandria about 25 to 20 BCE)"
+  },
+  {
+   "fact": "Timon of Phlius mocked the Museum's scholars as many-fed bookish scribblers, endlessly quarrelling in 'the birdcage of the Muses'.",
+   "source": "Athenaeus 1.22d (Timon fr. 60)"
+  },
+  {
+   "fact": "Ptolemy ordered the books on ships arriving in Alexandria to be brought in and copied; the library kept the originals, labelled 'from the ships', and the owners received the copies.",
+   "source": "Galen, Commentary on Hippocrates' Epidemics III 2.4 (Kuhn 17a.606)"
+  },
+  {
+   "fact": "Ptolemy III Euergetes borrowed Athens' official copies of Aeschylus, Sophocles and Euripides against a deposit of fifteen talents of silver, kept the originals, returned new copies on the finest papyrus and let Athens keep the silver. An Attic talent was about 26 kg, so 15 talents is about 390 kg.",
+   "source": "Galen (Kuhn 17a.607); the Attic talent of about 26 kg (Wikipedia, 'Attic talent')"
+  },
+  {
+   "fact": "Callimachus' Pinakes filled 120 books: writers listed by genre and in alphabetical order, with biographical notes, the first words of each work and its length in lines; one surviving entry lists a work on dinner parties, opening 'Since you have often written to me', of 375 lines. Only about 25 fragments survive, quoted by later writers (scattered quotations).",
+   "source": "Witty 1958, doi:10.1086/618523; Athenaeus 6.244a; Pfeiffer 1968"
+  },
+  {
+   "fact": "Caesar's own account says he burned the ships in the harbour and dockyards; it does not mention books.",
+   "source": "Caesar, Civil War 3.111"
+  },
+  {
+   "fact": "Seneca, quoting Livy, says forty thousand books burned at Alexandria; Plutarch says the fire spread from the dockyards and destroyed the great library; Aulus Gellius gives nearly seven hundred thousand volumes, burned by auxiliary soldiers; Cassius Dio says the docks and the storehouses of grain and of books burned.",
+   "source": "Seneca, Tranq. 9.5; Plutarch, Caesar 49.6; Gellius 7.17.3; Dio 42.38.2"
+  },
+  {
+   "fact": "Many historians, following Pfeiffer and Canfora, read the evidence as books in warehouses near the harbour rather than the library itself; others think the royal library's stacks burned.",
+   "source": "Canfora 1989; Gaisser 1991 (BMCR 1991.02.04); Bagnall 2002"
+  },
+  {
+   "fact": "Ancient figures for the collection range from 54,800 (Epiphanius) and 200,000 (Letter of Aristeas) to 400,000 'mixed' plus 90,000 'unmixed' rolls (Tzetzes) and 700,000 (Gellius, Ammianus).",
+   "source": "Bagnall 2002, PAPS 146: 348-362"
+  },
+  {
+   "fact": "Bagnall counted about 450 known Greek authors whose lives began by the late fourth century BCE plus 175 of the third century; at 50 rolls each that is 31,250 rolls. He judges the ancient figures to deserve no credence and the real numbers probably lower by up to an order of magnitude.",
+   "source": "Bagnall 2002, PAPS 146: 352-356"
+  },
+  {
+   "fact": "A long work filled many rolls: Polybius' Histories ran to forty books.",
+   "source": "Polybius, Histories (40 books); Pfeiffer 1968"
+  },
+  {
+   "fact": "Claudius added a new Museum at Alexandria named after himself, where his histories were read aloud each year.",
+   "source": "Suetonius, Claudius 42.2"
+  },
+  {
+   "fact": "Domitian restored Rome's burned libraries by seeking copies everywhere and sending scribes to Alexandria to transcribe and correct them.",
+   "source": "Suetonius, Domitian 20; Bagnall 2002, p. 357"
+  },
+  {
+   "fact": "In 145 BCE Ptolemy VIII drove out grammarians, philosophers, geometers, musicians, painters, trainers and physicians, so that the Alexandrians became the teachers of Greeks and barbarians; the head of the library, Aristarchus, went to Cyprus.",
+   "source": "Athenaeus 4.184b-c (after Menecles of Barca and Andron of Alexandria); Pfeiffer 1968"
+  },
+  {
+   "fact": "Some of Aristarchus' pupils left Alexandria in these years: Dionysius Thrax for Rhodes (about 144/143 BCE) and Apollodorus of Athens, probably for Pergamon, later settling in Athens.",
+   "source": "Pfeiffer 1968, History of Classical Scholarship (Clarendon Press)"
+  },
+  {
+   "fact": "Papyrus rolls stayed in use for about a century, some for two or even three hundred years; no papyri survive from antiquity in Alexandria itself, unlike the drier sites of Egypt.",
+   "source": "Bagnall 2002, pp. 358-359"
+  },
+  {
+   "fact": "Under Aurelian, civil strife destroyed Alexandria's walls and most of the Bruchion, the royal district long the home of distinguished men.",
+   "source": "Ammianus Marcellinus 22.16.15"
+  },
+  {
+   "fact": "Foundation plaques found in 1944 at the Serapeum, in Greek and Egyptian, name Ptolemy III as its builder.",
+   "source": "Rowe 1946; McKenzie, Gibson & Reyes 2004, doi:10.2307/4135011"
+  },
+  {
+   "fact": "Epiphanius calls the Serapeum's library the 'daughter' of the first; Aphthonius describes book rooms in its colonnades open to students; Tzetzes counts 42,800 rolls in the outer library.",
+   "source": "Epiphanius, On Weights and Measures 11; Aphthonius, Progymnasmata 12; Tzetzes, Prolegomena"
+  },
+  {
+   "fact": "The accounts of the Serapeum's destruction in 391 (Rufinus, Socrates, Sozomen, Theodoret; the pagan Eunapius) do not mention books; Ammianus, writing before 391, speaks of its libraries in the past tense; Orosius (about 417) says he saw book chests in temples, emptied in his own time.",
+   "source": "Rufinus HE 11.22-30; Eunapius VS; Ammianus 22.16.12; Orosius 6.15.32; Bagnall 2002"
+  },
+  {
+   "fact": "Hypatia was murdered by a mob in March 415, amid the feud between the prefect Orestes and the bishop Cyril; her pupils included Christians such as Synesius, later a bishop. No ancient source links her death to the library.",
+   "source": "Socrates Scholasticus HE 7.15; Dzielska 1995"
+  },
+  {
+   "fact": "About twenty lecture halls of the 5th to 7th centuries CE have been excavated at Kom el-Dikka in Alexandria.",
+   "source": "Derda, Markiewicz & Wipszycka (eds.) 2007"
+  },
+  {
+   "fact": "The story of the caliph's order to burn the books first appears in a passing remark by Abd al-Latif al-Baghdadi, who was in Egypt in 1203; Ibn al-Qifti (about 1227) tells it in full, with John the Grammarian and the books feeding the 4,000 bathhouses for six months; John the Grammarian died before the conquest, and earlier Muslim, Christian, Byzantine and Jewish sources are silent.",
+   "source": "Lewis 1990 (NYRB) and 2008 (in El-Abbadi & Fathallah); Butler 1902"
+  },
+  {
+   "fact": "Aeschylus wrote about 70 to 90 plays, Sophocles about 123 and Euripides about 92; 7, 7 and 19 survive (33 in all).",
+   "source": "Suda; Reynolds & Wilson 2013"
+  },
+  {
+   "fact": "Euclid's Elements, written in Alexandria about 300 BCE, survives through Greek copies, an Arabic translation (about 800), a Latin translation from Arabic (1100s) and print (1482); a papyrus fragment of about 100 CE survives from Oxyrhynchus.",
+   "source": "Heath 1908"
+  },
+  {
+   "fact": "Books 5 to 7 of Apollonius' Conics survive only in the Arabic translation made in 9th-century Baghdad for the Banu Musa; Hero of Alexandria's Mechanics survives only in Arabic.",
+   "source": "Toomer 1990, doi:10.1007/978-1-4613-8985-9"
+  },
+  {
+   "fact": "The rubbish mounds of Oxyrhynchus yielded about 500,000 pieces and scraps of papyrus.",
+   "source": "Parsons 2007, City of the Sharp-Nosed Fish"
+  },
+  {
+   "fact": "Part of the ancient royal harbour of Alexandria, including the island of Antirhodos, now lies under the sea.",
+   "source": "Goddio, F. et al. 1998, Alexandria: The Submerged Royal Quarters, Periplus, London (Antirhodos located in 1996)"
+  },
+  {
+   "fact": "97 mostly new lines of the lost Ino and Polyidus, found in 2022 in a burial shaft at Philadelphia.",
+   "source": "Harvard Gazette, October 2024; ZPE 230; BMCR 2026.12.30"
+  },
+  {
+   "fact": "Thirty new verses of the Physica on effluences and vision, in the archives of the IFAO in Cairo.",
+   "source": "University of Liege, 30 March 2026"
+  },
+  {
+   "fact": "A papyrus with the catalogue of ships lay on the abdomen of a mummy in Tomb 65 at Oxyrhynchus.",
+   "source": "University of Barcelona, 20 April 2026"
+  },
+  {
+   "fact": "Bagnall calls the stories of the ship books and the Athenian originals probably unbelievable, and says the library would not have survived antiquity even without hostile action.",
+   "source": "Bagnall 2002, PAPS 146"
+  },
+  {
+   "fact": "Cydas of the spearmen follows the scholars in the papyrus list of librarians.",
+   "source": "P.Oxy. X 1241"
+  },
+  {
+   "fact": "The caliph story is first alluded to by Abd al-Latif, in Egypt in 1203.",
+   "source": "Lewis 1990, New York Review of Books"
+  }
+ ],
+ "names": [
+  {
+   "name": "Alexandria",
+   "say": "al-ig-ZAN-dree-uh"
+  },
+  {
+   "name": "Ptolemy",
+   "say": "TOL-uh-mee (the P is silent)"
+  },
+  {
+   "name": "Ptolemies",
+   "say": "TOL-uh-meez"
+  },
+  {
+   "name": "Mouseion",
+   "say": "moo-SAY-on"
+  },
+  {
+   "name": "Muses",
+   "say": "MYOO-zez"
+  },
+  {
+   "name": "Aeschylus",
+   "say": "ESS-kih-luss"
+  },
+  {
+   "name": "Sophocles",
+   "say": "SOF-uh-kleez"
+  },
+  {
+   "name": "Euripides",
+   "say": "yoo-RIP-ih-deez"
+  },
+  {
+   "name": "Callimachus",
+   "say": "kuh-LIM-uh-kuss"
+  },
+  {
+   "name": "Cleopatra",
+   "say": "klee-uh-PAT-ruh"
+  },
+  {
+   "name": "Seneca",
+   "say": "SEN-ih-kuh"
+  },
+  {
+   "name": "Livy",
+   "say": "LIV-ee"
+  },
+  {
+   "name": "Plutarch",
+   "say": "PLOO-tark (in LEX)"
+  },
+  {
+   "name": "Cassius Dio",
+   "say": "KASS-ee-us DEE-oh"
+  },
+  {
+   "name": "Roger Bagnall",
+   "say": "ROJ-er BAG-nul"
+  },
+  {
+   "name": "Strabo",
+   "say": "STRAY-boh (in LEX)"
+  },
+  {
+   "name": "Claudius",
+   "say": "KLAW-dee-us"
+  },
+  {
+   "name": "Domitian",
+   "say": "doh-MISH-un"
+  },
+  {
+   "name": "Aristarchus",
+   "say": "air-ih-STAR-kus"
+  },
+  {
+   "name": "Cyprus",
+   "say": "SY-prus"
+  },
+  {
+   "name": "Aurelian",
+   "say": "aw-REE-lee-un (in LEX)"
+  },
+  {
+   "name": "Serapeum",
+   "say": "sair-uh-PEE-um"
+  },
+  {
+   "name": "Serapis",
+   "say": "seh-RAH-pis"
+  },
+  {
+   "name": "Hypatia",
+   "say": "hy-PAY-shuh"
+  },
+  {
+   "name": "Grammarian",
+   "say": "gruh-MAIR-ee-un"
+  },
+  {
+   "name": "caliph",
+   "say": "KAY-lif"
+  }
+ ],
+ "say_as": {
+  "Callimachus": "Cal-limma-cuss",
+  "Serapis": "Seh-ray-pis",
+  "Hypatia": "High-pay-sha",
+  "Euripides": "You-rippi-deez",
+  "Empedocles": "Em-peddo-cleez",
+  "Bagnall": "Bag-nal",
+  "Cassius Dio": "Cassius Dee-oh",
+  "Strabo": "Stray-bo",
+  "Plutarch": "Ploo-tark"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "What was in the library?"
+  },
+  {
+   "chapter": 2,
+   "question": "Did Caesar burn the library?"
+  },
+  {
+   "chapter": 3,
+   "question": "How many books were there?"
+  },
+  {
+   "chapter": 4,
+   "question": "Who else gets the blame?"
+  },
+  {
+   "chapter": 5,
+   "question": "What really killed the books?"
+  },
+  {
+   "chapter": 6,
+   "question": "Which lost books are coming back?"
+  }
+ ],
+ "words": 1645
+}
