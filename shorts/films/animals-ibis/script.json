@@ -1,0 +1,93 @@
+{
+ "id": "animals-ibis",
+ "code": "22.88",
+ "series": "Animals",
+ "engine": "engine-quiz",
+ "title": "The Bird Mummy With No Bird",
+ "hook": "It should hold a bird. It holds feathers.",
+ "claim": "Were Egypt's millions of mummified ibises wild birds?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "This mummy should hold a bird. The scan shows only feathers."
+  },
+  {
+   "say": "It was a gift for Thoth, the Egyptian god of wisdom and writing. His bird was the ibis, and people gave him millions."
+  },
+  {
+   "say": "One site alone holds about {4 million|four million}, packed underground."
+  },
+  {
+   "say": "So where do you get four million birds? A, from huge farms? B, from the wild? Or C, from abroad?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. The wild, it seems. In {2019|twenty nineteen}, scientists read the DNA of {14|fourteen} mummies. It points to wild birds, kept tame for a short time."
+  },
+  {
+   "say": "One priest wrote that he fed {60,000|sixty thousand} of them, on clover and bread."
+  },
+  {
+   "say": "And the empty parcels? Scans keep finding them. One held snakes. An ancient text demands one god in one jar. Six priests went to prison."
+  },
+  {
+   "say": "Wild birds? Plausible. Fourteen mummies cannot speak for millions."
+  },
+  {
+   "say": "Your god ordered a bird. You sent feathers. Who gets the complaint?"
+  }
+ ],
+ "caption": "Millions of ibises were wrapped and given to Thoth, the Egyptian god of writing. DNA points to wild birds, tamed for a short time. But scans show that some parcels hold no bird at all. You paid for a bird and got feathers: who do you complain to?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientEgypt #Ibis #Mummies #Animals #WeighItYourself",
+ "sources": "Wasef et al. 2019, PLOS ONE (PMC6853290) · Archaeology Magazine, March 2014, Messengers to the Gods (Brooklyn Museum scans)",
+ "checks": [
+  {
+   "claim": "A bundle in the shape of an ibis holds only feathers",
+   "source": "https://archaeology.org/issues/march-april-2014/features/egypt-animal-mummies-brooklyn-museum/",
+   "quote": "CT scans reveal that the bundle is stuffed with feathers, but no ibis skeleton."
+  },
+  {
+   "claim": "Another ibis bundle holds snakes; others hold nothing",
+   "source": "https://archaeology.org/issues/march-april-2014/features/egypt-animal-mummies-brooklyn-museum/",
+   "quote": "X-rays reveal multiple snakes in an \"ibis\" mummy, as well as mummy bundles without any remains"
+  },
+  {
+   "claim": "The text that demands one god in one jar",
+   "source": "https://archaeology.org/issues/march-april-2014/features/egypt-animal-mummies-brooklyn-museum/",
+   "quote": "The document outlines reforms that call for \"one god in one jar,\" meaning one whole animal per purchase."
+  },
+  {
+   "claim": "Six priests were imprisoned; the exact crime is not certain",
+   "source": "https://archaeology.org/issues/march-april-2014/features/egypt-animal-mummies-brooklyn-museum/",
+   "quote": "Whatever their crime, six priests were imprisoned."
+  },
+  {
+   "claim": "Millions given to Thoth, god of wisdom and writing",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6853290",
+   "quote": "One type were birds sacrificed in their millions to Thoth, the Egyptian god of wisdom and writing."
+  },
+  {
+   "claim": "About four million at Tuna el-Gebel",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6853290",
+   "quote": "contains approximately four million Sacred Ibis mummies, the largest known number of birds"
+  },
+  {
+   "claim": "Fourteen mummies read; the DNA points to short-term taming of wild birds",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6853290",
+   "quote": "the first study of complete mitochondrial genomes of 14 Sacred Ibis mummies / This suggests a sustained short-term taming of the wild migratory Sacred Ibis for the ritual yearly demand."
+  },
+  {
+   "claim": "A priest, Hor of Sebennytos, fed about 60,000 ibises with clover and bread",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6853290",
+   "quote": "clover and bread (Hor of Sebennytos, second century BC, about 60,000 Sacred Ibis)"
+  }
+ ],
+ "say_as": {
+  "Thoth": "Thohth"
+ },
+ "ask": "Who gets the complaint?"
+}
