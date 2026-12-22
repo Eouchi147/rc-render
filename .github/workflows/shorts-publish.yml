@@ -1,0 +1,28 @@
+# After the owner approved finished shorts: copy them from the draft release rc-shorts to the release films, which the studio posts from.
+# Push shorts/publish/<name>.json {"films": ["otzi", ...], "approved": "date, by the owner"}. A film still posts only once its id is in
+# residual-continuum studio/plan.json. A name that is already in films is refused, so nothing published is ever replaced.
+name: shorts-publish
+on:
+  push: {paths: ['shorts/publish/*.json']}
+permissions: {contents: write}
+jobs:
+  copy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env: {GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - run: |
+          # a merge brings in other branches' job files: they already ran there, so a merge commit starts nothing
+          if git rev-parse -q --verify HEAD^2 > /dev/null; then echo 'merge commit: nothing to run'; exit 0; fi
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- shorts/publish/ | grep '\.json$' | tail -1); echo "$f"
+          python3 -c "import json,sys;j=json.load(open(sys.argv[1]));assert j.get('approved'),'no approval noted';print('\n'.join(j['films']))" "$f" > ids
+          RID=$(gh api "repos/$GH_REPO/releases/tags/films" --jq .id); gh api "repos/$GH_REPO/releases/$RID/assets?per_page=100" --paginate --jq '.[].name' > have; wc -l have
+          mkdir v
+          while read i; do
+            if grep -qxF "$i.mp4" have; then echo "$i is already in films, left alone"; continue; fi
+            gh release download rc-shorts -p "$i.mp4" -D v < /dev/null
+            ffprobe -v error -show_entries format=duration -of csv=p=0 "v/$i.mp4" 2>/dev/null || true
+            gh release upload films "v/$i.mp4" < /dev/null; echo "$i copied $(stat -c%s "v/$i.mp4")"; rm "v/$i.mp4"
+          done < ids
