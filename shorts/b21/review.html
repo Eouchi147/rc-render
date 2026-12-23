@@ -23,6 +23,7 @@ article{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:18p
 video{width:100%;aspect-ratio:9/16;display:block;background:#000}
 h2{font-size:22px;line-height:1.18;margin:4px 0 6px}
 .k{color:var(--mut);font-size:14px;margin:0}.v{display:inline-block;font-weight:700;font-size:14px;padding:3px 9px;margin:0 0 10px}
+.o{background:var(--hot);color:#15130f;font-weight:600;font-size:15px;padding:8px 10px;margin:0 0 10px}
 .c{white-space:pre-line;margin:0 0 8px;font-size:15px}.h{color:var(--mut);font-size:14px;margin:0 0 12px;overflow-wrap:anywhere}
 @media(max-width:560px){article{grid-template-columns:1fr}video{width:min(100%,340px)}}
 </style></head><body>
@@ -36,7 +37,7 @@ fetch('films.json').then(r=>r.json()).then(F=>{
  $('wall').innerHTML=F.slice(0,24).map(f=>`<img src="p/${esc(f.id)}.jpg" alt="">`).join('');
  const draw=()=>{
   $('tabs').innerHTML=kinds.map(k=>`<button aria-pressed="${k===on}">${esc(k)} ${k==='All'?F.length:F.filter(f=>f.series===k).length}</button>`).join('');
-  $('list').innerHTML=F.filter(f=>on==='All'||f.series===on).map(f=>`<article id="f${esc(f.code.replace('.','-'))}"><video controls playsinline preload="none" poster="p/${esc(f.id)}.jpg" src="v/${esc(f.id)}.mp4"></video><div><p class="k">${esc(f.code)} · ${esc(f.series)} · ${f.sec} s</p><h2>${esc(f.title)}</h2><p class="v" style="background:${esc(f.bg)};color:${esc(f.fg)}">${esc(f.verdict)}</p><p class="c">${esc(f.caption)}</p><p class="h">${esc(f.hashtags)}</p><button data-i="${esc(f.id)}">Copy caption</button></div></article>`).join('')};
+  $('list').innerHTML=F.filter(f=>on==='All'||f.series===on).map(f=>`<article id="f${esc(f.code.replace('.','-'))}"><video controls playsinline preload="none" poster="p/${esc(f.id)}.jpg" src="v/${esc(f.id)}.mp4"></video><div><p class="k">${esc(f.code)} · ${esc(f.series)} · ${f.sec} s</p><h2>${esc(f.title)}</h2>${f.note?`<p class="o">${esc(f.note)}</p>`:''}<p class="v" style="background:${esc(f.bg)};color:${esc(f.fg)}">${esc(f.verdict)}</p><p class="c">${esc(f.caption)}</p><p class="h">${esc(f.hashtags)}</p><button data-i="${esc(f.id)}">Copy caption</button></div></article>`).join('')};
  draw();
  $('tabs').onclick=e=>{const i=[...$('tabs').children].indexOf(e.target.closest('button'));if(i>=0){on=kinds[i];draw();scrollTo({top:$('tabs').offsetTop})}};
  $('list').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const f=F.find(x=>x.id===b.dataset.i);navigator.clipboard.writeText(f.caption+'\n\n'+f.hashtags).then(()=>b.textContent='Copied',()=>b.textContent='Select the text to copy')};

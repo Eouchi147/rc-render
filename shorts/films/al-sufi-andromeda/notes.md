@@ -19,7 +19,7 @@ Short names used below:
 | 9 | 1923, Hubble, a star with a 31-day beat | NASA V1 | Found on the night of 5 to 6 October 1923; period 31.4 days |
 | 10 | The beat gave a distance | NASA V1 | About 1 million light years at the time |
 | 11 | Today: two and a half million light years | NASA M31 | "2.5 million light-years" (the older NASA V1 page says about 2 million) |
-| 12 | Our ancestors were chipping stone tools | Smithsonian Human Origins, https://humanorigins.si.edu/evidence/behavior/stone-tools/early-stone-age-tools | "The earliest stone toolmaking developed by at least 2.6 million years ago" |
+| 12 | Somebody was chipping stone tools | Smithsonian Human Origins, https://humanorigins.si.edu/evidence/behavior/stone-tools/early-stone-age-tools | "The earliest stone toolmaking developed by at least 2.6 million years ago" |
 | 13 | November, by eye | NASA M31 | "best observed in November"; "can be seen with the naked eye, even in areas with moderate light pollution" |
 ## Disputed or uncertain
 - Isfahan or Shiraz: PDR puts him at the Isfahan court and later at the Shiraz observatory, SciMus has him observing at Shiraz. The film says "in Iran".
@@ -40,3 +40,4 @@ Short names used below:
 7. The Milky Way as a small disc, a long line out to a second disc. Big number: 2.5 million light years.
 8. Verdict ladder: Established. The page of the book beneath it.
 9. A wave of light leaves the galaxy; at the other end, hands strike two stones. The wave travels, and lands on a person in a coat under a November sky. Finder: from the W of Cassiopeia towards Andromeda.
+- 23 Dec 2026: "our ancestors were" became "somebody was" (the owner's rule on faith, FAITH_RULE in residual-continuum api/_faith.js). The take a1 and the film rendered on 22 Dec still say the old line: do not publish them. voice.txt is removed so that no render can use the old take.

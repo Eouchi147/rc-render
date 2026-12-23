@@ -27,3 +27,5 @@ D21.1 · 23 Dec 2026 · Voice takes of batch 21 from film 49 on are kept as mp3 
 D21.2 · 23 Dec 2026 · Renders upload only the film to rc-shorts, not its timeline.json, for the same limit (step taken from the What Remains batch).
 
 D21.3 · 23 Dec 2026 · Verdicts changed from the topic list after reading the sources: columbus-eclipse to Strong evidence, mermaids-manatees to Strong evidence, pirates-plank to Mixed record. nut-milky-way and betelgeuse-colour got narrower titles. Each film's notes.md has the reason.
+
+D21.4 · 23 Dec 2026 · No film calls an earlier species our ancestors or relatives, and no film contradicts Islam or belittles any faith; the full rule is FAITH_RULE in api/_faith.js on residual-continuum main. All 100 scripts of batch 21 were searched for it: 21.48 and a hashtag of 21.58 changed. Source: the owner's answer of 23 Dec 2026, passed on by the thread that did the check.
