@@ -1,0 +1,603 @@
+{
+ "id": "lf-derinkuyu-v2",
+ "code": "23.74",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Which floor is yours?",
+ "title": "Going Down?",
+ "yt_title": "Going Down? The City Under Turkey (Derinkuyu)",
+ "hook": "Floor minus eight. Mind the stone door.",
+ "claim": "Who dug Derinkuyu, and when?",
+ "verdict": "Awaiting discovery",
+ "narrator": "f",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Good morning, and welcome to the lift. Above us, there is a quiet little town in Turkey. Below us, there are maybe eighteen floors.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there is not one brick down there. Nobody built this city. They took the stone out, and lived in the hole.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The town is called Derinkuyu, and the bottom is eighty-five metres down. That is a tall building, upside down. But look at the last button.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It has no number. Somebody wrote a question mark on it. We will press that one, too. Are you ready? Going down.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Street level",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "But first, the street. In {1963|nineteen sixty-three}, a man was working on his house here, and he broke a wall. Behind the wall, there was a room. Behind the room, there was a tunnel.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In one version, his chickens walked into a hole, and never came back. I looked for the person who told that first. I did not find anybody. But I really want it to be true.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So was the city lost? Not really. Around {1910|nineteen ten}, a British language expert, R. M. Dawkins, walked through these villages.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "People had stairs down to the tunnels, inside their houses. They used them as cellars. And they had a Greek name for them, katafygia. It means, places to hide.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And how do you dig a city? You need the right stone. Millions of years ago, volcanoes here threw out ash, again and again.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The ash became a soft rock, called tuff. You can cut it with simple hand tools. And inside, it never gets very hot, and never very cold.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "People still love it. In this part of Turkey, there are more than two thousand stores in rock like this, full of potatoes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They stay fresh until the next harvest, without a fridge. So if you had chips on your holiday, maybe they slept in a cave.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The busy floors",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "First stop, near the top. Can you smell it? These are the stables. The animals stay close to the exit. And that is a very good idea. Did you ever try to take a cow down the stairs?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Next, the kitchen, and the stores for food and wine. And on floor two, there is a big hall with a round ceiling, and small rooms next to it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The museum says that this was a school. So you are hiding from an army, and you still have homework.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And how do you breathe down here? There are more than fifty air shafts. They bring fresh air to the lowest rooms. And one of them goes so deep that it was a well, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Derinkuyu means deep well. But some wells had no hole up at the street. So nobody up there could poison the water. Clever, no?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2025|twenty twenty-five}, Sezin Nas, a sound expert from Istanbul, asked a lovely question. What did this place sound like? She built it again in a computer. A church, a living room, and a kitchen.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "She thinks that the air shafts also carried voices. So it was fresh air and a telephone, in the same hole. I think the first call was, is dinner ready?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And how many people were in here? Everywhere, you will read twenty thousand. But that is only a guess. A Turkish study from {2025|twenty twenty-five} says, about two thousand could live here. My lift takes six.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Mind the door",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Please mind the door. No, really. Mind this door. It is a wheel of stone. Some of these wheels are almost two metres high, and as thick as a good mattress.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It waits in a slot, next to the tunnel. You push it, it rolls, and the tunnel is closed.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And now, look for the handle on the outside. There is none. You can only move it from the inside. In the middle, there is often a hole.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "You can put a bar in there, to hold the wheel. Or you can put your eye there, and see who is knocking.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now imagine that you are the soldier. The tunnel is low, so you walk like an old crab. There is room for one person only. It is dark. And then there is a wheel of stone, with an eye in it. I would go home.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And every floor has its own doors. So if they take floor one, you close floor two. Everything here says the same thing. The people who made this were afraid of other people. Please remember that. We need it for the last button.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The passengers",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So who took this lift? In the seventh century, this land was on the border of the Byzantine Empire. That was the eastern half of old Rome.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "People here were Christians, and they spoke Greek. On the other side of the mountains, there were the Arab armies. And for about three hundred years, somebody attacked somebody almost every summer.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {838|eight thirty-eight}, a caliph marched through here with a huge army. And the Arab writers had a name for a place on his way. Matamir.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It means, the underground stores. Historians think that it was this area. So the big secret was not a secret. The enemy had it on the map!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And what did the people leave down here? Crosses in the walls. A church, in the shape of a cross. And broken pots. Pots are like phones.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Every age has its own style, and an expert sees it at once. So most experts say, these big cities come from the seventh to the eleventh century.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But people came back, again and again. In {1909|nineteen oh-nine}, there was terrible news from the city of Adana. Many people were killed there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So in one village near here, families slept under the ground for some nights. And in {1923|nineteen twenty-three}, Greece and Turkey exchanged their people. The Greek families had to leave. And the lights went out.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "How old is a hole?",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Now, there is a small problem with my lift. It shows you the floor. It does not show you the year. A normal city grows up.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The new street is on top of the old street. So you dig down, and you go back in time. But this city grew the other way.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Every time somebody made a room bigger, they cut off the old wall, and carried it out. So the oldest wall is gone. And carbon dating needs something that was alive, like wood or bone. A hole was never alive. How do you date nothing?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But we have a clue! On the lower floors, there was a hand mill, a stone for making flour. And it looks like the work of the Hittites.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They lived here more than three thousand years ago. Wow! But a mill can travel. Maybe somebody carried it down much later. Your grandmother's pan is older than your kitchen, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Other people say, it was the Phrygians, almost three thousand years ago. That is possible. And the idea is really old. Around {400 BC|four hundred BC}, a Greek soldier called Xenophon stayed in houses under the ground.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There were goats and cows inside, and people drank beer with a straw. But that was in Armenia, far away from here.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The question mark",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "OK. You were very patient. Let us press it. The writer Graham Hancock asks a big question. What if the first rooms are from the end of the Ice Age?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Almost thirteen thousand years ago, the world was getting warm. And then, suddenly, the cold came back. And it stayed for more than a thousand years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there is an old story from Persia. A god tells King Yima, a terrible winter is coming. So Yima makes a big shelter, and he brings in people, animals and seeds.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Hancock says, look at Derinkuyu, and think about that. I love it. And he is right about one thing. Nobody has ever dated the digging.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the doors open, and it is very dark. What do we want to see down here? Tools made of stone. Bones. A fire from the Ice Age.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And so far, nobody has found any of that. The oldest village that we know near here is more than ten thousand years old. And those people lived in houses of mud, up in the sun.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The study from {2025|twenty twenty-five} also says, these rooms were cut with metal tools. In the Ice Age, nobody had those.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And do you remember the doors? A wheel of stone stops a soldier. But it does not stop the cold. For that, you want a curtain.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "OK, going up again. Did families hide down here from armies? Established. Did they cut most of it in those centuries? Strong evidence. Did somebody start it earlier, maybe the Phrygians, or the Hittites? Open question.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And a shelter from the Ice Age? Awaiting discovery. That does not mean no. The button is there. But the light is not on yet.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? An old fire, under a floor that nobody ever touched. Or the marks on the walls. Did they use stone, or iron?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Or all the rock that they carried out. Find that pile, and date the ground under it. Visitors see only about ten percent of this city. So most of my buttons are still waiting.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And you know what I like? We do not know one king down here, and nobody found any gold. There were just families, with goats and pots and children.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "When the world got dangerous, they made another world under it, and they closed the door. So, which floor is yours? The stables, the school, or the question mark? Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Families hid here from armies",
+   "grade": "Established"
+  },
+  {
+   "claim": "Most cut 600s to 1000s",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "An earlier start",
+   "grade": "Open question"
+  },
+  {
+   "claim": "A shelter from the Ice Age",
+   "grade": "Awaiting discovery"
+  }
+ ],
+ "comment_prompt": "Which floor is yours: the stables, the school, or the question mark?",
+ "description": "Welcome to the lift. Above us, a quiet little town in Turkey. Below us, maybe eighteen floors, and not one brick. Going down through Derinkuyu, the city that people cut out of soft rock: the stables, the school, the air shafts that maybe carried voices, the stone wheels that close from the inside, and the last button, the one with a question mark on it. Who dug it, and when?\n\n{chapters}\n\nThe verdicts\nFamilies hid here from armies: Established\nMost of it cut in the 600s to 1000s: Strong evidence\nAn earlier start, by Phrygians or Hittites: Open question\nA shelter from the Ice Age: Awaiting discovery\n\nWhat would change our minds: an old fire or a bone sealed under an untouched floor, a study of the tool marks floor by floor, or the pile of rock that was carried out, with a date for the ground under it.\n\nSources\nKahya Yıldırım, E. 2025, Underground Cities in Nevşehir, Asia Minor Studies\nNas, S. 2025, the soundscape of Derinkuyu, 188th Meeting of the Acoustical Society of America, May 2025\nBury, J. B. 1909, Mutasim’s March through Cappadocia in A.D. 838, Journal of Hellenic Studies 29\nNývlt et al. 2016, doi:10.1016/j.proeng.2016.08.824\nAydan et al. 2013, doi:10.1007/s00603-012-0301-7\nUlusay et al. 2018, doi:10.1007/s10064-017-1190-5\nTopal et al. 1997, doi:10.1016/S0013-7952(97)00017-3\nLe Pennec et al. 2005, doi:10.1016/j.jvolgeores.2004.09.004\nIUGS Geoheritage, The Miocene Cappadocian Ignimbrites sequence\nCapoglu et al. 2023, doi:10.1007/s11540-022-09579-4\nYamaç 2022, doi:10.52486/01.00003.6\nYamaç et al. 2026, doi:10.1007/978-3-032-16095-9\nOusterhout 2017, Visualizing Community\nDawkins 1916, Modern Greek in Asia Minor\nXenophon, Anabasis 4.5.25\nHancock 2015, Magicians of the Gods\nAncient Apocalypse 2022, Netflix, the Derinkuyu episode\nRasmussen et al. 2006, doi:10.1029/2005JD006079\nCurry 2015, National Geographic, Massive underground city found in Cappadocia region of Turkey\nAnadolu Agency 2022, Underground city tunnels in Turkey's Cappadocia open to travelers\nTurkish Ministry of Culture and Tourism, Derinkuyu and Kaymaklı Underground City museum pages\nHISTORY 2026, Why is there a massive ancient city hidden beneath Turkey?\nStiner et al. 2014, doi:10.1073/pnas.1322723111",
+ "caption": "Good morning, and welcome to the lift. Above us, a quiet little town in Turkey. Below us, maybe eighteen floors, and not one brick. There are stables, a school, and stone wheels that only open from the inside. And the last button has a question mark on it. Which floor is yours? Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Derinkuyu #Cappadocia #Archaeology #History #IceAge #WeighItYourself",
+ "sources": [
+  "Kahya Yıldırım, E. 2025, Underground Cities in Nevşehir, Asia Minor Studies (the Hittite mill, about 2,000 people, the metal tools, the doors)",
+  "Nas, S. 2025, the soundscape of Derinkuyu, 188th Meeting of the Acoustical Society of America, May 2025 (EurekAlert 1083944)",
+  "Bury, J. B. 1909, Mutasim’s March through Cappadocia in A.D. 838, Journal of Hellenic Studies 29 (Matamir near Malakopaia)",
+  "Nývlt, Musílek, Čejka & Stopka 2016, Procedia Engineering 161: 2253-2258, doi:10.1016/j.proeng.2016.08.824",
+  "Aydan & Ulusay 2013, Rock Mechanics and Rock Engineering 46: 731-754, doi:10.1007/s00603-012-0301-7",
+  "Ulusay & Aydan 2018, Bulletin of Engineering Geology and the Environment 77: 457-488, doi:10.1007/s10064-017-1190-5",
+  "Topal & Doyuran 1997, Engineering Geology 47: 175-187, doi:10.1016/S0013-7952(97)00017-3",
+  "Le Pennec et al. 2005, Journal of Volcanology and Geothermal Research 141: 45-64, doi:10.1016/j.jvolgeores.2004.09.004",
+  "IUGS Geoheritage, The Miocene Cappadocian Ignimbrites sequence (First 100 IUGS Geological Heritage Sites)",
+  "Capoglu & Ozden 2023, Potato Research 66: 873-887, doi:10.1007/s11540-022-09579-4",
+  "Yamaç 2022, Jerusalem Journal of Archaeology 3: 70-107, doi:10.52486/01.00003.6",
+  "Yamaç & Tok 2026, Underground Shelters of Cappadocia, Turkey (Springer), doi:10.1007/978-3-032-16095-9",
+  "Ousterhout 2017, Visualizing Community: Art, Material Culture, and Settlement in Byzantine Cappadocia (Dumbarton Oaks)",
+  "Dawkins 1916, Modern Greek in Asia Minor (Cambridge University Press), pp. 15-16",
+  "Xenophon, Anabasis 4.5.25 (trans. Brownson, Loeb Classical Library)",
+  "Hancock 2015, Magicians of the Gods (Coronet)",
+  "Ancient Apocalypse 2022, Netflix, the Derinkuyu episode",
+  "Rasmussen et al. 2006, Journal of Geophysical Research 111: D06102, doi:10.1029/2005JD006079",
+  "Curry 2015, National Geographic, Massive underground city found in Cappadocia region of Turkey (25 March 2015)",
+  "Anadolu Agency 2022, Underground city tunnels in Turkey's Cappadocia open to travelers (Daily Sabah)",
+  "Turkish Ministry of Culture and Tourism, Derinkuyu and Kaymaklı Underground City museum pages (turkishmuseums.com)",
+  "HISTORY 2026, Why is there a massive ancient city hidden beneath Turkey? (12 May 2026)",
+  "Stiner et al. 2014, PNAS 111: 8404-8409, doi:10.1073/pnas.1322723111 (Aşıklı Höyük)"
+ ],
+ "facts": [
+  {
+   "fact": "Derinkuyu was found in 1963 during work on a house and opened to visitors in 1969 (the ministry page says 1965: hence 'within a few years'); up to 18 floors, the deepest up to 85 m; more than 50 ventilation shafts.",
+   "source": "Nývlt et al. 2016, Procedia Engineering 161, doi:10.1016/j.proeng.2016.08.824; Turkish Ministry of Culture and Tourism, Derinkuyu museum page"
+  },
+  {
+   "fact": "Only a small part of Derinkuyu can be visited (about ten percent); a cross-planned church on a lower floor; a deep ventilation shaft also served as a water well.",
+   "source": "Turkish Ministry of Culture and Tourism, Derinkuyu Underground City museum page"
+  },
+  {
+   "fact": "The Cappadocian ignimbrites (the tuff) erupted about 10 to 5 million years ago from calderas now buried; the sequence is more than 430 m thick.",
+   "source": "IUGS Geoheritage, The Miocene Cappadocian Ignimbrites sequence; Le Pennec et al. 2005, doi:10.1016/j.jvolgeores.2004.09.004"
+  },
+  {
+   "fact": "Cappadocian tuff is moderately weak to very weak, very porous and light.",
+   "source": "Topal & Doyuran 1997, Engineering Geology 47, doi:10.1016/S0013-7952(97)00017-3"
+  },
+  {
+   "fact": "Easy carving and thermal insulation are the main reasons for the region's underground use, past and present.",
+   "source": "Ulusay & Aydan 2018, Bull. Eng. Geol. Environ. 77, doi:10.1007/s10064-017-1190-5"
+  },
+  {
+   "fact": "More than two thousand tuff storage facilities in Central Anatolia keep potatoes from one harvest to the next without cooling equipment.",
+   "source": "Capoglu & Ozden 2023, Potato Research 66, doi:10.1007/s11540-022-09579-4"
+  },
+  {
+   "fact": "Millstone doors measure about 1.2 to 1.85 m across and 26 to 40 cm thick, worked from small operation rooms; underground cities are dated by engraved crosses, churches, Byzantine pottery sherds and architecture; most scholars place their excavation in the 7th to 11th centuries CE, when Arab armies raided the region practically every year until the 10th century.",
+   "source": "Yamaç 2022, Jerusalem Journal of Archaeology 3: 70-107, doi:10.52486/01.00003.6"
+  },
+  {
+   "fact": "More than 200 underground shelters are known in Cappadocia, constructed between the 7th and 11th centuries AD against Arab raids, with dating still debated.",
+   "source": "Yamaç & Tok 2026, Underground Shelters of Cappadocia, Turkey (Springer), doi:10.1007/978-3-032-16095-9"
+  },
+  {
+   "fact": "More than 360 underground sites have been geolocated in Cappadocia (a second, higher count).",
+   "source": "HISTORY 2026 (history.com, 12 May 2026), quoting the Centro Studi Sotterranei"
+  },
+  {
+   "fact": "Kaymaklı opened to the public in 1964; it has eight floors, four open to visitors; the official page attributes its first floor to the Hittites.",
+   "source": "Turkish Ministry of Culture and Tourism, Kaymaklı Underground City museum page"
+  },
+  {
+   "fact": "Özkonak was found in 1972 when the village imam noticed irrigation water draining into the ground.",
+   "source": "showcaves.com, Özkonak Yeraltı Şehri"
+  },
+  {
+   "fact": "Nevşehir's underground city was exposed in 2013 when houses around the castle were demolished; early geophysical measurements suggested it might be a third larger than Derinkuyu.",
+   "source": "Curry 2015, National Geographic (25 March 2015)"
+  },
+  {
+   "fact": "Part of the Nevşehir underground settlement opened to tourism in 2020; it bears traces of life from the sixth century until today (archaeologist Semih İstanbulluoğlu).",
+   "source": "Anadolu Agency via Daily Sabah 2022"
+  },
+  {
+   "fact": "Kaymaklı's neighbours and Nevşehir's residents used the old passages as cellars.",
+   "source": "showcaves.com, Kaymaklı and Nevşehir pages; Dawkins 1916 (cellars at Malakopi)"
+  },
+  {
+   "fact": "Hancock links the Zoroastrian story of Yima's refuge against a 'fatal winter' to the Younger Dryas, a comet impact and flood traditions, and suggests Derinkuyu may be far older than its Byzantine use.",
+   "source": "Hancock 2015, Magicians of the Gods; Ancient Apocalypse 2022 (Netflix)"
+  },
+  {
+   "fact": "The Younger Dryas cold lasted from about 12,900 to 11,700 years ago.",
+   "source": "Rasmussen et al. 2006, JGR 111 D06102, doi:10.1029/2005JD006079"
+  },
+  {
+   "fact": "Around 400 BCE Xenophon found underground houses in Armenia: a mouth like a well, spacious below, tunnels for the animals, ladders for the people.",
+   "source": "Xenophon, Anabasis 4.5.25 (trans. Brownson)"
+  },
+  {
+   "fact": "Around 1909 to 1911 Dawkins found the galleries' entrances inside the houses, used as cellars; at Malakopi (Derinkuyu) the galleries reach water at about 70 m; in 1909, news of the Adana massacres sent much of one village (Axo) underground for some nights.",
+   "source": "Dawkins 1916, Modern Greek in Asia Minor, pp. 15-16"
+  },
+  {
+   "fact": "Under the 1923 Convention on the exchange of populations, the Orthodox Christians of Cappadocia left for Greece; the underground cities were abandoned.",
+   "source": "Convention concerning the Exchange of Greek and Turkish Populations, Lausanne, 30 January 1923"
+  },
+  {
+   "fact": "Aşıklı Höyük, the earliest village of Central Anatolia, about 45 km west of Derinkuyu, was founded in the wake of the Younger Dryas (before 8200 BCE), with mud-brick houses.",
+   "source": "Stiner et al. 2014, PNAS 111, doi:10.1073/pnas.1322723111; CMATE Aşıklı Höyük project page"
+  },
+  {
+   "fact": "Nearly 1.5 million tourists visited Cappadocia's underground cities in 2023 (Kaymakli about 560,000).",
+   "source": "Anadolu Agency via Daily Sabah, January 2024"
+  },
+  {
+   "fact": "Arab and Byzantine chroniclers (al-Tabari, Theophanes and others) recorded the near-annual raids across the Taurus into Cappadocia in the 7th to 10th centuries.",
+   "source": "Haldon & Kennedy 1980, Zbornik Radova Vizantoloskog Instituta 19: 79-116; Yamaç 2022, doi:10.52486/01.00003.6"
+  },
+  {
+   "fact": "In 611 the Sasanian Persians occupied and destroyed Caesarea (Kayseri).",
+   "source": "Yamaç 2022, Jerusalem Journal of Archaeology 3, doi:10.52486/01.00003.6"
+  },
+  {
+   "fact": "The Nevsehir survey used electrical resistivity and seismic tomography.",
+   "source": "Curry 2015, National Geographic (25 March 2015)"
+  },
+  {
+   "fact": "Ancient Apocalypse (Netflix, 2022): Hancock visits Derinkuyu and proposes an Ice Age origin.",
+   "source": "Ancient Apocalypse 2022; Feagans 2022, A Hot Cup of Joe (review of episodes 7 and 8)"
+  },
+  {
+   "fact": "Xenophon's underground houses held goats, sheep, cattle and fowls, with wheat, barley, beans and barley wine drunk through straws.",
+   "source": "Xenophon, Anabasis 4.5.25-27 (trans. Brownson)"
+  },
+  {
+   "fact": "The Cappadocia region (Göreme National Park and the Rock Sites of Cappadocia) has been on the UNESCO World Heritage List since 1985.",
+   "source": "Ulusay & Aydan 2018, doi:10.1007/s10064-017-1190-5"
+  },
+  {
+   "fact": "Fairy chimneys are erosional forms of the Cappadocian tuff, often capped by harder rock.",
+   "source": "Topal & Doyuran 1997, doi:10.1016/S0013-7952(97)00017-3"
+  },
+  {
+   "fact": "Longyou: 24 caverns cut by hand into siltstone, found in 1992; Western Han pottery (about 2,000 years old) found inside dates a visit, not the digging.",
+   "source": "Yang, Yue & Li 2011, Tunnelling and Underground Space Technology; the Short 'longyou-caves'"
+  },
+  {
+   "fact": "About 2,000 people could live in Derinkuyu (citing Krassmann 2007); a Hittite hand mill from the lower floors may have been brought there later, so it is not enough for a date; doors 1 to 1.5 m across, 30 to 35 cm thick, opened only from inside; the rooms were cut with metal tools.",
+   "source": "Kahya Yıldırım 2025, Asia Minor Studies"
+  },
+  {
+   "fact": "The museum page: a school with a barrel-vaulted hall and study rooms on floor 2; some wells had no opening at the surface, against poisoning; a deep air shaft was also a well; about 10 percent can be visited; about 85 m deep.",
+   "source": "Turkish Museums, Nevşehir Derinkuyu Underground City"
+  },
+  {
+   "fact": "Sezin Nas (Istanbul Galata University) rebuilt the sound of a church, a living area and a kitchen, and sees ventilation and communication in the same shafts.",
+   "source": "EurekAlert 1083944, May 2025"
+  },
+  {
+   "fact": "In 838 the caliph al-Mutasim marched through Cappadocia; a camp was in Matamir, which Bury places near Malakopaia (Derinkuyu). The Arabic word means underground stores.",
+   "source": "Bury 1909, Journal of Hellenic Studies 29"
+  },
+  {
+   "fact": "No source for the chickens in the 1963 story could be found beyond a BBC report without a name.",
+   "source": "Snopes, Did a Man Unearth an Underground City in Turkey?"
+  }
+ ],
+ "names": [
+  {
+   "name": "Derinkuyu",
+   "say": "DEH-rin-koo-yoo (in the lexicon)"
+  },
+  {
+   "name": "Cappadocia",
+   "say": "kap-uh-DOH-shuh (in the lexicon)"
+  },
+  {
+   "name": "Kaymakli (Kaymaklı)",
+   "say": "kye-MAHK-luh"
+  },
+  {
+   "name": "Ozkonak (Özkonak)",
+   "say": "URZ-koh-nahk"
+  },
+  {
+   "name": "Nevsehir (Nevşehir)",
+   "say": "NEV-sheh-heer"
+  },
+  {
+   "name": "Yima",
+   "say": "YEE-mah"
+  },
+  {
+   "name": "Xenophon",
+   "say": "ZEN-uh-fun"
+  },
+  {
+   "name": "Malakopi",
+   "say": "mah-LAH-koh-pee"
+  },
+  {
+   "name": "R. M. Dawkins",
+   "say": "ar em DAW-kinz"
+  },
+  {
+   "name": "Adana",
+   "say": "AH-dah-nah"
+  },
+  {
+   "name": "Asikli Hoyuk (Aşıklı Höyük)",
+   "say": "ah-shuk-LUH hur-YOOK"
+  },
+  {
+   "name": "Phrygians",
+   "say": "FRIJ-ee-unz"
+  },
+  {
+   "name": "Hittites",
+   "say": "HIT-ites (in the lexicon)"
+  },
+  {
+   "name": "Younger Dryas",
+   "say": "YUNG-ger DRY-us (Dryas in the lexicon)"
+  },
+  {
+   "name": "Longyou",
+   "say": "long-YOH (in the lexicon)"
+  },
+  {
+   "name": "Graham Hancock",
+   "say": "GRAY-um HAN-cock (in the lexicon)"
+  },
+  {
+   "name": "tuff",
+   "say": "tuff (rhymes with rough)"
+  },
+  {
+   "name": "katafygia",
+   "say": "kah-tah-FEE-yee-ah (Greek: refuges)"
+  },
+  {
+   "name": "Caesarea",
+   "say": "see-zuh-REE-uh"
+  },
+  {
+   "name": "Kayseri",
+   "say": "KAI-seh-ree"
+  },
+  {
+   "name": "Taurus (mountains)",
+   "say": "TOR-us"
+  },
+  {
+   "name": "imam",
+   "say": "ih-MAHM"
+  }
+ ],
+ "say_as": {
+  "Derinkuyu": "Deh-rin-koo-yoo",
+  "katafygia": "kah-tah-fee-yee-ah",
+  "Sezin Nas": "Seh-zin Nahs",
+  "Matamir": "Mah-tah-meer",
+  "Xenophon": "Zen-uh-fun",
+  "Yima": "Yee-mah",
+  "Phrygians": "Fridge-ee-ans",
+  "Adana": "Ah-dah-nah",
+  "caliph": "kay-lif"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Did chickens find a lost city?"
+  },
+  {
+   "chapter": 2,
+   "question": "How do you breathe eighteen floors down?"
+  },
+  {
+   "chapter": 3,
+   "question": "Why is there a hole in this stone door?"
+  },
+  {
+   "chapter": 4,
+   "question": "Who hid under the ground?"
+  },
+  {
+   "chapter": 5,
+   "question": "How do you find the age of a hole?"
+  },
+  {
+   "chapter": 6,
+   "question": "Is this city from the Ice Age?"
+  }
+ ],
+ "words": 1594
+}
