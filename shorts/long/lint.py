@@ -4,6 +4,8 @@ import json, os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); FILMS = os.path.join(HERE, 'films')
 GRADES = ['Established', 'Strong evidence', 'Plausible', 'Mixed record', 'Open question', 'Awaiting discovery', 'Ruled out']
 PROOF = re.compile(r'\b(proves?|proved|proven|undeniabl[ey]|definitely|debunk\w*|without a doubt|beyond doubt)\b', re.I)
+# the owner's rule of 23 Dec 2026: nothing contradicts Islam, so no earlier species is called our ancestor or relative (same list as FAITH_BAD, api/_faith.js, residual-continuum)
+FAITH = re.compile(r'\b(?:human|our (?:own |closest |early |ancient |distant |extinct )*) ?(?:relatives?|cousins?|lineage)\b|\brelatives? of (?:modern )?humans\b|\bhuman (?:ancestors?|evolution|story|family tree|line)\b|\bancestral to (?:us|modern humans|homo sapiens)\b|\bour (?:own )?(?:genus|family)\b|\bmissing link\b|#HumanEvolution', re.I)
 def spoken(say): return re.sub(r'\{[^|}]*\|([^}]*)\}', r'\1', say)
 def shown(say): return re.sub(r'\{([^|}]*)\|[^}]*\}', r'\1', say)
 def nwords(t): return len(re.findall(r"[A-Za-z0-9À-ÿ][A-Za-z0-9À-ÿ'’.-]*", t))
@@ -70,6 +72,7 @@ def lint(i):
         if '—' in t or '–' in t: E.append(f'{path}: em or en dash')
         if '...' in t or '…' in t: E.append(f'{path}: ellipsis')
         if re.search(r'\bIsrael', t) and not path.startswith(('facts', 'sources', 'notes')): E.append(f'{path}: says Israel (the land is Palestine; only institution names and ancient inscriptions keep their wording, and those need a note)')
+        if (m := FAITH.search(t.replace('Journal of Human Evolution', ''))) and not path.startswith(('facts', 'sources', 'notes')): E.append(f'{path}: "{m[0]}" (name the species, or say "early toolmakers"; never our ancestors or relatives)')
         if re.search(r'[\w.+-]+@[\w-]+\.[\w.]+', t): E.append(f'{path}: an email address')
         if re.search(r'https?://', t) and not re.search(r'https?://(doi\.org|residualcontinuum\.com)', t) and not path.startswith('facts'): E.append(f'{path}: a link that is not a DOI')
     for d in s['sources']:

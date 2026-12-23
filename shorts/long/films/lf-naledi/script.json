@@ -11,7 +11,7 @@
  "title": "Did a Small-Brained Human Bury Its Dead?",
  "yt_title": "Did a Small-Brained Human Bury Its Dead?",
  "hook": "Breathe out. The gap is this wide.",
- "claim": "Did Homo naledi, a human relative with a brain the size of an orange, deliberately bury its dead?",
+ "claim": "Did Homo naledi, an extinct species with a brain the size of an orange, deliberately bury its dead?",
  "verdict": "Open question",
  "narrator": "d",
  "mood": "tense",
@@ -33,7 +33,7 @@
      "draw": "The empty chamber. Three question outlines appear and fade: a wave of water, a leopard, a light in a hand."
     },
     {
-     "say": "Did a small-brained human bury its dead? It's the most tender idea in the story of our family, and one of its fiercest arguments.",
+     "say": "Did a small-brained human bury its dead? It's the most tender idea in the story of burial, and one of its fiercest arguments.",
      "draw": "Title card: DID A SMALL-BRAINED HUMAN BURY ITS DEAD? An orange and a modern human brain outline drawn side by side."
     }
    ]
@@ -55,7 +55,7 @@
      "draw": "A simple job advert card builds line by line; then six helmet lamps switch on in a row."
     },
     {
-     "say": "In two short seasons they bring up more fossils of one kind of human relative than any site in Africa had ever given. More than {1,550|fifteen hundred and fifty} pieces, from at least fifteen individuals: babies, children, adults, the old.",
+     "say": "In two short seasons they bring up more fossils of one early human species than any site in Africa had ever given. More than {1,550|fifteen hundred and fifty} pieces, from at least fifteen individuals: babies, children, adults, the old.",
      "draw": "A counter runs to 1,550 as bone outlines lay themselves out in the shape of fifteen figures of different heights."
     },
     {
@@ -300,9 +300,9 @@
   }
  ],
  "comment_prompt": "If a mind a third the size of yours couldn't leave its dead behind, would you call it human?",
- "description": "Deep in a South African cave, past a gap so narrow you have to breathe out to pass, lay more than 1,500 fossils of a human relative with a brain the size of an orange. In 2023 its discoverers said it buried its dead. The reviewers said the evidence was not there. In 2025 one of them changed their mind, in public. And in 2026 the teeth added a puzzle nobody had expected.\n\nThis is a live argument between living scientists, so we give each side in its own strongest form, from the papers and the published reviews, and then weigh it.\n\nChapters\n{chapters}\n\nSources\nBerger et al. 2015, eLife, doi:10.7554/eLife.09560\nDirks et al. 2017, eLife, doi:10.7554/eLife.24231\nHawks et al. 2017, eLife, doi:10.7554/eLife.24232\nBerger et al. 2025, eLife, with its public reviews of 2023 and 2025, doi:10.7554/eLife.89106\nBerger et al. 2023 and 2025, eLife (engravings), doi:10.7554/eLife.89102\nMartinon-Torres et al. 2024, Journal of Human Evolution\nFoecke, Queffelec and Pickering, PaleoAnthropology\nMadupe et al. 2026, Cell, Proteomic analysis of dental enamel from 20 Homo naledi individuals",
- "caption": "A gap you have to breathe out to pass, and beneath it, more than 1,500 fossils of a human with a brain the size of an orange. Did it bury its dead? The experts are still arguing, in public. Verdict: Open question. Weigh it yourself: residualcontinuum.com",
- "hashtags": "#HomoNaledi #HumanEvolution #RisingStar #SouthAfrica #Archaeology #WeighItYourself",
+ "description": "Deep in a South African cave, past a gap so narrow you have to breathe out to pass, lay more than 1,500 fossils of an extinct species with a brain the size of an orange. In 2023 its discoverers said it buried its dead. The reviewers said the evidence was not there. In 2025 one of them changed their mind, in public. And in 2026 the teeth added a puzzle nobody had expected.\n\nThis is a live argument between living scientists, so we give each side in its own strongest form, from the papers and the published reviews, and then weigh it.\n\nChapters\n{chapters}\n\nSources\nBerger et al. 2015, eLife, doi:10.7554/eLife.09560\nDirks et al. 2017, eLife, doi:10.7554/eLife.24231\nHawks et al. 2017, eLife, doi:10.7554/eLife.24232\nBerger et al. 2025, eLife, with its public reviews of 2023 and 2025, doi:10.7554/eLife.89106\nBerger et al. 2023 and 2025, eLife (engravings), doi:10.7554/eLife.89102\nMartinon-Torres et al. 2024, Journal of Human Evolution\nFoecke, Queffelec and Pickering, PaleoAnthropology\nMadupe et al. 2026, Cell, Proteomic analysis of dental enamel from 20 Homo naledi individuals",
+ "caption": "A gap you have to breathe out to pass, and beneath it, more than 1,500 fossils of an extinct species with a brain the size of an orange. Did it bury its dead? The experts are still arguing, in public. Verdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#HomoNaledi #RisingStar #SouthAfrica #Archaeology #WeighItYourself",
  "sources": [
   "Berger et al. 2015, eLife 4, doi:10.7554/eLife.09560",
   "Dirks et al. 2015, eLife 4, doi:10.7554/eLife.09561",

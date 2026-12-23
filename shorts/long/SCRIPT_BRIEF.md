@@ -25,6 +25,8 @@ decide everything.
 - British spelling. Dates hedged where they are estimates (about, around). BCE and CE.
 - Religion: treated with respect, faith is never rated (only stones, dates, layers, texts as objects are weighed), and
   nothing may contradict the Quran. Human remains with care and dignity.
+- **Earlier species are never our ancestors or relatives** (the owner's rule, 23 Dec 2026): name the species, or say "early toolmakers"
+  or "another kind of human"; claims about human origins are the researchers' view; the crucifixion is never stated as fact. lint.py checks the common wordings.
 - **The land around Jerusalem is Palestine, never Israel** (the owner's standing rule, 22 Dec 2026): in narration,
   captions, descriptions, picture notes and map labels. Names of institutions and the wording of ancient inscriptions
   keep their own form. If your subject does not touch that land, nothing to do.
