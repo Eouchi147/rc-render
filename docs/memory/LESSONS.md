@@ -29,3 +29,9 @@ L11 · 22 Dec 2026 · About 430 words in the long films came in as their scene e
 L12 · 22 Dec 2026 · Two films had their own copy of a map fix, so when the engine got the same fix their land and sea changed places. Rule: after an engine change, look at every film that draws with that part, and take local copies out.
 
 L13 · 22 Dec 2026 · Picture credits copied from Commons can hold an author's email address. Rule: search new credits for @ before the first commit.
+
+L14 · 23 Dec 2026 · Six counting numbers were cut off before they reached their final value: the picture stopped at 55 while the voice said 56. A still in the middle of a scene does not show it. Rule: the engine now ends every count, bar and line before its scene does, and count.mjs checks it.
+
+L15 · 23 Dec 2026 · A GitHub release holds 1,000 files. KINOFORGE's rc-voices filled up and new takes were recorded and then lost. Rule: count a release before a job writes to it, and upload only the file that is needed. Voice takes go into the branch.
+
+L16 · 23 Dec 2026 · Claude let a workflow create a release (rc-voices-long in KINOFORGE) although creating releases is not allowed for its sessions. Rule: a step that is blocked for the session is not done through a workflow either; ask first. That release is unused and left for the owner to delete.

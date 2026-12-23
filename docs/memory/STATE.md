@@ -25,11 +25,11 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 ## New long films, 25.01 to 25.21 (added 22 Dec 2026)
 
 - shorts/long/: 21 films of about ten minutes, 1920 x 1080 (list: topics.json). films/<id>/ holds script.json (words, facts with sources, YouTube text) and film.js (87 to 124 scenes); engine: shorts/engine-long/; guides: SCRIPT_BRIEF.md, LONG.md, SCENE_BRIEF.md. This lane is separate from shorts/long-wide/ (the remakes).
-- Checks: lint.py (words), thin.mjs (layout and missed cues), nan.mjs (dead movements), late.mjs (words that arrive too late to read).
-- Voices: takes.py writes a KINOFORGE voice job; fetch.py brings the newest take of each part. Music: score.py, a key, figure and texture for every chapter.
-- Render: push shorts/long/jobs/<name>.json with mode check, render or preview (workflow long-films.yml). Output goes to the draft release rc-shorts, never to films.
+- Checks: lint.py (words), thin.mjs (layout and missed cues), nan.mjs (dead movements), late.mjs (words that arrive too late to read), count.mjs (every counting number stands on its final value before the scene ends).
+- Voices: takes.py writes a KINOFORGE voice job; fetch.py brings the newest take of each part, from the KINOFORGE branch claude/project-thread-7fu5d3 first (social/busier-stories/rc/takes/), then from its release rc-voices, which is full. Music: score.py, a key, figure and texture for every chapter.
+- Render: push shorts/long/jobs/<name>.json with mode check, render or preview (workflow long-films.yml). Output (the mp4 only) goes to the draft release rc-shorts, never to films. A film takes 20 to 60 minutes. rc-shorts is at GitHub's limit of 1,000 files: count before each job.
 - Thumbnails: thumb.mjs with thumbs.json. Review page: review.py and review.html.
-- Written, sourced, drawn and looked over on 22 Dec 2026. Not voiced and not approved yet.
+- 23 Dec 2026: all 21 voiced (290 parts, word-checked) and looked over again on the real timing. Renders: jobs long-r02 to long-r06. Not approved yet.
 
 ## Not verified on 17 Nov
 
