@@ -29,3 +29,7 @@ L11 · 22 Dec 2026 · Three Lost Worlds texts said "this month", "this year" or 
 L12 · 22 Dec 2026 · The free voice models stopped with error 429: the account allows 1,000 free requests a day, shared by every batch, and it resets at 00:00 UTC. Rule: count two takes a film before queueing, spread large batches over days, and cancel waiting runs once the limit is hit.
 
 L13 · 22 Dec 2026 · With stand-in timing every label was readable; with the real voice some appeared under half a second before the cut. Rule: after the voice is in, run late.mjs and look at every film again.
+
+L14 · 23 Dec 2026 · Voice takes failed to upload: a GitHub release holds 1,000 files at most and rc-voices was full. Sessions cannot create or edit releases, nor download run artifacts. Rule: keep takes in the branch (the keep job in kinoforge rc-voices.yml on claude/project-thread-oou3hf, read with shorts/lw/takes_dir.py), upload only the film to rc-shorts, and count files before a big batch.
+
+L15 · 23 Dec 2026 · A scene cue on a common word ('@The') matched an earlier 'the' in the same beat and cut the verdict before its word. Rule: cue scenes on a word that occurs once in the beat, and let late.mjs (NEVER) catch the rest.
