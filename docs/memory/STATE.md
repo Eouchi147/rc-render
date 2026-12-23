@@ -26,4 +26,10 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 
 - The runner queue and the latest runs.
 - Whether the pushtest branch holds work that main lacks.
-- Second Look (22 Dec 2026), branch claude/project-thread-njsj3l: 48 remade shorts in shorts/films/*-v2 on engine-second; a 1920x1080 long film lane in shorts/long-wide with shorts/engine-wide and long-wide.yml. Remakes are drafts: films already published keep their files.
+
+## Second Look (updated 23 Dec 2026, 03:15 UTC), branch claude/project-thread-njsj3l
+
+- 48 remade shorts in shorts/films/*-v2 on engine-second (23.01 to 23.48): rendered and checked, in the draft release rc-shorts.
+- 33 remade long films in shorts/long/films/lf-*-v2 (23.49 to 23.81), 1920x1080, lane in shorts/long-wide with shorts/engine-wide and long-wide.yml. 23.49 to 23.60 are rendered and checked. 23.61 has its voice and waits for a render. 23.62 to 23.81 are written and drawn, their voices are still to make (292 parts; lists in kinoforge, same branch, social/busier-stories/rc/ready/).
+- All remakes are drafts: films already published keep their files.
+- rc-shorts held 996 files on 23 Dec, 03:08 UTC. GitHub allows 1,000 in a release, so 21 renders are on hold.
