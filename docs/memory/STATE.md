@@ -29,7 +29,7 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 - Voices: takes.py writes a KINOFORGE voice job; fetch.py brings the newest take of each part, from the KINOFORGE branch claude/project-thread-7fu5d3 first (social/busier-stories/rc/takes/), then from its release rc-voices, which is full. Music: score.py, a key, figure and texture for every chapter.
 - Render: push shorts/long/jobs/<name>.json with mode check, render or preview (workflow long-films.yml). Output (the mp4 only) goes to the draft release rc-shorts, never to films. A film takes 20 to 60 minutes. rc-shorts is at GitHub's limit of 1,000 files: count before each job.
 - Thumbnails: thumb.mjs with thumbs.json. Review page: review.py and review.html.
-- 23 Dec 2026: all 21 voiced (290 parts, word-checked), looked over on the real timing, rendered (jobs long-r02 to long-r06, three in a container) and measured. 18 full size files are in rc-shorts; dancing-plague, doggerland and naledi wait in the project folder long-films/. Not approved yet.
+- 23 Dec 2026: all 21 voiced (290 parts, word-checked), looked over on the real timing, rendered and measured. 20 of them were rendered a second time (jobs long-r07 and long-r08, two in a container) after the label fix in LESSONS.md L17. 18 full size files are in rc-shorts; dancing-plague, doggerland and naledi wait in the project folder long-films/. Not approved yet.
 - Review pages, private to the owner: part 1 (25.01 to 25.07) https://claude.ai/artifact/F6goBc9K2nNoMWBmPmBdWA, part 2 (25.08 to 25.14) https://claude.ai/artifact/EAQ3V61e1zcAUunj5B4jec, part 3 (25.15 to 25.21) https://claude.ai/artifact/7d3ERo7DVTxC4ahZVTeTDU.
 
 ## Not verified on 17 Nov
