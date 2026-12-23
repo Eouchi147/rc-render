@@ -1,0 +1,591 @@
+{
+ "id": "lf-amazon-cities-v2",
+ "code": "23.76",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Where would you look next?",
+ "title": "The Best Hiding Place on Earth",
+ "yt_title": "The Lost Cities of the Amazon Played Hide and Seek",
+ "hook": "The Amazon hid whole towns.",
+ "claim": "Did the Amazon forest hide towns?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Eighteen, nineteen, twenty. Ready or not, here I come! That is what you say, every time. And then you walk right past. Hello. I am the forest. The Amazon. And I am the best in the world at hide and seek.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Under my leaves, I hid roads as straight as a ruler. I hid a hill that people made, as tall as a house with seven floors.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "I hid whole towns, for hundreds of years. So who was looking? Who gave up? And who cheated? Close your eyes, and count to ten.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Round one: the hungry boat",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Round one. In {1541|fifteen forty-one}, a Spanish army walked over the mountains from Quito. They were looking for cinnamon, and for El Dorado. And do you know what that means? It is not a city.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It means, the golden one. It was a man. In an old story from Colombia, a new king was covered in gold dust, and he went out on a lake, on a raft.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But there was no gold here, and soon there was no food. So about fifty men took a boat down the river, to find some dinner.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Their captain was Francisco de Orellana. And the river did not let them come back. Eight months later, they came out at the other end, in the Atlantic Ocean.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There was a priest in that boat, Gaspar de Carvajal, and he wrote it all down. Village after village. Good roads. Many, many canoes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And plates and bowls, better than the famous ones from Spain. Later, other travellers came. They saw trees, and more trees. So they said, that priest told stories.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But nobody asked what happened in between. The strangers brought new diseases. They hunted people, and sold them as slaves. Most of my people were gone. And I grew over the empty houses. That is not a nice way to win a game.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Round two: he hid too well",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Round two. In {1925|nineteen twenty-five}, an English explorer walked in. Percy Fawcett. He had a hat, a map, and one letter: Z.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That was his name for a lost city, made of stone. He read about a place like that in an old Portuguese paper. He took his son, Jack, and Jack's best friend, Raleigh.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "At the end of May, he wrote to his wife. You need have no fear of any failure. It was his last letter.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The Kalapalo people still tell the story. They saw the smoke of his campfire, every evening, for five days. And then, there was no more smoke.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So he was looking for me, and now the whole world was looking for him. Nobody found him. He is still hiding, after a hundred years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And now the sad joke. He was very close. Years later, archaeologists came to the same land, together with the Kuikuro people, who live there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And under my trees, they found ditches, five metres deep. They found bridges, and ponds, and town squares, and roads up to fifty metres wide.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There were towns here, from about {1250|twelve fifty} to {1650|sixteen fifty}. He was looking for stone. But the towns were made of earth, and wood, and grass.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Round three: nobody is hiding",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Round three is my favourite. In {1971|nineteen seventy-one}, the archaeologist Betty Meggers looked at my floor, and said, stop counting. Nobody is hiding in there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And she had a good reason. My soil is poor. The rain washes all the good things out. I keep my money in the trees, not in the bank.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So you cut the trees, and you burn them, and you get food for a few years. Then the ground is tired. How can you feed a city like that? You cannot, she said. She called me a counterfeit paradise. A false one.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But look at this. In some places, my soil is black. It is full of charcoal, and bones, and broken pots. In Brazil, they call it terra preta, black earth.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It can have seventy times more charcoal than the ground next to it. Nature did not make that. People made it, with their rubbish. And the Kuikuro still make it today, on purpose.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And look at my trees. I have about sixteen thousand kinds. But only {227|two hundred and twenty-seven} kinds make half of all my trees. And a tree that people once planted has a five times better chance to be in that club.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The Brazil nut is in. The acai palm is in. So is this a wild forest? Or is it a very old garden, and the gardener is out?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Round four: the cheat",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "And then, somebody cheated. In {2019|twenty nineteen}, a laser flew over me, in Bolivia. It throws thousands of little lights at me, every second. Most of them hit a leaf.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But a few go through the holes, down to the ground, and back up. Then a computer takes my leaves away. All of them! I stood there in my underwear.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there it was. A town called Cotoca, with walls and ditches around it, three times. In the middle, a hill that people made, twenty-two metres high.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there was a second town, twice as big. Long straight roads of earth go out from them, up above the water. Because this land is under water for months, every year.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "How much earth is that? The middle of Cotoca alone is about two hundred and thirty Olympic swimming pools. And what did all these people eat?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2025|twenty twenty-five}, the answer came out of the mud. Corn! They dug canals to take the water away, and ponds to keep some for the dry months. So they had two harvests a year.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And then, around {1400|fourteen hundred}, it was over. That is before the first ship from Europe. Why did they go? I was there. But I am a forest. I only talk in mud, and in pollen, and you have to learn to read it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Round five: hundreds at once",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "After that, I lost every week. In {2024|twenty twenty-four}, they showed the world the Upano valley, in Ecuador, under a volcano. More than six thousand platforms of earth, around little squares, with gardens in between.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The first ones are about {2,500|two thousand five hundred} years old. And the roads are so straight, they do not go around a hill. They go over it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then the people left. Was it the volcano? In {2025|twenty twenty-five}, scientists read the mud of a lake near there. They did not find one great rain of ash.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The farms stopped slowly. And a bit to the south, in Brazil, farmers cut me down, and found giant circles and squares in the ground, as big as football fields.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2026|twenty twenty-six}, the laser looked at one small part of that land. It found {432|four hundred and thirty-two} of these places. Before that, we knew {36|thirty-six}. So the team did the maths.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Maybe more than a million people, maybe three million, about eighteen hundred years ago. But another expert says, wait. Maybe it was fewer people, and they moved house a lot.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The ones who never looked",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Now I have to tell you something. Some people never looked for these towns. They did not have to. The Kuikuro always lived with the old places.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And when the scientists wanted to fly over with a laser, the Kuikuro said no. These places are holy, and they are not for everybody.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So they talked, and they found another way. A small drone, and a pilot from their own people, Kumessi Kuikuro. And the map belongs to them. They decide who can look. That is the first rule of a good game. You ask, before you play.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And how do I hide a town? It is easy. The people go. A seed falls. And then I wait. At that lake in Ecuador, the forest looks very old and very wild.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But in the mud, scientists saw that it may be only about {120|one hundred and twenty} years old. That is my best trick. I look like I was always here.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "I even hid a village from Portugal! It was on an old map from the eighteenth century. Bragança. Then nobody could find it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And now the laser did, with all its streets. And do you know what the archaeologist said? I have walked by, without noticing the village. Ha! I love that sentence.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "OK, everybody, come out! Let us count. Were there real towns in the Amazon, with roads and squares, long before Columbus? Established.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Did people make the black earth? Established. Is this forest partly an old garden? Strong evidence, near the old villages. Far away from them, maybe not.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "How many people lived here? Open question. Some say five million, some say more than eight, and the lasers are still counting.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And a city of gold, or a city of stone, like Z? Awaiting discovery. In {2023|twenty twenty-three}, less than one part in a thousand of me was scanned.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? A wall of cut stone, deep in the forest, with a good date. Or lasers over the land far from the rivers, with nothing there. Or mud from many more lakes, because mud remembers.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So now you know how to play. Ask first. Look for straight lines. And look down, because the treasure was never gold.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It was black earth. Now, turn around, and close your eyes. This time, I have a really good place. One, two, three. Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Planned towns before Columbus",
+   "grade": "Established"
+  },
+  {
+   "claim": "Black earth made by people",
+   "grade": "Established"
+  },
+  {
+   "claim": "The forest as an old garden",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "How many people lived there",
+   "grade": "Open question"
+  },
+  {
+   "claim": "A city of gold or stone",
+   "grade": "Awaiting discovery"
+  }
+ ],
+ "comment_prompt": "Would you say yes to a laser over the holy places of your family? Why, or why not?",
+ "description": "Eighteen, nineteen, twenty. Ready or not, here I come! The Amazon forest is the best in the world at hide and seek. It hid whole towns, roads as straight as a ruler, and a hill that people made, 22 metres high. In this film, the forest tells the game itself, round by round: the hungry boat of 1542, the explorer who was never found, the professor who said that nobody was hiding, and the laser that cheats.\n\n{chapters}\n\nThe verdicts\nPlanned towns in the Amazon before Columbus: Established\nThe black earth was made by people: Established\nThe forest near the old villages is partly an old garden: Strong evidence\nHow many people lived there: Open question\nA city of gold or of stone: Awaiting discovery\n\nWhat would change our minds: a wall of cut stone deep in the forest, with a good date; lasers over the land far from the rivers with nothing there; or mud from many more lakes.\n\nSources\nLombardo, U. et al. 2025, Maize monoculture supported pre-Columbian urbanism in southwestern Amazonia, Nature 639, doi 10.1038/s41586-024-08473-y\nMcMichael, C. et al. 2026, Frontiers of Biogeography 19, doi 10.21425/fob.19.169863\nPesquisa FAPESP, December 2024, The Amazon revealed\nCarvajal, G. de 1542, Relacion del nuevo descubrimiento del famoso rio Grande\nBanco de la Republica, Museo del Oro, Bogota (the golden raft)\nFawcett, P. H. (ed. B. Fawcett) 1953, Exploration Fawcett\nHeckenberger et al. 2003, doi:10.1126/science.1086112\nHeckenberger et al. 2008, doi:10.1126/science.1159769\nMeggers, B. J. 1971, Amazonia, Man and Culture in a Counterfeit Paradise\nGlaser et al. 2001, doi:10.1007/s001140000193\nSchmidt et al. 2023, doi:10.1126/sciadv.adh8499\nter Steege et al. 2013, doi:10.1126/science.1243092\nLevis et al. 2017, doi:10.1126/science.aal0157\nPrumers et al. 2022, doi:10.1038/s41586-022-04780-4\nRostain et al. 2024, doi:10.1126/science.adi6317\nBush et al. 2025, doi:10.1038/s41467-025-62315-7\nParssinen et al. 2026, doi:10.1038/s41586-026-10835-7\nPeripato et al. 2023, doi:10.1126/science.ade2541\nDenevan, W. M. 2003, The native population of Amazonia in 1492 reconsidered, Revista de Indias 63",
+ "caption": "Hello. I am the forest. The Amazon. And I am the best in the world at hide and seek. I hid whole towns under my leaves, for hundreds of years. One man walked in to find them, and now everybody is looking for him. One professor said that nobody was hiding. And then somebody cheated, with a laser. Ready or not? Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Amazon #LostCities #Archaeology #Lidar #History #WeighItYourself",
+ "sources": [
+  "Lombardo, U. et al. 2025, Maize monoculture supported pre-Columbian urbanism in southwestern Amazonia, Nature 639, doi 10.1038/s41586-024-08473-y (the canals, the ponds and the two harvests)",
+  "McMichael, C. et al. 2026, Frontiers of Biogeography 19, doi 10.21425/fob.19.169863 (1,361 carbon dates from 303 sites)",
+  "Pesquisa FAPESP, December 2024, The Amazon revealed (the drone of the Kuikuro, and the lost village of Bragança)",
+  "Carvajal, G. de 1542, Relacion del nuevo descubrimiento del famoso rio Grande; English text in Medina, J. T. (ed.) 1934, The Discovery of the Amazon (American Geographical Society)",
+  "Banco de la Republica, Museo del Oro, Bogota: the Muisca raft (Pasca, found 1969)",
+  "Fawcett, P. H. (ed. B. Fawcett) 1953, Exploration Fawcett (Hutchinson)",
+  "Heckenberger, M. J. et al. 2003, Amazonia 1492: pristine forest or cultural parkland?, Science 301: 1710-1714, doi:10.1126/science.1086112",
+  "Heckenberger, M. J. et al. 2008, Pre-Columbian urbanism, anthropogenic landscapes, and the future of the Amazon, Science 321: 1214-1217, doi:10.1126/science.1159769",
+  "Meggers, B. J. 1971, Amazonia: Man and Culture in a Counterfeit Paradise (Aldine); Meggers, B. J. 1954, American Anthropologist 56: 801-824",
+  "Glaser, B. et al. 2001, The 'Terra Preta' phenomenon, Naturwissenschaften 88: 37-41, doi:10.1007/s001140000193",
+  "Schmidt, M. J. et al. 2023, Intentional creation of carbon-rich dark earth soils in the Amazon, Science Advances 9: eadh8499, doi:10.1126/sciadv.adh8499",
+  "ter Steege, H. et al. 2013, Hyperdominance in the Amazonian tree flora, Science 342: 1243092, doi:10.1126/science.1243092",
+  "Levis, C. et al. 2017, Persistent effects of pre-Columbian plant domestication on Amazonian forest composition, Science 355: 925-931, doi:10.1126/science.aal0157",
+  "Prumers, H. et al. 2022, Lidar reveals pre-Hispanic low-density urbanism in the Bolivian Amazon, Nature 606: 325-328, doi:10.1038/s41586-022-04780-4",
+  "Rostain, S. et al. 2024, Two thousand years of garden urbanism in the Upper Amazon, Science 383: 183-189, doi:10.1126/science.adi6317",
+  "Bush, M. B. et al. 2025, Ecological legacies and recent footprints of the Amazon's Lost City, Nature Communications 16, doi:10.1038/s41467-025-62315-7",
+  "Parssinen, M. et al. 2026, Over 20,000 precolonial earthworks in the Southwest Amazonia, Nature 657: 420-425, doi:10.1038/s41586-026-10835-7",
+  "Peripato, V. et al. 2023, More than 10,000 pre-Columbian earthworks are still hidden throughout Amazonia, Science 382: 103-109, doi:10.1126/science.ade2541",
+  "Denevan, W. M. 2003, The native population of Amazonia in 1492 reconsidered, Revista de Indias 63(227): 175-188"
+ ],
+ "facts": [
+  {
+   "fact": "In 1541 Gonzalo Pizarro's expedition left Quito eastwards over the Andes looking for cinnamon (the 'Land of Cinnamon') and El Dorado; at the end of December 1541 Francisco de Orellana went downriver with about fifty men to find food, could not return against the current, and reached the Atlantic in late August 1542, the first Europeans known to descend the river from the Andes to the sea.",
+   "source": "Carvajal 1542 (Medina 1934); Hemming 1978"
+  },
+  {
+   "fact": "'El dorado' ('the golden one') began as a person and a ceremony: Spanish chroniclers describe a new Muisca ruler covered in gold dust making offerings from a raft on a highland lake (Guatavita); a gold raft found in 1969 at Pasca (19.5 cm, radiocarbon dated about 1295 to 1410 CE, Museo del Oro) shows a central figure on a raft with attendants; its link to Guatavita is debated.",
+   "source": "Museo del Oro, Bogota (Muisca raft); Rodriguez Freyle 1636 (El Carnero)"
+  },
+  {
+   "fact": "Carvajal, the Dominican chaplain, described many villages on the banks, roads leading inland, attacks by fleets of canoes, and pottery he judged finer than that of Malaga; he also wrote that one stretch of two hundred leagues had no settlement at all; women fighting at the head of warriors gave the river its name after the Amazons of Greek legend.",
+   "source": "Carvajal 1542, Relacion (Spanish text, e.g. Biblioteca Nacional 1992 edition; English: Medina 1934)"
+  },
+  {
+   "fact": "Prehistoric settlement in Amazonia was concentrated on bluffs along the major rivers, sporadic rather than continuous, with large settlements where channels meet bluffs; after contact, epidemics, slave raids and missions depopulated long stretches of the main river.",
+   "source": "Denevan 1996, Annals AAG 86: 654-681; Hemming 1978"
+  },
+  {
+   "fact": "Percy Fawcett (born 1867), a former surveyor who had mapped the Bolivia-Brazil frontier from 1906, left Cuiaba in April 1925 with his son Jack and Raleigh Rimell to find a lost city he called Z; his last letter, to his wife, is dated 29 May 1925 from Dead Horse Camp ('You need have no fear of any failure'); none returned. He had read Manuscript 512, a Portuguese account of a 1753 discovery of ruins with arches and a statue.",
+   "source": "Fawcett 1953, Exploration Fawcett (Hutchinson)"
+  },
+  {
+   "fact": "In the Upper Xingu (where Fawcett vanished), Heckenberger's team, working with the Kuikuro (Afukaka Kuikuro, the Kuikuro paramount chief, is a co-author), mapped late pre-Columbian settlements with ditches up to about 5 m deep, plazas, bridges, ponds and dams, and straight roads 10 to 50 m wide; the largest settlements date to about 1250 to 1650 CE.",
+   "source": "Heckenberger et al. 2003, Science 301: 1710; Heckenberger et al. 2008, Science 321: 1214; Pesquisa FAPESP 2003; University of Florida (Chief Afukaka)"
+  },
+  {
+   "fact": "Heckenberger on the Xingu settlements: 'These are not cities, but this is urbanism, built around towns.'",
+   "source": "University of Florida News, 28 August 2008 (press release for Heckenberger et al. 2008)"
+  },
+  {
+   "fact": "Betty Meggers (1921-2012) argued (1954; 1971, Amazonia: Man and Culture in a Counterfeit Paradise) that the Amazon's luxuriant vegetation concealed limits on farming that placed a ceiling on pre-Columbian population density and social complexity.",
+   "source": "Meggers 1954, American Anthropologist 56: 801-824; Meggers 1971 (Aldine); Smithsonian Institution Scholarly Press description of the 1996 revised edition"
+  },
+  {
+   "fact": "Terra preta (Amazonian dark earth) contains up to 70 times more black carbon (charcoal) than the surrounding soils, with pottery, bone and organic waste, and stays fertile for centuries.",
+   "source": "Glaser et al. 2001, Naturwissenschaften 88: 37-41"
+  },
+  {
+   "fact": "The Kuikuro of the Upper Xingu make dark earth (eegepe) on purpose: food scraps and ash in middens, ash spread on fields, charcoal around the base of trees; ancient and modern dark earths match in pattern and composition, and some ancient sites hold as much carbon as the rainforest above them.",
+   "source": "Schmidt et al. 2023, Science Advances 9: eadh8499 (with Kuikuro co-authors)"
+  },
+  {
+   "fact": "Amazonia has about 16,000 tree species, of which just 227 (1.4%) account for half of all trees.",
+   "source": "ter Steege et al. 2013, Science 342: 1243092"
+  },
+  {
+   "fact": "85 woody species domesticated by pre-Columbian peoples are five times more likely than non-domesticated species to be hyperdominant, and are more abundant on and around archaeological sites; the Brazil nut and the acai palm (Euterpe precatoria) are domesticated hyperdominants.",
+   "source": "Levis et al. 2017, Science 355: 925-931 (and its press materials)"
+  },
+  {
+   "fact": "Casarabe culture (about 500 to 1400 CE), Llanos de Mojos: lidar (flown in October 2019) shows two large settlement sites, Cotoca (147 ha) and Landivar (315 ha), each surrounded by three concentric moat-and-rampart lines, conical pyramids up to 22 m tall, straight raised causeways running for several kilometres, canals (one 7 km long) and reservoirs; the team calls it low-density urbanism and notes that no formally agreed term exists ('large settlement site').",
+   "source": "Prumers et al. 2022, Nature 606: 325-328; Iriarte, 'What Percy Fawcett never found', Springer Nature Research Communities, 2022"
+  },
+  {
+   "fact": "Cotoca's civic-ceremonial core required about 570,690 cubic metres of earth, ten times the Akapana at Tiwanaku (53,546 cubic metres); at 2,500 cubic metres per Olympic pool, about 228 pools.",
+   "source": "Prumers et al. 2022; arithmetic"
+  },
+  {
+   "fact": "In the Llanos de Mojos, people built about 4,700 artificial forest islands from about 10,850 years ago and cultivated manioc (about 10,350 years ago) and squash (about 10,250 years ago) on them.",
+   "source": "Lombardo et al. 2020, Nature 581: 190-193"
+  },
+  {
+   "fact": "Archaeologists dug into Casarabe-culture mounds from 1908 (Erland Nordenskiold).",
+   "source": "Iriarte 2022 (Springer Nature Research Communities); Prumers et al. 2022"
+  },
+  {
+   "fact": "Upano valley, Ecuador: a 2015 lidar survey commissioned by Ecuador's National Institute of Cultural Heritage revealed more than 6,000 rectangular earthen platforms (about 20 by 10 m) grouped around low plazas, at least 15 settlements, drained fields, and dead-straight dug roads that ignore the relief (the main ones up to about 10 to 13 m wide; one traced for at least 25 km); occupation from about 500 BCE to 300-600 CE; the team calls it garden urbanism. Stephen Rostain has excavated there since the 1990s; Sangay volcano has erupted continuously for decades.",
+   "source": "Rostain et al. 2024, Science 383: 183-189; CNRS News 2024 (Rostain interview)"
+  },
+  {
+   "fact": "A sediment core from Lake Cormoran, beside the Upano valley, records maize cultivation from about 570 BCE and a gradual decline in forest use before abandonment around 550 CE, not a sudden abandonment caused by a single large ashfall from Sangay.",
+   "source": "Bush et al. 2025, Nature Communications 16 (doi:10.1038/s41467-025-62315-7); Florida Institute of Technology news release, 2025"
+  },
+  {
+   "fact": "Over 450 geometric ditched enclosures ('geoglyphs') occupy about 13,000 square km of Acre, Brazil, exposed by deforestation; ditches up to 11 m wide and 4 m deep; phytolith and charcoal records show they were built in bamboo forest with only small, temporary clearings.",
+   "source": "Watling et al. 2017, PNAS 114: 1868-1873"
+  },
+  {
+   "fact": "Lidar along 4,430 km of flight lines (4,497 square km) in Acre and Amazonas found 432 earthworks where 36 were known; the authors estimate 24,000 to 30,000 earthworks in southwest Amazonia, built about 600 BCE to 850 CE (densest 100 to 300 CE), and propose 1.25 to 3 million people around 100 to 300 CE.",
+   "source": "Parssinen et al. 2026, Nature 657: 420-425"
+  },
+  {
+   "fact": "Lidar over 5,315 square km (about 0.08% of Amazonia) found 24 unreported earthworks; a model estimates 10,272 to 23,648 earthworks still hidden in the whole basin.",
+   "source": "Peripato et al. 2023, Science 382: 103-109"
+  },
+  {
+   "fact": "Soil cores (247, from 55 sites across central and western Amazonia) show little charcoal or disturbance away from rivers, suggesting sparse habitation in the interfluves.",
+   "source": "McMichael et al. 2012, Science 336: 1429-1431"
+  },
+  {
+   "fact": "Population of Amazonia in 1492: about 5 to 6 million (Denevan 2003) to at least 8 million (Clement et al. 2015).",
+   "source": "Denevan 2003, Revista de Indias 63: 175-188; Clement et al. 2015, Proc R Soc B 282: 20150813"
+  },
+  {
+   "fact": "Across the Americas, about 60.5 million people before 1492; about 90% died within a century, mostly of introduced epidemics.",
+   "source": "Koch et al. 2019, Quaternary Science Reviews 207: 13-36 (background for 'epidemics')"
+  },
+  {
+   "fact": "Casarabe culture: networks of drainage canals and farm ponds, maize as the main crop, at least two harvests a year.",
+   "source": "Lombardo et al. 2025, Nature 639, doi 10.1038/s41586-024-08473-y"
+  },
+  {
+   "fact": "4,497 square km of lidar, 432 earthworks, 396 of them new, 24,000 to 30,000 estimated, 1.25 to 3 million people at the peak, AD 100 to 300. Heiko Prümers doubts the way of counting and points to frequent moves.",
+   "source": "Pärssinen et al. 2026, Nature 657: 420-425, and news reports on it"
+  },
+  {
+   "fact": "Lake near the Upano sites: maize from about 570 BCE, slow decline, no single catastrophic ashfall, the forest of today there may be only about 120 years old.",
+   "source": "Bush et al. 2025, Nature Communications 16, doi 10.1038/s41467-025-62315-7"
+  },
+  {
+   "fact": "The Kuikuro first refused flights so that data on sacred places would not become public; Kumessi Kuikuro flew the lidar drone; the data belong to them. The village of Bragança, on an 18th century map, was found by lidar; the archaeologist Carlos Augusto Zimpel said: I have walked by without noticing the village.",
+   "source": "Pesquisa FAPESP, December 2024"
+  },
+  {
+   "fact": "The Kalapalo tell that they saw the smoke of the camp of Fawcett every evening for five days, and then no more.",
+   "source": "Kalapalo oral history, told in D. Grann, The New Yorker, 2005"
+  }
+ ],
+ "names": [
+  {
+   "name": "Quito",
+   "say": "KEE-toh"
+  },
+  {
+   "name": "el dorado",
+   "say": "el doh-RAH-doh"
+  },
+  {
+   "name": "Muisca",
+   "say": "MWEES-kah"
+  },
+  {
+   "name": "Francisco de Orellana",
+   "say": "fran-SEES-koh deh oh-reh-YAH-nah"
+  },
+  {
+   "name": "Gaspar de Carvajal",
+   "say": "gas-PAR deh kar-vah-HAHL"
+  },
+  {
+   "name": "Malaga",
+   "say": "MAL-uh-guh"
+  },
+  {
+   "name": "Percy Fawcett",
+   "say": "PUR-see FAW-sit"
+  },
+  {
+   "name": "Mato Grosso",
+   "say": "MAH-toh GROH-soh"
+  },
+  {
+   "name": "Raleigh Rimell",
+   "say": "RAH-lee RIM-ul"
+  },
+  {
+   "name": "Xingu",
+   "say": "shing-GOO (in LEX)"
+  },
+  {
+   "name": "Kuikuro",
+   "say": "kwee-KOO-roh (in LEX)"
+  },
+  {
+   "name": "Afukaka",
+   "say": "ah-foo-KAH-kah"
+  },
+  {
+   "name": "Michael Heckenberger",
+   "say": "MY-kul HECK-en-bur-ger"
+  },
+  {
+   "name": "Betty Meggers",
+   "say": "BET-ee MEG-erz"
+  },
+  {
+   "name": "terra preta",
+   "say": "TEH-rah PREH-tah"
+  },
+  {
+   "name": "acai",
+   "say": "ah-sah-EE"
+  },
+  {
+   "name": "Llanos de Mojos",
+   "say": "YAH-nohs deh MOH-hohs"
+  },
+  {
+   "name": "Casarabe",
+   "say": "kah-sah-RAH-beh"
+  },
+  {
+   "name": "Cotoca",
+   "say": "koh-TOH-kah"
+  },
+  {
+   "name": "Landivar",
+   "say": "lahn-DEE-var"
+  },
+  {
+   "name": "manioc",
+   "say": "MAN-ee-ok"
+  },
+  {
+   "name": "Upano",
+   "say": "oo-PAH-noh (in LEX)"
+  },
+  {
+   "name": "Sangay",
+   "say": "sahn-GUY"
+  },
+  {
+   "name": "Stephen Rostain",
+   "say": "STEF-en ros-TAN (French: Stephen, ros-TAN)"
+  },
+  {
+   "name": "Acre",
+   "say": "AH-kree (the Brazilian state, not the English 'acre')"
+  },
+  {
+   "name": "geoglyphs",
+   "say": "JEE-oh-glifs"
+  }
+ ],
+ "say_as": {
+  "Orellana": "Oh-reh-yah-nah",
+  "Carvajal": "Kar-vah-hahl",
+  "Fawcett": "Faw-sit",
+  "Kalapalo": "Kah-lah-pah-loh",
+  "Kuikuro": "Kwee-koo-roh",
+  "Kumessi": "Koo-meh-see",
+  "Meggers": "Meg-erz",
+  "terra preta": "teh-rah preh-tah",
+  "acai": "ah-sah-ee",
+  "Cotoca": "Koh-toh-kah",
+  "Upano": "Oo-pah-noh",
+  "Bragança": "Brah-gahn-sah",
+  "Quito": "Kee-toh"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Did a priest really see towns in the Amazon?"
+  },
+  {
+   "chapter": 2,
+   "question": "Who found the man who looked for Z?"
+  },
+  {
+   "chapter": 3,
+   "question": "Is the Amazon an old garden?"
+  },
+  {
+   "chapter": 4,
+   "question": "How does a laser take the trees away?"
+  },
+  {
+   "chapter": 5,
+   "question": "How many towns are still hiding?"
+  },
+  {
+   "chapter": 6,
+   "question": "Who already knew?"
+  }
+ ],
+ "words": 1553
+}
