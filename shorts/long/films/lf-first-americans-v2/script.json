@@ -1,0 +1,558 @@
+{
+ "id": "lf-first-americans-v2",
+ "code": "23.72",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "By boat, or on foot?",
+ "title": "The Oldest Footprint Wins",
+ "yt_title": "The Oldest Footprint Wins (First Americans)",
+ "hook": "The champion is in trouble.",
+ "claim": "Were people in America 21,000 years ago?",
+ "verdict": "Strong evidence",
+ "narrator": "a",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Good evening, everybody, and welcome to the big one! The stadium is full. The prize is the oldest record in America. Who was here first?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "For most of the last century, there was only one champion. But tonight, somebody is at the door. And this one has no shoes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Look at this. A footprint, in the mud of an old lake in New Mexico. You can see all five toes. It is small.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is probably a teenager. And if the clock is right, this footprint is about eight thousand years older than the champion. Ladies and gentlemen, we have a problem!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The champion",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "First, please welcome the champion. Clovis! In the {1930s|nineteen thirties}, near the town of Clovis in New Mexico, people found beautiful stone points for spears. And they were next to the bones of mammoths. Yes. These people had lunch with a trunk.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Look at this point. It is as long as my hand, and it is thin and sharp.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In the middle, there is a long, flat groove on both sides, so it fits into the wood of the spear. It is a great design. It had no button, and it had no update. It just worked.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then people found the same points almost everywhere in North America. And the date was always about thirteen thousand years. So the schoolbooks had a simple story.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In the Ice Age, the sea was low, and you could walk from Asia to Alaska. The hunters came, the ice opened, and they went south. Clovis was first. The end.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And Clovis kept the title for about sixty years. That is a long time, even in sport. Because the rules were hard.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "If you wanted to be older, you needed real tools, or bones of people. You needed clean layers in the ground. And you needed a good date. One challenger after another went home.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The challengers",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "But then, from the far south, here comes Chile! The place is called Monte Verde. In {1977|nineteen seventy-seven}, the archaeologist Tom Dillehay started to dig there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And under the wet, black earth, almost everything was still there. Wood from huts. Fireplaces. Wild potatoes. And seaweed that somebody had chewed, and then spat out.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The date? About fourteen and a half thousand years. Older than Clovis, and at the other end of the world! Most experts did not believe it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "For twenty years, they said no. Then, in {1997|nineteen ninety-seven}, a group of them went there, and looked at everything. And they said yes. The champion is down!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And now everybody wants to play. In Oregon, there is a cave with old human poo. I am sorry, but it is true. It is more than fourteen thousand years old, and it has human DNA in it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is not a pretty record, but it is a record. And in Idaho, by a river, there is a fireplace with stone tools. It is fifteen or sixteen thousand years old.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The video referee",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "But wait. Wait! The referee has stopped the game. It is March {2026|twenty twenty-six}, and we are going back to Chile. A new team, with Todd Surovell, looked at the ground near Monte Verde.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And they say, this place is not fourteen thousand years old. It is maybe eight thousand, or less. They say that the river brought old wood into a young camp.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Can that happen? Yes. If I make a table today from a very old tree, the wood is old. But the table is new. A date tells you the age of the wood. It does not tell you when somebody had dinner.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The home team is angry. They say, you did not even dig in our camp! You looked next to it. And what about the seaweed?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A river does not carry seaweed up from the sea, and it does not chew it. In September, they answered again. And the other team said, we are still sure.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the referee is still looking at the screen. We do not have a decision. But here is the important thing for tonight. Even if Chile loses, Oregon and Idaho are still older than Clovis. The old champion does not get the title back.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "No shoes",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "And now, the big one. We go to White Sands, in New Mexico. Today, it is a white desert. In the Ice Age, there was a lake, and people walked in the mud.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "One of these trails is more than ten thousand years old. And I think that it is the best sports film ever made, without a film.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A teenager, or a young woman, is walking fast. It is wet, and she slips. She is carrying a small child, about three years old.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "How do we know? Sometimes, there are little feet next to her. She puts the child down, she takes a breath, and she picks the child up again.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "She walks more than one and a half kilometres, there and back. Later, a mammoth walks over her footprints. It does not care. Then a giant sloth comes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It finds the trail, it stands up on two legs, and it turns around. It knows that there are people here. And the small feet? On the way back, we do not see them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in the same old lake, much deeper down, there are sixty-one more footprints. Many are from teenagers and children. There are also long lines in the mud.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Maybe somebody pulled two poles with heavy things on them. No wheels. It was a shopping cart from the Ice Age.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The drug test",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "How old? The first answer came in {2021|twenty twenty-one}. Seeds from a water plant, above and under the footprints. Between twenty-one and twenty-three thousand years! A new record! The crowd goes crazy! And then, of course, somebody asks for a drug test.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Because water plants can cheat. They do not mean to. But they drink old carbon from the water, and then they look too old.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The critics took the same plant, from a spring near there. Somebody had picked it in {1947|nineteen forty-seven}. The clock said, seven thousand four hundred years. Oh dear.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the team came back with two new clocks. The first was pollen from trees. Trees do not drink from the lake for their carbon.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They take it from the air. The second was sand, because a grain of sand can tell you when it last saw the sun. And both clocks gave the same answer.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2025|twenty twenty-five}, another laboratory dated the mud itself. Same answer again! A few experts still say no. Maybe the pollen is older than the mud, they say. That is fair. But seeds, trees, sand and mud? That is a very good team.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The way in",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "One question. How did they get here? At that time, there was ice over almost all of Canada. It was a wall, from one ocean to the other.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There was a door in the middle, but it only opened again about fourteen thousand years ago. Too late for the footprints, and too late for Idaho.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So maybe they came by boat. Along the coast, there was food all the way. Fish, seals, and big forests of seaweed. But that coast is under the sea now, because the ice melted.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the best evidence is perhaps a hundred metres under water. Or they walked in before the wall closed. We do not know.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in the autumn of {2026|twenty twenty-six}, a new study looked again at all the old DNA. The families of the Native peoples of today started to branch out about twenty-one thousand years ago.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Not earlier. So who left the older footprints? Maybe a group that has no family today. Or a family that nobody has tested yet.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But the people of Acoma Pueblo, in New Mexico, have their own answer. They say, these are the footprints of our ancestors.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And many Native nations have their own stories about how they came to be here. They are not in this race. They were never out of it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "OK, the results! Was Clovis first? Ruled out. Were there people before Clovis? Established. Was somebody at White Sands about twenty-one thousand years ago? Strong evidence. The best that we have.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Monte Verde, at fourteen and a half thousand? Open question. The referee is still busy. And did the first people come along the coast? Plausible.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Oh, and one group in California says a hundred and thirty thousand years, because of some broken mastodon bones. For that one, we are awaiting discovery. A tool, please. Or a tooth.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? One human bone from that time. Or DNA in the mud. Or a second place, with footprints of the same age. One place is a surprise. Two places are a story.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the record is about twenty-one thousand years. For now. And the winner is a teenager in the mud, who had no idea that anybody was watching. What do you think? Did the first ones come by boat, or on foot? Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Clovis was first",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "People before Clovis",
+   "grade": "Established"
+  },
+  {
+   "claim": "White Sands, 21,000 years ago",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "Monte Verde at 14,500 years",
+   "grade": "Open question"
+  },
+  {
+   "claim": "They came along the coast",
+   "grade": "Plausible"
+  }
+ ],
+ "comment_prompt": "Did the first ones come by boat, or on foot?",
+ "description": "Good evening, and welcome to the big one! The prize is the oldest record in America, and the champion has no idea who is at the door: a teenager with no shoes. A sports commentator covers the race for the first Americans: Clovis, Monte Verde and its video referee of 2026, the footprints of White Sands and their drug test, the wall of ice, the boats and the DNA.\n\n{chapters}\n\nThe verdicts\nClovis was first: Ruled out\nPeople before Clovis: Established\nAt White Sands 21,000 years ago: Strong evidence\nMonte Verde is 14,500 years old: Open question\nThey came along the coast: Plausible\n\nWhat would change our minds: a human bone or human DNA from a layer of that age, or a second place with footprints as old as the ones at White Sands.\n\nSources\nPotter et al. 2026, doi:10.1016/j.gde.2026.102534\nReuters, 5 September 2026, Researchers defend older age of key archaeological site in Chile\nBennett, M. R. et al. 2020, Walking in mud\nBennett, M. R. et al. 2025, The ichnology of White Sands\nLive Science, autumn 2026, on the DNA review\nBennett et al. 2021, doi:10.1126/science.abg7586\nPigati et al. 2023, doi:10.1126/science.adh5007\nHolliday et al. 2025, doi:10.1126/sciadv.adv4951\nOviatt et al. 2023, doi:10.1017/qua.2022.38\nRhode et al. 2024, doi:10.1080/20555563.2024.2345979\nPigati et al. 2024, doi:10.1080/20555563.2024.2376298\nSpringer et al. 2026, doi:10.3133/fs20253046\nHaynes 1964, doi:10.1126/science.145.3639.1408\nWaters et al. 2020, doi:10.1126/sciadv.aaz0455\nDillehay 1997, Monte Verde\nMeltzer et al. 1997, doi:10.2307/281884\nDillehay et al. 2008, doi:10.1126/science.1156533\nSurovell et al. 2026, doi:10.1126/science.adw9217\nDillehay et al. 2026, doi:10.1080/20555563.2026.2699017\nMeltzer et al. 2026, Science eLetter\nWaters et al. 2026, doi:10.1080/20555563.2026.2699013\nGilbert et al. 2008, doi:10.1126/science.1154116\nShillito et al. 2020, doi:10.1126/sciadv.aba6404\nDavis et al. 2019, doi:10.1126/science.aax9830\nManning 2020, doi:10.1126/science.aaz4695\nArdelean et al. 2020, doi:10.1038/s41586-020-2509-0\nChatters et al. 2022, doi:10.1080/20555563.2021.1940441\nHolen et al. 2017, doi:10.1038/nature22065\nHeintzman et al. 2016, doi:10.1073/pnas.1601077113\nClark et al. 2022, doi:10.1073/pnas.2118558119\nPedersen et al. 2016, doi:10.1038/nature19085\nLesnek et al. 2018, doi:10.1126/sciadv.aar5040\nErlandson et al. 2007, doi:10.1080/15564890701628612\nMoreno-Mayar et al. 2018, doi:10.1038/nature25173\nRaghavan et al. 2014, doi:10.1038/nature12736\nRasmussen et al. 2014, doi:10.1038/nature13025\nTamm et al. 2007, doi:10.1371/journal.pone.0000829\nWillerslev et al. 2021, doi:10.1038/s41586-021-03499-y\nBecerra-Valdivia et al. 2020, doi:10.1038/s41586-020-2491-6",
+ "caption": "Good evening, and welcome to the big one! The prize: the oldest record in America. The old champion: 13,000 years. The new one: a teenager with no shoes, in the mud of a lake in New Mexico, about 21,000 years ago. There is a video referee, a drug test and a giant sloth. By boat, or on foot? Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhiteSands #FirstAmericans #IceAge #Archaeology #History #WeighItYourself",
+ "sources": [
+  "Potter, B., Hay, S., Singh, A. & Raff, J. 2026, Genomic insights regarding early migrations into the Americas, Current Opinion in Genetics & Development 101: 102534, doi:10.1016/j.gde.2026.102534",
+  "Reuters, 5 September 2026, Researchers defend older age of key archaeological site in Chile (the answers of T. Dillehay and T. Surovell)",
+  "Bennett, M. R. et al. 2020, Walking in mud: Remarkable Pleistocene human trackways from White Sands National Park, Quaternary Science Reviews 249: 106610",
+  "Bennett, M. R. et al. 2025, The ichnology of White Sands (New Mexico): Linear traces and human footprints, evidence of transport technology?, Quaternary Science Advances 17: 100274",
+  "Live Science, autumn 2026, on the DNA review (the Acoma Pueblo recognize the footprints as the traces of their ancestors)",
+  "Bennett, Bustos, Pigati, Springer, Urban, Holliday, Reynolds, Budka, Honke, Hudson, Fenerty, Connelly, Martinez, Santucci & Odess 2021, Science 373(6562): 1528-1531, doi:10.1126/science.abg7586",
+  "Pigati, Springer, Honke, Wahl, Champagne, Zimmerman, Gray, Santucci, Odess, Bustos & Bennett 2023, Science 382(6666): 73-75, doi:10.1126/science.adh5007",
+  "Holliday, Windingstad, Bright, Phillips, Butler, Breslawski & Bowman 2025, Science Advances 11(25), doi:10.1126/sciadv.adv4951",
+  "Oviatt, Madsen, Rhode & Davis 2023, Quaternary Research 111: 138-147, doi:10.1017/qua.2022.38",
+  "Rhode, Neudorf, Rachal, Davis, Madsen & Dello-Russo 2024, PaleoAmerica 10: 10-27, doi:10.1080/20555563.2024.2345979",
+  "Pigati, Springer, Gray, Bennett & Bustos 2024, PaleoAmerica 10: 28-44, doi:10.1080/20555563.2024.2376298",
+  "Springer, Pigati, Bustos, Urban & Bennett 2026, USGS Fact Sheet 2025-3046, doi:10.3133/fs20253046",
+  "Haynes 1964, Science 145(3639): 1408-1413, doi:10.1126/science.145.3639.1408",
+  "Waters, Stafford & Carlson 2020, Science Advances 6(43): eaaz0455, doi:10.1126/sciadv.aaz0455",
+  "Dillehay 1997, Monte Verde: A Late Pleistocene Settlement in Chile, Vol. 2 (Smithsonian Institution Press, Washington)",
+  "Meltzer, Grayson, Ardila, Barker, Dincauze, Haynes, Mena, Núñez & Stanford 1997, American Antiquity 62(4): 659-663, doi:10.2307/281884",
+  "Dillehay, Ramirez, Pino, Collins, Rossen & Pino-Navarro 2008, Science 320(5877): 784-786, doi:10.1126/science.1156533",
+  "Surovell, Méndez, García, Lüthgens, Thompson & Latorre 2026, Science 391(6791): 1283-1288, doi:10.1126/science.adw9217",
+  "Dillehay et al. 2026, Science eLetter (4 May 2026), and 'Archaeological and geological evidence at Monte Verde II, Chile, supports a human occupation at about 14,500 years ago', PaleoAmerica 2026, doi:10.1080/20555563.2026.2699017",
+  "Meltzer et al. 2026, Science eLetter (4 May 2026) on the genetic evidence and Monte Verde",
+  "Waters, Halligan, Mandel, Holcomb, Davis & Holliday 2026, PaleoAmerica, doi:10.1080/20555563.2026.2699013 (and Science eLetter, 5 May 2026)",
+  "Gilbert et al. 2008, Science 320(5877): 786-789, doi:10.1126/science.1154116",
+  "Shillito, Whelton, Blong, Jenkins, Connolly & Bull 2020, Science Advances 6(29): eaba6404, doi:10.1126/sciadv.aba6404",
+  "Davis et al. 2019, Science 365(6456): 891-897, doi:10.1126/science.aax9830",
+  "Manning 2020, Science 368(6487), doi:10.1126/science.aaz4695 (comment on Davis et al. 2019) and Davis, Becerra-Valdivia, Madsen & Higham 2020, doi:10.1126/science.aaz6626 (response)",
+  "Ardelean et al. 2020, Nature 584: 87-92, doi:10.1038/s41586-020-2509-0",
+  "Chatters, Potter, Prentiss, Fiedel, Haynes et al. 2022, PaleoAmerica 8(1): 1-16, doi:10.1080/20555563.2021.1940441",
+  "Holen et al. 2017, Nature 544: 479-483, doi:10.1038/nature22065",
+  "Heintzman et al. 2016, PNAS 113(29): 8057-8063, doi:10.1073/pnas.1601077113",
+  "Clark et al. 2022, PNAS 119(14): e2118558119, doi:10.1073/pnas.2118558119",
+  "Pedersen et al. 2016, Nature 537: 45-49, doi:10.1038/nature19085",
+  "Lesnek, Briner, Lindqvist, Baichtal & Heaton 2018, Science Advances 4(5): eaar5040, doi:10.1126/sciadv.aar5040",
+  "Erlandson, Graham, Bourque, Corbett, Estes & Steneck 2007, Journal of Island and Coastal Archaeology 2(2): 161-174, doi:10.1080/15564890701628612",
+  "Moreno-Mayar et al. 2018, Nature 553: 203-207, doi:10.1038/nature25173",
+  "Raghavan et al. 2014, Nature 505: 87-91, doi:10.1038/nature12736",
+  "Rasmussen et al. 2014, Nature 506: 225-229, doi:10.1038/nature13025",
+  "Tamm et al. 2007, PLOS ONE 2(9): e829, doi:10.1371/journal.pone.0000829",
+  "Willerslev & Meltzer 2021, Nature 594: 356-364, doi:10.1038/s41586-021-03499-y",
+  "Becerra-Valdivia & Higham 2020, Nature 584: 93-97, doi:10.1038/s41586-020-2491-6"
+ ],
+ "facts": [
+  {
+   "fact": "At White Sands Locality 2 (east side of Alkali Flat, Tularosa Basin), 61 human tracks were documented on seven footprint surfaces; many appear to be those of teenagers along with children, and large adult footprints are less frequent.",
+   "source": "Bennett et al. 2021, Science, doi:10.1126/science.abg7586"
+  },
+  {
+   "fact": "Seeds of the aquatic plant Ruppia cirrhosa (spiral ditchgrass) in the layers above and below the prints gave calibrated ages from 22,860 +/- 320 to 21,130 +/- 250 years ago (11 aliquots, in stratigraphic order): humans present for about two millennia during the Last Glacial Maximum.",
+   "source": "Bennett et al. 2021, Science, doi:10.1126/science.abg7586"
+  },
+  {
+   "fact": "Lake Otero was the largest of several perennial lakes that filled the Tularosa Basin between about 36,000 and 19,000 years ago; wind erosion of its sediments built the largest gypsum dune field in the world, leaving the Alkali Flat.",
+   "source": "Bennett et al. 2021; Springer et al. 2026, USGS Fact Sheet 2025-3046, doi:10.3133/fs20253046"
+  },
+  {
+   "fact": "Critics argued the Ruppia ages could be too old because aquatic plants take up old carbon from groundwater (the hard-water effect); Ruppia specimens collected in 1947 from nearby Malpais Spring returned a radiocarbon age of about 7,400 cal yr BP.",
+   "source": "Oviatt, Madsen, Rhode & Davis 2023, Quaternary Research 111: 138-147, doi:10.1017/qua.2022.38"
+  },
+  {
+   "fact": "In 2023 the team dated terrestrial conifer pollen (pine, spruce, fir; about 75,000 grains isolated for each dated sample) from the same horizons as the seeds: 23,400 +/- 2,500 to 22,600 +/- 2,300 years; optically stimulated luminescence of quartz from the footprint-bearing layers gave a minimum age of about 21,500 +/- 1,900 years; both statistically indistinguishable from the seed ages.",
+   "source": "Pigati et al. 2023, Science 382: 73-75, doi:10.1126/science.adh5007; USGS news release, 5 October 2023"
+  },
+  {
+   "fact": "Rhode et al. (2024) argued that pollen ages could be too old through reworking and that the luminescence ages may be maximum ages (partially bleached quartz); Pigati et al. (2024) replied that the geochronology of Locality 2 is resolved.",
+   "source": "Rhode et al. 2024, PaleoAmerica 10: 10-27, doi:10.1080/20555563.2024.2345979; Pigati et al. 2024, PaleoAmerica 10: 28-44, doi:10.1080/20555563.2024.2376298"
+  },
+  {
+   "fact": "In 2025 a separate team (University of Arizona) dated ancient mud of Lake Otero to between about 22,400 and 20,700 years ago, a third dated material from a third laboratory; two research groups now report 55 consistent radiocarbon dates.",
+   "source": "Holliday et al. 2025, Science Advances 11(25), doi:10.1126/sciadv.adv4951; University of Arizona news, June 2025"
+  },
+  {
+   "fact": "Sceptics remain: in 2023 Michael Waters said he suspected the White Sands ages are older than they truly are, and noted that if correct the prints predate the genetic split of ancestral Native Americans from Beringian populations, implying either a population with no descendants or a dating problem.",
+   "source": "Smithsonian Magazine, 5 October 2023 (interview with M. R. Waters)"
+  },
+  {
+   "fact": "Clovis points were first recognised in 1929 at Blackwater Draw, about 18 km southwest of Clovis, New Mexico (a town founded as a railway town); excavations from 1932 found them with mammoth remains, and Blackwater Draw points became the type specimens in the 1930s.",
+   "source": "Blackwater Draw site history (Eastern New Mexico University); Clovis, New Mexico, founded in 1906 as the Atchison, Topeka and Santa Fe Railway was built through the area (city history); Haynes 1964, Science, doi:10.1126/science.145.3639.1408"
+  },
+  {
+   "fact": "Redated with new radiocarbon dates from ten Clovis sites, Clovis spans about 13,050 to 12,750 calendar years ago, roughly three centuries.",
+   "source": "Waters, Stafford & Carlson 2020, Science Advances 6: eaaz0455, doi:10.1126/sciadv.aaz0455"
+  },
+  {
+   "fact": "The Clovis-first model linked the Clovis age to the opening of an ice-free corridor between the Cordilleran and Laurentide ice sheets, through which big-game hunters would have entered and spread across the continent.",
+   "source": "Haynes 1964, Science 145: 1408-1413, doi:10.1126/science.145.3639.1408"
+  },
+  {
+   "fact": "Monte Verde lies on Chinchihuapi Creek, a tributary of the Maullin River near Puerto Montt; bones exposed in the creek bank were reported in 1975 and Tom Dillehay began excavating in 1977. Peat sealed the site, preserving wood, plant remains and animal tissue.",
+   "source": "Dillehay 1997 (Smithsonian Institution Press); Vanderbilt University news, 8 May 2008"
+  },
+  {
+   "fact": "Monte Verde II preserved wooden structures (huts with wooden frames and stakes), hearths, bone, hide and pieces of meat from at least seven gomphotheres (Notiomastodon), wild potatoes and nine species of seaweed and marine algae, some chewed into quids; the seaweeds were directly dated to about 14,220 to 13,980 cal BP. The site is more than 50 miles from the open coast and about 10 miles from a large marine bay.",
+   "source": "Dillehay et al. 2008, Science 320: 784-786, doi:10.1126/science.1156533; Dillehay et al. 2026, Science eLetter; Vanderbilt University news, 8 May 2008"
+  },
+  {
+   "fact": "In January 1997 a group of Paleoindian specialists, including former sceptics such as C. Vance Haynes, examined the site and its collections and agreed that the MV-II occupation is archaeological and about 12,500 radiocarbon years old (about 14,500 calendar years).",
+   "source": "Meltzer et al. 1997, American Antiquity 62(4): 659-663, doi:10.2307/281884"
+  },
+  {
+   "fact": "Human coprolites from the Paisley Five Mile Point Caves, Oregon, yielded Native American founding mtDNA lineages and dates of about 12,300 radiocarbon years BP (about 14,300 calendar years); fecal lipid biomarkers later confirmed that pre-Clovis coprolites there are human.",
+   "source": "Gilbert et al. 2008, Science 320: 786-789, doi:10.1126/science.1154116; Shillito et al. 2020, Science Advances 6: eaba6404, doi:10.1126/sciadv.aba6404"
+  },
+  {
+   "fact": "At Cooper's Ferry (the Nez Perce village of Nipehe, on the lower Salmon River, Idaho), a hearth, pits, stone tools and bone fragments date to about 16,560 to 15,280 years ago; its stemmed points resemble Late Upper Paleolithic points made around the same time in Japan. (Manning 2020 argued occupation more likely began after about 15,000 years ago.)",
+   "source": "Davis et al. 2019, Science 365: 891-897, doi:10.1126/science.aax9830; Oregon State University news, August 2019; Manning 2020, Science, doi:10.1126/science.aaz4695"
+  },
+  {
+   "fact": "In March 2026 Surovell and colleagues argued that the surface on which the Monte Verde materials rest formed after an 11,000-year-old volcanic ash and that the sediments burying MV-II are mid-Holocene (at most about 8,200 years), the old radiocarbon dates coming from redeposited Ice Age wood.",
+   "source": "Surovell et al. 2026, Science 391: 1283-1288, doi:10.1126/science.adw9217; University of Wyoming news, March 2026; National Geographic, 19 March 2026"
+  },
+  {
+   "fact": "Dillehay and colleagues answered that there is no 11,000-year ash below the MV-II site, that the new team did not excavate within the original site, and that marine-algae quids from the occupation floor date to 14.2 to 14.3 thousand years; Waters and colleagues and Meltzer and colleagues also disputed the redating; Surovell's team replied in June 2026.",
+   "source": "Dillehay et al. 2026, Waters et al. 2026 and Meltzer et al. 2026, Science eLetters (4 to 5 May 2026); Waters et al. 2026, PaleoAmerica, doi:10.1080/20555563.2026.2699013; University of Wyoming news, June 2026"
+  },
+  {
+   "fact": "Chiquihuite Cave (Astillero Mountains, Zacatecas, about 2,740 m above sea level) yielded about 1,930 stone pieces of recrystallised limestone in layers dated by 46 radiocarbon and 6 luminescence dates; the authors suggested a human presence possibly as early as 33,000 to 31,000 years ago; no human DNA was found.",
+   "source": "Ardelean et al. 2020, Nature 584: 87-92, doi:10.1038/s41586-020-2509-0"
+  },
+  {
+   "fact": "Twenty researchers led by James Chatters argued that the Chiquihuite assemblage is probably limestone broken by natural processes (geofacts) and does not support human arrival before the Last Glacial Maximum.",
+   "source": "Chatters et al. 2022, PaleoAmerica 8(1): 1-16, doi:10.1080/20555563.2021.1940441"
+  },
+  {
+   "fact": "At the Cerutti Mastodon site near San Diego, spiral-fractured mastodon bones and five large cobbles interpreted as hammerstones and anvils were dated by uranium-series to 130,700 +/- 9,400 years; many archaeologists, among them David Meltzer, judge the evidence too ambiguous.",
+   "source": "Holen et al. 2017, Nature 544: 479-483, doi:10.1038/nature22065; Scientific American, 26 April 2017"
+  },
+  {
+   "fact": "The ice-free corridor was closed from after about 23,000 until about 13,400 years ago (bison DNA) and did not fully open until about 13,800 years ago (cosmogenic exposure dating of boulders); it became biologically viable, with steppe plants, bison and mammoth, by about 12,600 years ago.",
+   "source": "Heintzman et al. 2016, PNAS, doi:10.1073/pnas.1601077113; Clark et al. 2022, PNAS, doi:10.1073/pnas.2118558119; Pedersen et al. 2016, Nature, doi:10.1038/nature19085"
+  },
+  {
+   "fact": "Islands of southeast Alaska's Alexander Archipelago were free of ice by about 17,000 years ago, and ringed seal bones of about the same age from a nearby cave show food was available along the coastal route.",
+   "source": "Lesnek et al. 2018, Science Advances 4: eaar5040, doi:10.1126/sciadv.aar5040"
+  },
+  {
+   "fact": "Kelp forests, among the most productive habitats on Earth, ring the North Pacific and may have offered a 'kelp highway' of food for maritime peoples moving from Asia to the Americas.",
+   "source": "Erlandson et al. 2007, Journal of Island and Coastal Archaeology 2: 161-174, doi:10.1080/15564890701628612"
+  },
+  {
+   "fact": "At the height of the last Ice Age the sea stood about 120 m lower than today (less as the ice melted), so the coastlines of that time are now under water.",
+   "source": "the Short 'drowned-coasts' (films/rewrite/drowned-coasts.json) and its sources"
+  },
+  {
+   "fact": "The genome of an infant girl buried about 11,500 years ago at Upward Sun River, Alaska, named Xach'itee'aanenh t'eede gay (Sunrise Child-girl) by the local Native community, defines the Ancient Beringians; with other genomes it suggests ancestral Native Americans split from East Asians about 36,000 years ago with gene flow until about 25,000, received Ancient North Eurasian gene flow 25,000 to 20,000 years ago, saw Ancient Beringians branch off about 22,000 to 18,100 years ago, and split into northern and southern branches about 17,500 to 14,600 years ago, probably south of the ice sheets.",
+   "source": "Moreno-Mayar et al. 2018, Nature 553: 203-207, doi:10.1038/nature25173; University of Cambridge news, 3 January 2018"
+  },
+  {
+   "fact": "The genome of a boy buried about 24,000 years ago at Mal'ta near Lake Baikal, Siberia, shows that some 14 to 38 percent of Native American ancestry comes from a population related to his.",
+   "source": "Raghavan et al. 2014, Nature 505: 87-91, doi:10.1038/nature12736"
+  },
+  {
+   "fact": "Native American founder lineages differentiated during a pause in Beringia (the Beringian standstill), followed by a swift spread south.",
+   "source": "Tamm et al. 2007, PLOS ONE 2: e829, doi:10.1371/journal.pone.0000829; Moreno-Mayar et al. 2018"
+  },
+  {
+   "fact": "The Anzick child, a boy buried about 12,700 to 12,550 years ago in Montana with about 100 stone tools and 15 bone and antler tools covered in red ochre (Clovis), belongs to a population from which many living Native Americans descend, closest to Central and South Americans; tribal members and scientists reburied him on 28 June 2014.",
+   "source": "Rasmussen et al. 2014, Nature 506: 225-229, doi:10.1038/nature13025; The Scientist, July 2014"
+  },
+  {
+   "fact": "A review of about 257 ancient whole genomes and genome-wide data from 1,204 ancient people finds that the lineages of the Indigenous peoples of today branch out no earlier than about 21,000 years ago; no genome is known from the White Sands people.",
+   "source": "Potter et al. 2026, doi:10.1016/j.gde.2026.102534"
+  },
+  {
+   "fact": "In September 2026 the Monte Verde team answered in PaleoAmerica that the 2026 study relied on ground outside the site and on an ash layer never seen at the site; Surovell said he remains confident.",
+   "source": "Reuters, 5 September 2026"
+  },
+  {
+   "fact": "The longest White Sands trackway is more than 1.5 km, there and back, over 10,000 years old: a teenager or young woman, in a hurry, carrying a child of about three; a mammoth and a giant ground sloth crossed the trail, and the sloth rose on its hind legs and turned.",
+   "source": "Bennett et al. 2020, Quaternary Science Reviews 249; Science News; US National Park Service, 9 October 2020"
+  },
+  {
+   "fact": "Long drag marks among footprints of about 22,000 years ago are best explained by a travois of one or two poles pulled by people.",
+   "source": "Bennett et al. 2025, Quaternary Science Advances 17: 100274"
+  }
+ ],
+ "names": [
+  {
+   "name": "Clovis",
+   "say": "KLOH-vis (in LEX)"
+  },
+  {
+   "name": "Beringia",
+   "say": "buh-RIN-jee-uh"
+  },
+  {
+   "name": "Monte Verde",
+   "say": "MON-tay VER-day (monte, verde in LEX)"
+  },
+  {
+   "name": "Tom Dillehay",
+   "say": "tom DILL-uh-hay"
+  },
+  {
+   "name": "Chile",
+   "say": "CHILL-ee (in LEX)"
+  },
+  {
+   "name": "Paisley Caves",
+   "say": "PAYZ-lee"
+  },
+  {
+   "name": "Cooper's Ferry",
+   "say": "KOO-perz FAIR-ee"
+  },
+  {
+   "name": "Todd Surovell",
+   "say": "tod SUR-uh-vel (stress unverified)"
+  },
+  {
+   "name": "Otero",
+   "say": "oh-TAIR-oh"
+  },
+  {
+   "name": "Chiquihuite",
+   "say": "chee-kee-WEE-tay"
+  },
+  {
+   "name": "San Diego",
+   "say": "san dee-AY-go"
+  },
+  {
+   "name": "Baikal",
+   "say": "by-KAHL"
+  },
+  {
+   "name": "Sunrise Child-girl",
+   "say": "plain English (the English form of the name given by the local Native community)"
+  }
+ ],
+ "say_as": {
+  "Acoma": "Ack-uh-muh",
+  "Monte Verde": "Mon-tay Vair-day",
+  "Dillehay": "Dill-uh-hay",
+  "Surovell": "Suh-roe-vell"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Why was Clovis the champion for so long?"
+  },
+  {
+   "chapter": 2,
+   "question": "What broke the oldest record in America?"
+  },
+  {
+   "chapter": 3,
+   "question": "Is Monte Verde old, or is it only old wood?"
+  },
+  {
+   "chapter": 4,
+   "question": "What did a giant sloth do on a human trail?"
+  },
+  {
+   "chapter": 5,
+   "question": "Can a water plant lie about its age?"
+  },
+  {
+   "chapter": 6,
+   "question": "By boat, or on foot?"
+  }
+ ],
+ "words": 1497
+}
