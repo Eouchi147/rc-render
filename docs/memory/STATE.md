@@ -27,6 +27,7 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 - One hundred films, codes 21.01 to 21.100, ids in shorts/b21/topics.json, each in shorts/films/<id>/ with a source per claim in notes.md. Seven formats: Myth or Not, Night Shift, The Day, Earth's Receipts, Laughed At, Why Is It Like That, Time Twist. Page look: shorts/engine-sky/.
 - How they were made: shorts/b21/ (SCRIPT_GUIDE.md, DRAW_GUIDE.md, the two briefs, lint.py for words, check.mjs for pictures, takes_dir.py for voices, review.py for the review page).
 - Voices: films 1 to 48 from the release rc-voices, the rest from the kinoforge branch claude/project-thread-howbsv (D21.1). Do not delete that branch: voice.txt points there.
+- State 23 Dec 2026, 02:45 UTC: all 100 rendered and measured: 39 to 74 s (99 minutes in all), 22 to 74 MB, -15.2 to -14.3 LUFS, voice clear in the mix by recogniser, a contact sheet of each looked at. On a private review page for the owner.
 - Output only in the draft release rc-shorts. NOT approved by the owner: never in films or the studio plan.
 
 ## Not verified on 17 Nov
