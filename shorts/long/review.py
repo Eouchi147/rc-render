@@ -13,7 +13,7 @@ for t in json.load(open(f'{L}/topics.json'))['films']:
         subprocess.run(['montage', *[f'{a.stills}/{i}/{x}' for x in pick], '-tile', '3x2', '-geometry', '400x225+2+2', '-background', 'none', '-quality', '82', f'{a.out}/s/{i}.jpg'], check=True)
     d = s['description'].strip(); chap = '(added after the render)'
     if done:
-        if not os.path.exists(v) or os.path.getmtime(v) < os.path.getmtime(src): subprocess.run(ff + ['-i', src, '-vf', 'scale=854:-2', '-r', '24', '-c:v', 'libx264', '-preset', 'medium', '-crf', '30', '-maxrate', '330k', '-bufsize', '2M', '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', v], check=True)
+        if not os.path.exists(v) or os.path.getmtime(v) < os.path.getmtime(src): subprocess.run(ff + ['-i', src, '-vf', 'scale=1280:-2', '-c:v', 'libx264', '-preset', 'medium', '-crf', '27', '-maxrate', f'{int(28e6 * 8 / json.load(open(real))["duration"] / 1000) - 70}k', '-bufsize', '3M', '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', v], check=True)
         sec = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout)
         chap = '\n'.join(f"{clock(c['start'])} {c['title']}" for c in json.load(open(real))['chapters'])
     cred = json.load(open(f'{L}/../pics/{i}/credits.json')); names = sorted({c['credit'] for c in cred.values()}, key=str.lower)
