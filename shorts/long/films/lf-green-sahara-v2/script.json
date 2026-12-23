@@ -1,0 +1,580 @@
+{
+ "id": "lf-green-sahara-v2",
+ "code": "23.77",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Would you book a week here?",
+ "title": "Sahara Beach: Sorry, We Are Closed",
+ "yt_title": "The Sahara Had a Beach, Hippos and a Lake Like a Sea",
+ "hook": "The Sahara had a beach.",
+ "claim": "Was the Sahara green, with lakes and hippos?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Are you tired? Do you need a holiday? Then look at this one. A warm beach. A blue lake, as big as a sea.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Fresh fish, every day. Hippos in the water, and giraffes in the garden. And all of it is in the middle of the Sahara.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There is only one small problem. This offer ended about {5,000|five thousand} years ago. But please, sit down. I still have the brochure. I can tell you who stayed there, what the guests painted on the walls, and why we had to close.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The beach",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Let us begin with the beach. In what is now Chad, there was once a lake about as big as the Caspian Sea, and that is the biggest lake on Earth today.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Geologists call it Lake Mega-Chad. In places, it was deeper than {150|one hundred and fifty} metres. The old beaches are still there. You can see them from space, long lines of sand, and no water.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the animals? In the dry mud of the Sahara, scientists find the bones of hippos, crocodiles and big fish. They all need water, all year.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And some of our guests never checked out. In Mauritania, a few crocodiles still live in small pools between the rocks, with the desert all around them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now, the small print. Some scientists say that this brochure is a little too green. They see grass, marshes and many small lakes, and only one real giant.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So please, do not expect a jungle. Think of a wide, open savanna, with a very good lake.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weather promise",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "You want to know about the weather. At its best, it rained here about ten times more than today. And who paid for that? The Earth did. Our planet wobbles, very slowly, like a spinning top. One turn takes about {20,000|twenty thousand} years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "About {10,000|ten thousand} years ago, that wobble brought us closest to the Sun in the northern summer. So the summer sun over North Africa was about seven percent stronger. More sun, and more rain?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Yes. Think of a hot day at the beach. The sand gets hot, but the sea stays cool. Hot air goes up over the land, and wet air comes in from the sea.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is a sea breeze. And the African monsoon is like a sea breeze as big as a continent.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The stronger sun pulled it deep into the desert. Then the grass and the lakes helped, because they gave water back to the air. Green made more green.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But always read the contract! In {2026|twenty twenty-six}, scientists published a long core of mud from Lake Yoa, in Chad. In that mud, they found three times when the rain failed.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "One of them, about {8,200|eight thousand two hundred} years ago, lasted {77|seventy-seven} years. You book a week at the lake, and it stays dry for your whole life. And no, you do not get your money back.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The fishing trip",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Do you like fishing? Then I can offer you a place at Gobero, in Niger. A quiet lake, three kilometres wide, and never more than three metres deep.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There are catfish, and big Nile perch. Please bring your own harpoon. The other guests make theirs from bone.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "How do we know all this? Because of dinosaurs. In {2000|the year two thousand}, a team led by Paul Sereno was looking for dinosaurs in the desert. And they found people. About {200|two hundred} graves, on an old dune.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The first ones came to fish, almost ten thousand years ago. Then the lake dried up, and for about a thousand years, nobody was buried there. And when the water came back, people came back too. Now they also had cattle.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Here, I will put the brochure down for a moment. About {5,300|five thousand three hundred} years ago, a woman and two children were buried here together, with their arms around each other.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Between them, and under them, scientists found the pollen of flowers. It seems that somebody laid them on flowers. This was not just a nice place to stop. It was home.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "At first, the team saw two different peoples here, because the skulls had different shapes. Then, in {2026|twenty twenty-six}, a new study looked at the teeth.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the teeth of the first group and the second group look the same. So maybe it was one people all along, and they were waiting for the water.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Swimming lessons",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Can you swim? In {1933|nineteen thirty-three}, an explorer from Hungary, László Almásy, found a cave in the far south-west of Egypt. It almost never rains there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And on the wall, there are little people, and they swim. So he called it the Cave of Swimmers. You may know his name from a film, The English Patient.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2002|two thousand two}, another cave was found, only ten kilometres away. That one is our guest book. About {8,000|eight thousand} figures, on one long wall. There are people, and animals with no head, and hundreds of hands.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Some of the hands are tiny, smaller than the hand of a baby. So a team measured real babies in a hospital. And no, those little hands are not human. They are most likely the feet of a reptile. Somebody signed our guest book with a lizard!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But are the swimmers really swimming? Almásy said yes, in a real lake. Other experts say no. They see the dead, in the dark water of another world, like in the stories of ancient Egypt.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But those stories were written thousands of years after the paintings. So the swimming lessons are not confirmed.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And then, there is this gentleman. A giant with a round head, on a rock in Algeria. In the {1950s|nineteen fifties}, the explorer Henri Lhote called him the great Martian god. It was only a nickname. But some people are still waiting for the spaceship.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Meet the neighbours",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Now, let us meet the neighbours. At Takarkori, in the south-west of Libya, two women were buried under a big rock, about seven thousand years ago.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The dry air kept them. In {2025|twenty twenty-five}, scientists read their DNA. And they found a family that nobody knew.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Most of their DNA came from one very old line of North Africans. That line separated from the people south of the Sahara around fifty thousand years ago.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And then, for a very long time, it stayed mostly alone. Their closest known relatives were hunters from a cave in Morocco, and those lived eight thousand years before them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is a surprise. The desert was green, so the road was open. But these women were mostly local. So it looks like herding travelled as an idea, from one neighbour to the next.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And old pots from Takarkori still hold a little fat from milk, some of the oldest in Africa. So yes, breakfast is included.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in the evening? Try Nabta Playa, in the south of Egypt. Herders came there every summer, when the rain filled the lake.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They put up a small ring of stones, with a gate that looks to the sunrise on the longest day. It is much older than Stonehenge. And the view is free.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Check-out time",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Then, the Earth wobbled on, and the rain moved back to the south. So when did we close? People love to fight about that.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In the mud of the Atlantic, the dust from the Sahara suddenly jumps, about {5,500|five thousand five hundred} years ago. As if somebody turned off the light. But the mud of Lake Yoa shows a long, slow goodbye.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2026|twenty twenty-six}, a team in Germany asked, who is right? And the answer is, both.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In some places, the plants disappeared about four times faster than the wobble alone would do it. In many other places, it was slow. So the lights went out room by room.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Did the guests make it worse, with all their cattle? Some say yes. But one study says the opposite. It says that the herders kept the grass alive, for about {500|five hundred} years longer.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then they packed. Some went to the oases, some went south, and some went to the Nile. Maybe they helped to start ancient Egypt. That is still an open question.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And some stayed until the end. In the desert of eastern Sudan, scientists counted about {280|two hundred and eighty} great stone rings, on pictures from space. The biggest is {82|eighty-two} metres wide. In the ones that were opened, people lie together with their cattle and their sheep.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The grass was going away, and they buried their animals as if they were family. And our lake? The last deep corner dried up about a thousand years ago. Today, it is the dustiest place on Earth.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, let us read the reviews. Was the Sahara really green, with lakes, hippos and herders? Established. Five stars. Did the wobble of the Earth bring the rain? Established. A North African family that nobody knew? Strong evidence, but from only two women.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Did it all end in one night? Mixed record. It was fast in some places, and slow in others. Are the swimmers really swimming? Open question. And the man from Mars? Ruled out. He did not even have a booking.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? DNA from the people of Gobero. More families, from more places. And more mud from the middle of the desert, with good dates.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And when do we open again? In about ten thousand years, the wobble will bring back the strong summers. But we have changed the air of the whole planet, so nobody can promise you anything.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Shall I put your name on the list? Good. Bring a hat. And, just in case, bring your swimsuit. Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "A green Sahara with hippos",
+   "grade": "Established"
+  },
+  {
+   "claim": "The wobble brought the rain",
+   "grade": "Established"
+  },
+  {
+   "claim": "A family nobody knew",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "The end came overnight",
+   "grade": "Mixed record"
+  },
+  {
+   "claim": "The swimmers really swim",
+   "grade": "Open question"
+  }
+ ],
+ "comment_prompt": "You get one week at the green Sahara lake. What do you do first: fish with a bone harpoon, meet the hippos, or paint your hand on the wall?",
+ "description": "A warm beach. A blue lake as big as a sea. Fresh fish every day, hippos in the water, and all of it in the middle of the Sahara. There is only one small problem: the offer ended about 5,000 years ago. A travel agent still has the brochure, and she takes you through it page by page: the beach, the weather promise and its small print, the fishing trip, the swimming lessons, the neighbours, and the day the place had to close.\n\n{chapters}\n\nThe verdicts\nA green Sahara with lakes, hippos and herders: Established\nThe slow wobble of the Earth brought the rain: Established\nA North African family line that nobody knew: Strong evidence (two women, one site)\nThe end came overnight: Mixed record (fast in some places, slow in others)\nThe painted swimmers are really swimming: Open question\nA god from Mars on the rocks: Ruled out\n\nWhat would change our minds: ancient DNA from the graves of Gobero, more families from more places, and more well-dated mud from the middle of the desert.\n\nSources\nSylvestre, F., Melles, M. et al. 2026, Decadal-scale droughts disrupted the African Humid Period in the Sahara, Nature\nClaussen, M. et al. 2026, How abruptly did the Holocene Green Sahara end?, Climate of the Past 22, 2153-2185, doi 10.5194/cp-22-2153-2026\nCooper, J., Bourgeois, Q., Crépy, M. and Gatto, M. 2026, African Archaeological Review, doi 10.1007/s10437-026-09654-y\nLive Science, Could the Sahara ever be green again?\ndeMenocal et al. 2000, doi:10.1016/S0277-3791(99)00081-5\ndeMenocal, P. B. & Tierney, J. E. 2012, Green Sahara\nTierney et al. 2017, doi:10.1126/sciadv.1601503\nDrake et al. 2006, doi:10.1191/0959683606hol981rr\nArmitage et al. 2015, doi:10.1073/pnas.1417655112\nQuade et al. 2018, doi:10.1017/qua.2018.46\nBrito et al. 2011, doi:10.1371/journal.pone.0014734\nSereno et al. 2008, doi:10.1371/journal.pone.0002995\nStojanowski et al. 2026, doi:10.1002/ajpa.70262\nKuper, R. (ed.) 2013, Wadi Sura: The Cave of Beasts. A rock art site in the Gilf Kebir (SW-Egypt), Africa Praehistorica 26, Heinrich-Barth-Institut, Cologne\nForster, F., Riemer, H. & Kuper, R. 2012, The 'Cave of Beasts'\nHonore et al. 2016, doi:10.1016/j.jasrep.2016.02.014\nLe Quellec, J.-L. 2009, Des Martiens au Sahara\nDunne et al. 2012, doi:10.1038/nature11186\nSalem et al. 2025, doi:10.1038/s41586-025-08793-7\nMalville et al. 1998, doi:10.1038/33131\nWendorf, F. & Malville, J. M. 2001, The megalith alignments, in Wendorf, F., Schild, R. et al., Holocene Settlement of the Egyptian Sahara, vol. 1, Kluwer Academic / Plenum\nKropelin et al. 2008, doi:10.1126/science.1154913\nShanahan et al. 2015, doi:10.1038/ngeo2329\nBrierley et al. 2018, doi:10.1038/s41467-018-06321-y\nKuper et al. 2006, doi:10.1126/science.1130989\nWengrow et al. 2014, doi:10.1017/S0003598X00050249",
+ "caption": "Tired? Book this. A warm beach, a blue lake as big as a sea, fresh fish every day, hippos in the water. In the middle of the Sahara. One small problem: the offer ended about 5,000 years ago. We still have the brochure, the guest book with 8,000 paintings, and the reason why the place had to close. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Sahara #GreenSahara #Archaeology #Climate #History #WeighItYourself",
+ "sources": [
+  "Sylvestre, F., Melles, M. et al. 2026, Decadal-scale droughts disrupted the African Humid Period in the Sahara, Nature (the mud core of Lake Yoa, and the dry time of 77 years)",
+  "Claussen, M. et al. 2026, How abruptly did the Holocene Green Sahara end?, Climate of the Past 22, 2153-2185, doi 10.5194/cp-22-2153-2026",
+  "Cooper, J., Bourgeois, Q., Crépy, M. and Gatto, M. 2026, African Archaeological Review, doi 10.1007/s10437-026-09654-y (the 280 stone rings of the Atbai Desert, Sudan)",
+  "Live Science, Could the Sahara ever be green again? (the next strong northern summers, in about 10,000 years)",
+  "deMenocal, P. et al. 2000, Abrupt onset and termination of the African Humid Period: rapid climate responses to gradual insolation forcing, Quaternary Science Reviews 19: 347-361, doi:10.1016/S0277-3791(99)00081-5",
+  "deMenocal, P. B. & Tierney, J. E. 2012, Green Sahara: African Humid Periods paced by Earth's orbital changes, Nature Education Knowledge 3(10): 12",
+  "Tierney, J. E., Pausata, F. S. R. & deMenocal, P. B. 2017, Rainfall regimes of the Green Sahara, Science Advances 3: e1601503, doi:10.1126/sciadv.1601503",
+  "Drake, N. & Bristow, C. 2006, Shorelines in the Sahara: geomorphological evidence for an enhanced monsoon from palaeolake Megachad, The Holocene 16: 901-911, doi:10.1191/0959683606hol981rr",
+  "Armitage, S. J., Bristow, C. S. & Drake, N. A. 2015, West African monsoon dynamics inferred from abrupt fluctuations of Lake Mega-Chad, PNAS 112: 8543-8548, doi:10.1073/pnas.1417655112",
+  "Quade, J. et al. 2018, Megalakes in the Sahara? A review, Quaternary Research 90: 253-275, doi:10.1017/qua.2018.46",
+  "Brito, J. C. et al. 2011, Crocodiles in the Sahara Desert: an update of distribution, habitats and population status for conservation planning in Mauritania, PLoS ONE 6: e14734, doi:10.1371/journal.pone.0014734",
+  "Sereno, P. C. et al. 2008, Lakeside cemeteries in the Sahara: 5000 years of Holocene population and environmental change, PLoS ONE 3: e2995, doi:10.1371/journal.pone.0002995",
+  "Stojanowski, C. M., Irish, J. D. & Sereno, P. C. 2026, Early to Middle Holocene hunter-fisher-gatherers from the Green Sahara (Gobero, Niger): dental evidence for regional African affinities, American Journal of Biological Anthropology 190(1), doi:10.1002/ajpa.70262 (online 25 May 2026)",
+  "Kuper, R. (ed.) 2013, Wadi Sura: The Cave of Beasts. A rock art site in the Gilf Kebir (SW-Egypt), Africa Praehistorica 26, Heinrich-Barth-Institut, Cologne",
+  "Forster, F., Riemer, H. & Kuper, R. 2012, The 'Cave of Beasts' (Gilf Kebir, SW Egypt) and its chronological and cultural affiliation: approaches and preliminary results of the Wadi Sura Project, in Huyge, D., Van Noten, F. & Swinne, D. (eds), The Signs of Which Times? Chronological and Palaeoenvironmental Issues in the Rock Art of Northern Africa, Royal Academy for Overseas Sciences, Brussels: 197-216",
+  "Honore, E., Rakza, T., Senut, B., Deruelle, P. & Pouydebat, E. 2016, First identification of non-human stencil hands at Wadi Sura II (Egypt): a morphometric study for new insights into rock art symbolism, Journal of Archaeological Science: Reports 6, doi:10.1016/j.jasrep.2016.02.014",
+  "Le Quellec, J.-L. 2009, Des Martiens au Sahara: chroniques d'archeologie romantique, Actes Sud, Arles",
+  "Dunne, J. et al. 2012, First dairying in green Saharan Africa in the fifth millennium BC, Nature 486: 390-394, doi:10.1038/nature11186",
+  "Salem, N. et al. 2025, Ancient DNA from the Green Sahara reveals ancestral North African lineage, Nature 641: 144-150, doi:10.1038/s41586-025-08793-7",
+  "Malville, J. M., Wendorf, F., Mazar, A. A. & Schild, R. 1998, Megaliths and Neolithic astronomy in southern Egypt, Nature 392: 488-491, doi:10.1038/33131",
+  "Wendorf, F. & Malville, J. M. 2001, The megalith alignments, in Wendorf, F., Schild, R. et al., Holocene Settlement of the Egyptian Sahara, vol. 1, Kluwer Academic / Plenum, New York: 489-502 (the gates 'a bit too wide' for a precise calendar)",
+  "Kropelin, S. et al. 2008, Climate-driven ecosystem succession in the Sahara: the past 6000 years, Science 320: 765-768, doi:10.1126/science.1154913",
+  "Shanahan, T. M. et al. 2015, The time-transgressive termination of the African Humid Period, Nature Geoscience 8: 140-144, doi:10.1038/ngeo2329",
+  "Brierley, C., Manning, K. & Maslin, M. 2018, Pastoralism may have delayed the end of the green Sahara, Nature Communications 9: 4018, doi:10.1038/s41467-018-06321-y",
+  "Kuper, R. & Kropelin, S. 2006, Climate-controlled Holocene occupation in the Sahara: motor of Africa's evolution, Science 313: 803-807, doi:10.1126/science.1130989",
+  "Wengrow, D., Dee, M., Foster, S., Stevenson, A. & Bronk Ramsey, C. 2014, Cultural convergence in the Neolithic of the Nile Valley: a prehistoric perspective on Egypt's place in Africa, Antiquity 88: 95-111, doi:10.1017/S0003598X00050249"
+ ],
+ "facts": [
+  {
+   "fact": "Palaeolake Mega-Chad covered at least 400,000 square km, bigger than the Caspian Sea (the largest lake on Earth today), and was over 173 m deep; its shorelines are mapped from satellite imagery.",
+   "source": "Drake & Bristow 2006, The Holocene, doi:10.1191/0959683606hol981rr"
+  },
+  {
+   "fact": "Lake Mega-Chad was at its peak by about 11,500 years ago and lasted until about 5,000 years ago, when its level fell rapidly; the Bodele basin dried finally about 1,000 years ago and is today the world's greatest single dust source.",
+   "source": "Armitage, Bristow & Drake 2015, PNAS, doi:10.1073/pnas.1417655112"
+  },
+  {
+   "fact": "About 10,000 years ago Earth was closest to the Sun in the northern summer (half a precession cycle ago); summer radiation over North Africa was about 7 percent higher than today; the warmer land draws moist air in from the tropical Atlantic.",
+   "source": "deMenocal & Tierney 2012, Nature Education Knowledge 3(10): 12"
+  },
+  {
+   "fact": "The African Humid Period ran from about 14,800 to 5,500 years ago (interrupted by the Younger Dryas); off Mauritania its onset and end each took decades to centuries, when summer insolation crossed a threshold about 4.2 percent above today's.",
+   "source": "deMenocal et al. 2000, Quaternary Science Reviews, doi:10.1016/S0277-3791(99)00081-5"
+  },
+  {
+   "fact": "At its height the Green Sahara received about ten times today's rainfall (leaf-wax records; roughly 250 to 1,670 mm a year against under 100 today).",
+   "source": "Tierney, Pausata & deMenocal 2017, Science Advances, doi:10.1126/sciadv.1601503"
+  },
+  {
+   "fact": "A review finds clear evidence of a Holocene megalake only in the Chad basin; other proposed Saharan megalakes lack it, and a 'pale-green and discontinuously wet Sahara' of wetlands and small lakes fits the evidence better.",
+   "source": "Quade et al. 2018, Quaternary Research, doi:10.1017/qua.2018.46"
+  },
+  {
+   "fact": "A climate model reproduces an abrupt Saharan desertification in the mid-Holocene: subtle orbital changes strongly amplified by atmosphere-vegetation feedbacks.",
+   "source": "Claussen et al. 1999, Geophysical Research Letters, doi:10.1029/1999GL900494"
+  },
+  {
+   "fact": "Crocodiles survive in 78 localities in Mauritania, mostly in rocky pools called gueltas: relict populations of the wetter mid-Holocene Sahara.",
+   "source": "Brito et al. 2011, PLoS ONE, doi:10.1371/journal.pone.0014734"
+  },
+  {
+   "fact": "Gobero was found in 2000 during a palaeontological expedition led by Paul Sereno; about 200 burials; the lake was no more than 3 m deep and 3 km across; middens hold Nile perch, large catfish, hippos and crocodiles, with bone harpoon points and hooks.",
+   "source": "Sereno et al. 2008, PLoS ONE, doi:10.1371/journal.pone.0002995; Sereno lab, 'People of the Green Sahara'"
+  },
+  {
+   "fact": "Gobero phases: Kiffian about 7700 to 6200 BCE, abandonment in a dry phase about 6200 to 5200 BCE, Tenerian about 5200 to 2500 BCE with some cattle; the triple burial (an adult woman and two children with intertwined arms and legs) dates to about 3315 BCE, with clusters of wool-flower (Celosia) pollen between the arms and in the sediment beneath.",
+   "source": "Sereno et al. 2008, PLoS ONE, doi:10.1371/journal.pone.0002995"
+  },
+  {
+   "fact": "In 2008 the excavators read the skulls as a population replacement; a dental study (20 Kiffian, 30 Tenerian) finds the two phases dentally indistinguishable, with closest affinities to Nile Valley populations such as al-Khiday in Sudan.",
+   "source": "Stojanowski, Irish & Sereno 2026 (first published online 25 May 2026), American Journal of Biological Anthropology, doi:10.1002/ajpa.70262"
+  },
+  {
+   "fact": "The Cave of Swimmers was found by Laszlo Almasy in October 1933 on the DIAFE expedition; Almasy read the swimmers as real swimming and evidence of a climate change; Hans Rhotert and later Jean-Loic Le Quellec read them as the dead floating in the primeval waters (Nun).",
+   "source": "Kuper (ed.) 2013, Wadi Sura: The Cave of Beasts; Le Quellec, de Flers & de Flers 2005"
+  },
+  {
+   "fact": "The Cave of Beasts (Wadi Sura II), found in 2002 about 10 km west of the Cave of Swimmers, has a decorated rear wall about 17 to 18 m wide (sources differ: 17 m in the Wadi Sura project summaries, 18 m in Forster, Riemer & Kuper 2012) and up to 6 m high with about 8,000 figures, including more than 30 headless beasts and hundreds of hand stencils; its art belongs to the Gilf B phase, about 6500 to 4400 cal BC ('about 8,000 years ago' in the monograph).",
+   "source": "Forster, Riemer & Kuper 2012, The Signs of Which Times? (Brussels): 197-216; Kuper (ed.) 2013, Africa Praehistorica 26"
+  },
+  {
+   "fact": "The tiny 'baby' hand stencils of Wadi Sura II differ in size, proportions and shape from the hands of newborn and premature babies: most probably a reptile's.",
+   "source": "Honore et al. 2016, Journal of Archaeological Science: Reports, doi:10.1016/j.jasrep.2016.02.014"
+  },
+  {
+   "fact": "Saharan rock art depicts cattle herding by early pastoral groups and includes rare scenes of milking; pottery from Takarkori holds the first unequivocal chemical evidence of dairying in Africa, in the fifth millennium BC.",
+   "source": "Dunne et al. 2012, Nature, doi:10.1038/nature11186"
+  },
+  {
+   "fact": "The Takarkori genomes come from two naturally mummified adult women (about 7,158 to 6,796 and 6,555 to 6,281 calibrated years ago); about 93 percent of their ancestry is an unknown North African lineage, about 7 percent Levantine; it diverged from sub-Saharan lineages about when the ancestors of non-Africans did (put at about 50,000 years ago by the team's institute) and stayed isolated; their closest known relatives are the 15,000-year-old foragers of Taforalt, Morocco.",
+   "source": "Salem et al. 2025, Nature, doi:10.1038/s41586-025-08793-7; Max Planck Institute for Evolutionary Anthropology press release, April 2025"
+  },
+  {
+   "fact": "Nabta Playa's circle is about 4 m across with four sets of upright slabs as gates, giving sightlines roughly to the north and to the June solstice sunrise; a hearth beside it gave a radiocarbon date of 6,800 +/- 60 bp; the circle has been moved to the Nubian Museum in Aswan for protection.",
+   "source": "Malville 2015, Handbook of Archaeoastronomy and Ethnoastronomy, doi:10.1007/978-1-4614-6141-8_101"
+  },
+  {
+   "fact": "Nabta's excavators replied that the dates proposed for star alignments in the Orion map claims are about 1,500 years earlier than their best estimates for the construction of the megalithic structures, and that some megaliths may not stand where they were first set.",
+   "source": "Malville, Schild, Wendorf & Brenmer 2008, African Cultural Astronomy, doi:10.1007/978-1-4020-6639-9_11"
+  },
+  {
+   "fact": "Nabta Playa's region became uninhabitable about 4,800 radiocarbon years ago, and the authors suggest the exodus may have stimulated social complexity in predynastic Upper Egypt.",
+   "source": "Malville et al. 1998, Nature, doi:10.1038/33131"
+  },
+  {
+   "fact": "Lake Yoa (Ounianga, northern Chad) records a gradual, not abrupt, end of the humid period in the eastern Sahara: large-scale dust from about 4,300 years ago and today's desert ecosystem by about 2,700 years ago.",
+   "source": "Kropelin et al. 2008, Science, doi:10.1126/science.1154913"
+  },
+  {
+   "fact": "The end of the African Humid Period was locally abrupt but came progressively later at lower latitudes.",
+   "source": "Shanahan et al. 2015, Nature Geoscience, doi:10.1038/ngeo2329"
+  },
+  {
+   "fact": "A climate-vegetation model finds the Green Sahara most susceptible to collapse 7,000 to 6,000 years ago, at least 500 years before the observed collapse: pastoralism may have delayed the end; others argue grazing sped it up.",
+   "source": "Brierley, Manning & Maslin 2018, Nature Communications, doi:10.1038/s41467-018-06321-y; Wright 2017, Frontiers in Earth Science, doi:10.3389/feart.2017.00004"
+  },
+  {
+   "fact": "Radiocarbon dates from about 150 excavations in the eastern Sahara show settlement after the onset of humid conditions about 8500 BCE and an exodus with gradual drying from 5300 BCE; the authors argue the southward shift of the desert margin helped trigger pharaonic civilisation.",
+   "source": "Kuper & Kropelin 2006, Science, doi:10.1126/science.1130989"
+  },
+  {
+   "fact": "A primary pastoral community emerged in the Egyptian and Sudanese Nile Valley in the fifth millennium BC; its chronology challenges explanations that put climate stress first.",
+   "source": "Wengrow et al. 2014, Antiquity, doi:10.1017/S0003598X00050249"
+  },
+  {
+   "fact": "The Garamantes' oasis towns in Fazzan were the first towns of the central Sahara (trade, not farming alone, called them into being); hundreds of foggaras were used from about 400 BCE to 700 CE, and falling water tables and failing foggaras may have contributed to the decline.",
+   "source": "Mattingly & Sterry 2013, Antiquity, doi:10.1017/S0003598X00049097; Sterry, Mattingly & Wilson 2022, Oriental Institute Seminars 13"
+  },
+  {
+   "fact": "In 1958 Henri Lhote described one giant Round Head figure at Jabbaren as the 'great Martian god'; Le Quellec reads the name as a pleasantry, and ancient astronaut writers later took it literally.",
+   "source": "Le Quellec 2009, Des Martiens au Sahara: chroniques d'archeologie romantique, Actes Sud (new edition 2023, Editions du Detour)"
+  },
+  {
+   "fact": "As the eastern Sahara dried from about 5300 BCE, people were forced to the Nile valley or to ecological refuges, or south into the Sudanese Sahara; settlement lasted longer in the oases and favoured places such as Dakhla, the Nabta and Kiseiba region and the Gilf Kebir.",
+   "source": "Kuper & Kropelin 2006, Science, doi:10.1126/science.1130989; Bubenzer & Riemer 2007, Geoarchaeology, doi:10.1002/gea.20176"
+  },
+  {
+   "fact": "Nabta's own excavators note that the gaps in the circle's gates are a bit too wide, and the gates too close, for precise calendar measurements: the 'calendar circle' may be the wrong name.",
+   "source": "Wendorf & Malville 2001, in Holocene Settlement of the Egyptian Sahara, vol. 1: 489-502"
+  },
+  {
+   "fact": "Brophy proposed that stones inside the circle map Orion's belt, shoulders and head, with dates around 4800 BC and 6270 BC; the excavators reply that his dates are about 1,500 years earlier than the megaliths, whose C-line may not stand where it was set.",
+   "source": "Brophy & Rosen 2005, Mediterranean Archaeology and Archaeometry 5(1); Malville, Schild, Wendorf & Brenmer 2008, African Cultural Astronomy"
+  },
+  {
+   "fact": "Lake Yoa, Chad: a 16 m core, 10,800 years; dry events about 9,300, 8,200 and 6,300 years ago; the second lasted 77 years, 8,229 to 8,152 years before present.",
+   "source": "Sylvestre, Melles et al. 2026, Nature, and the press note of the University of Cologne"
+  },
+  {
+   "fact": "New way to measure how fast plants change: in some places the plant cover dropped about four times faster than the orbit alone would do; abrupt changes were regional and probably the exception; plant types changed faster still.",
+   "source": "Claussen et al. 2026, Climate of the Past 22: 2153-2185"
+  },
+  {
+   "fact": "280 enclosure burials in the Atbai Desert, eastern Sudan, found on satellite pictures (about 20 were known before); 5 to 82 m wide; people, cattle and sheep inside; about 4500 to 2500 BCE.",
+   "source": "Cooper et al. 2026, African Archaeological Review, doi 10.1007/s10437-026-09654-y"
+  },
+  {
+   "fact": "The next summer sunshine maximum of the northern half of the Earth comes in about 10,000 years; nobody can say what greenhouse gases will do to the cycle.",
+   "source": "Live Science, with Kathleen Johnson, UC Irvine"
+  }
+ ],
+ "names": [
+  {
+   "name": "Mega-Chad",
+   "say": "MEG-uh CHAD (in LEX as megachad)"
+  },
+  {
+   "name": "Bodélé",
+   "say": "boh-DAY-lay (in LEX)"
+  },
+  {
+   "name": "Ténéré",
+   "say": "ten-eh-RAY (in LEX)"
+  },
+  {
+   "name": "Niger (the country)",
+   "say": "nee-ZHAIR"
+  },
+  {
+   "name": "Gobero",
+   "say": "go-BAIR-oh (in LEX)"
+  },
+  {
+   "name": "Sereno",
+   "say": "suh-RAY-no (in LEX)"
+  },
+  {
+   "name": "Kiffian",
+   "say": "KIFF-ee-un"
+  },
+  {
+   "name": "Tenerians",
+   "say": "teh-NAIR-ee-unz"
+  },
+  {
+   "name": "Almásy",
+   "say": "AWL-mah-shee (in LEX)"
+  },
+  {
+   "name": "Henri Lhote",
+   "say": "ahn-REE LOAT (Henri in LEX)"
+  },
+  {
+   "name": "Takarkori",
+   "say": "tah-kar-KOR-ee (in LEX)"
+  },
+  {
+   "name": "Nabta Playa",
+   "say": "NAHB-tuh PLY-uh (nabta in LEX)"
+  },
+  {
+   "name": "Orion",
+   "say": "oh-RYE-un"
+  },
+  {
+   "name": "Yoa",
+   "say": "YOH-uh"
+  },
+  {
+   "name": "Mauritania",
+   "say": "mor-ih-TAY-nee-uh"
+  },
+  {
+   "name": "Fezzan",
+   "say": "feh-ZAN (in LEX)"
+  },
+  {
+   "name": "Garamantes",
+   "say": "garra-MAN-teez (in LEX)"
+  },
+  {
+   "name": "foggaras",
+   "say": "FOG-uh-ruz (in LEX)"
+  }
+ ],
+ "say_as": {
+  "László Almásy": "Lahs-loh Ahl-mah-shee",
+  "Almásy": "Ahl-mah-shee",
+  "Gobero": "Goh-beh-roh",
+  "Sereno": "Seh-ray-noh",
+  "Takarkori": "Tah-kar-koh-ree",
+  "Nabta Playa": "Nahb-tah Plah-yah",
+  "Lhote": "Loht",
+  "Henri": "On-ree",
+  "Yoa": "Yoh-ah",
+  "Niger": "Nee-zhair",
+  "Mauritania": "Mor-ih-tay-nee-ah"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Was there really a beach in the Sahara?"
+  },
+  {
+   "chapter": 2,
+   "question": "How can the Earth make a desert green?"
+  },
+  {
+   "chapter": 3,
+   "question": "Who fished in the middle of the Sahara?"
+  },
+  {
+   "chapter": 4,
+   "question": "Are the swimmers of the desert really swimming?"
+  },
+  {
+   "chapter": 5,
+   "question": "Who was the family that nobody knew?"
+  },
+  {
+   "chapter": 6,
+   "question": "When did the Sahara close?"
+  }
+ ],
+ "words": 1607
+}
