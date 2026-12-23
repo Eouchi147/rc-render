@@ -1,0 +1,602 @@
+{
+ "id": "lf-stargate-v2",
+ "code": "23.81",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "What did you see?",
+ "title": "What Is in the Envelope?",
+ "yt_title": "Are You Psychic? Take the Test the CIA Paid For",
+ "hook": "There is a picture in this envelope.",
+ "claim": "Did psychic spies give the United States useful intelligence?",
+ "verdict": "Ruled out",
+ "narrator": "a",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "There is a picture in this envelope. I am not going to show it to you. I want you to see it anyway.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Close your eyes for three seconds. What comes? A colour? A shape? A place? Say it out loud, even if there are people on the bus.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It sounds silly. But for {23|twenty-three} years, the United States paid people to do this for real. The pictures were secret bases. The programme had many names, and the last one was Star Gate. So keep your answer. At the end, we open the envelope.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Guess one: the crane",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "California, {1974|nineteen seventy-four}. A man called Pat Price is looking at some numbers. They are coordinates, a place on the map.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is a Soviet test base, they tell him, about ten thousand kilometres away. He used to be a police chief. Today he is a psychic spy.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That night, he draws a crane. Not the bird. A giant machine, on eight wheels. It is so big, he says, that a person only comes up to the middle of the wheel.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the CIA has photos of that base, from space. They look at his drawing. They look at their photo. There is a crane. A giant one. With eight wheels.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "How do you feel now? A bit cold? So did they. The CIA had started to pay for this in {1972|nineteen seventy-two}, because America had a fear. An army report said that the Soviets were ahead, in reading minds. Nobody wanted to lose that race.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But the man from the CIA wrote down one more thing. Most of what Price saw there was wrong, or nobody could check it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "We remember the crane. Do you remember the rest? No. Nobody does. Now, back to our envelope. I will play too. I feel something tall.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Guess two: the barracks",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Now the army wanted psychic spies too. From {1977|nineteen seventy-seven}, it had a small team at Fort Meade, near Washington. You think of a secret laboratory, with blue lights. It was an old wooden building, and the roof was leaking.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The names were better than the roof. Gondola Wish. Grill Flame. Center Lane. Sun Streak. And then, Star Gate. The job was called remote viewing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "You sit in a quiet room. You get a number, and nothing else. You say what you see, and you draw it. Then somebody writes a report.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there is a famous story. A plane was lost in Africa. Years later, Jimmy Carter, the former president, told it to a magazine.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A woman went into a trance, he said. She wrote down a place on the map. We sent our satellite there, and there was the plane.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Is it true? There is a secret memo from March {1979|nineteen seventy-nine}, maybe about the same plane. It says that the air force found an area like the one that the psychic described, and was checking what looked like a crash.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So, something happened. But how many psychics were asked? How many places were wrong? The story does not say. A good story never does. And me? Now I feel some water.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The clue in the paper",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "So, how do you test a psychic? In California, the scientists had a plan. They put more than a hundred places in envelopes, and they locked them in a safe.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "One team took an envelope and drove to the place. The psychic stayed in the lab, and said what he saw.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then a judge got all the texts, and visited all the places. Which text goes with which place? If it is only luck, the judge will be wrong most of the time.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But the judge was right, again and again. In {1974|nineteen seventy-four}, it was in Nature, one of the most famous science magazines in the world.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Far away, in New Zealand, two psychologists tried it. David Marks and Richard Kammann. They did thirty-five tests, and they got nothing. So they read the old papers, very slowly.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there it was. In one text, somebody talks about yesterday's two targets. In others, there is a date. You can put them in order, and you do not need any magic.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And then it got strange. In their own tests, the texts felt perfect. They stood in the place, and every word was right. Their judge, a professor, was sure.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There was only one problem. He had matched the texts with the wrong places. Hold that thought. And me? I feel that something is moving.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The five pictures",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Later, the lab made a better test. A judge gets your words, and five pictures. Only one is the real one. So, let us play. These are my five.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "One of them is in the envelope, and a computer picked it by luck. A lighthouse. A windmill. A waterfall. A big wheel at the fair. A ship with sails. Which one did you see? Choose now. One, two, three.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now look at my three guesses. Something tall. Some water. Something that moves. The lighthouse is tall. The windmill turns. The waterfall? Tall, wet, and it never stops.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The wheel, by the river. The ship, on the sea. All five! I am a genius. Or my words are so big that everything fits inside.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "I must be honest. We chose these five to be alike. In the real lab, they tried to make them different.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But this is the trap that got the professor. When we want a match, we find a match. It has a name. Subjective validation. Horoscopes work like this, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there is one more thing. With five pictures, luck is right one time in five. So, if a thousand of you are playing, about two hundred will be right.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Some of you will feel something on your neck, and you will write a comment. And the other eight hundred? They will just go and make a sandwich.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The customers",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "In {1995|nineteen ninety-five}, the Cold War was over, and somebody asked a very normal question. Does it work? The CIA paid for a review, and two experts read everything from the lab.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "One was Jessica Utts, who works with statistics. One was Ray Hyman, a psychologist who did not believe in it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The surprise is that they agreed on something. The good scores were too many to be just luck. And then they stopped agreeing. For Utts, it was real.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "For Hyman, it was too early to say. Other labs had not done it again. It could be the test, and not the mind.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But a spy has customers. So somebody asked the customers. You got a psychic report. Did it help?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And they said that some of the big things were right. It is near water. There are buildings. But a spy needs a street, a day, a name.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The review found two words for the reports. Vague, and ambiguous. In twenty-three years, for about twenty million dollars, no report had ever been used to guide an operation. Not one. That year, they closed the door.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The people from the team did not agree, and some of them went on to teach it. Would you like to see the files? They are free, on the website of the CIA.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Twenty-five million guesses",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "So, is it over? No. In {2023|twenty twenty-three}, two researchers put thirty-six studies together, and the scores were better than luck. But one of them also works with a group for remote viewing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And if a bad test goes in, a bad number comes out. What we need is something very big, and very boring.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And we have it. In {2005|two thousand and five}, an institute put a game on the internet. Five pictures. The computer picks one. You feel, and you click. More than sixty thousand people played.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They made more than twenty-five million guesses. This institute studies the powers of the mind, and it has an open mind too. In {2026|twenty twenty-six}, they told us what they found.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Luck gives you twenty out of a hundred. They got twenty point one. And how many people passed the strict test? They looked at more than forty-six thousand players. The answer is zero.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But look at the very short games. People who played one, two, or three times, and then stopped, had better scores. Why? Nobody is sure yet. But think about it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "When do you stop? When you are winning. Then you tell your friends. If you stop when you are right, you are always right. Is the envelope getting warm?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "It is time. You have your picture. I have my three words. A computer picked this one, before we wrote the film. Let us open it. The lighthouse!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "If you saw it, write it down there. I will be a little bit afraid of you. If you did not, write that too. We need you more.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now the results. Did America pay for psychic spies? Yes. Established. Did they give good information to the army and the CIA? Ruled out, and their own review said it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The scores from the lab, better than luck? Mixed record. Sometimes they are there. When the test is big and strict, they get very small.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And a real power of the mind, that can see across the world? Awaiting discovery. What would change our minds? One simple thing. The rules are written before.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Nobody in the room knows the answer. And then a lab that does not believe in it gets the same score, again and again.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Pat Price drew a crane, and it was there. That is true, and it is still beautiful. But the envelope teaches you a small, useful thing. When somebody is right, clap. And then ask one question. How many times were you wrong? Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "America paid for psychic spies",
+   "grade": "Established"
+  },
+  {
+   "claim": "Useful for spying",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "Lab scores better than luck",
+   "grade": "Mixed record"
+  },
+  {
+   "claim": "A mind that sees far away",
+   "grade": "Awaiting discovery"
+  }
+ ],
+ "comment_prompt": "What did you see before we opened the envelope? Be honest, the misses count too.",
+ "description": "There is a picture in this envelope, and we want you to see it without opening it. It sounds silly, but from 1972 to 1995 the United States paid people to do this for real, for about 20 million dollars. A giant crane, a lost plane, five pictures, and more than 25 million guesses. At the end, we open the envelope.\n\n{chapters}\n\nThe verdicts\nThe United States paid for psychic spies: Established\nPsychic spies gave useful intelligence: Ruled out\nLab scores better than luck: Mixed record\nA mind that can see across the world: Awaiting discovery\n\nWhat would change our minds: rules written before the test, nobody in the room who knows the answer, and the same score again in a lab that does not believe in it.\n\nHow we did it: a computer picked one of the five pictures at random before the film was written.\n\nSources\nWahbeh et al. 2026, doi:10.23793/zfa.2026.146\nTressoldi, P. & Katz, D. 2023, Remote Viewing, a 1974-2022 Systematic Review and Meta-Analysis, Journal of Scientific Exploration 37\nEscola-Gascon et al. 2023, doi:10.1002/brb3.3026\nHylton, W. S. 2005, interview with Jimmy Carter, GQ\nUS Air Force memo, 28 March 1979, Star Gate archive\nMumford, M. D., Rose, A. M. & Goslin, D. A. 1995, An Evaluation of Remote Viewing\nUtts, J. 1996, An Assessment of the Evidence for Psychic Functioning, Journal of Scientific Exploration 10\nHyman, R. 1996, Evaluation of a Program on Anomalous Mental Phenomena, Journal of Scientific Exploration 10\nMay, E. C. 1996, The American Institutes for Research Review of the Department of Defense's STAR GATE Program\nTarg, R. 1996, Remote Viewing at Stanford Research Institute in the 1970s\nKress, K. A. 1977, Parapsychology in Intelligence\nTarg et al. 1974, doi:10.1038/251602a0\nPuthoff et al. 1976, doi:10.1109/PROC.1976.10113\nMarks et al. 1978, doi:10.1038/274680a0\nTart et al. 1980, doi:10.1038/284191a0\nMarks et al. 1986, doi:10.1038/319444a0\nMarks, D. & Kammann, R. 1980, The Psychology of the Psychic, Prometheus Books\nLaMothe, J. D. 1972, Controlled Offensive Behavior\nCentral Intelligence Agency 2017, CIA Posts More Than 12 Million Pages of CREST Records Online, press release, 17 January 2017\nFederation of American Scientists",
+ "caption": "There is a picture in this envelope. Close your eyes for three seconds: what do you see? From 1972 to 1995, the United States paid people to do this for real, and called them remote viewers. One drew a giant crane at a secret Soviet base, and it was there. So, did it work? Play along, and we open the envelope at the end. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#StarGate #RemoteViewing #PsychicTest #ColdWar #Declassified #WeighItYourself",
+ "sources": [
+  "Wahbeh, H., Kriegsman, M., Glick, B., Delorme, A. & Radin, D. 2026, Probing Top Performers in a Forced-Choice Clairvoyant Task, Journal of Anomalistics 26(1), 146-177, doi:10.23793/zfa.2026.146",
+  "Tressoldi, P. & Katz, D. 2023, Remote Viewing, a 1974-2022 Systematic Review and Meta-Analysis, Journal of Scientific Exploration 37(3)",
+  "Escola-Gascon, A. et al. 2023, Follow-up on the US Central Intelligence Agency remote viewing experiments, Brain and Behavior, doi:10.1002/brb3.3026",
+  "Hylton, W. S. 2005, interview with Jimmy Carter, GQ (the psychic and the lost plane)",
+  "US Air Force memo, 28 March 1979, Star Gate archive (the possible crash site)",
+  "Mumford, M. D., Rose, A. M. & Goslin, D. A. 1995, An Evaluation of Remote Viewing: Research and Applications, American Institutes for Research, 29 September 1995 (CIA CREST document CIA-RDP96-00791R000200180006-4)",
+  "Utts, J. 1996, An Assessment of the Evidence for Psychic Functioning, Journal of Scientific Exploration 10(1): 3-30 (also in the AIR report, 1995)",
+  "Hyman, R. 1996, Evaluation of a Program on Anomalous Mental Phenomena, Journal of Scientific Exploration 10(1): 31-58",
+  "May, E. C. 1996, The American Institutes for Research Review of the Department of Defense's STAR GATE Program: A Commentary, Journal of Scientific Exploration 10(1): 89-107",
+  "Targ, R. 1996, Remote Viewing at Stanford Research Institute in the 1970s: A Memoir, Journal of Scientific Exploration 10(1): 77-88",
+  "Kress, K. A. 1977, Parapsychology in Intelligence: A Personal Review and Conclusions, Studies in Intelligence (CIA), Winter 1977 (released 1996); reprinted in Journal of Scientific Exploration 13(1): 69-85, 1999",
+  "Targ, R. & Puthoff, H. 1974, Information transmission under conditions of sensory shielding, Nature 251(5476): 602-607, doi:10.1038/251602a0",
+  "Puthoff, H. E. & Targ, R. 1976, A perceptual channel for information transfer over kilometer distances: historical perspective and recent research, Proceedings of the IEEE 64(3): 329-354, doi:10.1109/PROC.1976.10113 (copy in CIA CREST, CIA-RDP96-00787R000700070001-9)",
+  "Marks, D. & Kammann, R. 1978, Information transmission in remote viewing experiments, Nature 274(5672): 680-681, doi:10.1038/274680a0",
+  "Tart, C. T., Puthoff, H. E. & Targ, R. 1980, Information transmission in remote viewing experiments, Nature 284(5752): 191, doi:10.1038/284191a0",
+  "Marks, D. & Scott, C. 1986, Remote viewing exposed, Nature 319(6053): 444, doi:10.1038/319444a0",
+  "Marks, D. & Kammann, R. 1980, The Psychology of the Psychic, Prometheus Books (as summarised by Hyman 1996, pp. 53-54, who cites it as 1981)",
+  "LaMothe, J. D. 1972, Controlled Offensive Behavior: USSR (U), report ST-CS-01-169-72, Medical Intelligence Office, Office of the Surgeon General, Department of the Army, approved by the Defense Intelligence Agency, July 1972 (CIA CREST CIA-RDP96-00787R000100120001-9)",
+  "Central Intelligence Agency 2017, CIA Posts More Than 12 Million Pages of CREST Records Online, press release, 17 January 2017",
+  "Federation of American Scientists (J. Pike), Star Gate [Controlled Remote Viewing] (programme history: GONDOLA WISH 1977, GRILL FLAME 1978, CENTER LANE 1983, SUN STREAK 1985, STAR GATE 1991; cost about $20 million)"
+ ],
+ "facts": [
+  {
+   "fact": "In July 1972 a US Army report prepared by the Medical Intelligence Office of the Surgeon General and approved by the DIA, 'Controlled Offensive Behavior: USSR' (ST-CS-01-169-72, Capt. John D. LaMothe), reviewed Soviet research on telepathy and psychokinesis ('mind over matter (PK)') and concluded: 'Based on their \"head start\" and financial support, it could be concluded that Soviet knowledge in this field is superior to that of the US.'",
+   "source": "LaMothe 1972, CIA CREST CIA-RDP96-00787R000100120001-9 (OCR read on archive.org)"
+  },
+  {
+   "fact": "Russell Targ joined SRI's Electronics and Bioengineering Laboratory in 1972 in a programme founded by Harold Puthoff; both were laser physicists (a DIA briefing calls them 'two laser physicists').",
+   "source": "Wikipedia, Russell Targ (citing SRI records); DIA, Project Sun Streak briefing (National Security Archive, DIA-21)"
+  },
+  {
+   "fact": "Ingo Swann (1933-2013) was a New York artist; on 6 June 1972 he was taken to a superconducting shielded magnetometer at Stanford; Puthoff reported the trace's oscillation doubling, the physicist in charge (Hebard) gave a different account and the instrument was found to be malfunctioning the next day; the test was not repeated.",
+   "source": "Wikipedia, Ingo Swann; Kress 1977 ('when the subject placed his attention on the interior of the magnetometer, the output signal was visibly disturbed')"
+  },
+  {
+   "fact": "In August 1972 the CIA's Office of Technical Service contracted a demonstration with the same man; 'the subject was asked to describe objects hidden out of sight by the CIA personnel. The subject did well.' The OTS director then 'approved another $2,500 work order', and 'The Office of Technical Service funded a $50,000 expanded effort in parapsychology' (Kress was Project Officer by October 1972).",
+   "source": "Kress 1977/1999, JSE 13(1): 69-85"
+  },
+  {
+   "fact": "Targ and Puthoff's Nature paper (18 October 1974) presented 'results of experiments suggesting the existence of one or more perceptual modalities through which individuals obtain information about their environment, although this information is not presented to any known sense.'",
+   "source": "Targ & Puthoff 1974, Nature 251: 602-607, doi:10.1038/251602a0 (abstract)"
+  },
+  {
+   "fact": "Swann is commonly credited with proposing coordinate remote viewing: a viewer is given nothing but a location's geographical coordinates; in 1983 he was contracted to train Army viewers.",
+   "source": "Wikipedia, Ingo Swann"
+  },
+  {
+   "fact": "On 10 July 1974 a contract monitor brought SRI a new task; Pat Price (who had been 'the police commissioner in Burbank, California', in Targ's words) 'was given only the geographic coordinates, a world atlas map marked with the approximate location of URDF-3, and told it was a Soviet RD&E test site. Overnight, he produced the drawing.' He called it a 'damned big crane' because a person walking by 'only came up to the axles on the wheels'. 'Two analysts, a photo interpreter at IAS and a nuclear analyst at Los Alamos Scientific Laboratories agreed that Price's description of the crane was accurate'; the CIA's own drawing was 'based on satellite photography', and 'both cranes have eight wheels'.",
+   "source": "Kress 1977/1999 (text and captions of Figs. 2a, 2b); Targ 1996, JSE 10(1): 77-88"
+  },
+  {
+   "fact": "Kress on the same test: 'In general, most of Price's data were wrong or could not be evaluated. He did, nevertheless, produce some amazing descriptions, like buildings then under construction, spherical tank sections, and the crane.'",
+   "source": "Kress 1977/1999"
+  },
+  {
+   "fact": "Menlo Park to the Semipalatinsk test site is about 10,000 km on a great circle (computed: 37.46 N, 122.17 W to 50.1 N, 78.4 E gives 10,075 km; to Semey city 10,001 km).",
+   "source": "computed (haversine, R = 6371 km)"
+  },
+  {
+   "fact": "The Army began GONDOLA WISH in 1977; GRILL FLAME followed in mid-1978 at Fort Meade, Maryland; it became the INSCOM CENTER LANE Project in 1983, SUN STREAK under the DIA in late 1985, and STAR GATE in 1991; the whole effort cost about $20 million. The CIA's CREST collection lists the aliases SCANATE, GONDOLA WISH, DRAGOON ABSORB, GRILL FLAME, CENTER LANE and SUN STREAK.",
+   "source": "FAS, Star Gate [Controlled Remote Viewing]; Wikipedia, Stargate Project (U.S. Army unit); CIA CREST collection description (archive.org mirror)"
+  },
+  {
+   "fact": "AIR 1995: 'CIA's program began in 1972, but was discontinued in 1977. DIA's direct involvement began about 1985 and has continued up to the time of this review.'",
+   "source": "Mumford, Rose & Goslin 1995 (OCR of CREST CIA-RDP96-00791R000200180006-4)"
+  },
+  {
+   "fact": "Joseph McMoneagle (born 1946), an Army intelligence soldier, joined the unit in 1978 and became known as 'Remote Viewer No. 1'; he left the Army in 1984; in December 1995 he publicly defended the programme.",
+   "source": "Wikipedia, Joseph McMoneagle (citing his memoir, 'remote viewer 001'); Weeks 1995, The Washington Post (headline)"
+  },
+  {
+   "fact": "In the lab (Utts' description in the AIR report): 'a viewer attempts to draw or describe (or both) a target location, photograph, object or short video segment'; 'Sometimes the viewer is assisted by a monitor who asks the viewer questions; of course in such cases the monitor is blind to the answer as well'; 'a judge who is blind to the true target , is shown the response and five potential targets, one of which is the correct answer and the other four of which are decoys'.",
+   "source": "Utts 1995/1996, in Mumford et al. 1995 and JSE 10(1): 3-30"
+  },
+  {
+   "fact": "SRI's local-target protocol (1976): 'The target pool consisted of more than 100 target locations'; 'The target locations were printed on cards sealed in envelopes and kept in the SRI Division office safe'; a 'demarcation team' travelled to the site (30 min allotted for travel, then 15 min at the site) while the subject was 'closeted with an experimenter at SRI'; independent judges visited the sites and ranked the transcripts blind; 'all data are included unedited in the data package to be judged'. The results were reported as highly significant.",
+   "source": "Puthoff & Targ 1976, Proc. IEEE 64(3): 329-354 (CREST copy CIA-RDP96-00787R000700070001-9)"
+  },
+  {
+   "fact": "Marks and Kammann (Department of Psychology, University of Otago, Dunedin, New Zealand), Nature 17 August 1978: 'We have carried out duplicate experiments, but our results do not verify their conclusions'; they found that the unedited SRI transcripts given to the judges held cues to the order of the sessions (dates, references to previous targets), which allowed matching to the list of sites in the order visited.",
+   "source": "Marks & Kammann 1978, Nature 274: 680-681, doi:10.1038/274680a0 (abstract, affiliation); Wikipedia, Remote viewing and David Marks (psychologist); Utts 1996 ('some successful matching could be attained just from cues contained in the transcripts ,, like when a subject mentioned in one session what the target had been in the previous session')"
+  },
+  {
+   "fact": "Tart, Puthoff and Targ (1980) reported that a rejudging of transcripts with the cues edited out still gave an above-chance result; Marks and Scott (1986) answered that cues had not been adequately removed.",
+   "source": "Tart, Puthoff & Targ 1980, Nature 284: 191, doi:10.1038/284191a0; Marks & Scott 1986, Nature 319: 444, doi:10.1038/319444a0 (as quoted by Wikipedia, Remote viewing)"
+  },
+  {
+   "fact": "In Marks and Kammann's own replication, after each session the experimenters and viewer visited the site and the details 'appeared to match specific objects in the target site with uncanny accuracy'; their judge, 'a distinguished professor', was convinced; but 'the judge had matched the verbal protocols to the wrong target sites'.",
+   "source": "Hyman 1996, JSE 10(1): 31-58, pp. 53-54, summarising Marks & Kammann (The Psychology of the Psychic)"
+  },
+  {
+   "fact": "Hyman: 'Unfortunately, all the so-called prima facie evidence put before us is tainted by subjective validation.'",
+   "source": "Hyman 1996, JSE 10(1): 31-58"
+  },
+  {
+   "fact": "AIR's brief: 'At the request of Congress, the Central Intelligence Agency (CIA) is considering assuming responsibility for this remote viewing program'; 'In June of 1995, CIA's Office of Research and Development (ORD) contracted with AIR for this external review'. The report is dated 29 September 1995; its expert reviewers were Jessica Utts (Division of Statistics, University of California, Davis) and Ray Hyman (Department of Psychology, University of Oregon).",
+   "source": "Mumford, Rose & Goslin 1995; Utts 1996; Hyman 1996 (author lines)"
+  },
+  {
+   "fact": "Utts: 'Using the standards applied to any other area of science, it is concluded that psychic functioning has been well established' (SRI remote viewing effect size 0.209 over 770 sessions; SAIC 0.230 over 455 sessions). Hyman: 'We agree that the effect sizes reported in the SAIC experiments are too large and consistent to be dismissed as statistical flukes'; 'My report argues that Professor Utts' conclusion is premature, to say the least'; 'Promising findings did not have the opportunity of being replicated in other laboratories.'",
+   "source": "Utts 1996 (abstract and tables); Hyman 1996"
+  },
+  {
+   "fact": "AIR's conclusion on the lab: 'A statistically significant laboratory effect has been demonstrated in the sense that hits occur more often than chance. It is unclear whether the observed effects can unambiguously be attributed to the paranormal ability of the remote viewers as opposed to characteristics of the judges or of the target or some other characteristic of the methods used.'",
+   "source": "Mumford, Rose & Goslin 1995, executive summary"
+  },
+  {
+   "fact": "AIR on operations: 'The end users indicated that, although some accuracy was observed with regard to broad background characteristics, the remote viewing reports failed to produce the concrete, specific information valued in intelligence gathering.' 'In no case had the information provided ever been used to guide intelligence operations. Thus, remote viewing failed to produce actionable intelligence.' 'Most importantly, the information provided by remote viewing is vague and ambiguous, making it difficult, if not impossible, for the technique to yield information of sufficient quality and accuracy for actionable intelligence.'",
+   "source": "Mumford, Rose & Goslin 1995"
+  },
+  {
+   "fact": "AIR interviewed 'seven representatives of end-user groups, three remote viewers, and the incumbent Program Manager'; operations 'continued until the Spring of 1995, when the program was suspended'. (The Short: the unit was down to three people; Time, 11 December 1995: three full-time psychics.)",
+   "source": "Mumford, Rose & Goslin 1995; the Short stargate-psychic; Wikipedia citing Waller 1995, Time"
+  },
+  {
+   "fact": "Edwin May objected that AIR 'were only going to examine the last set of AC operations from the 24-year program. I and they knew that these cases were not representative of the program at large.' FAS: May oversaw 70% of the contractor budget and 85% of the data in the SAIC phase (from 1991).",
+   "source": "May 1996, JSE 10(1): 89-107; FAS, Star Gate"
+  },
+  {
+   "fact": "On 17 January 2017 the CIA put about 930,000 CREST documents, 'more than 12 million pages', online in its Electronic Reading Room; the release names 'special collections such as STAR GATE remote viewing program files'.",
+   "source": "CIA press release, 17 January 2017"
+  },
+  {
+   "fact": "People who worked on the programme reported operational successes, among them locating a Soviet submarine and a crashed Soviet plane in Africa; these accounts come from participants and are not confirmed by the AIR review.",
+   "source": "FAS, Star Gate [Controlled Remote Viewing] ('Reported successes included locating a Soviet submarine , and tracking a crashed Tu-95 bomber in Africa'); Wikipedia, Stargate Project (U.S. Army unit) (the lost Soviet plane, 1976, and the submarine, 1979, as claims)"
+  },
+  {
+   "fact": "The Fort Meade unit was small (about 15 to 20 people) and was run out of 'an old, leaky wooden barracks' (buildings 2560 and 2561).",
+   "source": "Wikipedia, Stargate Project (U.S. Army unit); FAS, Star Gate"
+  },
+  {
+   "fact": "AIR: 'Starting in 1994, members of the agencies receiving the viewing reports were formally asked to evaluate their accuracy and value'; 'For all of the operational tasks conducted during 1994, representatives from the requesting agencies were asked to provide two summary judgments: one with respect to the accuracy of the remote viewing, and the second of the actual or potential value of the information provided.' 'In 1995, the CIA declassified its past parapsychology program efforts.'",
+   "source": "Mumford, Rose & Goslin 1995"
+  },
+  {
+   "fact": "By the convention Utts cites ('an effect size of 0.2 as small, 0.5 as medium and 0.8 as large'), the lab effect sizes (about 0.21 at SRI over 770 sessions and 0.23 at SAIC over 455 sessions, 1,225 in all) are small.",
+   "source": "Utts 1996 (in the AIR report and JSE 10(1): 3-30)"
+  },
+  {
+   "fact": "The review covered both questions in its title, 'Research and Applications': the laboratory research (judged by Utts and Hyman) and the operational use (end users, viewers and the programme manager interviewed).",
+   "source": "Mumford, Rose & Goslin 1995"
+  },
+  {
+   "fact": "25,457,187 trials from 62,296 users after cleaning (8 April 2005 to 29 December 2018), five choices, chance 0.20; in the 75 percent sample (46,722 users) the hit rate was 0.201; no users survived the preregistered FDR correction; runs ending at 5, 10, 25 or 100 trials matched chance; optionally stopped runs of 1 to 3 trials were above chance.",
+   "source": "Wahbeh et al. 2026, Journal of Anomalistics 26(1)"
+  },
+  {
+   "fact": "36 studies, 40 effect sizes, hits 19.3 percent above chance; second author affiliated with the International Remote Viewing Association.",
+   "source": "Tressoldi and Katz 2023"
+  },
+  {
+   "fact": "Memo of 28 March 1979: the Air Force has located an area corresponding to that described by the sensitive and is investigating what appears to be a crash site.",
+   "source": "Star Gate archive, quoted by ersby.blogspot.com, 13 October 2019"
+  },
+  {
+   "fact": "Carter: she went into a trance and wrote down latitudes and longitudes; we sent our satellite over that latitude and longitude, and there was the plane.",
+   "source": "GQ interview, December 2005, as reprinted"
+  },
+  {
+   "fact": "Marks and Kammann: 35 studies, no replication; transcripts held dates and a reference to yesterday's two targets.",
+   "source": "Marks and Kammann 1978, 1980; Wikipedia, Remote viewing"
+  },
+  {
+   "fact": "The five pictures are our own drawings. The target was picked at random by a computer (Python secrets.choice) before the script was written.",
+   "source": "this film"
+  }
+ ],
+ "names": [
+  {
+   "name": "Stargate / Star Gate",
+   "say": "STAR-gate (plain English)"
+  },
+  {
+   "name": "Russell Targ",
+   "say": "RUSS-ul TARG"
+  },
+  {
+   "name": "Harold Puthoff",
+   "say": "HAIR-uld PUT-hoff (Hal Puthoff); unsure: some say POOT-hoff, please check against an interview recording"
+  },
+  {
+   "name": "Ingo Swann",
+   "say": "ING-goh SWON"
+  },
+  {
+   "name": "Pat Price",
+   "say": "plain English"
+  },
+  {
+   "name": "Burbank",
+   "say": "BUR-bank"
+  },
+  {
+   "name": "Joseph McMoneagle",
+   "say": "JOH-zef mak-MON-ih-gul (Irish surname, like McMonagle); unsure: please check against an interview recording"
+  },
+  {
+   "name": "Fort Meade",
+   "say": "fort MEED"
+  },
+  {
+   "name": "Maryland",
+   "say": "MAIR-ih-lund"
+  },
+  {
+   "name": "Gondola Wish",
+   "say": "GON-duh-luh WISH (gondola is in LEX)"
+  },
+  {
+   "name": "Grill Flame, Center Lane, Sun Streak",
+   "say": "plain English"
+  },
+  {
+   "name": "Jessica Utts",
+   "say": "JESS-ih-kuh UTTS"
+  },
+  {
+   "name": "Ray Hyman",
+   "say": "RAY HY-mun"
+  },
+  {
+   "name": "David Marks",
+   "say": "plain English"
+  },
+  {
+   "name": "Richard Kammann",
+   "say": "RICH-erd KAM-un"
+  },
+  {
+   "name": "Edwin May",
+   "say": "ED-win MAY"
+  },
+  {
+   "name": "telepathy",
+   "say": "tuh-LEP-uh-thee"
+  },
+  {
+   "name": "magnetometer",
+   "say": "mag-nuh-TOM-ih-ter"
+  },
+  {
+   "name": "Pentagon",
+   "say": "PEN-tuh-gon (in LEX)"
+  },
+  {
+   "name": "Defense Intelligence Agency",
+   "say": "plain English"
+  },
+  {
+   "name": "Stanford Research Institute",
+   "say": "STAN-ferd"
+  },
+  {
+   "name": "American Institutes for Research",
+   "say": "plain English"
+  }
+ ],
+ "say_as": {
+  "Meade": "Meed",
+  "Kammann": "Kam-man",
+  "Utts": "Uts"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Did a psychic draw a secret Soviet crane?"
+  },
+  {
+   "chapter": 2,
+   "question": "Who found the lost plane in Africa?"
+  },
+  {
+   "chapter": 3,
+   "question": "What was the clue in the paper?"
+  },
+  {
+   "chapter": 4,
+   "question": "Which picture did you see?"
+  },
+  {
+   "chapter": 5,
+   "question": "Did psychic spies help the CIA?"
+  },
+  {
+   "chapter": 6,
+   "question": "What happened after 25 million guesses?"
+  }
+ ],
+ "words": 1608
+}
