@@ -1,0 +1,597 @@
+{
+ "id": "lf-carthage-v2",
+ "code": "23.78",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Which mistake did you believe?",
+ "title": "Carthage: A Few Corrections",
+ "yt_title": "Did Rome Really Salt Carthage? A Few Corrections",
+ "hook": "Carthage has read its obituary.",
+ "claim": "Did Rome put salt on the fields of Carthage?",
+ "verdict": "Ruled out",
+ "narrator": "a",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "The phone rings at a newspaper, at the desk where people complain. The caller is a city. She says, my name is Carthage. I died in {146|one forty-six} BCE, and I have just read my obituary. It is full of mistakes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "You say that Rome covered my fields with salt. You say that I began with the skin of one cow.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And you say that I burned my own children. I would like some corrections, please. So, we took out a red pen. And we checked every line.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The salt",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Correction number one. We said that Rome covered the fields of Carthage with salt, so that nothing would ever grow again. Everybody knows it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is in books, in films, and in lessons at school. So where does it come from? You ask the people who were there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Polybius was there. He stood next to the Roman general and watched the city burn. No salt. Appian wrote the longest story of the end. Fire, ruins, a ban on living there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "No salt. One Roman lawyer talks about a plough, pulled across the city, to end its life in law. But in every ancient text that we have, there is not one grain of salt.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now, follow the salt back in time. In {1930|nineteen thirty}, it is in a famous history book from Cambridge. In {1299|twelve ninety-nine}, a pope destroys a town near Rome, and he puts salt on it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He says that he follows the old example of Carthage. And in {2026|twenty twenty-six}, a historian found it even earlier, in North Africa itself. A writer called al-Bakri knew a local story with salt in it, about a thousand years ago.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is very old. But it is still about twelve hundred years after the fire. In {1986|nineteen eighty-six}, one historian wrote the perfect title for all this.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "To be taken with a pinch of salt. We are sorry for the mistake. And so are the vegetables.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The skin of one cow",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Correction number two. We said that a queen called Dido came here from Tyre, in what is now Lebanon. She asked for some land. Only as much as the skin of one cow can cover.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then she cut the skin into very thin strips, and she put them around a whole hill. The hill was called Byrsa. And in Greek, byrsa means the skin of a cow.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is a lovely story. But listen to it again. It is a joke, and the joke only works in Greek. Dido did not speak Greek. So it was probably a Greek who made it up.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But the date is a surprise. Greek writers said {814|eight fourteen} BCE. And when scientists dated the oldest animal bones from the city, they came very close to that.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there is a bigger correction. We always said that the people of Carthage came from Tyre. In {2025|twenty twenty-five}, scientists read the DNA of about two hundred people, from the old homeland, from Carthage, and from its sister cities.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The people of Carthage spoke the language of Tyre, and they prayed to its gods. But almost none of them had family from there. Their family lines came from Sicily, from Greece, and from North Africa.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "One person in Sicily and one person in Tunisia were even distant cousins, with the sea between them. There is one catch.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The very first settlers burned their dead, so their DNA is gone. But the city that Rome fought was not one people. It was a port.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Ten ships and a fig",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Correction number three. We said that Carthage was weak and quiet when Rome came back. The peace treaty was very clear. After Hannibal lost his war, Carthage could keep ten warships. Ten. So let us walk down to the harbour, and count.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is a perfect circle, more than three hundred metres wide, with an island in the middle. Around it, there were garages for ships. Archaeologists counted about {170|one hundred and seventy}.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is a lot of garages for ten ships. And it seems that they built it in the last fifty years of the city, so after the treaty. Maybe Rome had a reason to worry.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In Rome, an old senator called Cato worried every single day. One morning, he dropped a fresh fig on the floor of the senate.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He said, this grew in Carthage, and it was picked three days ago. That is how close they are! Then he said his famous line. Carthago delenda est. Carthage must be destroyed.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "One more correction, please. No ancient writer gives us those three words. They tell us what he wanted, but each of them says it in a different way. The short version came much later. It just sounds better on a T-shirt.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The fire",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Now, a part of the obituary that needs no correction. In {149|one forty-nine} BCE, the Roman army arrived. Carthage closed its gates, and it held out for almost three years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then the soldiers broke in. They fought for six days and six nights, up three streets, from house to house, and the houses were six floors high.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "About {50,000|fifty thousand} people came out alive. They were sold as slaves. And the Roman general, Scipio, looked at the fire and cried. He was thinking about Troy, and he was thinking about Rome. One day, this will happen to us too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Archaeologists found that day again. On the hill, a French team opened a whole street of houses. There were shops, and water tanks under the floors.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And on top of it all, there was a thick, black layer of burned things. The fire is still there. It is the salt that is missing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And why did the houses survive? Because Rome buried them. About a hundred years later, the Romans cut off the top of the hill, to build their own city there. All the earth fell on the old street, and kept it safe.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The children",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Correction number four. For this one, we put down the red pen, because we do not know what to write. Near the old harbour, there is a quiet garden, full of small stones.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Under the stones, there are thousands of little jars. In the jars are the burned bones of babies, and sometimes of a lamb. People brought them here for six hundred years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Greek and Roman writers said that Carthage gave its children to its gods. They were often enemies, so we should be careful. But look at the stones.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They do not give us the name of a child. They give the name of the parent, and they say thank you. The god heard my voice. That is what you write when you keep a promise.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then ask the bones. One team looked at the teeth. They say that many of these babies died before birth, or just after it, as they did everywhere in the ancient world.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Another team looked at the same jars. They say no, too many of them died at the same age, about five weeks old. A burned bone can tell you when. It cannot tell you why.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Since {2017|twenty seventeen}, a new team has found hundreds of jars here, layer by layer. In {2025|twenty twenty-five}, they also found the face of a woman, in white marble. Somebody gave it to the gods, about two thousand three hundred years ago.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the answer may still come. Until then, we can only correct one word. We wrote that we know. We do not know. But every jar was carried here by somebody.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "She is not dead",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "And now, the biggest mistake of all. We said that Carthage died. But only {24|twenty-four} years after the fire, Rome wanted to send six thousand farmers there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Would you do that with salt in the ground? Later, a new Carthage grew on the old one. It became one of the biggest cities in the Roman world, and its fields sent bread to Rome.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Her letters helped too. In the hills of Tunisia, there was a tomb for a prince of Numidia. Almost the same words were on it twice.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Once in the letters of Carthage, and once in the letters of the people who lived there first. So we could read the second one with the help of the first. Children of that alphabet are still in use in North Africa today.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the war? In {1985|nineteen eighty-five}, the mayor of Rome and the mayor of Carthage signed a treaty of peace and friendship. That was more than two thousand one hundred years late, but it was signed.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Because yes, Carthage has a mayor. It is a town by the sea, next to Tunis, and it has six train stations. Next stop, Carthage Hannibal.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, here is the page with the corrections. Did Rome burn Carthage, and forbid anyone to live there? Established. Did Rome put salt on the ground? Ruled out. We looked, and no ancient writer has it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Was the city started around {800|eight hundred} BCE? Strong evidence. The queen and the skin of the cow are a story. Did the people come from many shores?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Strong evidence, from their own DNA. And were the children killed for the gods? Open question. The stones say one thing, and the bones say two.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? One Roman text with salt in it. And for the children, two teams that open the same new jars, and use the same method.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The phone rings again. It is Carthage. She says thank you. And then she asks, how many people read the first story, and how many will read the correction?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "You can help her with that. And if you find a mistake in our story, call us. Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Rome burned and banned it",
+   "grade": "Established"
+  },
+  {
+   "claim": "Salt on the fields",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "A city from around 800 BCE",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "A people from many shores",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "Children killed for the gods",
+   "grade": "Open question"
+  }
+ ],
+ "comment_prompt": "Did your teacher tell you about the salt? Tell us where you first heard it: school, a book, a film or a game?",
+ "description": "The phone rings at the corrections desk of a newspaper. The caller is a city. She is Carthage, she died in 146 BCE, and she has just read her obituary: it is full of mistakes. So we take out the red pen and check every line: the salt on the fields, the skin of one cow, the ten warships, the fire, and the hardest question of all, the children. For that one we put the pen down.\n\n{chapters}\n\nThe verdicts\nRome burned Carthage and forbade anyone to live there: Established\nRome covered the fields with salt: Ruled out (no ancient writer mentions it)\nA city begun around 800 BCE: Strong evidence\nA people from many shores: Strong evidence (DNA, 2025)\nChildren killed for the gods: Open question\n\nWhat would change our minds: one Roman text with salt in it, and two teams that open the same new jars with the same method.\n\nSources\nDuday, H., Ben Jerbania, I. et al. 2025, New archaeological and bio-archaeological research in the sanctuary of Tanit and Baal Hammon in Carthage, ARYS 23, 417-469\nInstitut National du Patrimoine, Tunisia, November 2025\nAppian, The Punic Wars 127 to 135\nPlutarch, Life of Cato the Elder 27, and Pliny, Natural History 15.74\nAramco World, May 1985, Delenda est Carthago\nJustin, Epitome 18.5\nDocter, R. F., Chelbi, F., Maraoui Telmini, B., Nijboer, A. J., van der Plicht, J. et al. 2008, New radiocarbon dates from Carthage\nRidley 1986, doi:10.1086/366973\nStevens 1988, doi:10.1086/367078\nVisona 1988, doi:10.1086/367079\nSaladin 2026, doi:10.1086/739931\nHurst, H. & Stager, L. E. 1978, A metropolitan landscape\nHurst, H. 1994, Excavations at Carthage\nStager, L. E. & Wolff, S. R. 1984, Child sacrifice at Carthage\nSchwartz et al. 2010, doi:10.1371/journal.pone.0009177\nSmith et al. 2011, doi:10.1017/S0003598X00068368\nSchwartz et al. 2012, doi:10.1017/S0003598X00047888\nSmith et al. 2013, doi:10.1017/S0003598X00049954\nXella et al. 2013, doi:10.1017/S0003598X00049966\nSchwartz et al. 2017, doi:10.15184/aqy.2016.270\nAmadasi Guzzo, M. G. & Zamora Lopez, J. A. 2013, The epigraphy of the tophet, Studi Epigrafici e Linguistici 29-30\nRingbauer et al. 2025, doi:10.1038/s41586-025-08913-3\nMiles, R. 2010, Carthage Must Be Destroyed\nBritish Museum 1852,0305.1-2, the bilingual inscription of the Libyco-Punic mausoleum of Dougga\nPolybius 15.18 (the treaty after Zama) and 38.19-22",
+ "caption": "The phone rings at a newspaper. The caller is a city. My name is Carthage, she says. I died in 146 BCE, and my obituary is full of mistakes. So we took out a red pen. The salt on the fields? No ancient writer has it. The ten warships? She had garages for about 170. And the war with Rome ended in 1985. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Carthage #AncientRome #Archaeology #History #Myths #WeighItYourself",
+ "sources": [
+  "Duday, H., Ben Jerbania, I. et al. 2025, New archaeological and bio-archaeological research in the sanctuary of Tanit and Baal Hammon in Carthage, ARYS 23, 417-469, doi 10.20318/arys.2025.9211 (hundreds of new urns, digs of 2017, 2018 and 2023)",
+  "Institut National du Patrimoine, Tunisia, November 2025 (the marble face of a woman from the tophet, late 4th century BCE)",
+  "Appian, The Punic Wars 127 to 135 (six days, three streets, houses of six floors, 50,000 survivors, the ban)",
+  "Plutarch, Life of Cato the Elder 27, and Pliny, Natural History 15.74 (the fig and the famous line, which no ancient writer gives in its short form)",
+  "Aramco World, May 1985, Delenda est Carthago (the treaty signed by the mayors of Rome and Carthage)",
+  "Justin, Epitome 18.5 (Dido and the skin of the cow)",
+  "Docter, R. F., Chelbi, F., Maraoui Telmini, B., Nijboer, A. J., van der Plicht, J. et al. 2008, New radiocarbon dates from Carthage: bridging the gap between history and archaeology? in C. Sagona (ed.), Beyond the Homeland: Markers in Phoenician Chronology (Peeters): 379-422",
+  "Ridley, R. T. 1986, To be taken with a pinch of salt: the destruction of Carthage, Classical Philology 81(2): 140-146, doi:10.1086/366973",
+  "Stevens, S. T. 1988, A legend of the destruction of Carthage, Classical Philology 83(1): 39-41, doi:10.1086/367078",
+  "Visona, P. 1988, Passing the salt: on the destruction of Carthage again, Classical Philology 83(1): 41-42, doi:10.1086/367079",
+  "Saladin, C. 2026, Passing the salt, again: the legend of Carthage's destruction in medieval North Africa, Classical Philology 121(2): 277-282, doi:10.1086/739931",
+  "Hurst, H. & Stager, L. E. 1978, A metropolitan landscape: the Late Punic port of Carthage, World Archaeology 9(3): 334-346",
+  "Hurst, H. 1994, Excavations at Carthage: The British Mission, Vol. II.1, The Circular Harbour, North Side (Oxford University Press for the British Academy)",
+  "Stager, L. E. & Wolff, S. R. 1984, Child sacrifice at Carthage: religious rite or population control? Biblical Archaeology Review 10(1): 30-51",
+  "Schwartz, J. H., Houghton, F., Macchiarelli, R. & Bondioli, L. 2010, Skeletal remains from Punic Carthage do not support systematic sacrifice of infants, PLoS ONE 5(2): e9177, doi:10.1371/journal.pone.0009177",
+  "Smith, P., Avishai, G., Greene, J. A. & Stager, L. E. 2011, Aging cremated infants: the problem of sacrifice at the Tophet of Carthage, Antiquity 85(329): 859-874, doi:10.1017/S0003598X00068368",
+  "Schwartz, J. H., Houghton, F. D., Bondioli, L. & Macchiarelli, R. 2012, Bones, teeth, and estimating age of perinates: Carthaginian infant sacrifice revisited, Antiquity 86(333): 738-745, doi:10.1017/S0003598X00047888",
+  "Smith, P., Stager, L. E., Greene, J. A. & Avishai, G. 2013, Cemetery or sacrifice? Infant burials at the Carthage Tophet: age estimations attest to infant sacrifice, Antiquity 87(338): 1191-1199, doi:10.1017/S0003598X00049954",
+  "Xella, P., Quinn, J., Melchiorri, V. & van Dommelen, P. 2013, Cemetery or sacrifice? Infant burials at the Carthage Tophet: Phoenician bones of contention, Antiquity 87(338): 1199-1207, doi:10.1017/S0003598X00049966",
+  "Schwartz, J. H., Houghton, F. D., Bondioli, L. & Macchiarelli, R. 2017, Two tales of one city: data, inference and Carthaginian infant sacrifice, Antiquity 91(356): 442-454, doi:10.15184/aqy.2016.270",
+  "Amadasi Guzzo, M. G. & Zamora Lopez, J. A. 2013, The epigraphy of the tophet, Studi Epigrafici e Linguistici 29-30: 159-192",
+  "Ringbauer, H. et al. 2025, Punic people were genetically diverse with almost no Levantine ancestors, Nature, doi:10.1038/s41586-025-08913-3",
+  "Miles, R. 2010, Carthage Must Be Destroyed (Allen Lane)",
+  "British Museum 1852,0305.1-2, the bilingual inscription of the Libyco-Punic mausoleum of Dougga (Ateban)",
+  "Polybius 15.18 (the treaty after Zama) and 38.19-22; Appian, Punica 96 (the harbours), 127-136, and Civil Wars 1.24; Diodorus 20.14; Florus 1.31; Orosius 4.23; Digest 7.4.21 (Modestinus); Josephus, Jewish War 2.383; Justin, Epitome 18.5 and Virgil, Aeneid 1.365-368 (the ox hide); Dionysius of Halicarnassus 1.74.1 (Timaeus' date)"
+ ],
+ "facts": [
+  {
+   "fact": "Greek writers dated Carthage's founding to 38 years before the first Olympiad, about 814/813 BCE (Timaeus); radiocarbon dates on animal bones from the earliest levels of Carthage place the founding of the Tyrian colony in about 835 to 800 cal BCE, matching that date.",
+   "source": "Docter et al. 2008, in Sagona (ed.), Beyond the Homeland (Peeters): 379-422; Aubet 2008, ibid.: 179; Dionysius of Halicarnassus 1.74.1"
+  },
+  {
+   "fact": "The legend of the founding: Elissa (Dido), exiled from Tyre, bought as much land as an ox hide could cover, cut the hide into thin strips and enclosed the hill, the Byrsa; the city's name, Qart-hadasht, means New City.",
+   "source": "Justin, Epitome 18.5; Virgil, Aeneid 1.365-368; Lancel 1995"
+  },
+  {
+   "fact": "The stone ship sheds of the circular naval harbour were built after Carthage's defeat in the Second Punic War (pottery of the first half of the 2nd century BCE), presumably shortly before the Third; Hurst reads them as much as a statement as a fleet. About 30 sheds stood on the island and 135 to 140 round the rim (160 to 170 in all; Appian says 220); the harbour is about 325 m across (about 8 ha).",
+   "source": "Hurst 2010, Exceptions rather than the rule (Edipuglia): 27-36; Hurst 2010, Bollettino di Archeologia on line; Lancel 1995; Appian, Punica 96; Polybius 15.18 (ten triremes)"
+  },
+  {
+   "fact": "No surviving ancient account of the destruction of Carthage (Polybius' fragments, Appian, Diodorus' fragments, Livy's summary, Velleius, Florus, Orosius, Zonaras, Cicero) mentions salt; Ridley traced the modern salting story to B. L. Hallward's chapter in the Cambridge Ancient History vol. 8 (1930), p. 484.",
+   "source": "Ridley 1986, Classical Philology 81: 140-146"
+  },
+  {
+   "fact": "The salt detail is older than 1930: it appears in nineteenth-century reference works (e.g. the New American Cyclopaedia, 1858: 'sowing salt in the furrows'), and Stevens pointed to non-specialist works of the mid to late nineteenth century.",
+   "source": "Stevens 1988, Classical Philology 83: 39-41"
+  },
+  {
+   "fact": "In 1299 Pope Boniface VIII had Palestrina put to the plough 'after the likeness of old Carthage of Africa' and also had salt sown in it (the comparison grammatically attaches to the plough).",
+   "source": "Warmington 1988, Classical Philology 83: 308-310 (the bull's text)"
+  },
+  {
+   "fact": "An eleventh-century account by the Andalusian geographer al-Bakri includes a reference to salt in connection with Carthage's destruction, likely a local Maghrebi explanation of its end: the earliest link of salt with Carthage identified so far.",
+   "source": "Saladin 2026, Classical Philology 121: 277-282"
+  },
+  {
+   "fact": "The only ancient mention of a plough at Carthage is legal: Modestinus (3rd century CE) says that if a plough is drawn over a city, it ceases to be a city, 'as happened to Carthage'.",
+   "source": "Digest 7.4.21; Stevens 1988"
+  },
+  {
+   "fact": "Appian describes six days and nights of street fighting up three streets lined with six-storey houses from the forum to the Byrsa; about 50,000 men and women then came out of the Byrsa; Scipio wept and quoted Homer on Troy, with Polybius present; ten senators decreed that whatever remained be razed and that nobody live there. Orosius says the prisoners were sold as slaves.",
+   "source": "Appian, Punica 128-135; Orosius 4.23 (via Ridley 1986)"
+  },
+  {
+   "fact": "Florus and Orosius say the fire burned for seventeen days.",
+   "source": "Florus 1.31; Orosius 4.23 (via Ridley 1986)"
+  },
+  {
+   "fact": "In 122 BCE Gaius Gracchus and Fulvius Flaccus were assigned to found a colony at Carthage with 6,000 colonists; Appian dates the refoundation decided by Caesar to 102 years after the destruction, and says Augustus built the new city 'very near' the old one to avoid the curse.",
+   "source": "Appian, Civil Wars 1.24; Punica 136"
+  },
+  {
+   "fact": "On the Byrsa, the French mission (Lancel, from 1974) uncovered a late Punic quarter of the early 2nd century BCE on an orthogonal grid, with shops on the streets and cisterns under the houses, destroyed and burned in 146 BCE; it survived because the Romans levelled the summit for the forum platform and buried the slope under fill, driving piers into the Punic remains. Across the city, excavators meet massive destruction layers of the late Punic city under the Roman one.",
+   "source": "Lancel 1995; Docter 2007, Carthage Studies 1: 40-41; Digital Roman Carthage (Byrsa)"
+  },
+  {
+   "fact": "Stager estimated that as many as 20,000 urns were deposited in the Carthage tophet between 400 and 200 BCE; its use began about 750/725 BCE; in the 7th century one urn in three held animal remains, in the 4th century one in ten held only animals.",
+   "source": "Stager & Wolff 1984, Biblical Archaeology Review 10(1)"
+  },
+  {
+   "fact": "The tophet stelae name the dedicant, usually a man, and record a vow fulfilled for Baal Hammon (and Tanit), 'because he heard his voice'; the inscriptions commemorate the giver, not the deposited child. More than 3,000 votive inscriptions come from Carthage.",
+   "source": "Amadasi Guzzo & Zamora 2013; Stager & Wolff 1984"
+  },
+  {
+   "fact": "Diodorus says that in 310 BCE, besieged by Agathocles, the Carthaginians sacrificed 200 children of the noblest families; he wrote about 280 years later.",
+   "source": "Diodorus 20.14"
+  },
+  {
+   "fact": "Five Latin stelae to Saturn from N'Gaous (ancient Nicivibus, Algeria), late 2nd or early 3rd century CE, record a lamb offered as a substitute ('agnum pro vikario') with the formula 'anima pro anima, sanguine pro sanguine, vita pro vita'; they name persons such as Concessa and Donatus, whom Carcopino read as the children the lamb stood in for (the stelae do not say so outright).",
+   "source": "Carcopino 1932, Revue de l'Histoire des Religions 103: 592-599"
+  },
+  {
+   "fact": "Schwartz and colleagues studied 348 urns (540 individuals) from the 1970s excavations: most died between the prenatal period and 5 to 6 months, with at least 20% prenatal, a profile consistent with natural perinatal mortality.",
+   "source": "Schwartz et al. 2010, PLoS ONE; 2012 and 2017, Antiquity"
+  },
+  {
+   "fact": "Smith and colleagues studied 334 urns of the same sample and found most infants died between one and one and a half months, which they judged inconsistent with natural mortality: sacrifice 'very probable'.",
+   "source": "Smith et al. 2011 and 2013, Antiquity"
+  },
+  {
+   "fact": "At the Neo-Punic tophet of Zita (southern Tunisia, about 50 BCE to 100 CE), 12 cremated infants and children were studied: nine showed changes suggesting scurvy and nine signs consistent with anaemia; the bones were carefully collected and buried, with no perimortem trauma detected.",
+   "source": "Cerezo-Roman et al. 2024, Antiquity 98: 936-953"
+  },
+  {
+   "fact": "The debate remains open: a 2024 review calls the tophet's interpretation 'as uncertain as ever'; a demographic model argues that frequent infant sacrifice would have slowed the growth of the Phoenician colonies, while Xella and colleagues argue the burials are far too few to be all the city's infant deaths.",
+   "source": "McCarty, BMCR 2024.09.08; Pilkington 2023; Xella et al. 2013"
+  },
+  {
+   "fact": "The Salammbo district, where the tophet lies, takes its name from Flaubert's 1862 novel Salammbo; the tophet was found in 1921.",
+   "source": "Carthage tophet summaries; Stager & Wolff 1984"
+  },
+  {
+   "fact": "Ancient DNA from 27 individuals at Kerkouane (and 17 at Carthage): Sicilian-Aegean-like ancestry dominates (84% of individuals at these North African Punic sites have more than half); 17 of the 27 at Kerkouane carry North African ancestry, from as early as the 6th to 5th centuries BCE; only three individuals across all Punic sites carry substantial Levantine ancestry.",
+   "source": "Ringbauer et al. 2025, Nature"
+  },
+  {
+   "fact": "Kerkouane was discovered in 1952, was probably abandoned during the First Punic War (about 250 BCE) and was never reoccupied; most houses had a bathroom; a Roman army under Regulus landed at nearby Aspis (Kelibia) in 256 BCE.",
+   "source": "UNESCO WHC 332; Polybius 1.29"
+  },
+  {
+   "fact": "The Dougga bilingual (BM 1852,0305.1 Libyan half, .2 Punic half) comes from the mausoleum of Ateban, whom the British Museum calls a Numidian prince; Sir Thomas Reade removed it (1842, or 1837 in one BM note), damaging the monument; 22 of the 24 eastern Libyco-Berber letters have been read since 1843.",
+   "source": "British Museum collection record; Libyco-Berber alphabet summaries; de Saulcy 1843"
+  },
+  {
+   "fact": "The Libyan title written GLD (or GLDT), king, has been compared with Berber agellid, king.",
+   "source": "Livius, 'Libyan inscriptions' (hedged as hypothetical)"
+  },
+  {
+   "fact": "Under the empire, the province of Africa supplied a large share of Rome's grain (Josephus says it fed Rome for eight months of the year).",
+   "source": "Josephus, Jewish War 2.383"
+  },
+  {
+   "fact": "Punic DNA: 210 people, 196 from Phoenician and Punic places including the homeland; only three Punic people with a large Levantine share; nobody from before 600 BCE because the dead were burned; one pair, Birgi in Sicily and Kerkouane in Tunisia, related in the 5th to 7th degree.",
+   "source": "Ringbauer et al. 2025, Nature, doi 10.1038/s41586-025-08913-3"
+  },
+  {
+   "fact": "A salt story about Carthage in al-Bakri, 11th century.",
+   "source": "Saladin 2026, Classical Philology 121(2), doi 10.1086/739931"
+  },
+  {
+   "fact": "No ancient source gives Carthago delenda est in that short form; Pliny, Florus and the author of De viris illustribus report it indirectly, Plutarch in Greek.",
+   "source": "Plutarch, Cato 27; Pliny 15.74; Florus 1.31"
+  },
+  {
+   "fact": "The TGM train line has six stations named Carthage: Salammbo, Byrsa, Dermech, Hannibal, Presidence, Amilcar.",
+   "source": "TGM line list"
+  },
+  {
+   "fact": "Treaty of friendship signed in February 1985 by Ugo Vetere, mayor of Rome, and Chedly Klibi, mayor of Carthage. Symbolic: 2,131 years after 146 BCE.",
+   "source": "Aramco World 1985"
+  }
+ ],
+ "names": [
+  {
+   "name": "Carthage",
+   "say": "KAR-thij"
+  },
+  {
+   "name": "Tunis, Tunisia",
+   "say": "TOO-nis, too-NEE-zhuh"
+  },
+  {
+   "name": "Tyre",
+   "say": "TIRE (like 'tired' without the d)"
+  },
+  {
+   "name": "Lebanon",
+   "say": "LEB-uh-nun"
+  },
+  {
+   "name": "Dido",
+   "say": "DYE-doh"
+  },
+  {
+   "name": "Byrsa",
+   "say": "BUR-suh"
+  },
+  {
+   "name": "Zama",
+   "say": "ZAH-muh"
+  },
+  {
+   "name": "Scipio",
+   "say": "SKIP-ee-oh"
+  },
+  {
+   "name": "Polybius",
+   "say": "puh-LIB-ee-us"
+  },
+  {
+   "name": "Appian",
+   "say": "AP-ee-un"
+  },
+  {
+   "name": "Ronald Ridley",
+   "say": "RON-uld RID-lee"
+  },
+  {
+   "name": "Palestrina",
+   "say": "pal-uh-STREE-nuh"
+  },
+  {
+   "name": "al-Bakri",
+   "say": "al-BAK-ree"
+  },
+  {
+   "name": "Salammbo",
+   "say": "sa-lam-BOH"
+  },
+  {
+   "name": "tophet",
+   "say": "TOH-fet (in LEX)"
+  },
+  {
+   "name": "stelae",
+   "say": "STEE-lee"
+  },
+  {
+   "name": "Tanit",
+   "say": "TAH-nit (in LEX)"
+  },
+  {
+   "name": "Baal Hammon",
+   "say": "BAHL ha-MOHN"
+  },
+  {
+   "name": "Diodorus",
+   "say": "dye-uh-DOR-us (in LEX)"
+  },
+  {
+   "name": "Jeffrey Schwartz",
+   "say": "JEF-ree SHWORTS"
+  },
+  {
+   "name": "Patricia Smith",
+   "say": "puh-TRISH-uh SMITH"
+  },
+  {
+   "name": "Zita",
+   "say": "ZEE-tuh"
+  },
+  {
+   "name": "anaemia",
+   "say": "uh-NEE-mee-uh"
+  },
+  {
+   "name": "Kerkouane",
+   "say": "ker-KWAHN (in LEX)"
+  },
+  {
+   "name": "Cap Bon",
+   "say": "KAP BON"
+  },
+  {
+   "name": "Aegean",
+   "say": "ih-JEE-un"
+  }
+ ],
+ "say_as": {
+  "Appian": "Appy-an",
+  "Polybius": "Puh-lib-ee-us",
+  "Byrsa": "Bur-sah",
+  "Dido": "Die-doh",
+  "al-Bakri": "al Bah-kree",
+  "Scipio": "Sip-ee-oh",
+  "Carthago delenda est": "Kar-tah-goh deh-len-dah est",
+  "Numidia": "Noo-mid-ee-ah",
+  "Tyre": "Tire"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Did Rome really salt the earth?"
+  },
+  {
+   "chapter": 2,
+   "question": "Who were the people of Carthage?"
+  },
+  {
+   "chapter": 3,
+   "question": "Why did a fig start a war?"
+  },
+  {
+   "chapter": 4,
+   "question": "What did the fire leave behind?"
+  },
+  {
+   "chapter": 5,
+   "question": "What happened to the children of Carthage?"
+  },
+  {
+   "chapter": 6,
+   "question": "When did the war with Rome really end?"
+  }
+ ],
+ "words": 1609
+}
