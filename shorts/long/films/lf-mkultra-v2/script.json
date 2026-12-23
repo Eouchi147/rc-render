@@ -1,0 +1,614 @@
+{
+ "id": "lf-mkultra-v2",
+ "code": "23.80",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Would you sign it?",
+ "title": "The Secret Receipts",
+ "yt_title": "MKUltra: We Checked the CIA's Receipts",
+ "hook": "They forgot to destroy the receipts.",
+ "claim": "Did the CIA secretly drug people in MKUltra?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Today you have a new job. You check receipts. Somebody gives you seven old boxes, a red pen, and a cup of coffee.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The first receipt is for a telescope, {$44.04|forty-four dollars and four cents}. The next one is for a magician. Then there is a very big bill for drinks. And the customer is the CIA.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The programme was called MKUltra. It tried to control the human mind. In {1973|nineteen seventy-three}, the CIA destroyed the secret files. But somebody forgot the receipts. So, let us do this the right way. There is one rule. We only sign what is on paper.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Receipt one: the magician",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Receipt number one. {$3,000|three thousand dollars}, for a magician. His name was John Mulholland, and he was famous in New York. Why does a spy need a magician? To learn how to put something in your drink, while you look at his other hand.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "To understand it, we need a fear. In {1950|nineteen fifty}, a journalist gave America a new word. Brainwashing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then, in the Korean War, American pilots signed papers that said that they had used germs as a weapon. America said that it was not true. So, had somebody changed their minds, from the inside?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In April {1953|nineteen fifty-three}, the head of the CIA, Allen Dulles, gave a speech about brain warfare. In this war, he said, the West was somewhat handicapped. Three days later, he said yes to a secret programme of his own. MKUltra.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The man in charge was a chemist, Sidney Gottlieb. His favourite tool was a new drug, LSD. A very small amount can change everything that you see and hear, for hours.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Was it a truth drug? So, the red pen. Is this receipt real? Yes. The magician's handbook was found, too. Today you can buy it in a bookshop.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Receipt two: the telescope",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Receipt number two. One telescope. It comes from a drug policeman called George White. The CIA paid for his secret flat in New York, and later for one in San Francisco.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It had red curtains, and pictures of French dancers. It also had hidden microphones, and a mirror that was really a window.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "People came in for a drink. They did not know that there was LSD in the glass. And behind the mirror, White was watching.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Some people were ill for hours, or for days. Nobody told them why. Did somebody check on them later? When it was practical, Gottlieb said.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The CIA's own accountants looked at these bills, and they were not happy. More than {$1,000|a thousand dollars} for alcohol, with no reason.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And {$31.75|thirty-one dollars and seventy-five cents} for a woman in the neighbourhood, because White had hit her car. He paid her, so that no insurance company would ask questions.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "How many people were tested like this? About forty tests, Gottlieb said, many years later. We cannot check it. In {1963|nineteen sixty-three}, the CIA's own inspector wrote that this was a danger to the rights of Americans.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The tests stopped. By {1966|nineteen sixty-six}, the flats were closed. So, do we sign? The receipts are real. The names are missing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Receipt three: the apology",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Receipt number three is the heavy one. Put down the red pen for a minute. It is November {1953|nineteen fifty-three}, in a small house by a lake in Maryland.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A group of scientists is on a work trip. After dinner, there is a bottle of orange liqueur. And Gottlieb's team has put LSD in it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "One of the men who drank it was Frank Olson. He was forty-three years old. He was a scientist who worked for the army, and he had three children.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In the next days, he was not well. The CIA took him to New York, to see a doctor. Nine days after that drink, he fell from a hotel window, and he died.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "For twenty-two years, nobody told his family about the drug. They learned it in {1975|nineteen seventy-five}, from a report. The president said sorry to them, in the White House.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And Congress paid them {$750,000|seven hundred and fifty thousand dollars}. That is our receipt. It is the price of an apology.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But what happened in that hotel room? The first report said that the drug made him ill, and that he jumped. In {1994|nineteen ninety-four}, an expert found a mark on his head, and he believed that it came before the fall.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "His family thinks that he was killed. A judge said that it was too late to decide. So, we cannot sign this one. Open question.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Receipt four: the new wing",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Receipt number four. {$375,000|three hundred and seventy-five thousand dollars}, for a new part of a hospital. It looked like a gift from somebody kind.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the government added the same amount, because that was the rule. And in return, the CIA could use one sixth of the new rooms.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The hospital did not know who paid. That was the trick. First, the money went to a group with a nice, boring name. Like this one.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The Society for the Investigation of Human Ecology. It sounds like a club for people who like plants. It was a door for secret money.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now count the whole box. One hundred and forty-nine small projects. Eighty places. Forty-four colleges and universities. Fifteen companies and foundations. Twelve hospitals and clinics. And three prisons. And many of the scientists did not know that they were working for the CIA.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And what did the CIA do in its part of the hospital? You turn the page, and there is nothing. No report, no list, no names.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "An accountant can see the money go in. But then the door closes. So, we sign for the money. And next to it, with the red pen, we write one word. Why?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Receipt five: Montreal",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Receipt number five was sent to Canada. A little more than {$60,000|sixty thousand dollars}, in four years, for a hospital in Montreal. The doctor was Ewen Cameron.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He was the first president of the World Psychiatric Association. And he had an idea. Clean the mind, like a blackboard. Then write on it again.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "His patients came for help. Many of them were just very sad. He gave them drugs to sleep, for weeks. He gave them electric shocks, again and again.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And he played the same words from a tape, up to sixteen hours a day. Many of them forgot years of their own lives. Some of their children say that they grew up without a mother.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Did the doctor know that this was CIA money? Perhaps he never did. And the government of Canada paid much more. About half a million dollars.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1988|nineteen eighty-eight}, the CIA paid nine of his patients. Later, Canada paid seventy-seven. Hundreds of others asked, and the answer was no.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And this bill is still open. In July {2025|twenty twenty-five}, a judge in Quebec said that the patients and their families can go to court together.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The hospital asked a higher court to stop it. In November, that court said no. So this is not just old paper. The last page is not written yet.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The empty shelf",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "So where are the real files? In January {1973|nineteen seventy-three}, the head of the CIA, Richard Helms, was leaving his job. Gottlieb was leaving, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And before they left, the order was given. Destroy the files. One hundred and fifty-two of them. One of the reasons, Gottlieb said later, was that there was too much paper.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But the money had its own shelf. In {1977|nineteen seventy-seven}, a writer called John Marks was asking for the papers, because the law says that you can ask.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And one CIA worker looked in a place where nobody had looked. With the old budgets. There they were. Seven boxes. Thousands of pages.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The secrets were gone. The receipts were still there. That August, there was a hearing in the Senate. And Edward Kennedy said it in simple words. The CIA drugged American citizens, without their knowledge or consent.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In June {2026|twenty twenty-six}, there was a new hearing in Washington. The CIA has found more papers, said the head of the group.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Some of them are about a team that made false documents. And historians say that many of the old pages still have black boxes on them. We are ready. We still have coffee.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "So, here is the final report. Did the CIA test drugs on people who did not know it? Established.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is in the CIA's own papers, and official investigations said it, too. Do these boxes tell the whole story? Ruled out. We saw the empty shelf.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And did mind control work? The CIA's own inspector looked for the answer. He wrote that in {1960|nineteen sixty}, there was no truth drug, no knockout pill, and no pill that makes a person work for you. So, mind control that works? Awaiting discovery.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? One lost file. It could be in an old desk, in a university, or in a court in Montreal.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "One list with names, so that people can know what happened to them. Or one clear test, with a method that works again and again. Bring us the paper, and we will check it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Some people will tell you that this story is too crazy to be true. It is true, and it was hidden for more than twenty years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in the end, some boring receipts gave it away. So keep your questions. And always ask for the receipt. Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Secret drug tests on people",
+   "grade": "Established"
+  },
+  {
+   "claim": "Mind control that works",
+   "grade": "Awaiting discovery"
+  },
+  {
+   "claim": "The boxes tell the whole story",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "How Frank Olson died",
+   "grade": "Open question"
+  }
+ ],
+ "comment_prompt": "Which receipt surprised you the most: the magician, the telescope, or the hospital wing?",
+ "description": "Today you have a new job: you check receipts. Seven old boxes, a red pen, and one rule: we only sign what is on paper. A telescope for 44 dollars. A magician for 3,000. A hospital wing for 375,000. The customer is the CIA, and the programme is MKUltra. The secret files were destroyed in 1973. Somebody forgot the receipts.\n\n{chapters}\n\nThe verdicts\nSecret drug tests on people who did not know: Established\nMind control that works: Awaiting discovery\nThe surviving boxes tell the whole story: Ruled out\nHow Frank Olson died: Open question\n\nWhat would change our minds: a copy of a destroyed file, a list of the people who were tested, or a method that works again and again.\n\nThis film talks about a death and about harm to patients. If something in it is hard for you, please talk to somebody you trust.\n\nSources\nUS House of Representatives, Task Force on the Declassification of Federal Secrets, Mind Control and Accountability, hearing of 30 June 2026\nNational Security Archive, 29 June 2026, MKULTRA\nMarks, J. 1979, The Search for the Manchurian Candidate, chapter 6 and its notes\nMelton, H. K. & Wallace, R. 2009, The Official CIA Manual of Trickery and Deception\nQuebec Court of Appeal, 13 November 2025\nUS Senate 1977, Project MKULTRA, the CIA's Program of Research in Behavioral Modification\nUS Senate 1976, Final Report of the Select Committee to Study Governmental Operations with Respect to Intelligence Activities\nEarman, J. S. (CIA Inspector General) 1963, Report of Inspection of MKULTRA/TSD, 26 July 1963\nCommission on CIA Activities within the United States\nMarks, J. 1979, The Search for the \"Manchurian Candidate\"\nNational Security Archive 2024, CIA Behavior Control Experiments Focus of New Scholarly Collection\nDulles, A. W. 1953, Brain Warfare\nKronisch v. United States, 150 F.3d 112\nBoissoneault, L. 2017, The True Story of Brainwashing and How It Shaped America, Smithsonian Magazine, 22 May 2017\nPusey, A. 2023, Nov. 28, 1953\nBrown, M. H. 2012, Six decades later, sons seek answers on death of Detrick scientist, The Baltimore Sun, 18 December 2012\nCourthouse News Service 2013, CIA murder claims are credible but too late, and Bloomberg News, 17 July 2013, CIA cover-up suit over scientist's fatal LSD fall dismissed\nCameron 1956, doi:10.1176/ajp.112.7.502\nCameron et al. 1962, doi:10.1016/S0010-440X(62)80015-7\nTorbay 2023, doi:10.1177/0957154X231163763\nNoakes, T. C. 2021 (revised 2026), MKULTRA in Canada, The Canadian Encyclopedia\nCooper, G. 1986, Opinion of George Cooper, Q.C., regarding Canadian Government Funding of the Allan Memorial Institute in the 1950s and 1960s (Department of Justice, Ottawa)\nCBC News 2017, Federal government quietly compensates daughter of brainwashing experiments victim\nThe Globe and Mail, Victim owed compensation in CIA case, judge told\nCTV News Montreal 2018, 'Their lives were ruined'\nThe Canadian Press 2025, MK-ULTRA mind control class action authorized by Quebec Superior Court\nAdvisory Committee on Human Radiation Experiments 1995, Final Report, chapter 3\nNofil, B., The CIA's Appalling Human Experiments With Mind Control, History.com",
+ "caption": "Seven boxes, a red pen, and one rule: we only sign what is on paper. In 1973 the CIA destroyed the secret files of MKUltra. But somebody forgot the receipts. A telescope, 44 dollars and 4 cents. A magician, 3,000 dollars. A hospital wing, 375,000. So what did they pay for? Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#MKUltra #ColdWar #Declassified #History #TrueStory #WeighItYourself",
+ "sources": [
+  "US House of Representatives, Task Force on the Declassification of Federal Secrets, Mind Control and Accountability, hearing of 30 June 2026 (serial CHRG-119hhrg64141)",
+  "National Security Archive, 29 June 2026, MKULTRA: Declassification Task Force Should Focus on Real Secrets",
+  "Marks, J. 1979, The Search for the Manchurian Candidate, chapter 6 and its notes (the telescope, the bar bill and the car)",
+  "Melton, H. K. & Wallace, R. 2009, The Official CIA Manual of Trickery and Deception (the Mulholland handbook)",
+  "Quebec Court of Appeal, 13 November 2025 (the hospital may not appeal the class action), as reported by Settlement Insight, 9 December 2026",
+  "US Senate 1977, Project MKULTRA, the CIA's Program of Research in Behavioral Modification: Joint Hearing before the Select Committee on Intelligence and the Subcommittee on Health and Scientific Research of the Committee on Human Resources, 95th Congress, 1st session, 3 August 1977 (US Government Printing Office; statements of Adm. Stansfield Turner and Sen. Edward Kennedy; appendices include the 1963 Inspector General report)",
+  "US Senate 1976, Final Report of the Select Committee to Study Governmental Operations with Respect to Intelligence Activities (Church Committee), Book I, section XVII: Testing and Use of Chemical and Biological Agents by the Intelligence Community, pp. 385-422 (26 April 1976)",
+  "Earman, J. S. (CIA Inspector General) 1963, Report of Inspection of MKULTRA/TSD, 26 July 1963 (copy in the John Marks collection, National Security Archive)",
+  "Commission on CIA Activities within the United States (Rockefeller Commission) 1975, Report to the President, June 1975, chapter 16: Domestic Activities of the Directorate of Science and Technology, pp. 226-230 (Gerald R. Ford Presidential Library)",
+  "Marks, J. 1979, The Search for the \"Manchurian Candidate\": The CIA and Mind Control (Times Books, New York)",
+  "National Security Archive 2024, CIA Behavior Control Experiments Focus of New Scholarly Collection (briefing book, 23 December 2024), with: V. L. Ruwet, statement on the death of Frank Olson (1 December 1953); CIA memorandum for the record, telephonic response of Dr Gottlieb (30 April 1979); deposition of Sidney Gottlieb, Orlikow v. United States, Civil Action 80-3163 (17 May 1983)",
+  "Dulles, A. W. 1953, Brain Warfare: summary of remarks at the National Alumni Conference of the Graduate Council of Princeton University, Hot Springs, Virginia, 10 April 1953 (CIA FOIA Electronic Reading Room)",
+  "Kronisch v. United States, 150 F.3d 112 (2d Cir. 1998) (the Church Committee record on MKULTRA's approval on 13 April 1953, the January 1973 destruction and Gottlieb's stated reasons)",
+  "Boissoneault, L. 2017, The True Story of Brainwashing and How It Shaped America, Smithsonian Magazine, 22 May 2017",
+  "Pusey, A. 2023, Nov. 28, 1953: LSD and the death of a CIA scientist, ABA Journal, 1 October 2023",
+  "Brown, M. H. 2012, Six decades later, sons seek answers on death of Detrick scientist, The Baltimore Sun, 18 December 2012",
+  "Courthouse News Service 2013, CIA murder claims are credible but too late, and Bloomberg News, 17 July 2013, CIA cover-up suit over scientist's fatal LSD fall dismissed (both on Olson v. United States, No. 12-cv-1924, D.D.C., memorandum opinion of Judge J. E. Boasberg)",
+  "Cameron, D. E. 1956, Psychic driving, American Journal of Psychiatry 112(7): 502-509, doi:10.1176/ajp.112.7.502",
+  "Cameron, D. E., Lohrenz, J. G. & Handcock, K. A. 1962, The depatterning treatment of schizophrenia, Comprehensive Psychiatry 3(2): 65-76, doi:10.1016/S0010-440X(62)80015-7",
+  "Torbay, J. 2023, The work of Donald Ewen Cameron: from psychic driving to MK Ultra, History of Psychiatry 34(3): 320-330, doi:10.1177/0957154X231163763",
+  "Noakes, T. C. 2021 (revised 2026), MKULTRA in Canada, The Canadian Encyclopedia",
+  "Cooper, G. 1986, Opinion of George Cooper, Q.C., regarding Canadian Government Funding of the Allan Memorial Institute in the 1950s and 1960s (Department of Justice, Ottawa), as summarised by The Canadian Encyclopedia and CTV News",
+  "CBC News 2017, Federal government quietly compensates daughter of brainwashing experiments victim; CBC News, Montreal woman seeks compensation in '50s brainwashing case",
+  "The Globe and Mail, Victim owed compensation in CIA case, judge told (the 1988 settlement and the 77 payments)",
+  "CTV News Montreal 2018, 'Their lives were ruined': families of MK Ultra survivors planning class-action suit (20 May 2018); CTV News 2024, MK-ULTRA: Ottawa, health centre seek to dismiss Montreal brainwashing lawsuit (17 September 2024)",
+  "The Canadian Press 2025, MK-ULTRA mind control class action authorized by Quebec Superior Court (31 July 2025); Éducaloi 2026, A class action for victims of the MKULTRA program (29 January 2026)",
+  "Advisory Committee on Human Radiation Experiments 1995, Final Report, chapter 3 (US Department of Energy): Executive Order 11905 (1976) and its successors on drug experiments on human subjects",
+  "Nofil, B., The CIA's Appalling Human Experiments With Mind Control, History.com (quotes from Dulles's 'brain warfare' speech of 10 April 1953)"
+ ],
+ "facts": [
+  {
+   "fact": "In 1950 the journalist Edward Hunter introduced 'brain-washing' to American readers (Miami Daily News, September 1950: 'Brain-washing Tactics Force Chinese Into Ranks of Communist Party'); in the Korean War, Marine Colonel Frank Schwable and other prisoners of war falsely confessed to germ warfare.",
+   "source": "Boissoneault 2017, Smithsonian Magazine"
+  },
+  {
+   "fact": "On 10 April 1953 Allen Dulles spoke to the National Alumni Conference of the Graduate Council of Princeton University (Hot Springs, Virginia) on 'brain warfare'; three days later, on 13 April 1953, he approved MKULTRA (actively under way since mid-1952).",
+   "source": "Dulles 1953, Brain Warfare (CIA reading room); history.com (Nofil); Kronisch v. United States 1998, citing Church Committee Book I p. 390"
+  },
+  {
+   "fact": "Sidney Gottlieb, chemist and head of the Technical Services Staff's chemical work, directed the behaviour-control research from 1952; the DCI let TSD spend a share of its R&D budget on it, 'eventually set at 20%', without the usual contracts.",
+   "source": "National Security Archive 2024 briefing book; CIA Inspector General 1963"
+  },
+  {
+   "fact": "Turner (1977): 149 MKULTRA subprojects (plus 33 unrelated ones); 185 non-government researchers and assistants named; 80 institutions, including 44 colleges or universities, 15 research foundations or chemical or pharmaceutical companies, 12 hospitals or clinics and 3 penal institutions (the other six are not broken down).",
+   "source": "US Senate 1977 joint hearing, statement of Adm. Turner"
+  },
+  {
+   "fact": "The money went through 'cut-out' (intermediary) funding mechanisms used to conceal CIA's sponsorship; the 1963 IG report says grants made 'under ostensible research foundation auspices' conceal CIA's interest from the institution. The Society for the Investigation of Human Ecology was one such front.",
+   "source": "US Senate 1977 (Turner); CIA IG 1963; Noakes 2021, The Canadian Encyclopedia"
+  },
+  {
+   "fact": "One subproject was a $375,000 contribution to the building fund of a private medical institution, made through an intermediary so that it looked like a private donation; it was then matched by federal funds; the institution was not told the source; the agreement gave CIA access to one sixth of the new wing's space; 'there are no subsequent reports as to what happened'. (The National Security Archive identifies it as Georgetown University Hospital, via the Geschickter Fund.)",
+   "source": "US Senate 1977 (Turner, Sen. Schweiker, Mr Brody); National Security Archive 2024"
+  },
+  {
+   "fact": "The IG (1963): 'The final phase of testing of MKULTRA materials involves their application to unwitting subjects in normal life settings'; it 'places the rights and interests of U.S. citizens in jeopardy'; research in manipulating behaviour is considered by many authorities to be 'professionally unethical'; subjects had become ill for hours or days.",
+   "source": "CIA Inspector General 1963, Report of Inspection of MKULTRA/TSD"
+  },
+  {
+   "fact": "Unwitting drug testing took place in CIA safe houses in San Francisco and New York, run by Federal Bureau of Narcotics agent George White; the IG recommended ending testing on unwitting US citizens; the San Francisco safe house closed in 1965 and the New York one in 1966.",
+   "source": "US Senate 1977 (Turner); National Security Archive 2024; Church Committee 1976"
+  },
+  {
+   "fact": "In 1979 Gottlieb told the CIA there had been approximately 40 tests on unwitting subjects, 'performed to explore the full range of the operational use of LSD'.",
+   "source": "CIA memorandum, telephonic response of Dr Gottlieb, 30 April 1979 (National Security Archive 2024, doc. 19B)"
+  },
+  {
+   "fact": "Frank Olson, a civilian employee of the Department of the Army (Special Operations Division, Camp Detrick), was given LSD without his knowledge at a meeting with CIA staff at Deep Creek Lake, Maryland, on Thursday 19 November 1953 (an after-dinner liqueur); he was taken to New York for psychiatric treatment (24 November); he died at about 2.30 a.m. on 28 November 1953 after falling from a tenth-floor window of the Statler Hotel: nine days later.",
+   "source": "Ruwet statement, 1 December 1953 (National Security Archive); Rockefeller Commission 1975, p. 228; Pusey 2023, ABA Journal"
+  },
+  {
+   "fact": "The family learned of the LSD in 1975 through the Rockefeller Commission's account; President Ford apologised to them at the White House on 21 July 1975; a $750,000 settlement was approved by Congress.",
+   "source": "Pusey 2023, ABA Journal; Brown 2012, The Baltimore Sun"
+  },
+  {
+   "fact": "Accounts differ: the 1975 official account is that the LSD brought on serious side effects and he jumped (the Commission notes he may have had a history of emotional instability); after the 1994 exhumation, forensic scientist James Starrs found a haematoma on the temple he attributed to a blow before the fall ('rankly and starkly suggestive of homicide'); the Manhattan district attorney's office opened a homicide investigation in 1996, brought no charges and changed the cause of death from 'suicide' to 'unknown'; his sons' 2012 suit alleging he was killed was dismissed in July 2013 as untimely and barred by the 1976 settlement, without a ruling on the facts.",
+   "source": "Rockefeller Commission 1975; Brown 2012, The Baltimore Sun; Courthouse News Service 2013; Bloomberg 17 July 2013"
+  },
+  {
+   "fact": "MKULTRA records were destroyed in January 1973 by TSD staff on Gottlieb's orders with DCI Richard Helms's approval; the Rockefeller Commission counts 152 separate files; Gottlieb gave three reasons: researchers' confidentiality, incomplete records being misunderstood, and reducing stored documents. In 1983 he said of the safe-house files: 'They were all destroyed. They don't exist anymore.'",
+   "source": "Kronisch v. United States 1998; Rockefeller Commission 1975, p. 227; US Senate 1977 (Kennedy, Turner); Gottlieb deposition 1983 (National Security Archive 2024)"
+  },
+  {
+   "fact": "In late March 1977, an employee responding to Freedom of Information requests found seven boxes at the CIA's Retired Records Center outside Washington, among the retired records of the Budget and Fiscal Section; they hold 'approvals for advance of funds, vouchers, accountings, and the like'; Turner estimated 5,000 pages, then 'closer to 8,000'; he learned of them on 7 July 1977. (The Short said about 20,000 pages: the hearing's own figure is lower; Marks says the CIA released about 16,000 pages to him in all.) John Marks filed the first FOIA requests on the subject.",
+   "source": "US Senate 1977 joint hearing (Turner, Inouye); National Security Archive 2024; Marks 1979, author's note"
+  },
+  {
+   "fact": "At the 3 August 1977 hearing Senator Kennedy said: 'The Central Intelligence Agency drugged American citizens without their knowledge or consent'; Turner said the new documents 'give a greater insight into the scope of the unwitting drug testing but contribute little more than that'.",
+   "source": "US Senate 1977 joint hearing"
+  },
+  {
+   "fact": "Ewen Cameron (first president of the World Psychiatric Association) ran the Allan Memorial Institute in Montreal; CIA money reached it through the Society for the Investigation of Human Ecology from 1957 (more than $60,000 over four years by the CIA's documents; $69,000 from 1957 to 1964 in other accounts); depatterning combined induced sleep (from days up to 86 days), electroshocks and 'psychic driving', taped messages on a loop up to 16 hours a day; many patients lost memories of their earlier lives.",
+   "source": "Cameron 1956; Cameron, Lohrenz & Handcock 1962; Noakes 2021, The Canadian Encyclopedia; The Scotsman; CTV News 2018"
+  },
+  {
+   "fact": "Cameron's work predated the CIA money and he likely never knew its source; Canada's Department of National Health and Welfare gave his department about half a million dollars between 1950 and about 1965 (Cooper report, 1986).",
+   "source": "Torbay 2023, History of Psychiatry; Noakes 2021, The Canadian Encyclopedia; Cooper 1986"
+  },
+  {
+   "fact": "In 1988 the CIA settled out of court with nine Canadian former patients (US$750,000 in all, the figure most accounts give; the per-patient amounts reported vary and are not stated in the film), without admitting guilt; in 1992 Canada offered C$100,000 each 'for compassionate and humanitarian reasons' without admitting legal liability; 77 were paid and hundreds more (over 250) were refused as not 'depatterned' enough.",
+   "source": "Manitoba Historical Society (Velma Orlikow); The Globe and Mail; The Scotsman; CBC News 2017; Noakes 2021"
+  },
+  {
+   "fact": "In 2024 the Quebec Court of Appeal held that the United States cannot be sued in Canada over the experiments (the Supreme Court of Canada declined to hear an appeal); in July 2025 the Superior Court of Quebec (Justice Dominique Poulin) authorised a class action for patients treated between 1948 and 1964 and their families against the Royal Victoria Hospital, McGill University and the Canadian government.",
+   "source": "CTV News, 17 September 2024; The Canadian Press, 31 July 2025; Éducaloi, 29 January 2026"
+  },
+  {
+   "fact": "The Rockefeller Commission concluded: 'It was clearly illegal to test potentially dangerous drugs on unsuspecting United States citizens.'",
+   "source": "Rockefeller Commission 1975, p. 229"
+  },
+  {
+   "fact": "The IG report of 1963, as quoted by the National Security Archive: 'As of 1960 no effective knockout pill, truth serum, aphrodisiac, or recruitment pill was known to exist', although 'real progress has been made in the use of drugs in support of interrogation'.",
+   "source": "CIA Inspector General 1963; National Security Archive 2024"
+  },
+  {
+   "fact": "Gottlieb (1979): the LSD George White used in the safe houses was 'packaged as a solution in approximately 80 microgram units in plastic ampules', and follow-up with subjects 'was conducted when practical'.",
+   "source": "CIA memorandum, telephonic response of Dr Gottlieb, 30 April 1979 (National Security Archive 2024, doc. 19B)"
+  },
+  {
+   "fact": "In 1950 the DCI approved 'interrogation teams' using 'polygraph, drugs, and hypnotism' (Project BLUEBIRD, later ARTICHOKE).",
+   "source": "National Security Archive 2024 briefing book (documents 1 to 7)"
+  },
+  {
+   "fact": "Dulles in the 10 April 1953 speech: 'We might call it, in its new form, brain warfare' and 'We in the West are somewhat handicapped in brain warfare.'",
+   "source": "Dulles 1953, Brain Warfare (CIA reading room), as quoted by history.com (Nofil)"
+  },
+  {
+   "fact": "Turner (1977): MKULTRA ran from 1953 to 1964 (then continued in other forms); the Smithsonian: 'more than 10 years'.",
+   "source": "US Senate 1977 joint hearing; Boissoneault 2017"
+  },
+  {
+   "fact": "The IG (1963) explains the unwitting testing: testing 'under accepted scientific procedures fails to disclose the full pattern of reactions and attributions that may occur in operational situations'.",
+   "source": "CIA Inspector General 1963, as quoted by the Church Committee 1976, p. 391"
+  },
+  {
+   "fact": "Olson was 43, married and a father of three, a bacteriologist specialising in germ warfare (the airborne spread of biological agents) at Camp Detrick, Maryland.",
+   "source": "Pusey 2023, ABA Journal"
+  },
+  {
+   "fact": "The 1975 searches for MKULTRA papers did not include the retired records of the Budget and Fiscal Section, because financial papers for sensitive projects were normally kept by the branch itself; that is where the boxes were found in 1977.",
+   "source": "US Senate 1977 joint hearing, statement of Adm. Turner"
+  },
+  {
+   "fact": "Executive Order 11905 (Ford, February 1976) barred 'experimentation with drugs on human subjects, except with the informed consent, in writing and witnessed by a disinterested party'; Presidents Carter (EO 12036) and Reagan (EO 12333) extended it to any human experimentation.",
+   "source": "Advisory Committee on Human Radiation Experiments 1995, Final Report, chapter 3 (US Department of Energy)"
+  },
+  {
+   "fact": "The Orlikow family learned of the CIA's role in Cameron's treatments only in 1977, from reports of the congressional hearings; families describe children who grew up 'without a mother'.",
+   "source": "The Scotsman; CTV News Montreal, 20 May 2018"
+  },
+  {
+   "fact": "Expenses CIA auditors questioned: 44.04 dollars for a telescope, more than 1,000 dollars of liquor without a stated need, 31.75 dollars to a neighbourhood woman whose car George White had hit (paid to avoid an insurance investigation).",
+   "source": "Marks 1979, chapter 6, note 4"
+  },
+  {
+   "fact": "John Mulholland was paid 3,000 dollars in 1953 (Subproject 4) for a manual on the magician's art in secret work; the manual survived and was published in 2009.",
+   "source": "Melton and Wallace 2009"
+  },
+  {
+   "fact": "San Francisco flat, 1955: red curtains, pictures of French can-can dancers, microphones, two-way mirror.",
+   "source": "Nofil, History.com"
+  },
+  {
+   "fact": "30 June 2026 hearing: the chair, Rep. Luna, said newly found papers pertain to a forgery program housed under MKULTRA; the CIA was declassifying them.",
+   "source": "CHRG-119hhrg64141"
+  },
+  {
+   "fact": "13 November 2025: the Quebec Court of Appeal refused the Royal Victoria Hospital permission to appeal the class action.",
+   "source": "Settlement Insight, 9 December 2026, citing the judgment"
+  },
+  {
+   "fact": "The auditor, the red pen and the coffee are our own frame. The receipts are drawn by us and are not copies of real CIA papers.",
+   "source": "this film"
+  }
+ ],
+ "names": [
+  {
+   "name": "MKUltra",
+   "say": "EM-kay ULL-truh (letters M K, then 'ultra'), as in the Short"
+  },
+  {
+   "name": "Allen Dulles",
+   "say": "AL-en DULL-iss"
+  },
+  {
+   "name": "Sidney Gottlieb",
+   "say": "SID-nee GOT-leeb"
+  },
+  {
+   "name": "Richard Helms",
+   "say": "RICH-erd HELMZ"
+  },
+  {
+   "name": "Frank Olson",
+   "say": "FRANK OHL-sun"
+  },
+  {
+   "name": "Deep Creek Lake, Maryland",
+   "say": "plain English; MAIR-ih-lund"
+  },
+  {
+   "name": "Stansfield Turner",
+   "say": "STANZ-feeld TUR-ner"
+  },
+  {
+   "name": "Edward Kennedy",
+   "say": "plain English"
+  },
+  {
+   "name": "John Marks",
+   "say": "plain English"
+  },
+  {
+   "name": "Ewen Cameron",
+   "say": "YOO-en KAM-er-un"
+  },
+  {
+   "name": "Allan Memorial Institute",
+   "say": "AL-un"
+  },
+  {
+   "name": "Montreal",
+   "say": "mun-tree-AWL"
+  },
+  {
+   "name": "Quebec",
+   "say": "kwih-BEK"
+  },
+  {
+   "name": "McGill",
+   "say": "muh-GILL"
+  },
+  {
+   "name": "Princeton",
+   "say": "PRINSS-tun"
+  },
+  {
+   "name": "LSD",
+   "say": "ell-ess-DEE (letters)"
+  },
+  {
+   "name": "Human Ecology",
+   "say": "ee-KOL-uh-jee"
+  },
+  {
+   "name": "depatterning",
+   "say": "dee-PAT-er-ning"
+  },
+  {
+   "name": "liqueur",
+   "say": "lih-KYOOR"
+  },
+  {
+   "name": "exhumed",
+   "say": "ig-ZYOOMD"
+  },
+  {
+   "name": "George White",
+   "say": "plain English"
+  },
+  {
+   "name": "Camp Detrick",
+   "say": "DEE-trick"
+  },
+  {
+   "name": "World Psychiatric Association",
+   "say": "plain English; sy-kee-AT-rik"
+  }
+ ],
+ "say_as": {
+  "MKUltra": "M K Ultra",
+  "Mulholland": "Mull-holland",
+  "Dulles": "Dull-iss",
+  "Gottlieb": "Got-leeb",
+  "Olson": "Ohl-son",
+  "Ewen": "You-en",
+  "Quebec": "Kwi-beck"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Why did the CIA pay a magician?"
+  },
+  {
+   "chapter": 2,
+   "question": "What was behind the mirror?"
+  },
+  {
+   "chapter": 3,
+   "question": "What happened to Frank Olson?"
+  },
+  {
+   "chapter": 4,
+   "question": "Who paid for the new hospital wing?"
+  },
+  {
+   "chapter": 5,
+   "question": "What happened in Montreal?"
+  },
+  {
+   "chapter": 6,
+   "question": "Where are the MKUltra files?"
+  }
+ ],
+ "words": 1564
+}
