@@ -59,7 +59,7 @@ jobs:
           REL: ${{ inputs.release }}
           ONLY: ${{ inputs.only }}
         run: |
-          if [ "$REL" != films ]; then mkdir -p build && gh release download "$REL" -p "${{ matrix.film }}.mp4" -D build; fi
+          python3 shorts/tools/rel.py get "$REL" "${{ matrix.film }}.mp4" build
           python3 farm/clips.py ${{ matrix.film }} $ONLY
       - name: publish
         if: always()
@@ -70,4 +70,4 @@ jobs:
         run: |
           ls -la build/clips || true
           f=$(ls build/clips/*.mp4 build/clips/*.clips.json 2>/dev/null || true)
-          [ -n "$f" ] && gh release upload "$REL" $f --clobber || echo "nothing to publish"
+          [ -n "$f" ] && python3 shorts/tools/rel.py put "$REL" $f || echo "nothing to publish"

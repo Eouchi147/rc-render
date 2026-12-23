@@ -139,5 +139,5 @@ jobs:
           GH_REPO: ${{ github.repository }}
           REL: ${{ inputs.release }}
         run: |
-          gh release view "$REL" >/dev/null 2>&1 || gh release create "$REL" --title "Rendered films" --notes "Finished films and their sound packs, one asset per film."
-          gh release upload "$REL" build/${{ inputs.id }}.mp4 build/${{ inputs.id }}.chapters.txt build/${{ inputs.id }}.description.txt build/${{ inputs.id }}.qa.json --clobber
+          # rel.py goes on in <release>-2 when the release is full
+          python3 shorts/tools/rel.py put "$REL" build/${{ inputs.id }}.mp4 build/${{ inputs.id }}.chapters.txt build/${{ inputs.id }}.description.txt build/${{ inputs.id }}.qa.json

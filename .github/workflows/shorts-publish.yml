@@ -18,15 +18,15 @@ jobs:
           if git rev-parse -q --verify HEAD^2 > /dev/null; then echo 'merge commit: nothing to run'; exit 0; fi
           f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- shorts/publish/ | grep '\.json$' | tail -1); echo "$f"
           python3 -c "import json,sys;j=json.load(open(sys.argv[1]));assert j.get('approved'),'no approval noted';a=j.get('as',{});print('\n'.join(i+' '+a.get(i,i) for i in j['films']))" "$f" > ids
-          RID=$(gh api "repos/$GH_REPO/releases/tags/films" --jq .id); gh api "repos/$GH_REPO/releases/$RID/assets?per_page=100" --paginate --jq '.[].name' > have; wc -l have
+          python3 shorts/tools/rel.py ls films | cut -f1 > have; [ -s have ]; wc -l have      # films and, once it is full, films-2
           mkdir v
           while read i n; do
             if grep -qxF "$n.mp4" have; then echo "$n is already in films, left alone"; continue; fi
-            gh release download rc-shorts -p "$i.mp4" -D v < /dev/null
+            python3 shorts/tools/rel.py get rc-shorts "$i.mp4" v < /dev/null
             ffprobe -v error -show_entries format=duration -of csv=p=0 "v/$i.mp4" 2>/dev/null || true
             [ "$i" = "$n" ] || mv "v/$i.mp4" "v/$n.mp4"
-            gh release upload films "v/$n.mp4" < /dev/null; echo "$i copied as $n $(sha256sum "v/$n.mp4")"; rm "v/$n.mp4"
+            python3 shorts/tools/rel.py put films "v/$n.mp4" < /dev/null; echo "$i copied as $n $(sha256sum "v/$n.mp4")"; rm "v/$n.mp4"
             # a corrected long film keeps the thumbnail of the film it replaces
             if [ "$i" != "$n" ] && grep -qxF "$i.thumb.jpg" have && ! grep -qxF "$n.thumb.jpg" have; then
-              gh release download films -p "$i.thumb.jpg" -O "v/$n.thumb.jpg" < /dev/null; gh release upload films "v/$n.thumb.jpg" < /dev/null; fi
+              python3 shorts/tools/rel.py get films "$i.thumb.jpg" v < /dev/null; mv "v/$i.thumb.jpg" "v/$n.thumb.jpg"; python3 shorts/tools/rel.py put films "v/$n.thumb.jpg" < /dev/null; fi
           done < ids

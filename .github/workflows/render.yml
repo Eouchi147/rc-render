@@ -77,7 +77,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           GH_REPO: ${{ github.repository }}
-        run: gh release upload films build/${{ matrix.id }}.mp4 build/${{ matrix.id }}.pack.tgz --clobber
+        run: python3 shorts/tools/rel.py put films build/${{ matrix.id }}.mp4 build/${{ matrix.id }}.pack.tgz
       - name: logs
         if: failure()
         uses: actions/upload-artifact@v4

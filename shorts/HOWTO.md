@@ -55,6 +55,12 @@ Keep the closing lockup at the last word's end + 0.55 s: the music's last chord 
 ## 8. After the owner approves
 Push `shorts/publish/<name>.json` {"films": [...], "approved": "date, by the owner"}: it copies the films to the release `films`. Then add their entries to studio/plan.json in residual-continuum. Never before the approval.
 
+## Room for files
+GitHub allows 1,000 files a release. rc-shorts and rc-voices reached it on 23 Dec 2026, so every lane saves through `shorts/tools/rel.py`: when
+rc-shorts is full the film goes to rc-shorts-2 (also a draft), then rc-shorts-3; films goes on in films-2, which the studio reads too. You keep saying
+"rc-shorts": final.py, check.py and the publish lane look in the whole family. `python3 shorts/tools/rel.py room rc-shorts` shows what is used.
+In a lane of your own, save with `python3 shorts/tools/rel.py put rc-shorts "out/$ID.mp4"` instead of `gh release upload`. Never delete files to make room.
+
 ## Merging another batch's branch
 A merge brings that branch's job files with it. Since 22 Dec 2026 the lanes shorts, assets, shorts-publish (here) and rc-voices
 (kinoforge) start nothing when the pushed commit is a merge. If your branch still has the older workflows, push the merge together

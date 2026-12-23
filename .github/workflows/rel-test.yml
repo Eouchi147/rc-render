@@ -1,0 +1,17 @@
+# Checks shorts/tools/rel.py (the second release when one is full) on a real runner: a small draft family of its own, made, filled,
+# read back and removed. Runs when that file changes. It touches no other release.
+name: rel-test
+on:
+  push: {paths: ['shorts/tools/rel.py', '.github/workflows/rel-test.yml']}
+permissions: {contents: write}
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - env: {GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
+        run: |
+          if git rev-parse -q --verify HEAD^2 > /dev/null; then echo 'merge commit: nothing to run'; exit 0; fi
+          python3 shorts/tools/rel.py selftest; python3 shorts/tools/rel.py room rc-shorts; python3 shorts/tools/rel.py room films

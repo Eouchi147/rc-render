@@ -65,5 +65,5 @@ jobs:
           ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of compact "out/$ID.mp4" || true
           ffmpeg -nostdin -hide_banner -i "out/$ID.mp4" -af ebur128=peak=true -f null - 2>&1 | tail -14
           python3 -c "import json;d=json.load(open('$D/timeline.json'))['duration'];assert 3<=d<=90, d"
-          cp "$D/timeline.json" "out/$ID.timeline.json"
-          gh release upload rc-shorts "out/$ID.mp4" "out/$ID.timeline.json" --clobber
+          # only the film (tools/check.py writes the same timeline from the take). rel.py goes on in rc-shorts-2 when rc-shorts is full.
+          python3 shorts/tools/rel.py put rc-shorts "out/$ID.mp4"
