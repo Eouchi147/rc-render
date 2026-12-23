@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What Remains films</title>
+<meta name="claude:search" content="Review page for What Remains, a series of 40 short vertical story films. Each entry shows the opening picture, the real photograph that ends the film, the draft caption and the sources, and plays the film once it is finished. Dark screening room look with a wall of film stills. Also called a dailies page or a screening list.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,500&family=Schibsted+Grotesk:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0b0a0a;--ink:#f6efe2;--mut:#b5a996;--line:#3a322a;--hot:#f0b45a;--deep:#3b1518}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+header{background:linear-gradient(#3b1518,#0b0a0a);padding-top:30px}
+header>div,main,nav{max-width:1240px;margin:auto;padding-inline:16px}
+h1,h2{font-family:Newsreader,Georgia,serif;font-weight:500;text-wrap:balance}
+h1{font-size:clamp(38px,8vw,68px);line-height:1;margin:0 0 12px}
+header p{margin:0 0 22px;max-width:60ch}
+#wall{display:flex;gap:4px;overflow-x:auto;padding-bottom:14px;scrollbar-width:thin}
+#wall a{flex:none;width:clamp(84px,11vw,132px)}#wall img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;display:block}
+nav{display:flex;gap:8px;overflow-x:auto;padding-block:12px;position:sticky;top:0;background:var(--bg);z-index:2}
+button{font:600 15px "Schibsted Grotesk",system-ui,sans-serif;min-height:44px;padding:0 16px;border:1.5px solid var(--line);background:none;color:inherit;border-radius:3px;cursor:pointer;flex:none}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+main{padding-block:12px 72px}
+article{display:grid;grid-template-columns:minmax(0,230px) minmax(0,230px) minmax(0,1fr);gap:20px;align-items:start;padding-block:28px;border-top:1px solid var(--line)}
+video,article img{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000}
+figure{margin:0}figcaption{font-size:14px;color:var(--mut);margin-top:6px}
+h2{font-size:30px;line-height:1.08;margin:2px 0 8px}.k{color:var(--mut);font-size:14px;margin:0}
+.r{font-family:Newsreader,Georgia,serif;font-style:italic;font-size:19px;line-height:1.3;color:var(--hot);margin:0 0 14px}
+.c{white-space:pre-line;margin:0 0 8px;max-width:62ch}.h{color:var(--mut);font-size:14px;margin:0 0 12px;overflow-wrap:anywhere}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:600}summary::before{content:"+";margin-right:8px;color:var(--hot)}details[open] summary::before{content:"\2212"}
+ul{margin:0;padding-left:18px;font-size:14px;color:var(--mut);overflow-wrap:anywhere}
+@media(max-width:860px){article{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}article>div{grid-column:1/-1}}
+</style></head><body>
+<header><div><h1>What Remains</h1><p>Forty true stories, each told in about 80 seconds, each ending on the thing that survived. That last picture is the only real photograph in the film (24.22 ends on a drawing, because no free photograph exists). <b id="n"></b> Nothing here is published. To change a film, name it by its code.</p><div id="wall"></div></div></header>
+<nav id="tabs" aria-label="Show"></nav><main id="list"></main>
+<script>{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),$=i=>document.getElementById(i),key=f=>'f'+f.code.replace('.','-');
+fetch('films.json').then(r=>r.json()).then(F=>{
+ const done=F.filter(f=>f.ready),T=[['All',F],['Ready to watch',done],['Still in the making',F.filter(f=>!f.ready)]].filter(t=>t[1].length&&(t[0]==='All'||t[1].length<F.length));let on=0;
+ $('n').textContent=done.length===F.length?'All 40 are ready to watch.':done.length?done.length+' of '+F.length+' are ready to watch. The others wait for their narrator.':'The narration comes next.';
+ $('wall').innerHTML=F.map(f=>`<a href="#${key(f)}" aria-label="${esc(f.title)}"><img src="p/a-${esc(f.id)}.jpg" alt="" loading="lazy"></a>`).join('');
+ const card=f=>`<article id="${key(f)}"><figure>${f.ready?`<video controls playsinline preload="none" poster="p/a-${esc(f.id)}.jpg" src="v/${esc(f.id)}.mp4"></video>`:`<img src="p/a-${esc(f.id)}.jpg" alt="Opening picture" loading="lazy">`}<figcaption>${f.ready?'Press play':'Opening, film not ready yet'}</figcaption></figure><figure><img src="p/z-${esc(f.id)}.jpg" alt="Ending picture: ${esc(f.what)}" loading="lazy"><figcaption>Ending</figcaption></figure><div><p class="k">${esc(f.code)}${f.sec?' · '+f.sec+' s':''} · The record: ${esc(f.verdict)}</p><h2>${esc(f.title)}</h2><p class="r">${esc(f.what)}. ${esc(f.where)}</p><p class="c">${esc(f.caption)}</p><p class="h">${esc(f.hashtags)}</p><button data-i="${esc(f.id)}">Copy caption</button><details><summary>Sources</summary><ul>${f.sources.map(s=>`<li>${esc(s)}</li>`).join('')}</ul></details></div></article>`;
+ const draw=()=>{$('tabs').innerHTML=T.length>1?T.map((t,i)=>`<button aria-pressed="${i===on}">${t[0]} ${t[1].length}</button>`).join(''):'';$('list').innerHTML=T[on][1].map(card).join('')};
+ draw();const go=()=>{const e=location.hash&&document.getElementById(location.hash.slice(1));if(e)e.scrollIntoView()};go();
+ $('wall').onclick=()=>{if(on){on=0;draw()}};
+ $('tabs').onclick=e=>{const i=[...$('tabs').children].indexOf(e.target.closest('button'));if(i>=0){on=i;draw();scrollTo({top:$('tabs').offsetTop})}};
+ $('list').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const f=F.find(x=>x.id===b.dataset.i);navigator.clipboard.writeText(f.caption+'\n\n'+f.hashtags).then(()=>b.textContent='Copied',()=>b.textContent='Select the text to copy')};
+ $('list').addEventListener('play',e=>document.querySelectorAll('video').forEach(v=>v!==e.target&&v.pause()),true);
+}).catch(e=>{console.error(e);$('list').textContent='The film list did not load. Reload the page.'});
+}</script></body></html>
