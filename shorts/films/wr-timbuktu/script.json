@@ -8,6 +8,7 @@
  "claim": "Did a librarian and his helpers smuggle most of Timbuktu's manuscripts out of the occupied city?",
  "verdict": "Strong evidence",
  "narrator": "f",
+ "hold": 1,
  "mood": "cine-tense",
  "beats": [
   {
@@ -53,13 +54,6 @@
   "what": "The manuscripts of Timbuktu",
   "where": "Ahmed Baba Institute, Timbuktu; others in Bamako, Mali",
   "date": "13th century onwards"
- },
- "say_as": {
-  "Timbuktu": "Tim-buck-TOO",
-  "Haidara": "HIGH-da-ra",
-  "Abdel Kader": "AHB-del KAH-der",
-  "Bamako": "BAH-ma-ko",
-  "Niger": "NIGH-jer"
  },
  "engine": "engine-remains",
  "caption": "When armed groups took Timbuktu, a librarian started buying metal trunks. Then more trunks. Then boats. If your city fell tonight, what would you carry out first?\n\nThe record: Strong evidence. Weigh it yourself: residualcontinuum.com",

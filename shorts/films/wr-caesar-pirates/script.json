@@ -8,7 +8,7 @@
  "claim": "Was Julius Caesar held by pirates, and did he have them put to death?",
  "verdict": "Strong evidence",
  "narrator": "f",
- "hold": 2.5,
+ "hold": 2.4,
  "mood": "cine-bright",
  "beats": [
   {
@@ -54,13 +54,6 @@
   "what": "Two ancient accounts, and the island itself",
   "where": "Farmakonisi, Dodecanese, Greece",
   "date": "Seized about 75 BC; written down after AD 100"
- },
- "say_as": {
-  "Pharmacusa": "Farma-KOO-sa",
-  "Miletus": "My-LEE-tus",
-  "Farmakonisi": "Farma-ko-NEE-see",
-  "Suetonius": "Swee-TOH-nee-us",
-  "Plutarch": "PLOO-tark"
  },
  "engine": "engine-remains",
  "caption": "Pirates seize a young Roman and name their price. He is insulted: it is far too low. Then he spends five weeks as the worst prisoner they have ever had. Would you have taken his threat seriously?\n\nThe record: Strong evidence. Weigh it yourself: residualcontinuum.com",
