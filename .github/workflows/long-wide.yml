@@ -46,5 +46,4 @@ jobs:
           ffmpeg -nostdin -loglevel error -y -i out/pic.mp4 -i out/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest "out/$ID.mp4"
           ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of compact "out/$ID.mp4"
           ffmpeg -nostdin -hide_banner -i "out/$ID.mp4" -af ebur128=peak=true -f null - 2>&1 | tail -14
-          cp "$D/timeline.json" "out/$ID.timeline.json"
-          gh release upload rc-shorts "out/$ID.mp4" "out/$ID.timeline.json" --clobber
+          gh release upload rc-shorts "out/$ID.mp4" --clobber   # only the film: a release holds 1,000 files

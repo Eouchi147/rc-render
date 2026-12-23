@@ -1,0 +1,537 @@
+{
+ "id": "lf-gunung-padang-v2",
+ "code": "23.73",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Does the hill come in?",
+ "title": "How Old Are You, Really?",
+ "yt_title": "How Old Are You, Really? (Gunung Padang)",
+ "hook": "27,000 years old? ID, please.",
+ "claim": "Is there an Ice Age pyramid inside Gunung Padang?",
+ "verdict": "Awaiting discovery",
+ "narrator": "d",
+ "mood": "warm",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Good evening, and welcome to the club of the oldest buildings on Earth. I work at the door.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is a quiet job, because most of our guests are made of stone. But I have one rule. Before you come in, I need to see your ID.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And tonight, there is a hill at my door. A green hill, from Indonesia. How old are you, please? Twenty-seven thousand years, it says. Twenty-seven thousand!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is older than everybody inside. It is older than bread. OK. I am not saying no. But I am going to look at this ID very, very carefully.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The guest",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, your name? Gunung Padang. And your address? The island of Java, in the green mountains south of Jakarta. I must say, you look wonderful.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "On top of the hill, there are five terraces, one above the other, like very big steps. And to get there, you climb three hundred and seventy stone stairs. My knees say no, thank you.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The terraces are full of long, dark stones. One of them is called the stone lute. If you hit it, it sings. And in one story, a king built all of this in a single night. I love that story. My kitchen took four months.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1914|nineteen fourteen}, a Dutch archaeologist wrote about the place. Then, for more than fifty years, almost nobody cared. In {1979|nineteen seventy-nine}, three farmers found it again. And today, people come up here to pray, or just to be quiet for a moment.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now, your first ID. The archaeologist Lutfi Yondri has worked here for about thirty years. Under the walls, he found charcoal. Old, burnt wood.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And that is a very good ID. First, somebody made a fire. After that, somebody put a wall on top of it. So the wall cannot be older than the fire.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And how old is the fire? A little more than two thousand years. So you are about as old as the Colosseum. That is a great age! Please, come in. But the hill does not move. No, no, it says. I have another ID.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Nice stones",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "One moment. Let me look at your stones first. They are long and straight, and they have five or six sides. They look like somebody cut them with a machine. So who did this work for you?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Nobody. It was a volcano. When thick lava gets cold, it gets a little smaller. So it cracks. And the cracks make shapes with five or six sides, all the way through.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "You can try it at home. Mix corn starch with water, put it under a warm lamp, and wait. You get hundreds of tiny columns. But please, tell your family first.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In Northern Ireland, there is a famous coast like this. And in Utah, the columns lie on their side, like wood for the winter. It really looks like a giant put them there. Nobody did. Please remember that woodpile. We need it later.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So nature made the bricks. But did people build with them? Yes! People made the walls and the stairs up there. Nobody fights about that. And where did the stones come from?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Geologists said, from this hill. In {2025|twenty twenty-five}, a new team said, maybe from another hill, five kilometres away. That is a lot of walking, with a stone.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The second ID",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "OK. The other ID, please. It comes from a team with the geologist Danny Hilman Natawidjaja. He is an expert on earthquakes, and a serious scientist.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "From {2011|twenty eleven}, they looked inside the hill. They used radar, and electricity, and waves that go through the ground. And they drilled seven holes.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They saw four floors. On top, the terraces. Under that, stone columns that lie flat, with earth between them, like bricks in a wall.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then, a thick floor of broken stones and soil. And at the bottom, hard lava. They think that people shaped even that.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And then, something strange. They were drilling, and the water in the hole was suddenly gone. Thirty-two thousand litres! That is about two hundred full bathtubs.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the team says, maybe there is a room down there. A secret room, inside the hill! I only work at the door, and I got goosebumps.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the date? They took soil from between the stones, seven and a half metres down. The laboratory said, about twenty-seven thousand years.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {2023|twenty twenty-three}, a science journal printed it. A pyramid, inside a hill, from the Ice Age! The newspapers went crazy. And Netflix had already been here.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "It is only soil",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "So I put this ID under my lamp, and I read it again. What did they date? Not a fire. Not a bone. Not a tool. They dated soil. Just soil.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And here is my problem. This clock tells you when a plant or an animal died. And soil is full of plants that died a very long time ago.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So you can find an old date in the ground, and you do not need a pyramid for that.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The archaeologist Flint Dibble said it very well. Drill seven metres under the Parliament in London, and maybe the soil is forty thousand years old. But nobody says that Parliament is forty thousand years old. Although, some days, it feels like it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the water? The team wrote that this old lava is full of cracks. Cracks can drink a lot of water. So it can be a room. Or it can be a crack. And the columns that lie flat? Do you remember the woodpile?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In March {2024|twenty twenty-four}, the journal took the paper back. It said, this soil is not connected to anything that people clearly made. The authors did not agree, not one of them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They say that people built those layers, so the soil inside them counts. I want to be fair. The ID is real. But for now, it is the ID of the soil.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The guests inside",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Some people tell me, you just do not believe that Ice Age people could build. Oh, but I do. Come, have a look inside.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "At the first table, that is Göbekli Tepe, from Turkey. About eleven and a half thousand years old. It has big stone rings, with foxes and snakes on them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "When it came to my door, it was not on the list. But there was a date from the plaster on its own walls. So we changed the list.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And over there, that one is my favourite. It is a big ring in Russia, and it is made of the bones of more than sixty mammoths.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is about twenty-five thousand years old! In the Ice Age! And the ID is perfect. They found burnt wood, right inside the ring.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in Indonesia, there were artists. On the island of Sulawesi, somebody put a hand on the wall of a cave, and blew colour around it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That was at least sixty-seven thousand years ago. So the question was never, could they do it? The question is, did they do it here?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The new papers",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "And this hill does not give up. I like that. In {2025|twenty twenty-five}, Indonesia sent a new team, with about a hundred experts. The boss is Ali Akbar. He is an archaeologist, and he was also on the paper of {2023|twenty twenty-three}.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Under the highest terrace, four metres down, they found a floor of round stones, side by side. And a carbon date of about eight thousand years. If that is right, it is big news!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But it was only in the newspapers, not in a science journal. So I cannot see what they dated. Was it a fire? Or was it soil again?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then, they had a really clever idea. When lava gets cold, it remembers where north is, like a little compass that cannot move any more.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So you can ask every column, where is your north? If the answer is right, it never moved. If the answer is wrong, somebody turned it around. Or a landslide did.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And for {2026|twenty twenty-six}, they planned to dig more than twenty metres down. That is the hole that everybody was waiting for! In December, I looked for the results. I did not find any. So my door is still a little bit open.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, here is the list for tonight. Did people build the terraces? Established. Are those terraces about two thousand years old?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Strong evidence, because of the fires under the walls. Is there an older floor under them? Open question. And a secret room? That is an open question, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And a pyramid from the Ice Age, twenty-seven thousand years old? Awaiting discovery. That does not mean no. It means, please show me one thing down there that people made.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? A real hole, all the way down. A wall, or a floor, or one small tool. And next to it, an old fire.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Two laboratories date it, and everybody can read it. Bring me that, and I will open this door myself. And I will carry your bag.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Until then, dear hill, please do not be sad. A volcano made your stones. People made them into a holy place. And after two thousand years, they still climb up to see you.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is a good life. So what do you think? Does the hill come in, or does it wait outside? Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "People built the terraces",
+   "grade": "Established"
+  },
+  {
+   "claim": "Terraces about 2,000 years old",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "An older floor under them",
+   "grade": "Open question"
+  },
+  {
+   "claim": "A room inside the hill",
+   "grade": "Open question"
+  },
+  {
+   "claim": "A pyramid from the Ice Age",
+   "grade": "Awaiting discovery"
+  }
+ ],
+ "comment_prompt": "You are at the door. Does the hill come in, or does it wait outside?",
+ "description": "There is a club for the oldest buildings on Earth, and tonight a green hill from Indonesia stands at the door. It says that it is 27,000 years old. The doorman would like to see some ID. Gunung Padang: the terraces on top, the columns that a volcano made, the scans, the lost water, the paper that a science journal took back, and the new digs of 2025 and 2026.\n\n{chapters}\n\nThe verdicts\nPeople built the terraces: Established\nThe terraces are about 2,000 years old: Strong evidence\nAn older floor under them: Open question\nA room inside the hill: Open question\nA pyramid from the Ice Age: Awaiting discovery\n\nWhat would change our minds: a trench down into the deep layer, with a wall, a floor or a tool that people made, and an old fire next to it, dated by two laboratories and published.\n\nSources\ndetikJabar, 28 November 2025, Gunung Padang Berusia 6.000 SM\ndetikJabar, 17 August 2025, 3 Temuan Peneliti Saat Pemugaran Situs Gunung Padang\ndetikJabar, 20 February 2026, Pemugaran Gunung Padang Cianjur Dilanjut\nUniversitas Indonesia, 14 January 2026, Gunung Padang\nPryor, A. J. E. et al. 2020, The chronology and function of a new circular mammoth-bone structure at Kostenki 11, Antiquity 94\nNatawidjaja et al. 2023, doi:10.1002/arp.1912\nRetraction 2024, doi:10.1002/arp.1932\nNatawidjaja et al. 2024, statement on the retraction\nLewis 2023, Nature news, 28 November 2023\nRetraction Watch, 20 March 2024\nMcKie 2023, The Observer\nArchaeology (Archaeological Institute of America) 2024, 'Java's Megalithic Mountain', July/August 2024: Yondri's excavations, charcoal dates, the ringing stone, 1979\nYondri 2014, doi:10.5614/sostek.itbj.2014.13.1.1\nBronto et al. 2016, doi:10.33332/jgsm.geologi.v17i1.28\nUSGS Hawaiian Volcano Observatory 2011, Volcano Watch\nEge 2001, Utah Geological Survey, Survey Notes 33\nMüller 1998, doi:10.1029/98JB00389\nGoehring et al. 2006, doi:10.1103/PhysRevE.74.036115\nVoris 2000, doi:10.1046/j.1365-2699.2000.00489.x\nOktaviana et al. 2026, doi:10.1038/s41586-025-09968-y\nHancock 2022, Ancient Apocalypse\nIndonesia Sentinel, 31 July and 23 October 2025\nDietrich & Schmidt 2010, Neo-Lithics 2/10\nRhodes 2011, doi:10.1146/annurev-earth-040610-133425",
+ "caption": "There is a club for the oldest buildings on Earth, and tonight a green hill from Indonesia is at the door. How old are you, please? 27,000 years, it says. That is older than bread. So the doorman asks for ID: two old fires, a lot of soil, and a volcano that makes very straight stones. Does the hill come in, or does it wait outside? Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#GunungPadang #Indonesia #IceAge #Archaeology #History #WeighItYourself",
+ "sources": [
+  "detikJabar, 28 November 2025, Gunung Padang Berusia 6.000 SM (the carbon date of the 2025 dig, from 4 m under terrace 5, announced by Ali Akbar)",
+  "detikJabar, 17 August 2025, 3 Temuan Peneliti Saat Pemugaran Situs Gunung Padang (a possible source of the stones 5 km to the north)",
+  "detikJabar, 20 February 2026, Pemugaran Gunung Padang Cianjur Dilanjut (the plan for 2026: terrace 4, and a dig of more than 20 m)",
+  "Universitas Indonesia, 14 January 2026, Gunung Padang: Re-reading an Ancient Site Between Science and Earth’s Magnetic Traces (R. Syahputra)",
+  "Pryor, A. J. E. et al. 2020, The chronology and function of a new circular mammoth-bone structure at Kostenki 11, Antiquity 94(374): 323-341",
+  "Natawidjaja, Bachtiar, Nurhandoko, Akbar et al. 2023, Archaeological Prospection 31(2) (retracted), doi:10.1002/arp.1912",
+  "Retraction notice 2024, Archaeological Prospection 31(2): 199 (online 18 March 2024), doi:10.1002/arp.1932",
+  "Natawidjaja et al. 2024, statement on the retraction ('The Unjust Retraction of Groundbreaking Research', 21 March 2024)",
+  "Lewis 2023, Nature news, 28 November 2023 (reproduced in Scientific American): the journal's investigation, Farley, Dibble, Yondri",
+  "Retraction Watch, 20 March 2024: the retraction notice and the authors' disagreement",
+  "McKie 2023, The Observer (December 2023), quoting Flint Dibble (the Palace of Westminster comparison); Bassi 2023, Smithsonian Magazine, 21 December 2023",
+  "Archaeology (Archaeological Institute of America) 2024, 'Java's Megalithic Mountain', July/August 2024: Yondri's excavations, charcoal dates, the ringing stone, 1979",
+  "Yondri 2014, Jurnal Sosioteknologi 13(1): 1-14, doi:10.5614/sostek.itbj.2014.13.1.1",
+  "Bronto & Langi 2016, Jurnal Geologi dan Sumberdaya Mineral 17(1): 37-49, doi:10.33332/jgsm.geologi.v17i1.28",
+  "USGS Hawaiian Volcano Observatory 2011, Volcano Watch (20 October 2011): columnar jointing",
+  "Ege 2001, Utah Geological Survey, Survey Notes 33(3): GeoSights, Paul Bunyan's Woodpile",
+  "Müller 1998, Journal of Geophysical Research 103(B7): 15239-15253, doi:10.1029/98JB00389",
+  "Goehring, Lin & Morris 2006, Physical Review E 74: 036115, doi:10.1103/PhysRevE.74.036115",
+  "Voris 2000, Journal of Biogeography 27: 1153-1167, doi:10.1046/j.1365-2699.2000.00489.x",
+  "Oktaviana et al. 2026, Nature, doi:10.1038/s41586-025-09968-y",
+  "Hancock 2022, Ancient Apocalypse (Netflix), episode 1",
+  "Indonesia Sentinel, 31 July and 23 October 2025; CNN Indonesia, 30 November 2025; detikJabar, 4 December 2025: the 2025 dig and its announced date",
+  "Dietrich & Schmidt 2010, Neo-Lithics 2/10: 82-83 (the dated plaster of Enclosure D at Göbekli Tepe, as in LF.03)",
+  "Rhodes 2011, Annual Review of Earth and Planetary Sciences 39: 461-488, doi:10.1146/annurev-earth-040610-133425 (luminescence dating of sediments)"
+ ],
+ "facts": [
+  {
+   "fact": "The paper (Natawidjaja et al., Archaeological Prospection) was published online on 20 October 2023; its retraction notice was published online on 18 March 2024 (about five months later), by agreement of the journal's co-editors-in-chief and the publisher, Wiley.",
+   "source": "Crossref records for doi:10.1002/arp.1912 and doi:10.1002/arp.1932; Retraction Watch, 20 March 2024"
+  },
+  {
+   "fact": "Stated reason (verbatim): 'the radiocarbon dating was applied to soil samples that were not associated with any artifacts or features that could be reliably interpreted as anthropogenic or \"man-made.\" Therefore, the interpretation that the site is an ancient pyramid built 9000 or more years ago is incorrect, and the article must be retracted.' The error 'was not identified during peer review'. All authors disagreed.",
+   "source": "Retraction notice, Archaeological Prospection 31(2): 199, doi:10.1002/arp.1932, as quoted in full by Retraction Watch, 20 March 2024"
+  },
+  {
+   "fact": "The team surveyed with ground-penetrating radar, electrical resistivity tomography and seismic tomography, cut trenches and drilled seven boreholes (GP1 to GP7), the deepest 36 m (GP5, on Terrace 5).",
+   "source": "Natawidjaja et al. 2023, doi:10.1002/arp.1912"
+  },
+  {
+   "fact": "The paper describes four units: Unit 1 the surface terraces and topsoil; Unit 2 horizontal columnar rocks with fine-grained 'mortar' (2.5 to 4 m thick); Unit 3 weathered columnar and rounded rock fragments with soil (8 to 22 m thick); Unit 4 massive basaltic-andesite rock 'with many fractures', which a figure caption calls 'the sculpted massive basaltic-andesite lava'.",
+   "source": "Natawidjaja et al. 2023, doi:10.1002/arp.1912 (unit descriptions and fig. 14 caption)"
+  },
+  {
+   "fact": "A high-resistivity anomaly in the electrical survey coincides with a low-velocity anomaly in the seismic survey; in borehole GP4 about 32,000 litres (32 cubic metres) of drilling water were lost between 8 and 14 m depth; the authors read both as evidence of cavities or chambers.",
+   "source": "Natawidjaja et al. 2023, doi:10.1002/arp.1912"
+  },
+  {
+   "fact": "Twelve organic soil samples were radiocarbon dated (eight by AMS at Beta Analytic, four conventionally at BATAN). The oldest, GP2-750 at 7.5 m depth in Unit 3, gave 22,750 ± 120 radiocarbon years BP, 25,337 to 24,525 cal BCE.",
+   "source": "Natawidjaja et al. 2023, Table 2, doi:10.1002/arp.1912"
+  },
+  {
+   "fact": "The authors' reading: Unit 3 constructed about 25,000 to 14,000 BCE, a hiatus, Unit 3 buried between 7900 and 6100 BCE, Unit 2 built 6000 to 5500 BCE, and Unit 1 (the terraces) 2000 to 1100 BCE.",
+   "source": "Natawidjaja et al. 2023, discussion, doi:10.1002/arp.1912"
+  },
+  {
+   "fact": "Natawidjaja: 'The neatly arranged, shaped and massive nature of these rocks, some weighing up to 300 kilograms, dismisses the likelihood of transportation over significant distances.' Critics (Bill Farley, Flint Dibble, Lutfi Yondri of Indonesia's BRIN) said the soil samples lack charcoal or bone and that nothing shows the deep layers were shaped by people.",
+   "source": "Lewis 2023, Nature news, 28 November 2023 (reproduced in Scientific American)"
+  },
+  {
+   "fact": "Flint Dibble's comparison: a soil sample from a core seven metres under the Palace of Westminster might date to 40,000 years ago, which would not mean the building is 40,000 years old.",
+   "source": "McKie 2023, The Observer (December 2023), via Bassi 2023, Smithsonian Magazine, 21 December 2023"
+  },
+  {
+   "fact": "The authors' reply (21 March 2024): the dated soils came from layers they identify as man-made constructions (Units 1 to 3) or from soil fills that buried them, giving minimum ages; the dates align with observed weathering; peer review had lasted about nine months; they called the retraction unjust.",
+   "source": "Natawidjaja et al. 2024, 'The Unjust Retraction of Groundbreaking Research: A Call for Academic Integrity' (statement, 21 March 2024)"
+  },
+  {
+   "fact": "The site was mentioned by Verbeek in 1891 (after a visit by De Corte in 1890) and recorded by N. J. Krom in 1914, then largely forgotten until local farmers rediscovered it in 1979; it has five terraces reached by about 370 steps.",
+   "source": "Archaeology (AIA) 2024, 'Java's Megalithic Mountain'; Wikipedia, Gunung Padang (history section, citing Verbeek 1891 and Krom 1914)"
+  },
+  {
+   "fact": "Terrace 1, the lowest and largest, holds an andesite block about five feet long, the batu kecapi ('stone lute'), that gives a loud, deep sound when struck.",
+   "source": "Archaeology (AIA) 2024, 'Java's Megalithic Mountain'"
+  },
+  {
+   "fact": "Lutfi Yondri's excavations found charcoal under the retaining wall of Terrace 1 dated to around 117 BCE and charcoal under Terraces 2 and 4 dated to around 50 BCE, plus pottery, a grinding stone and a stone well at the foot of Terrace 1; he concludes the terraces were built over several generations about 2,000 years ago, as a punden berundak (stepped sanctuary) where ancestors were honoured.",
+   "source": "Archaeology (AIA) 2024, 'Java's Megalithic Mountain' (Yondri; Simanjuntak)"
+  },
+  {
+   "fact": "The terraces are built of thousands of columnar andesite blocks sourced from beneath the site itself.",
+   "source": "Yondri 2014, Jurnal Sosioteknologi 13(1), doi:10.5614/sostek.itbj.2014.13.1.1"
+  },
+  {
+   "fact": "Columnar joints form because rock contracts as it cools; the cracks grow perpendicular to the cooling surfaces, so in a dike cooling from its sides the columns lie horizontal (Paul Bunyan's Woodpile, Utah).",
+   "source": "USGS Volcano Watch, 20 October 2011; Ege 2001, Utah Geological Survey Survey Notes 33(3)"
+  },
+  {
+   "fact": "A corn-starch and water slurry dried under a lamp cracks into polygonal columns very like basalt columns, a few millimetres (1 to 10 mm) wide.",
+   "source": "Müller 1998, JGR 103(B7), doi:10.1029/98JB00389; Goehring, Lin & Morris 2006, Phys. Rev. E 74: 036115"
+  },
+  {
+   "fact": "Volcanologists Sutikno Bronto and Billy Langi (Indonesia's Geological Agency) read Gunung Padang as the remains (neck) of an ancient volcano, with its columnar joints formed in place.",
+   "source": "Bronto & Langi 2016, Jurnal Geologi dan Sumberdaya Mineral 17(1), doi:10.33332/jgsm.geologi.v17i1.28; CNN Indonesia, 4 October 2023"
+  },
+  {
+   "fact": "Danny Hilman Natawidjaja is an earthquake geologist (Caltech PhD; LIPI, now BRIN) who led the geology of the Gunung Padang research team from 2011.",
+   "source": "Lewis 2023, Nature news; Wikipedia, Danny Hilman Natawidjaja"
+  },
+  {
+   "fact": "At the Ice Age lows the sea stood up to about 120 m lower and the Sunda Shelf was dry land joining Java, Sumatra and Borneo to mainland Asia.",
+   "source": "Voris 2000, Journal of Biogeography 27, doi:10.1046/j.1365-2699.2000.00489.x; facts base (drowned-coasts Short)"
+  },
+  {
+   "fact": "A hand stencil in Liang Metanduno, Muna island (Sulawesi), has a minimum age of 67,800 ± 3,800 years (laser-ablation U-series dating of the calcite over it).",
+   "source": "Oktaviana et al. 2026, Nature, doi:10.1038/s41586-025-09968-y"
+  },
+  {
+   "fact": "In August to October 2025 a research and restoration dig backed by Indonesia's Ministry of Culture worked on the top terraces (4 and 5), led by Ali Akbar, a co-author of the 2023 paper; in late November 2025 the team announced a carbon date of about 6000 BCE from 4 m below the fifth terrace and rounded stone structures at that depth. No peer-reviewed publication of these results was found.",
+   "source": "Indonesia Sentinel, 31 July and 23 October 2025; CNN Indonesia, 30 November 2025; detikJabar, 4 December 2025; Crossref author list of doi:10.1002/arp.1912"
+  },
+  {
+   "fact": "Optically stimulated luminescence dates when buried mineral grains (quartz, feldspar) were last exposed to daylight: sunlight empties their stored charge, which then builds up again from natural radiation once they are buried.",
+   "source": "Rhodes 2011, Annual Review of Earth and Planetary Sciences 39, doi:10.1146/annurev-earth-040610-133425"
+  },
+  {
+   "fact": "At Göbekli Tepe, plaster from the walls of Enclosure D gave a date of about 9745 to 9314 BCE: a date tied to the building itself.",
+   "source": "Dietrich & Schmidt 2010, Neo-Lithics 2/10 (as used in LF.03)"
+  },
+  {
+   "fact": "The 2023 paper lists twelve authors, among them the archaeologist Ali Akbar.",
+   "source": "Crossref record of doi:10.1002/arp.1912"
+  },
+  {
+   "fact": "Charcoal under the retaining wall of Terrace 1 dates to about 117 BC, and charcoal under Terraces 2 and 4 clusters around 50 BC. The stone on Terrace 1 that sounds when struck is called batu kecapi, the stone lute. N. J. Krom recorded the site in 1914; three farmers of Karyamukti found it again in 1979. A local story says that King Siliwangi built it in one night.",
+   "source": "Archaeology magazine, July/August 2024, Java’s Megalithic Mountain"
+  },
+  {
+   "fact": "The 2025 dig reported a carbon date of 6000 BC from 4 m below terrace 5 and a continuous layer of rounded stones; announced in the news, no journal paper found on 23 December 2026.",
+   "source": "detikJabar, 28 November and 4 December 2025; own search, 23 December 2026"
+  },
+  {
+   "fact": "In August 2025 the team named Pasir Pogor, about 5 km north, as a possible source of the stones; samples went to a laboratory.",
+   "source": "detikJabar, 17 August 2025"
+  },
+  {
+   "fact": "Magnetic measurements of the columns (fieldwork September to December 2025) can show if a column still has its natural position; no result published.",
+   "source": "Universitas Indonesia, 14 January 2026"
+  },
+  {
+   "fact": "The plan for 2026 (March to December, about 100 experts) was a dig of more than 20 m; no results found on 23 December 2026.",
+   "source": "detikJabar, 20 February 2026; KabarPublik, 23 February 2026"
+  },
+  {
+   "fact": "The mammoth-bone ring of Kostenki 11 in Russia is about 25,000 years old, about 12.5 m wide, with bones of more than 60 mammoths; charred wood was found inside the ring.",
+   "source": "Pryor et al. 2020, Antiquity 94(374); Science News, March 2020"
+  }
+ ],
+ "names": [
+  {
+   "name": "Gunung Padang",
+   "say": "GOO-noong PAH-dahng (LEX has gunung and padang)"
+  },
+  {
+   "name": "Danny Hilman Natawidjaja",
+   "say": "DAN-ee HIL-mahn nah-tah-wee-JAH-yah (LEX has natawidjaja)"
+  },
+  {
+   "name": "Lutfi Yondri",
+   "say": "LOOT-fee YON-dree"
+  },
+  {
+   "name": "Ali Akbar",
+   "say": "AH-lee AHK-bar"
+  },
+  {
+   "name": "Flint Dibble",
+   "say": "FLINT DIB-ul"
+  },
+  {
+   "name": "Graham Hancock",
+   "say": "GRAY-um HAN-kock (LEX has hancock)"
+  },
+  {
+   "name": "Sulawesi",
+   "say": "soo-lah-WAY-see (LEX has sulawesi)"
+  },
+  {
+   "name": "Jakarta",
+   "say": "juh-KAR-tuh"
+  },
+  {
+   "name": "Java",
+   "say": "JAH-vuh"
+  },
+  {
+   "name": "andesite",
+   "say": "AN-deh-zite (LEX has andesite)"
+  },
+  {
+   "name": "Paul Bunyan",
+   "say": "PAWL BUN-yun"
+  },
+  {
+   "name": "BCE",
+   "say": "bee see ee (as in the Shorts)"
+  }
+ ],
+ "say_as": {
+  "Gunung Padang": "Goo-noong Pah-dahng",
+  "Danny Hilman Natawidjaja": "Danny Hilman Nata-wi-jah-ya",
+  "Lutfi Yondri": "Loot-fee Yon-dree",
+  "Göbekli Tepe": "Guh-beck-lee Teh-peh",
+  "Sulawesi": "Soo-la-way-see",
+  "Dibble": "Dibbel"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "How do you find the age of a wall?"
+  },
+  {
+   "chapter": 2,
+   "question": "Who cut these perfect stones?"
+  },
+  {
+   "chapter": 3,
+   "question": "Is there a room inside this hill?"
+  },
+  {
+   "chapter": 4,
+   "question": "Why did a science journal take back the oldest pyramid?"
+  },
+  {
+   "chapter": 5,
+   "question": "Could Ice Age people build?"
+  },
+  {
+   "chapter": 6,
+   "question": "Can a stone tell you if somebody moved it?"
+  }
+ ],
+ "words": 1556
+}

@@ -6,27 +6,34 @@ import concurrent.futures as cf, json, os, re, shutil, subprocess, sys
 import numpy as np, soundfile as sf
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from lib import CARD, LEAD, GAP, TAIL, BREATH, parts, flat_beats, meta
-HERE = os.path.dirname(os.path.abspath(__file__)); BASE = 'https://github.com/Eouchi147/kinoforge/releases/download/rc-voices/'
+HERE = os.path.dirname(os.path.abspath(__file__)); BASE = 'https://github.com/Eouchi147/kinoforge/releases/download/rc-voices/'; TAKES = '/tmp/lw/takes'
 mode, d = sys.argv[1:3]; s = json.load(open(d + '/script.json')); F = flat_beats(s); PS = parts(s); ASR = os.environ.get('ASR', '/tmp/asr/m')
 def align(pid, beats, url, tag):
     w = f'/tmp/lw/{pid}-{tag}'; os.makedirs(w, exist_ok=True); json.dump({'beats': [{'say': F[g]['say']} for g in beats]}, open(w + '/script.json', 'w'))
     f = w + '/take.' + url.rsplit('.', 1)[1]
-    if not os.path.exists(f): subprocess.run(['curl', '-fsSL', '--retry', '4', '-o', f, url], check=True)
+    if not url.startswith('http'): shutil.copy(url if url[0] == '/' else d + '/' + url, f)
+    elif not os.path.exists(f): subprocess.run(['curl', '-fsSL', '--retry', '4', '-o', f, url], check=True)
     r = subprocess.run(['python3', HERE + '/../align.py', w, '--model', ASR, '--audio', f], capture_output=True, text=True); m = re.search(r'(\d+)% of the spoken', r.stdout)
     return w, int(m[1]) if m else 0, [l.strip() for l in r.stdout.split('\n') if 'script:' in l] or ([r.stderr[-300:]] if not m else [])
 if mode == 'check':
-    rid = subprocess.run(['gh', 'api', 'repos/Eouchi147/kinoforge/releases/tags/rc-voices', '-q', '.id'], capture_output=True, text=True).stdout.strip(); names = []
-    for p in range(1, 21):
-        t = subprocess.run(['gh', 'api', f'repos/Eouchi147/kinoforge/releases/{rid}/assets?per_page=100&page={p}', '-q', '.[].name'], capture_output=True, text=True).stdout.split(); names += t
-        if len(t) < 100: break
+    names = {}   # newer takes are run artifacts (fetch.sh puts them in TAKES), older ones are in the release rc-voices, which is full
+    for f in (sorted(os.listdir(TAKES)) if os.path.isdir(TAKES) else []): names[f] = f'{TAKES}/{f}'
+    if not any(n.startswith(PS[0]['id'] + '__') for n in names):
+        rid = subprocess.run(['gh', 'api', 'repos/Eouchi147/kinoforge/releases/tags/rc-voices', '-q', '.id'], capture_output=True, text=True).stdout.strip()
+        for p in range(1, 21):
+            t = subprocess.run(['gh', 'api', f'repos/Eouchi147/kinoforge/releases/{rid}/assets?per_page=100&page={p}', '-q', '.[].name'], capture_output=True, text=True).stdout.split(); names.update((n, BASE + n) for n in t)
+            if len(t) < 100: break
     force = dict(a.split(':') for a in sys.argv[3:]); jobs = [(p, n) for p in PS for n in sorted(names) if n.startswith(p['id'] + '__')]
-    with cf.ThreadPoolExecutor(3) as ex: R = list(ex.map(lambda j: (j[0]['id'], j[1], *align(j[0]['id'], j[0]['beats'], BASE + j[1], j[1].rsplit('.', 1)[0].split('__')[1])), jobs))
+    with cf.ThreadPoolExecutor(3) as ex: R = list(ex.map(lambda j: (j[0]['id'], j[1], *align(j[0]['id'], j[0]['beats'], names[j[1]], j[1].rsplit('.', 1)[0].split('__')[1])), jobs))
     pick = {}
     for p in PS:
         rs = [r for r in R if r[0] == p['id']]
         if not rs: print('==', p['id'], 'NO TAKES YET'); continue
-        want = force.get(p['id'][-3:]); best = next((r for r in rs if want and f'__{want}.' in r[1]), None) or max(rs, key=lambda r: r[3]); pick[p['id']] = BASE + best[1]
+        want = force.get(p['id'][-3:]); best = next((r for r in rs if want and f'__{want}.' in r[1]), None) or max(rs, key=lambda r: r[3]); pick[p['id']] = names[best[1]]
         for r in rs: print('==', r[1], f'{r[3]}%', '<- picked' if r is best else ''); [print('    ', x) for x in r[4]]
+    for k, u in pick.items():   # a take from an artifact goes into the film's folder, so that the render lane can read it
+        if not u.startswith('http'):
+            os.makedirs(d + '/takes', exist_ok=True); subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', u, '-ac', '1', '-b:a', '160k', f'{d}/takes/{k}.mp3'], check=True); pick[k] = f'takes/{k}.mp3'
     json.dump(pick, open(d + '/voices.json', 'w'), indent=1); print(len(pick), 'of', len(PS), 'parts picked')
 else:
     SR = 48000; pick = json.load(open(d + '/voices.json')); W, B, C, A, t = [], [None] * len(F), [], [], 0.0
