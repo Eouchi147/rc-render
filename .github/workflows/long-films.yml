@@ -67,5 +67,4 @@ jobs:
           ffmpeg -nostdin -loglevel error -y -i out/pic.mp4 -i out/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest "out/$O.mp4"
           ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of compact "out/$O.mp4"
           ffmpeg -nostdin -hide_banner -i "out/$O.mp4" -af ebur128=peak=true -f null - 2>&1 | tail -14
-          cp "$D/timeline.json" "out/$O.timeline.json"
-          gh release upload rc-shorts "out/$O.mp4" "out/$O.timeline.json" --clobber
+          gh release upload rc-shorts "out/$O.mp4" --clobber      # rc-shorts is near GitHub's 1,000 files: the film only; the timeline comes from assemble.py, which gives the same one anywhere
