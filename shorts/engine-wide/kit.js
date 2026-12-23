@@ -106,7 +106,7 @@ function seek(t) {
     const q = cl((t - s.t0) / (s.t1 - s.t0 + .6));
     if (s.tick) s.tick(t - s.t0, s.el, r => ref(r, s) - s.t0);
     for (const it of s.items) { let tf = '', op = 1, clip = null; const n = it.n;
-      if (it.l) { const v = it.l.slice(1).map(Number); if (it.l[0] === 'kb') tf += `translate(${v[2] * q}px,${v[3] * q}px) scale(${mix(v[0], v[1], q)})`; if (it.l[0] === 'spin') tf += `rotate(${v[0] * (t - s.t0)}deg)`; if (it.l[0] === 'drift') tf += `translate(${v[0] * q}px,${v[1] * q}px)`; if (it.l[0] === 'bob') tf += `translate(${Math.sin(t * v[2]) * v[0]}px,${Math.sin(t * v[2] * .8 + 1) * v[1]}px)`; if (it.l[0] === 'pulse') op *= .55 + .45 * Math.sin(t * v[0]); }
+      if (it.l) { const v = it.l.slice(1).map(Number); if (it.l[0] === 'kb') tf += `translate(${v[2] * q}px,${v[3] * q}px) scale(${mix(v[0], v[1], q)})`; if (it.l[0] === 'spin') tf += `rotate(${v[0] * (t - s.t0)}deg)`; if (it.l[0] === 'drift') tf += `translate(${v[0] * q}px,${v[1] * q}px)`; if (it.l[0] === 'bob') tf += `translate(${Math.sin(t * v[2]) * v[0]}px,${Math.sin(t * v[2] * .8 + 1) * v[1]}px)`; if (it.l[0] === 'pulse') { const a = v[1] <= .45 ? v[1] : .45; op *= 1 - a + a * Math.sin(t * v[0]); } }
       for (const a of it.acts) { const r = cl((t - a.t) / a.d), v = a.p.map(Number);
         switch (a.k) {
           case 'fade': op *= r; break; case 'fadeo': op *= 1 - r; break;

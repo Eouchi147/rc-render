@@ -1,0 +1,608 @@
+{
+ "id": "lf-malta-temples-v2",
+ "code": "23.75",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "One sentence. What do you say?",
+ "title": "The First Rock Show",
+ "yt_title": "The First Rock Show: Malta, Older Than the Pyramids",
+ "hook": "This rock show is 5,600 years old.",
+ "claim": "Who built the temples of Malta, and when?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "One, two. One, two. Can you hear me at the back? Good. Then let us check the stage.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is on Malta, a small island in the middle of the Mediterranean Sea. And it is a real rock show. The biggest stones here are as heavy as three elephants.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "This show opened about {5,600|five thousand six hundred} years ago. There were no pyramids at Giza. There were no big stones at Stonehenge.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So who is the band? Why did they stop? And is there really a room under the ground that sings? Take your headphones. This is the sound check.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The stage",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "First, the stage. On Malta, and on its little sister island, Gozo, there are about thirty of these temples. One back wall is still six metres high.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is a house with two floors. And the builders had no metal tools. We never found a wheel. But we found stone balls, like very big marbles. Maybe the stones rolled on them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Much later, the people of Gozo looked at that wall, and asked, who can carry this? And they had an answer. A giant! Her name was Sansuna.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "She carried the stones on her head, with a baby in her arms. And she only ate beans. The place is still called Ggantija. That means, the giants' place.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But now look at the plan. You come in through one door. And then there are round rooms, left and right, like the leaves of a clover. There are spirals on the stones, and goats, and pigs.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there are statues with very, very big hips. Is it a goddess? Maybe. But on many of them, you cannot see if it is a woman or a man.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A good show needs light, too. And at the temple of Mnajdra, the sun does it. Twice a year, in spring and in autumn, the day is as long as the night.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "On those mornings, the first light comes in through the door, and runs straight to the back. In Malta, people carry this temple in their pocket. It is on the small coins.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The cover band",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Now, a question that every band hates. Is this your own song? For a long time, the experts said no. In Greece, at Mycenae, there are royal graves with spirals, from about {1600 BC|sixteen hundred BC}.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Malta has spirals, too. So they said, Malta is a cover band. It only plays the songs of the great people in the east.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then came carbon dating. Everything that lives has a little radioactive carbon in it. After death, it goes down slowly, like the battery in my microphone.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So you take some charcoal from under a temple, and you measure the battery. But that clock was not perfect. For very old things, it was hundreds of years wrong.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The repair came from trees. One ring for every year, for thousands of years. And in {1973|nineteen seventy-three}, the archaeologist Colin Renfrew told everybody what the new dates mean.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The first temples are two thousand years older than those graves in Greece. They are older than the pyramids of Giza. So this was not a cover band. It was an original.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The hidden track",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Every good record has a hidden track. Here is ours. In the Ice Age, the sea was about {130|one hundred and thirty} metres lower, and you could walk from Sicily to Malta.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So the writer Graham Hancock asks, what if the first temples are from that time? And what if there is one under the water? He came here to dive, and to look for it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "I love that question. And now, somebody has a map. In September {2026|twenty twenty-six}, the Italian ship Gaia Blu finished a long search between Sicily and Malta.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "There are hills down there, and old lagoons. A whole country, under the sea. The water closed over the last path about thirteen thousand years ago.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Did they find a temple? No. They were looking for the land. But in {1999|nineteen ninety-nine}, divers did report a temple near the coast.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "An expert from the museum went to see the stones, and was not convinced. And under the temples up here, there are the villages of farmers. There is nothing from the Ice Age.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But there is one surprise. In {2025|twenty twenty-five}, scientists told us about a cave called Latnija. Somebody lit fires in there, about eighty-five hundred years ago. That is a thousand years before the farmers!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They crossed about a hundred kilometres of open sea, maybe in a canoe. And they ate deer, and seals, and thousands of sea snails. What an opening act!",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the temple builders had boats, too. In {2025|twenty twenty-five}, two researchers measured {32|thirty-two} temple buildings. The oldest ones like one part of the southern sky. There were very bright stars there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Today, you cannot see them from Malta at all. So maybe young sailors learned the stars in here. They say, it is only an idea. But I like it. A concert hall and a driving school.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The crowd",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "And where is the crowd? It is under your feet. In {1902|nineteen oh-two}, some workers in the town of Paola wanted to make a water tank. And they broke through a roof.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Below them, there were halls, and stairs, and little rooms, on three levels, all cut by hand into the rock. We call it the Hypogeum. That means, under the earth.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It was a place for the dead. For more than a thousand years, families brought their people here. Maybe seven thousand of them. And how do you count seven thousand people?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "With knees. The excavator, Themistocles Zammit, took one block of earth, and counted the right kneecaps. {119|one hundred and nineteen}. Everybody has only one. Then you can do the maths.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in here, somebody left this lady. She is made of clay, and she fits in your hand. She sleeps on her side, on a little bed. Is she dreaming? Is she dead? Nobody knows. But when people see her, they start to whisper.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The internet has two more stories. In one, a school class goes in here, and never comes back. The museum looked for a name, or an old newspaper. There was nothing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the long skulls, from another planet? The museum says, they are not longer than heads today. So nobody is missing, and nobody is from space. The crowd is fine.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Is this thing on?",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Now, my favourite part. In one room, there is a small hole in the wall. You speak into it, and the rooms around you answer.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "In {1920|nineteen twenty}, a visitor wrote that every word becomes a hundred times bigger in there. So the internet says, this room has a magic note. {110|one hundred and ten} hertz. And it changes your brain.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Hmm. Where does that come from? From a laboratory in California. In {2008|two thousand eight}, thirty people listened to different notes. At {110|one hundred and ten}, their brains did something a little different.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But it is one small test, and nobody was in Malta. So the magic note is still waiting for its real sound check.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The room had one, in {2014|twenty fourteen}. The sound researcher Rupert Till played every note in there, from very low to very high. And one deep note stayed in the hall for up to sixteen seconds.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A cathedral cannot do that. But the strongest notes were lower than {110|one hundred and ten}. And a woman's voice worked as well as a man's.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in {2020|twenty twenty}, Till and two others found something strange. The deep notes of these rooms are like the steps of a scale. Did somebody tune the rock, like a guitar?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is possible. But they did not test how often that happens by luck. So, does the room sing? Yes. Did they build it to sing? We do not know yet.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The last song",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "And then, the music stopped. Around {2350 BC|twenty-three fifty BC}, after more than a thousand years, the time of the temples was over. What happened?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Scientists pulled long tubes of mud out of the valleys. Mud is a diary. And it says, the hills lost their earth, the streams went dry, and there was less and less grain.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The bones talk, too. Three people from a grave circle on Gozo still had old DNA in them. And it says, this was a very small group, on a small island, for a very long time.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But it does not look like a big war. Not many bones show a fight. And these people looked after their old people.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Then somebody broke some statues. And dust fell on the temple floors at Tarxien. A few hundred years later, new people came, with bronze.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They burned their dead, and put the ashes in jars, in the old temple. Did they know whose stage that was? I do not think that anybody was left to tell them.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "OK, the sound is good. Now, the list. Did farmers from Malta build these temples, from about {3600 BC|thirty-six hundred BC}? Established.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Are these temples from the Ice Age? Ruled out. And is there another one, under the sea? Awaiting discovery. The map is new, so keep your ears open.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Did somebody tune the Hypogeum, like an instrument? Open question. Did young sailors learn the stars in here? Open question. And who turned the music off? The dry land, the small group, or something else? Open question, too.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds? A fire from the Ice Age, under a temple floor. A straight wall, on the new map of the sea. Or a good test of those notes, against pure luck.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And you know what I like? These people had no writing. We do not have one name, and we do not have one word.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But their room still answers, when you talk to it. So, you get one sentence in there, and it stays for sixteen seconds. What do you say? Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Built by farmers on Malta",
+   "grade": "Established"
+  },
+  {
+   "claim": "Standing temples from the Ice Age",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "A temple under the sea",
+   "grade": "Awaiting discovery"
+  },
+  {
+   "claim": "The Hypogeum tuned for sound",
+   "grade": "Open question"
+  },
+  {
+   "claim": "A school for the stars",
+   "grade": "Open question"
+  }
+ ],
+ "comment_prompt": "You get one sentence in a room that remembers it for sixteen seconds. What do you say?",
+ "description": "One, two. One, two. This is the sound check for a very old rock show: the temples of Malta. They opened about 5,600 years ago, and they are older than the pyramids of Giza. Who is the band? Is it a cover band? Is there a hidden track under the sea? Where is the crowd? And is there really a room under the ground that sings?\n\n{chapters}\n\nThe verdicts\nBuilt by farmers on Malta, from about 3600 BC: Established\nThe standing temples are from the Ice Age: Ruled out\nA temple under the sea: Awaiting discovery\nThe Hypogeum tuned for sound: Open question\nThe temples as a school for the stars: Open question\n\nWhat would change our minds: a fire from the Ice Age, sealed under a temple floor; a straight wall on the new map of the sea floor; or a fair test of the notes of the Hypogeum against pure luck.\n\nSources\nSilva, F. & Lomsdalen, T. 2025, No easy way from the earth to the stars, Archaeological and Anthropological Sciences\nCNR & OGS 2026, press release on the BRIDGES survey by the ship Gaia Blu, 9 September 2026\nRenfrew, C. 1973, Before Civilization\nRenfrew, C. 1986, The prehistoric Maltese achievement and its interpretation, in Bonanno, A.\nEvans, J. D. 1971, The Prehistoric Antiquities of the Maltese Islands\nTrump, D. H. 1966, Skorba\nTrump, D. H. 2002, Malta\nMcLaughlin et al. 2020, doi:10.17863/CAM.59611\nMalone et al. 2020, doi:10.17863/CAM.62641\nStoddart et al. 2022, doi:10.17863/CAM.91914\nGroucutt et al. 2022, doi:10.3389/feart.2021.771683\nAriano et al. 2022, doi:10.1016/j.cub.2022.04.069\nScerri et al. 2025, doi:10.1038/s41586-025-08780-y\nRossi et al. 2025, doi:10.1002/esp.6061\nTill 2017, doi:10.15184/aqy.2016.258\nWolfe et al. 2020, doi:10.1016/j.jasrep.2020.102623\nCook et al. 2008, doi:10.2752/175169608783489099\nDebertolis, P., Coimbra, F. & Eneix, L. 2015, Archaeoacoustic analysis of the Hal Saflieni Hypogeum in Malta, Journal of Anthropology and Archaeology 3(1): 59-79\nAzzopardi, G. 2007, Cremation burials in early Bronze Age Malta\nZammit, T. 1910, first excavation report on the Hal Saflieni Hypogeum, Paola\nGriffiths, W. A. 1920, National Geographic Magazine, as cited by Till 2017 and Debertolis et al. 2015\nHancock, G. 2002, Underworld\nAncient Apocalypse, season 1, episode 3, 'Sirius Rising'\nHeritage Malta 2020, Debunking urban legends: The Hypogeum myths, The Malta Independent, 10 December 2020\nUNESCO World Heritage List no. 130, Ħal Saflieni Hypogeum",
+ "caption": "One, two. One, two. Can you hear me at the back? This is the sound check for a rock show that opened about 5,600 years ago, on a small island in the Mediterranean Sea. The stones are as heavy as three elephants. The crowd is under your feet. And one room still answers when you talk to it. What do you say? Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Malta #Hypogeum #Archaeology #History #Megaliths #WeighItYourself",
+ "sources": [
+  "Silva, F. & Lomsdalen, T. 2025, No easy way from the earth to the stars, Archaeological and Anthropological Sciences (volume 17, 32 temple buildings, the southern stars)",
+  "CNR & OGS 2026, press release on the BRIDGES survey by the ship Gaia Blu, 9 September 2026 (the land between Sicily and Malta)",
+  "Heritage Malta 2020, Debunking urban legends: The Hypogeum myths, The Malta Independent, 10 December 2020",
+  "Renfrew, C. 1973, Before Civilization: The Radiocarbon Revolution and Prehistoric Europe (Jonathan Cape)",
+  "Renfrew, C. 1986, The prehistoric Maltese achievement and its interpretation, in Bonanno, A. (ed.), Archaeology and Fertility Cult in the Ancient Mediterranean (B. R. Grüner)",
+  "Evans, J. D. 1971, The Prehistoric Antiquities of the Maltese Islands: A Survey (Athlone Press)",
+  "Trump, D. H. 1966, Skorba: Excavations Carried Out on Behalf of the National Museum of Malta, 1961-1963, Reports of the Research Committee of the Society of Antiquaries of London 22 (Society of Antiquaries of London)",
+  "Trump, D. H. 2002, Malta: Prehistory and Temples (Midsea Books)",
+  "McLaughlin, T. R., Blaauw, M., Flood, R. P., French, C. et al. 2020, Chronology and stratigraphy of the valley systems, in French, C., Hunt, C. O., Grima, R., McLaughlin, R., Stoddart, S. & Malone, C. (eds), Temple Landscapes: Fragility, Change and Resilience of Holocene Environments in the Maltese Islands (McDonald Institute for Archaeological Research), doi:10.17863/CAM.59611",
+  "Malone, C., Stoddart, S., McLaughlin, R. & Vella, N. C. 2020, Archaeological studies of Maltese prehistory for the FRAGSUS Project 2013-2018, in Temple Places: Excavating Cultural Sustainability in Prehistoric Malta (McDonald Institute for Archaeological Research), doi:10.17863/CAM.62641",
+  "Stoddart, S., Power, R. K., Thompson, J. E., Mercieca-Spiteri, B., McLaughlin, R., Parkinson, E. W., Pace, A. & Malone, C. (eds) 2022, Temple People: Bioarchaeology, Resilience and Culture in Prehistoric Malta (McDonald Institute for Archaeological Research), doi:10.17863/CAM.91914",
+  "Groucutt, H. S., Carleton, W. C., Fenech, K., Gauci, R., Grima, R., Scerri, E. M. L., Stewart, M. & Vella, N. C. 2022, The 4.2 ka Event and the End of the Maltese 'Temple Period', Frontiers in Earth Science 9: 771683, doi:10.3389/feart.2021.771683",
+  "Ariano, B., Mattiangeli, V., Breslin, E. M., Parkinson, E. W., McLaughlin, T. R., Thompson, J. E., Power, R. K., Stock, J. T., Mercieca-Spiteri, B., Stoddart, S., Malone, C., Gopalakrishnan, S., Cassidy, L. M. & Bradley, D. G. 2022, Ancient Maltese genomes and the genetic geography of Neolithic Europe, Current Biology 32(12): 2668-2680, doi:10.1016/j.cub.2022.04.069",
+  "Scerri, E. M. L., Blinkhorn, J., Groucutt, H. S., Stewart, M. et al. 2025, Hunter-gatherer sea voyages extended to remotest Mediterranean islands, Nature 641: 137-143, doi:10.1038/s41586-025-08780-y",
+  "Rossi, S., Prampolini, M., Galea, C., Valle, G. D., Caruana, A. & Soldati, M. 2025, Geomorphological evidence of the Malta-Sicily land-bridge during the Last Glacial Maximum inferred from seismic profiles, Earth Surface Processes and Landforms, doi:10.1002/esp.6061",
+  "Till, R. 2017, An archaeoacoustic study of the Hal Saflieni Hypogeum on Malta, Antiquity 91(355): 74-89, doi:10.15184/aqy.2016.258",
+  "Wolfe, K., Swanson, D. & Till, R. 2020, The frequency spectrum and geometry of the Hal Saflieni Hypogeum appear tuned, Journal of Archaeological Science: Reports 34: 102623, doi:10.1016/j.jasrep.2020.102623",
+  "Cook, I. A., Pajot, S. K. & Leuchter, A. F. 2008, Ancient architectural acoustic resonance patterns and regional brain activity, Time and Mind 1(1): 95-104, doi:10.2752/175169608783489099",
+  "Debertolis, P., Coimbra, F. & Eneix, L. 2015, Archaeoacoustic analysis of the Hal Saflieni Hypogeum in Malta, Journal of Anthropology and Archaeology 3(1): 59-79",
+  "Azzopardi, G. 2007, Cremation burials in early Bronze Age Malta: evidence from Tarxien and Ggantija, Malta Archaeological Review 8",
+  "Zammit, T. 1910, first excavation report on the Hal Saflieni Hypogeum, Paola (Malta); the kneecap count and the estimate of about 7,000 burials as summarised by Heritage Malta",
+  "Griffiths, W. A. 1920, National Geographic Magazine, as cited by Till 2017 and Debertolis et al. 2015 (a word spoken in the Oracle Room 'magnified a hundred-fold')",
+  "Hancock, G. 2002, Underworld: Flooded Kingdoms of the Ice Age (Michael Joseph); reviews: D. Edlin 2002 (Hall of Maat) and the review hosted on grahamhancock.com",
+  "Ancient Apocalypse, season 1, episode 3, 'Sirius Rising' (Netflix, 2022); reviews by R. Vassallo (MaltaToday, 2022) and A Hot Cup of Joe (2022); A. Bonanno interview (MaltaToday, 22 November 2022)",
+  "Heritage Malta: Mnajdra equinox and solstice sunrises (South temple), Ħaġar Qim (a megalith close to 20 tonnes; a stone 5.2 m high), Ħal Tarxien (cremation cemetery after 2000 BCE), the Ħal Saflieni skulls (fewer than 20 survive)",
+  "UNESCO World Heritage List no. 130, Ħal Saflieni Hypogeum (1980): in use from about 4000 to 2500 BCE, remains of about 7,000 individuals, the only prehistoric wall paintings in the Maltese Islands"
+ ],
+ "facts": [
+  {
+   "fact": "At the spring and autumn equinoxes the rising sun shines through the main doorway of Mnajdra's lower (South) temple and lights its central passage and the inner niche; at the solstices the first light falls on the edges of slabs in the front apses. Heritage Malta: 'not clear whether these orientations were intentional', but 'so systematic that this is very probable'.",
+   "source": "Heritage Malta (Mnajdra equinox, 2022 news); Wolfstone 2017 (citing Micallef and Lomsdalen); Wikipedia summary of Mnajdra"
+  },
+  {
+   "fact": "Mnajdra's lower temple dates to the early Tarxien phase (about 3150-2500 BCE); its upper temple to the Ġgantija phase (3600-3200 BCE). Mnajdra is built of hard coralline limestone. The 1, 2 and 5 cent Maltese euro coins show Mnajdra.",
+   "source": "Wikipedia (Mnajdra), after Trump 2002"
+  },
+  {
+   "fact": "Ġgantija on Gozo: two temples side by side within one outer wall, the southern one older and larger with five apses; its back wall still stands about 6 m high; the name comes from Maltese ġgant, giant ('place of giants'); Gozitan folklore tells of a giantess, Sansuna, who carried the megaliths on her head with her baby, living on broad beans.",
+   "source": "Wikipedia (Ġgantija); islandofgozo.org; World History Encyclopedia travel feature citing Heritage Malta curators"
+  },
+  {
+   "fact": "Malta and Gozo have about thirty megalithic temples; Ħaġar Qim has a megalith estimated at close to 20 tonnes and another stone 5.2 m high; the temples were built without metal tools or the wheel; stone spheres found at Ġgantija, Tarxien and Ħaġar Qim may have served as rollers.",
+   "source": "Heritage Malta (Ħaġar Qim); Wikipedia (Megalithic Temples of Malta; Ġgantija); World History Encyclopedia"
+  },
+  {
+   "fact": "Temple statues: seated and standing figures with outsized hips and thighs, many without clear signs of sex; heads were made separately to fit a socket. The original height of Tarxien's colossal statue cannot be known (only its lower part survives).",
+   "source": "Heritage Malta / National Museum of Archaeology (Google Arts & Culture: Enigmatic statuettes from the Temple period)"
+  },
+  {
+   "fact": "Before radiocarbon, the spirals of the Mycenaean shaft graves (about 1600 BCE) compared with Tarxien's spirals were the main dating evidence, and J. D. Evans placed the developed Tarxien phase around 2000 BCE; calibrated radiocarbon put the Ġgantija phase around 3600 to 3000 BCE and the Tarxien phase 3000 to 2500 BCE, ending the idea of Aegean inspiration.",
+   "source": "Renfrew 1986 (in Bonanno ed.); Renfrew 1973"
+  },
+  {
+   "fact": "At Skorba, excavated by D. H. Trump in 1960 to 1963, the temple was built over an earlier farming village (Għar Dalam, Grey and Red Skorba phases); its radiocarbon dates were key to the Maltese sequence.",
+   "source": "Trump 1966; Wikipedia (Skorba Temples)"
+  },
+  {
+   "fact": "FRAGSUS chronology: cereal farming from about 6000 to 5400 cal BC; a long gap with much reduced evidence from about 4800 to 3800 cal BC; the Temple Period about 3800 to 2400 cal BC; the Earlier Bronze Age from about 2000 cal BC with a sudden change in burial practice.",
+   "source": "McLaughlin et al. 2020 (Temple Landscapes, FRAGSUS vol. 1)"
+  },
+  {
+   "fact": "During the Last Glacial Maximum (about 20,000 years ago) sea level was about 120 m lower and a land bridge joined the Maltese Islands to Sicily; its western coastline lies 119 to 131 m below sea level. The BRIDGES survey (R/V Gaia Blu, December 2025 to January 2026) set out to map it.",
+   "source": "Rossi et al. 2025, Earth Surf. Process. Landforms; OGS news (BRIDGES expedition)"
+  },
+  {
+   "fact": "Graham Hancock's Underworld (2002) describes his dives off Malta with the brothers Shaun and Kurt Arrigo in search of an underwater 'temple' reported by Hubert Zeitlmair; the site was not found. In Ancient Apocalypse (Netflix, 2022, episode 3 'Sirius Rising') he suggested the temples might be far older, from the Ice Age, saying there were no reliable carbon dates and no learning curve. The dives and filming were made before the book and the Channel 4 series came out in 2002: a Times of Malta report of 23 December 2001 says he had already come to Malta with Channel 4 to film the site.",
+   "source": "Edlin 2002 review (Hall of Maat); review hosted on grahamhancock.com; Wikipedia (Ancient Apocalypse); Vassallo 2022 (MaltaToday); A Hot Cup of Joe 2022; Colavito 2022; Times of Malta, 23 December 2001 (via the Megalithic Portal news archive)"
+  },
+  {
+   "fact": "The underwater 'temple' (Ġebel ġol-Baħar) was reported in 1999 by divers working for Hubert Zeitlmair, about 1.5 miles off Sliema/St Julian's at 8 to 20 m; the Museums Department curator Reuben Grima visited the site and was not convinced the stones were a temple.",
+   "source": "Stonepages news archive, 18 Nov 1999; Megalithic Portal news; Wikipedia (Ġebel ġol-Baħar)"
+  },
+  {
+   "fact": "Carbon dating cannot date stone; the temples are dated from carbonised organic matter in carefully excavated layers and from pottery styles (A. Bonanno).",
+   "source": "Bonanno interview, MaltaToday, 22 Nov 2022"
+  },
+  {
+   "fact": "The temple plan developed in steps: from lobed rock-cut tombs to trefoil temples, then five-apse plans, then four-apse plans with a niche in the Tarxien phase.",
+   "source": "Trump 1971 (Megalithic Architecture in Malta); World History Encyclopedia (Megalithic Temples of Malta)"
+  },
+  {
+   "fact": "Malta's cart ruts: about 35 km survive; carts with a gauge of about 1.40 m cut them in wet weather, when globigerina limestone loses much of its strength, until the ground clearance of about 0.675 m was reached and a new track was started; at Birżebbuġa the tracks run into the sea and are eroded in the submerged part at about 2 m depth.",
+   "source": "Mottershead 2007; Mottershead, Pearson & Schaefer 2008; Furlani et al. 2013"
+  },
+  {
+   "fact": "Hunter-gatherers lived at the cave of Latnija (Mellieħa, Malta) from about 8,500 years ago, after a sea crossing of about 100 km; they left stone tools, hearths and cooked food remains (deer, tortoises, birds, seal, fish, thousands of marine snails, crabs, sea urchins), about a thousand years before Neolithic farmers (about 7,500 years ago).",
+   "source": "Scerri et al. 2025, Nature 641: 137-143; University of Liverpool and Max Planck press releases (9 April 2025)"
+  },
+  {
+   "fact": "The Ħal Saflieni Hypogeum in Paola was found in 1902 when workmen cutting cisterns for new houses broke through its roof; Fr Manwel Magri excavated from 1903 (he died in 1907 and his notes were lost) and Themistocles Zammit to 1911; it is cut on three levels about 10 m into globigerina limestone.",
+   "source": "Wikipedia (Ħal Saflieni Hypogeum); World Archaeology (Great Excavations: Zammit); Till 2017"
+  },
+  {
+   "fact": "The Hypogeum was in use from about 4000 to 2500 BCE and held the remains of about 7,000 individuals; its red ochre spiral and honeycomb designs are the only prehistoric wall paintings found in the Maltese Islands; UNESCO World Heritage Site since 1980.",
+   "source": "UNESCO World Heritage List no. 130"
+  },
+  {
+   "fact": "Zammit's estimate of about 7,000 burials came from a sample block of 3 m by 1 m by 1 m deep, in which 119 right kneecaps gave a minimum of about 120 individuals; fewer than 20 skulls survive today.",
+   "source": "Heritage Malta (Hypogeum myths article; Ħal Saflieni skulls research grant, 2019)"
+  },
+  {
+   "fact": "The Sleeping Lady, a clay figure about 12 cm long and 7 cm high, lies on her right side on a couch; it was found in a pit in the Hypogeum and dates to about 3000 to 2500 BCE; interpretations include sleep, dream incubation and death as an eternal sleep.",
+   "source": "Archaeotravel (Sleeping Beauty of the Underworld); Heritage Malta / National Museum of Archaeology (Google Arts & Culture)"
+  },
+  {
+   "fact": "The Hypogeum's 'Holy of Holies' is a porthole doorway within a trilithon framed by larger trilithons, carved in the rock in the form of the temple facades above ground.",
+   "source": "Bradshaw Foundation (Ħal Saflieni)"
+  },
+  {
+   "fact": "In 1920, W. A. Griffiths wrote that a word spoken in the Oracle Room was 'magnified a hundred-fold'; Till (2017) confirmed that sound made in the Oracle Chamber is amplified when heard elsewhere on the same level.",
+   "source": "Griffiths 1920 as quoted by Debertolis et al. 2015 and Till 2017"
+  },
+  {
+   "fact": "Cook, Pajot & Leuchter (UCLA, 2008) played tones from 90 to 130 Hz to 30 volunteers under EEG in a laboratory: left temporal activity was lower at 110 Hz and prefrontal activity shifted to the right. The study was not made in Malta.",
+   "source": "Cook, Pajot & Leuchter 2008, Time and Mind 1: 95-104"
+  },
+  {
+   "fact": "Debertolis, Coimbra & Eneix (2015), testing with voices and instruments, reported a double resonance at 70 and 114 Hz in the Hypogeum.",
+   "source": "Debertolis, Coimbra & Eneix 2015"
+  },
+  {
+   "fact": "Till measured the Hypogeum in 2014 with sine sweeps (20 Hz to 20 kHz): reverberation up to 16 s at low frequencies (63 Hz), with the loudspeaker in the Oracle Chamber and the microphone in the Main Hall about 15 m away (inside the chamber itself the 63 Hz decay was about two thirds as long); the Oracle Chamber's primary resonances are 41, 72 and 76 Hz; male and female speech are equally intelligible; he judged effects inconsistent and design unproven, while the low-frequency reverberation is far greater than in concert halls or cathedrals.",
+   "source": "Till 2017, Antiquity 91: 74-89"
+  },
+  {
+   "fact": "Wolfe, Swanson & Till (2020) found nine prominent peaks between 37.2 and 92.5 Hz in the middle level, spaced close to whole-tone ratios (9:8 or 10:9), and argued the walls would have had to be tuned to within 10 to 25 cm; the paper gives no formal statistical test against chance and notes that early twentieth-century clearance removed deposits that may have changed the acoustics.",
+   "source": "Wolfe, Swanson & Till 2020, J. Archaeol. Sci. Rep. 34: 102623"
+  },
+  {
+   "fact": "No published study was found that links the Hypogeum's painted spirals to sound (cymatic) patterns; Chladni showed sand gathering in patterns on vibrating plates in 1787.",
+   "source": "Our own literature search, October 2026; Chladni 1787 (as in the Short cymatic-temples)"
+  },
+  {
+   "fact": "The Temple Period ended about 4.3 ka (about 2350 BCE): cores show aridification, the disappearance of freshwater streams, erosion and a decline in cereal pollen; modelling suggests decline in the centuries before the 4.2 ka drought, with other factors such as a plague epidemic possibly predominant; statuary at the Xagħra Circle was smashed after about 4.5 ka; a sterile layer separates temple and Bronze Age deposits at Tarxien.",
+   "source": "Groucutt et al. 2022, Frontiers in Earth Science 9: 771683"
+  },
+  {
+   "fact": "Three Late Neolithic Maltese genomes from the Xagħra Circle show long runs of homozygosity (inbreeding), an effective population size of only hundreds, and no late hunter-gatherer resurgence; one individual was the offspring of second-degree relatives; stature fell.",
+   "source": "Ariano et al. 2022, Current Biology 32: 2668-2680; QUB and Trinity College Dublin press releases"
+  },
+  {
+   "fact": "The Xagħra Circle held about 220,000 human bones from 450 to 800 individuals; FRAGSUS found a relatively low level of interpersonal violence and evidence of care for the old.",
+   "source": "Stoddart et al. (eds) 2022, Temple People; Wikipedia (Xagħra Stone Circle)"
+  },
+  {
+   "fact": "After 2000 BCE newcomers turned parts of the Tarxien temples into a cremation cemetery: urns with burnt bones, bronze implements and weapons, ornaments and figurines lay in a deposit over a fine soil layer above the temple floor.",
+   "source": "Heritage Malta (Ħal Tarxien Prehistoric Complex); Azzopardi 2007"
+  },
+  {
+   "fact": "Tarxien was found in 1913 by the farmer Lorenzo Despott and excavated by Themistocles Zammit between 1915 and 1919; its reliefs show spirals and animals (goats, pigs, a ram).",
+   "source": "Heritage Malta (Ħal Tarxien Prehistoric Complex)"
+  },
+  {
+   "fact": "The date of Malta's cart ruts is still debated: estimates run from the Temple Period to classical (Punic and Roman) quarrying; D. H. Trump favoured the Bronze Age, A. Bonanno links many ruts to Punic and Roman quarries, and some are cut through by Punic tombs.",
+   "source": "Groucutt 2022, J. Archaeol. Sci. Rep. 41: 103287; University of Malta Newspoint, 2020 (A. Bonanno); Trump 2002"
+  },
+  {
+   "fact": "Renfrew (1986) summarised the calibrated chronology as the Ġgantija phase around 3000 BC and the Tarxien phase 3000 to 2500 BC; today's dates (Trump 2002; FRAGSUS) put the Ġgantija phase from about 3600 BCE, so the film gives 3600 BCE as the date 'as dated today'.",
+   "source": "Renfrew 1986 (in Bonanno ed.); Trump 2002; McLaughlin et al. 2020"
+  },
+  {
+   "fact": "32 temple structures measured; only the older (Ġgantija phase) buildings show a significant pattern, toward the southern sky where Hadar, Gacrux and Avior came up or went down; the authors call the idea of teaching navigation speculative. Because of precession these stars are no longer visible from Malta.",
+   "source": "Silva and Lomsdalen 2025, Archaeological and Anthropological Sciences 17: 96"
+  },
+  {
+   "fact": "The BRIDGES survey ended in Catania on 9 September 2026: ridges, depressions and lagoons between Sicily and Malta; sea level about 130 m lower in the Ice Age; the land link went under about 13,000 years ago; no human traces or temples reported; dating of the cores still planned.",
+   "source": "CNR and OGS press release, 9 September 2026; TR-59 report"
+  },
+  {
+   "fact": "No local newspaper report or resident account of missing school children, and no sign of a collapse; the skulls are no more elongated than modern crania; the figure of about 7,000 people is an estimate from 119 right kneecaps in a block of 3 by 1 by 1 m.",
+   "source": "Heritage Malta in The Malta Independent, 10 December 2020"
+  }
+ ],
+ "names": [
+  {
+   "name": "Mnajdra",
+   "say": "IM-nigh-dra (Maltese ['mnajdra]; in RESPELL as 'Im-nigh-dra', not yet in LEX)"
+  },
+  {
+   "name": "Gozo",
+   "say": "GOH-zoh"
+  },
+  {
+   "name": "Ġgantija",
+   "say": "juh-gan-TEE-ya (already in LEX and RESPELL)"
+  },
+  {
+   "name": "Hagar Qim (on screen Ħaġar Qim)",
+   "say": "HAH-jar EEM (Maltese ħ a breathy h, ġ as j in jam, q a glottal stop: Qim rhymes with seem)"
+  },
+  {
+   "name": "Sansuna",
+   "say": "san-SOO-na"
+  },
+  {
+   "name": "Mycenae",
+   "say": "my-SEE-nee (in LEX)"
+  },
+  {
+   "name": "Skorba",
+   "say": "SKOR-ba"
+  },
+  {
+   "name": "Colin Renfrew",
+   "say": "KOL-in REN-froo"
+  },
+  {
+   "name": "Graham Hancock",
+   "say": "GRAY-um HAN-kok (Hancock in RESPELL)"
+  },
+  {
+   "name": "Latnija",
+   "say": "lat-NEE-ya"
+  },
+  {
+   "name": "Paola",
+   "say": "PAH-oh-la (Maltese Pawla, PAW-la; please check)"
+  },
+  {
+   "name": "Hypogeum",
+   "say": "hy-puh-JEE-um (in RESPELL, not yet in LEX)"
+  },
+  {
+   "name": "Themistocles Zammit",
+   "say": "thuh-MIS-tuh-kleez ZAM-it"
+  },
+  {
+   "name": "Rupert Till",
+   "say": "ROO-pert TIL"
+  },
+  {
+   "name": "acousticians",
+   "say": "ak-oo-STISH-unz"
+  },
+  {
+   "name": "Xaghra (on screen Xagħra)",
+   "say": "SHAH-ra (Maltese x as sh, għ silent)"
+  },
+  {
+   "name": "Tarxien",
+   "say": "TAR-shee-en (Maltese x as sh)"
+  },
+  {
+   "name": "ochre",
+   "say": "OH-ker"
+  },
+  {
+   "name": "Giza",
+   "say": "GEE-za"
+  }
+ ],
+ "say_as": {
+  "Ggantija": "Jih-gan-tee-yah",
+  "Mnajdra": "Im-nigh-drah",
+  "Gozo": "Goh-zoh",
+  "Sansuna": "San-soo-nah",
+  "Mycenae": "My-see-nee",
+  "Latnija": "Lat-nee-yah",
+  "Hypogeum": "High-poh-jee-um",
+  "Paola": "Pow-lah",
+  "Themistocles": "Theh-mis-toh-kleez",
+  "Tarxien": "Tar-shin",
+  "Gaia Blu": "Guy-ah Bloo"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Who can carry stones like this?"
+  },
+  {
+   "chapter": 2,
+   "question": "Did Malta copy Greece?"
+  },
+  {
+   "chapter": 3,
+   "question": "Is there a temple under the sea?"
+  },
+  {
+   "chapter": 4,
+   "question": "How do you count seven thousand people?"
+  },
+  {
+   "chapter": 5,
+   "question": "Can this room change your brain?"
+  },
+  {
+   "chapter": 6,
+   "question": "Why did the temple builders stop?"
+  }
+ ],
+ "words": 1648
+}
