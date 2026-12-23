@@ -29,7 +29,7 @@ function FILM() {
 
   // 4. deeper: the tower
   const s3 = w.dig({ b: 3, layers, top: q => w.skyline({ landmark: 'cathedral', lx: 700, p: q, seed: 9 }), stops: [{ at: '+0', i: 0 }, { at: '@down', i: 1, d: 1.3 }], note: false,
-    hud: num(0, 603, 56, 1066, 240, { at: '@600-0.6', d: 1.3, c: '#FFFFFF' }) + tx('counted', 440, 1160, 96, { k: 'c', at: '@far-0.3', c: '#fff' }) });
+    hud: num(0, 603, 56, 1066, 240, { at: '@600-0.6', d: 1.3, c: '#FFFFFF' }) + tx('counted', 440, 1160, 96, { k: 'c', at: '@far-0.75', c: '#fff' }) });
 
   // 5. seven temples, one inside the other
   const s4 = { b: 4, tr: 'cut', bg: '#F0DDB8', ink: '#2A1C12', html: svg(F('M0,1230H1080V1920H0Z', '#8C6B45') + w.nest({ n: 7, x: 540, y: 1234, w: 980, h: 620, at: '+0.05', each: .28, inner: .2 }) + w.nest({ n: 1, x: 540, y: 1234, w: 980, h: 620, nums: false, dashed: 1, dashfill: 'none', twin: false, ink: '#A07E52' })) + tx('7', 46, 150, 380, { k: 'c', at: '@seven-0.2', c: '#C4431F' }) + tx(['temples', 'in one'], 240, 188, 150, { k: 'c', at: '@temples-0.1', lh: .88 }), ev: [['@seven', 'figure'], ['@dolls', 'low']] };
