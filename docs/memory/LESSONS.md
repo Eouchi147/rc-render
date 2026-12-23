@@ -27,3 +27,7 @@ L10 · 22 Dec 2026 · Other batches merged this branch, its job files started ag
 L-wr1 · 22 Dec 2026 · Long scenes held one framing for 8 to 14 seconds, which reads as a slide on a phone. Rule: no framing longer than about 7 seconds in this series; the engine cuts to a closer shot on the start of a phrase.
 
 L-wr2 · 22 Dec 2026 · "Where is it today" facts age within months: a lost page of the Archimedes manuscript turned up in March 2026 after the first draft was written from older pages. Rule: search the news for the object by name before a script is called finished.
+
+L-wr3 · 23 Dec 2026 · Respellings with capitals ("AHB-del KAH-der", "Toy-OH-ta") were partly read out as letters, A, H, B. The word check showed it as nonsense like "a h b dell". Rule: respell in small letters ("Hydara"), and only names that the natural reading gets wrong.
+
+L-wr4 · 23 Dec 2026 · Release rc-voices is full (1,000 files is GitHub's limit) and failed uploads still used up voice requests. Takes now land in the KINOFORGE branch, social/busier-stories/rc/takes/, and check.py reads both. rc-shorts has the same limit: upload only the film.
