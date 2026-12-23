@@ -27,3 +27,5 @@ L10 · 22 Dec 2026 · Two job files in one push started only the last one (voice
 L11 · 22 Dec 2026 · All batches share the free voice models' 1,000 requests a day; 14 of 24 films failed when they ran out at about 21:08 UTC. Rule: queue voices early in the UTC day, and after the limit wait for 00:00 UTC instead of retrying.
 
 L12 · 22 Dec 2026 · Two batches made the same four topics, seen only when both were rendered. Rule: compare the topic list with every other batch's branch before writing, not only with the published films.
+
+L13 · 23 Dec 2026 · A GitHub release holds at most 1,000 files. rc-voices filled up and new takes could not be saved, with the voices already made. Rule: count a shared release's files before queueing work that uploads to it, upload only what is needed (the film, not its timing file), and keep small files such as takes in the branch.
