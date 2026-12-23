@@ -56,6 +56,7 @@ Keep the closing lockup at the last word's end + 0.55 s: the music's last chord 
 Push `shorts/publish/<name>.json` {"films": [...], "approved": "date, by the owner"}: it copies the films to the release `films`. Then add their entries to studio/plan.json in residual-continuum. Never before the approval.
 
 ## Room for files
+ON HOLD (23 Dec 2026): the owner has not yet approved the second releases. Push no job that saves a new file in rc-shorts or rc-voices until then: it would create one.
 GitHub allows 1,000 files a release. rc-shorts and rc-voices reached it on 23 Dec 2026, so every lane saves through `shorts/tools/rel.py`: when
 rc-shorts is full the film goes to rc-shorts-2 (also a draft), then rc-shorts-3; films goes on in films-2, which the studio reads too. You keep saying
 "rc-shorts": final.py, check.py and the publish lane look in the whole family. `python3 shorts/tools/rel.py room rc-shorts` shows what is used.
