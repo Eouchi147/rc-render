@@ -1,0 +1,46 @@
+{
+ "id": "oldest-marks-v2",
+ "code": "23.84",
+ "series": "Second Look",
+ "title": "Draw This. It Is 430,000 Years Old",
+ "hook": "Down. Up. Down. Up.",
+ "claim": "Is a zigzag on a shell from Java an early sign?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "warm",
+ "remake_of": "oldest-marks",
+ "format": "draw it with me",
+ "beats": [
+  {
+   "say": "Put your finger on the screen. Down. Up. Down. Up. You just drew something very, very old."
+  },
+  {
+   "say": "This zigzag is on a shell from Java, in Indonesia. It is at least {430,000|four hundred and thirty thousand} years old."
+  },
+  {
+   "say": "For more than a century, it lay in a museum, and nobody saw the lines. Then someone took photos, and sent one to a colleague. So, what do you think?"
+  },
+  {
+   "say": "You only see it when the light comes from the side. But a fresh shell was dark. So these lines were white, like chalk on a blackboard."
+  },
+  {
+   "say": "Who held the tool? Homo erectus lived there at that time. We were not there yet."
+  },
+  {
+   "say": "And what does it mean? A sign? A test? One expert said, maybe a child was playing."
+  },
+  {
+   "say": "But after this one, there is nothing like it for about three hundred thousand years."
+  },
+  {
+   "say": "Lines cut on purpose? Yes. A sign with a meaning? Plausible. One shell is not enough."
+  },
+  {
+   "say": "But your finger knew the way. Down. Up. Down. Up. What would you have scratched?"
+  }
+ ],
+ "caption": "Down, up, down, up. You can draw this zigzag with one finger. Somebody cut it into a shell on Java at least 430,000 years ago, and it lay in a museum for more than a century before anyone saw it. A sign, a test, or a child playing?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Archaeology #Java #Indonesia #Art #WeighItYourself",
+ "sources": "Joordens et al. 2015, Nature (doi:10.1038/nature13962) · Henshilwood et al. 2009, Journal of Human Evolution (doi:10.1016/j.jhevol.2009.01.005)",
+ "engine": "engine-second"
+}

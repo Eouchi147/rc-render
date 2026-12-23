@@ -1,0 +1,48 @@
+{
+ "id": "dhul-qarnayn-v2",
+ "code": "23.86",
+ "series": "Second Look",
+ "title": "The Caliph Who Sent 50 Men to Check a Wall",
+ "hook": "He dreamed that it was open.",
+ "claim": "Which walls could match the barrier in the old reports?",
+ "verdict": "Open question",
+ "narrator": "d",
+ "mood": "warm",
+ "remake_of": "dhul-qarnayn",
+ "format": "a travel report",
+ "say_as": {
+  "Dhul-Qarnayn": "Dhul Karnine",
+  "Derbent": "Der-bent",
+  "Sallam": "Sal-lahm"
+ },
+ "beats": [
+  {
+   "say": "{1,200|twelve hundred} years ago, a caliph has a bad dream. A great wall is open. He sends fifty men to look."
+  },
+  {
+   "say": "The Quran tells of Dhul-Qarnayn, who closed a pass between two mountains, with iron and molten copper. That is not ours to weigh. We only look at old walls."
+  },
+  {
+   "say": "Their leader is Sallam, the interpreter. After {28|twenty-eight} months he is home, and he tells of a huge gate of iron."
+  },
+  {
+   "say": "Where was he? In Central Asia? In the west of China? Or did he only hear the story?"
+  },
+  {
+   "say": "But real walls do close a pass. In Derbent, on the Caspian Sea, two of them run from the mountain into the water. Across the sea there is another, almost two hundred kilometres long."
+  },
+  {
+   "say": "Kings of Persia built these, about {1,500|fifteen hundred} years ago. But at Derbent, there are older walls below. The first are about {2,700|twenty-seven hundred} years old."
+  },
+  {
+   "say": "Which wall, and whose? Open question."
+  },
+  {
+   "say": "A geographer wrote it all down. We still have the report. We just lost the map. Where would you look?"
+  }
+ ],
+ "caption": "A caliph dreamed that a great wall was open, so he sent fifty men to check. One of them came home and told of a huge gate of iron. We still have his report, but not his map. What the Quran recounts is not ours to rate. We only look at the walls that still stand. Where would you search?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Quran #History #Derbent #Caucasus #WeighItYourself",
+ "sources": "Ibn Khordadbeh, Book of Roads and Kingdoms (Sallam's report) · van Donzel and Schmidt 2010, Gog and Magog in Early Eastern Christian and Islamic Sources · Sauer et al. 2013, Persia's Imperial Power in Late Antiquity · UNESCO World Heritage 1070",
+ "engine": "engine-second"
+}

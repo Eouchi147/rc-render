@@ -1,0 +1,43 @@
+{
+ "id": "before-us-ledger-v2",
+ "code": "23.85",
+ "series": "Second Look",
+ "title": "Five World Records, Broken With a Shovel",
+ "hook": "Older. Older. Older.",
+ "claim": "Did people do these things earlier than we thought?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "bright",
+ "remake_of": "before-us-ledger",
+ "format": "the record board",
+ "beats": [
+  {
+   "say": "This is the board of world records. People keep breaking them, with a shovel."
+  },
+  {
+   "say": "Cutting off a leg, and living. The old record: {7,000|seven thousand} years, a farmer in France. The new one: {31,000|thirty-one thousand}, in a cave on Borneo. And the patient lived for six more years, or longer."
+  },
+  {
+   "say": "Footprints in America. The textbooks said {13,000|thirteen thousand}. Now it is more than {21,000|twenty-one thousand}."
+  },
+  {
+   "say": "A wooden statue. It was {9,500|nine and a half thousand}. Now it is about {12,000|twelve thousand}. Five metres tall, from a bog in Russia."
+  },
+  {
+   "say": "Wooden tools for your hand. In January {2026|twenty twenty-six}, two pieces from Greece took the record: {430,000|four hundred and thirty thousand}. That is older than our species."
+  },
+  {
+   "say": "And stone tools on the island of Sulawesi. It was {194,000|a hundred and ninety-four thousand}. Now it is more than a million."
+  },
+  {
+   "say": "Did all this start earlier than we thought? Strong evidence."
+  },
+  {
+   "say": "But read the small print. The board does not say the first. It says the oldest we have found. So which record will fall next?"
+  }
+ ],
+ "caption": "A leg cut off 31,000 years ago, and the patient lived. Footprints in America that beat the textbooks by thousands of years. Five records on one board, and each one was broken with a shovel. Which one falls next?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Archaeology #WorldRecord #History #IceAge #WeighItYourself",
+ "sources": "Maloney et al. 2022, Nature (doi:10.1038/s41586-022-05160-8) · Bennett et al. 2021, Science (doi:10.1126/science.abg7586) · Terberger et al. 2021, Quaternary International (doi:10.1016/j.quaint.2020.10.025) · Milks et al. 2026, PNAS · Hakim et al. 2025, Nature (doi:10.1038/s41586-025-09348-6)",
+ "engine": "engine-second"
+}

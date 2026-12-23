@@ -1,0 +1,46 @@
+{
+ "id": "first-sailors-v2",
+ "code": "23.83",
+ "series": "Second Look",
+ "title": "Passport Control, One Million Years Ago",
+ "hook": "How did you get to this island?",
+ "claim": "Did somebody cross the sea on purpose, a million years ago?",
+ "verdict": "Open question",
+ "narrator": "f",
+ "mood": "bright",
+ "remake_of": "first-sailors",
+ "format": "passport control",
+ "beats": [
+  {
+   "say": "Passport, please. You are the first ones on this island. So how did you get here?"
+  },
+  {
+   "say": "This is Sulawesi, in Indonesia. At least {1.04|one point oh four} million years ago, somebody left seven stone tools here."
+  },
+  {
+   "say": "It was always an island. Even in the Ice Age, when the sea was {120|a hundred and twenty} metres lower, there was deep water in the way."
+  },
+  {
+   "say": "Box one. You swam. Sorry. Much too far."
+  },
+  {
+   "say": "Box two. A giant wave tore out some trees, and you held on. Many scientists tick this one."
+  },
+  {
+   "say": "But wait. There is another stamp. Flores, at about the same time. And one more. Luzon, by {700,000|seven hundred thousand} years ago. Three islands. Is that still luck?"
+  },
+  {
+   "say": "Box three. You built a raft. In {2000|the year two thousand}, a team cut bamboo with stone tools, and paddled for almost twelve hours. They made it. Just."
+  },
+  {
+   "say": "On purpose, or by accident? Open question."
+  },
+  {
+   "say": "There is no old raft, and no bones on Sulawesi. So the name on this passport stays empty. Which box would you tick?"
+  }
+ ],
+ "caption": "Seven stone tools on an island that was never joined to the mainland, at least 1.04 million years old. So how did their makers get there? You have three boxes: swim, hold on to a tree, or build a raft. Which one do you tick?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Archaeology #Indonesia #Sulawesi #IceAge #WeighItYourself",
+ "sources": "Hakim et al. 2025, Nature (doi:10.1038/s41586-025-09348-6) · Brumm et al. 2010, Nature (doi:10.1038/nature08844) · Ingicco et al. 2018, Nature (doi:10.1038/s41586-018-0072-8) · Bednarik, Nale Tasih 4 crossing, 2000",
+ "engine": "engine-second"
+}
