@@ -1,4 +1,5 @@
 """review.py <out folder> [--films <folder of finished mp4 and timeline.json>] [--thumbs <folder>] [--stills <folder>]: the review page for the long films.
+One Artifact holds at most 256 MB, so the films go on three pages of seven: <out folder>/p1, p2 and p3, linked by review_pages.json.
 A film whose mp4 is in the films folder plays as a small copy (under 32 MB); the others show thumbnail and stills. YouTube text = description, chapters, sources, picture credits."""
 import argparse, json, os, re, shutil, subprocess
 L = os.path.dirname(os.path.abspath(__file__)); a = argparse.ArgumentParser(); a.add_argument('out'); a.add_argument('--films', default='/tmp/fin'); a.add_argument('--thumbs', default='/tmp/th/t'); a.add_argument('--stills', default='/tmp/ov'); a = a.parse_args()
@@ -25,3 +26,11 @@ for t in json.load(open(f'{L}/topics.json'))['films']:
     F.append(dict(id=i, code=s['code'], yt_title=s['yt_title'], lead=s['claim'], sec=round(sec), ready=done, ledger=s['ledger'], youtube=yt, pin=s['comment_prompt'], caption=s['caption'] + '\n\n' + s['hashtags'], sources='\n'.join(s['sources'])))
 F.sort(key=lambda f: f['code']); open(f'{a.out}/films.json', 'w').write('[\n' + ',\n'.join(json.dumps(f, ensure_ascii=False) for f in F) + '\n]\n')
 print(len(F), 'films,', sum(f['ready'] for f in F), 'ready; YouTube text up to', max(len(f['youtube']) for f in F))
+pages = json.load(open(f'{L}/review_pages.json')); size = -(-len(F) // len(pages))
+for k, url in enumerate(pages):
+    d, part = f'{a.out}/p{k + 1}', F[k * size:(k + 1) * size]; shutil.rmtree(d, ignore_errors=True)
+    for x in 'tsv': os.makedirs(f'{d}/{x}')
+    for f in part:
+        for x in [f"t/{f['id']}.jpg", f"s/{f['id']}.jpg"] + ([f"v/{f['id']}.mp4"] if f['ready'] else []): shutil.copy(f'{a.out}/{x}', f'{d}/{x}')
+    shutil.copy(f'{a.out}/index.html', d); open(f'{d}/films.json', 'w').write('[\n' + ',\n'.join(json.dumps(f, ensure_ascii=False) for f in part) + '\n]\n')
+    json.dump(dict(here=k, list=[dict(name=f"{F[j * size]['code']} to {F[min(len(F), (j + 1) * size) - 1]['code']}", url=u) for j, u in enumerate(pages)]), open(f'{d}/parts.json', 'w'))
