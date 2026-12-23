@@ -1,0 +1,44 @@
+{
+ "id": "betelgeuse-colour",
+ "code": "21.95",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "Was Betelgeuse Yellow in Roman Times?",
+ "hook": "One star. Two different colours.",
+ "claim": "Did Betelgeuse turn from yellow to red in the last two thousand years?",
+ "verdict": "Plausible",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "One of the most famous red stars in the sky may have been yellow two thousand years ago."
+  },
+  {
+   "say": "It is {Betelgeuse|Beetle-juice}, Orion's shoulder. Today it glows orange red."
+  },
+  {
+   "say": "Around {100|one hundred} BCE, in China, Sima Qian gave examples of star colours. For red, Antares. For yellow, {Betelgeuse|Beetle-juice}."
+  },
+  {
+   "say": "In a Roman book, {Hyginus|High-jye-nuss} compared it to Saturn, which looks yellowish."
+  },
+  {
+   "say": "By {1572|fifteen seventy-two}, the Danish astronomer Tycho Brahe saw it as redder than Aldebaran. And Antares? Red then, red now."
+  },
+  {
+   "say": "A star can do this. When a giant runs low on fuel, it swells and cools, from yellow to red."
+  },
+  {
+   "say": "In {2022|twenty twenty-two}, a team used the change to weigh it. About {14|fourteen} Suns, and more than a million years left before it explodes."
+  },
+  {
+   "say": "So, did it change colour? Plausible. It rests on a few old words, and people name colours differently."
+  },
+  {
+   "say": "Next time you see Orion, write down the colour of that shoulder. Somebody may need it in two thousand years."
+  }
+ ],
+ "caption": "Around 100 BCE, Sima Qian in China used Betelgeuse as his example of a yellow star. Today it is orange red. A few words in old books may have caught a star changing colour. Look at Orion's shoulder: what colour would you write down?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Betelgeuse #Orion #Astronomy #SimaQian #WeighItYourself",
+ "sources": "Neuhäuser et al. 2022, MNRAS 516, 693 (doi:10.1093/mnras/stac1969) · Scientific American 2022, Ancient Stargazers Saw Betelgeuse Shine a Different Color"
+}

@@ -1,0 +1,44 @@
+{
+ "id": "sirius-nile",
+ "code": "21.87",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "The Star That Announced the Flood",
+ "hook": "Gone 70 days. Then the flood.",
+ "claim": "Did the return of Sirius mark the Nile flood and the new year in ancient Egypt?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "In ancient Egypt, the new year came with a star that had been missing for {70|seventy} days."
+  },
+  {
+   "say": "It is Sirius. The Egyptians called her {Sopdet|Sop-det}. Each year she disappears into the Sun's glare."
+  },
+  {
+   "say": "Then, one July morning, just before sunrise, she is back. At about the same time, the Nile begins to rise."
+  },
+  {
+   "say": "But the official calendar had {365|three hundred and sixty-five} days, and no leap day. It slipped by a day every four years."
+  },
+  {
+   "say": "By {238|two thirty-eight} BCE, the new year star was rising in the tenth month."
+  },
+  {
+   "say": "That year, Egypt's priests ordered a fix: one extra day, every four years. The oldest leap day rule we know of. It didn't catch on."
+  },
+  {
+   "say": "The leap day came back about two centuries later, under Rome."
+  },
+  {
+   "say": "So, did the star mark the flood and the new year? Established. When did that calendar begin? Scholars still argue."
+  },
+  {
+   "say": "The next {29 February|twenty-ninth of February} is the repair those priests asked for."
+  }
+ ],
+ "caption": "In 238 BCE, Egypt's priests carved a leap day rule in stone: one extra day, every four years. Their new year star, Sirius, had drifted into the tenth month. The rule did not catch on for about two centuries. Do you know anyone born on 29 February, and which day do they celebrate?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Sirius #AncientEgypt #Nile #LeapDay #WeighItYourself",
+ "sources": "Decree of Canopus, 238 BCE (OGIS 56, Attalus) · The Met, Telling Time in Ancient Egypt · de Jong, The Heliacal Rising of Sirius · National Geographic, Tanis stele"
+}

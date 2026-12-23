@@ -1,0 +1,41 @@
+{
+ "id": "cyclops-elephants",
+ "code": "21.100",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Did an Elephant Skull Make the Cyclops?",
+ "hook": "That hole is not an eye.",
+ "claim": "Did fossil elephant skulls inspire the story of the one-eyed Cyclops?",
+ "verdict": "Plausible",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "The Cyclops: a one-eyed giant who ate sailors. Did an elephant's skull start the story? Keep one eye open."
+  },
+  {
+   "say": "An elephant's skull has one huge hole, right in the middle. That is where the trunk joined."
+  },
+  {
+   "say": "And Sicily, where the Cyclops was said to live, once had its own elephants. One kind stood about a metre tall."
+  },
+  {
+   "say": "In {1914|nineteen fourteen}, the fossil expert {Othenio|Oh-tay-nee-oh} {Abel|Ah-bel} put the two together."
+  },
+  {
+   "say": "But we know of no ancient writer who makes that link."
+  },
+  {
+   "say": "In the {1300s|thirteen hundreds}, {Boccaccio|Bo-kah-choh} wrote of a giant found in a Sicilian cave, and took it for the Cyclops. Perhaps it was an elephant."
+  },
+  {
+   "say": "So, did a skull start it? Plausible. A good match is not a witness."
+  },
+  {
+   "say": "If it did, the terrible giant was about as tall as a kitchen counter."
+  }
+ ],
+ "caption": "An elephant's skull has one huge hole in the middle, where the trunk joined. Sicily, said to be home of the Cyclops, once had elephants only about a metre tall. A fossil expert joined the two in 1914, but no ancient writer we know of makes the link. If you found that skull in a cave, with nobody to explain it, what would you say it was?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Cyclops #Odyssey #Sicily #Fossils #WeighItYourself",
+ "sources": "Köhler et al. 2021, Scientific Reports (doi:10.1038/s41598-021-02192-4) · American Museum of Natural History, Cyclops · Abel 1914, Die Tiere der Vorwelt, tr. Colavito 2012"
+}

@@ -1,0 +1,41 @@
+{
+ "id": "unicorn-narwhal",
+ "code": "21.97",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "The Unicorn Horns Were Real",
+ "hook": "Real horn. Wrong animal.",
+ "claim": "Did the unicorn horns that kings and queens treasured come from a real animal?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Kings and queens treasured unicorn horns, as costly as gold. Real, or fake? Name your animal."
+  },
+  {
+   "say": "In Elizabeth the First's day, Windsor Castle had one, valued at over {10,000|ten thousand} pounds."
+  },
+  {
+   "say": "People trusted them to protect against poison."
+  },
+  {
+   "say": "Then, in {1638|sixteen thirty-eight}, a Danish doctor, Ole {Worm|Vorm}, published a skull and its tusk. It was a whale. The narwhal, from the Arctic."
+  },
+  {
+   "say": "The horn is a tooth. It grows through the upper lip, to about {2.7|two point seven} metres."
+  },
+  {
+   "say": "Worm had tried the powder on poisoned pigeons and kittens. He called the result not entirely unsatisfactory."
+  },
+  {
+   "say": "So, a real animal? Established. A horse with a horn? Still missing."
+  },
+  {
+   "say": "Few people believed him. In {1671|sixteen seventy-one}, Denmark anointed its king on a unicorn throne. It is still in a castle there, made with whale teeth."
+  }
+ ],
+ "caption": "Queen Elizabeth's Windsor Castle had a unicorn horn valued at more than 10,000 pounds. In 1638 a Danish doctor showed that such horns were the tooth of an Arctic whale, the narwhal. In 1671 Denmark anointed its king on a unicorn throne anyway. If you were the king, would you have wanted to be told?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Unicorn #Narwhal #Denmark #RoyalHistory #WeighItYourself",
+ "sources": "Bencard 1989, Meddelelser om Grønland, Man & Society 12 · Danish Royal House, The history behind the Anointing Throne · Harvard Medical School 2014, Secrets of the Narwhal Tusk · Hentzner, Travels in England"
+}

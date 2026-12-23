@@ -1,0 +1,44 @@
+{
+ "id": "nut-milky-way",
+ "code": "21.91",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "Did Egypt Paint the Milky Way on a Goddess?",
+ "hook": "A galaxy, painted on a coffin?",
+ "claim": "Is the wavy line painted along the sky goddess Nut our Milky Way?",
+ "verdict": "Plausible",
+ "narrator": "d",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "On an Egyptian coffin about {3,000|three thousand} years old, a wavy black line runs along the body of the sky. It may be our galaxy."
+  },
+  {
+   "say": "The sky is a goddess, {Nut|Noot}. In the old texts she swallows the Sun at sunset, and gives birth to it at dawn."
+  },
+  {
+   "say": "Is she the Milky Way? In {2024|twenty twenty-four}, an astronomer, {Or Graur|Or Grower}, rebuilt Egypt's ancient skies on a computer."
+  },
+  {
+   "say": "In winter, he suggested, the Milky Way traced her arms. In summer, her backbone."
+  },
+  {
+   "say": "Then he studied {125|a hundred and twenty-five} pictures of her. On one, from a temple singer's coffin, the line runs from her feet to her fingertips."
+  },
+  {
+   "say": "The real Milky Way has a line like that: a dark lane of dust."
+  },
+  {
+   "say": "But he doesn't think she is the Milky Way. She is the whole sky. The galaxy is something she wears."
+  },
+  {
+   "say": "So, is that line our galaxy? Plausible. It is one reading of a painted line."
+  },
+  {
+   "say": "On a dark night, far from town, you can still see that dark lane."
+  }
+ ],
+ "caption": "On a coffin about 3,000 years old, a wavy black line runs along the body of Nut, the Egyptian sky goddess, with stars on both sides. An astronomer thinks it is the dark lane in the Milky Way. Where were you when you last saw the Milky Way with your own eyes?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Nut #MilkyWay #AncientEgypt #Astronomy #WeighItYourself",
+ "sources": "Graur 2024, Journal of Astronomical History and Heritage (arXiv:2404.01458) · Graur 2025, same journal 28(1), 97 · University of Portsmouth, Depictions of the Milky Way in ancient Egyptian imagery"
+}

@@ -67,3 +67,7 @@ More quirks (from films 24 to 62)
 - A headline that waits for a late word leaves the top of the frame empty: bring it in at the start of the scene.
 - A drawing that stands for real photographs or data says so in small type ("drawn here, not the originals").
 - Covers already used: do not repeat a volcano line-up, a police line-up, a gravestone with a face, a gondola, a school class seen from behind.
+- A cue on a caption unit with a space works when you drop the space (`@july1976`, `@viking1`). A word ending in a plural apostrophe cannot be a cue.
+- `check.mjs` reports false contrast faults on outlined headlines unless CSS `stroke` is set as well as `-webkit-text-stroke`.
+- One strong material per film has worked best of all: mosaic, engraving, knitting, fresco, cut paper, tiles, stitched cloth, stained glass, wood inlay,
+  pop-art print, lithograph poster and woodcut are now used. Find another one if the subject has one (never an invented sacred or indigenous pattern).

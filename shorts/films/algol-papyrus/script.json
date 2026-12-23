@@ -1,0 +1,44 @@
+{
+ "id": "algol-papyrus",
+ "code": "21.89",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "The Demon Star in an Egyptian Calendar",
+ "hook": "Its lucky days keep an odd beat.",
+ "claim": "Did an ancient Egyptian calendar of lucky days follow the star Algol?",
+ "verdict": "Plausible",
+ "narrator": "f",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "An Egyptian calendar, more than three thousand years old, may be hiding a blinking star."
+  },
+  {
+   "say": "The papyrus is called the Cairo Calendar. It gives each day three marks, good or bad."
+  },
+  {
+   "say": "In Helsinki, astronomers searched its all good days for a rhythm. They found two. One is {29.6|twenty-nine point six} days: the Moon."
+  },
+  {
+   "say": "The other is {2.85|two point eight five} days. So what keeps that beat?"
+  },
+  {
+   "say": "One star comes close: Algol, the Demon Star. Every {2.867|two point eight six seven} days, a partner star crosses in front, and it fades for hours."
+  },
+  {
+   "say": "The two numbers are about {25|twenty-five} minutes apart. The team thinks the star has slowed since."
+  },
+  {
+   "say": "But the papyrus never names Algol. One outside astronomer called the link a bit of a leap."
+  },
+  {
+   "say": "So, did the calendar follow the star? Plausible. The rhythm is there. What caused it is still open."
+  },
+  {
+   "say": "If they are right, somebody in Egypt saw it blink almost three thousand years before an Italian astronomer did, in {1669|sixteen sixty-nine}."
+  }
+ ],
+ "caption": "The good days in a 3,000-year-old Egyptian calendar repeat every 2.85 days. The star Algol fades every 2.867 days, and you can see it with no telescope. The papyrus never names it. A record of a blinking star, or a coincidence: which side are you on?\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Algol #AncientEgypt #Astronomy #Papyrus #WeighItYourself",
+ "sources": "Jetsu & Porceddu 2015, PLOS ONE (doi:10.1371/journal.pone.0144140) · Porceddu et al. 2018, Open Astronomy 27, 232 (arXiv:1810.06412) · Science News 2012"
+}

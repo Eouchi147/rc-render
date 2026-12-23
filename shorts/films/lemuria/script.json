@@ -1,0 +1,41 @@
+{
+ "id": "lemuria",
+ "code": "21.99",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "Lemuria: The Continent Invented for Lemurs",
+ "hook": "A continent, named after lemurs.",
+ "claim": "Was there ever a lost continent called Lemuria?",
+ "verdict": "Ruled out",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "A lost continent lies under the Indian Ocean: Lemuria. Real, or not? Pick a side."
+  },
+  {
+   "say": "It was named after lemurs. They live in Madagascar. But in {1864|eighteen sixty-four}, Philip Sclater, a zoologist, counted cousins in Africa and India. How did they cross?"
+  },
+  {
+   "say": "On dry land, he said, now gone."
+  },
+  {
+   "say": "Then, in {1888|eighteen eighty-eight}, the occult writer Helena {Blavatsky|Bla-vat-skee} moved people in. They had four arms, and laid eggs."
+  },
+  {
+   "say": "But a whole continent can't just sink. Its rock is too light."
+  },
+  {
+   "say": "And the lemurs? Their ancestors came long after Madagascar left Africa. The best idea: they floated over, on plants."
+  },
+  {
+   "say": "So, Lemuria? Ruled out. Tamil tradition has its own story of land taken by the sea. We are not grading that."
+  },
+  {
+   "say": "Sclater built a continent to keep the lemurs dry. It seems they got wet."
+  }
+ ],
+ "caption": "In 1864 a zoologist needed to explain how lemurs crossed the sea, so he proposed a vanished land and named it after them. Later, an occult writer filled it with people who had four arms and laid eggs. The lemurs' ancestors probably floated over on mats of plants. (Scraps of a far older continent do lie under Mauritius, but that one broke up before lemurs got to Madagascar.) Which lost land did you believe in as a child?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Lemuria #Lemurs #Madagascar #LostContinent #WeighItYourself",
+ "sources": "Scientific American, The Lost Continent of Lemuria · Ali & Huber 2010, Nature (doi:10.1038/nature08706) · Ramaswamy 2000, Journal of Asian Studies 59 · National Geographic 2010"
+}

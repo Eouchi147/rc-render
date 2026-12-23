@@ -1,0 +1,41 @@
+{
+ "id": "tut-curse",
+ "code": "21.94",
+ "series": "Myth or Not",
+ "engine": "engine-sky",
+ "title": "The Curse of Tutankhamun's Tomb",
+ "hook": "The slowest curse in Egypt.",
+ "claim": "Did a curse kill the people who opened Tutankhamun's tomb?",
+ "verdict": "Ruled out",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Break into Tutankhamun's tomb, and the curse will get you. True, or not? Commit to an answer."
+  },
+  {
+   "say": "In February {1923|nineteen twenty-three}, the burial chamber was opened. By April, Lord {Carnarvon|Car-nar-von}, the patron of the dig, was dead."
+  },
+  {
+   "say": "The cause was an infected mosquito bite."
+  },
+  {
+   "say": "And the curse carved in the tomb? None has been found."
+  },
+  {
+   "say": "But The Times had an exclusive deal. Other reporters were stuck outside. And a novelist, Marie {Corelli|Cor-elly}, had just warned in print of the risks."
+  },
+  {
+   "say": "In {2002|two thousand and two}, a study checked {25|twenty-five} Westerners present at the openings. On average, they lived to seventy. No clear link with an early death."
+  },
+  {
+   "say": "So, a deadly curse? Ruled out."
+  },
+  {
+   "say": "Howard Carter spent about ten years emptying that tomb. He died in {1939|nineteen thirty-nine}. As curses go, slow."
+  }
+ ],
+ "caption": "Lord Carnarvon died weeks after Tutankhamun's burial chamber was opened, and a legend was born. But no curse has been found in the tomb, and a 2002 study found no clear link between being there and dying early. Howard Carter, who found it, lived until 1939. Would you have gone in first?\n\nVerdict: Ruled out. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Tutankhamun #HowardCarter #AncientEgypt #MummysCurse #WeighItYourself",
+ "sources": "Nelson 2002, BMJ 325:1482 (doi:10.1136/bmj.325.7378.1482) · University of Manchester 2013, How a modern myth was born · Griffith Institute, Oxford, Howard Carter"
+}
