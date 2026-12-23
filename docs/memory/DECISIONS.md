@@ -21,3 +21,9 @@ D7 · 21 Dec 2026 · Pictures are public domain, CC0 or CC BY only, with the cre
 D8 · 22 Dec 2026 · The narrations for the New Evidence shorts are recorded in KINOFORGE's voice lane (its branch claude/project-thread-xda1aa, stories rc-*); no key is added here. The picked take of each film is listed in shorts/voices.json. Source: the owner's answer on 22 Dec 2026.
 
 D9 · 22 Dec 2026 · The land around Jerusalem is called Palestine, not Israel, in every film, caption and note. The names of institutions and ancient inscriptions keep their own wording. Source: the owner's message of 22 Dec 2026 (the second sentence is Claude's reading, for the owner to correct).
+
+D21.1 · 23 Dec 2026 · Voice takes of batch 21 from film 49 on are kept as mp3 in the kinoforge branch claude/project-thread-howbsv (social/busier-stories/rc/takes/), not in the release rc-voices, because that release is full (1,000 files is GitHub's maximum). shorts/b21/takes_dir.py checks them and writes voice.txt. Source: the lost worlds batch found and tested the way.
+
+D21.2 · 23 Dec 2026 · Renders upload only the film to rc-shorts, not its timeline.json, for the same limit (step taken from the What Remains batch).
+
+D21.3 · 23 Dec 2026 · Verdicts changed from the topic list after reading the sources: columbus-eclipse to Strong evidence, mermaids-manatees to Strong evidence, pirates-plank to Mixed record. nut-milky-way and betelgeuse-colour got narrower titles. Each film's notes.md has the reason.

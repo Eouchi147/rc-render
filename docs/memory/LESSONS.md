@@ -23,3 +23,11 @@ L8 · 22 Dec 2026 · While applying the Palestine rule, a cited paper's real tit
 L9 · 22 Dec 2026 · Runs failed in several batches at the install step: a slow mirror, then `timeout sudo sh -c apt-get` stopped the shell and left apt-get holding the lock, so every retry failed. ubuntu-latest also moved to 26.04, which Playwright 1.56 does not know. Rule: install with shorts/tools/apt.sh, pin ubuntu-24.04, and end an install step with a check that the program is there.
 
 L10 · 22 Dec 2026 · Other batches merged this branch, its job files started again there, and the second runs replaced four finished drafts and four voice takes after they had been checked. Rule: a lane starts nothing on a merge commit, and the file in the release is checked again right before it is published.
+
+L21.1 · 22 Dec 2026 · Page fetching has a budget of about 100 an hour shared by every helper: four script writers at once ran it out and two films stopped half done. Rule: three script writers at most, each may wait nine minutes and retry.
+
+L21.2 · 22 Dec 2026 · The free voice models allow 1,000 requests a day across all batches (reset 00:00 UTC), and a failed upload still spends them. Rule: one voice job at a time, the next only after the last one's files are seen (shorts/b21/voices.sh does this).
+
+L21.3 · 23 Dec 2026 · A black round demon face with a red mouth on an Egyptian papyrus could be read as a racist caricature; it passed the automatic check. Rule: look at every face at full size and ask how a stranger would read it, then recolour or redraw.
+
+L21.4 · 22 Dec 2026 · Films drawn in one strong material (mosaic, knitting, tiles, stained glass, pottery) came out most distinct from each other. Rule: give each film its own material before drawing (shorts/b21/BRIEF_DRAW.md lists the used ones).
