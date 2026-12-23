@@ -24,7 +24,7 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 
 ## What Remains (added 22 Dec 2026)
 
-- shorts/films/wr-*: 40 story films drawn in code by shorts/engine-remains/, one real photograph each at the end (pics/wr, credits.json). Voiced; drafts go to rc-shorts, not approved. See shorts/remains/.
+- shorts/films/wr-*: 40 story films drawn in code by shorts/engine-remains/, one real photograph each at the end (pics/wr, credits.json). All 40 voiced, rendered (jobs remains-voiced-1 to -6), measured with final.py and looked at on 23 Dec 2026: 65.7 to 81.7 s, 71 to 122 MB, -15.3 to -14.4 LUFS. They sit in the DRAFT release rc-shorts and are NOT approved.
 
 ## Not verified on 17 Nov
 
