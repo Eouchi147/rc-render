@@ -15,3 +15,7 @@ Hedged or cut:
 - "Girl": she was at least 13, so the caption says "a girl or young woman".
 - "You may carry": people with no recent ancestry outside Africa carry very little.
 - Cut: the bone may have passed through a hyena (true to B, but not needed). Cut: her mother was closer to a Neanderthal from Croatia than to the older one from this cave.
+
+## On hold, 23 Dec 2026
+
+- The words changed after the owner's decision on the faith check (FAITH_RULE in residual-continuum api/_faith.js). The film in rc-shorts and the old voice takes say the old line: do not post them. voice.txt is removed until a new take is recorded and checked.

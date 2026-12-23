@@ -14,3 +14,7 @@ Hedged or cut:
 - DOIs left out of `sources` because they could not be resolved today (budget; Crossref is blocked from the container). To add after a check: Berger 2006 doi:10.1002/ajpa.20415, Dart 1925 doi:10.1038/115195a0.
 - Cut: the species name (hard for the voice), the lifting argument in detail, Dart's first age estimate of six years.
 - say_as "Taung": "Tah-oong" is my guess at the usual pronunciation; drop it if the take sounds odd.
+
+## On hold, 23 Dec 2026
+
+- The words changed after the owner's decision on the faith check (FAITH_RULE in residual-continuum api/_faith.js). The film in rc-shorts and the old voice takes say the old line: do not post them. voice.txt is removed until a new take is recorded and checked.
