@@ -35,3 +35,5 @@ L14 · 23 Dec 2026 · Six counting numbers were cut off before they reached thei
 L15 · 23 Dec 2026 · A GitHub release holds 1,000 files. KINOFORGE's rc-voices filled up and new takes were recorded and then lost. Rule: count a release before a job writes to it, and upload only the file that is needed. Voice takes go into the branch.
 
 L16 · 23 Dec 2026 · Claude let a workflow create a release (rc-voices-long in KINOFORGE) although creating releases is not allowed for its sessions. Rule: a step that is blocked for the session is not done through a workflow either; ask first. That release is unused and left for the owner to delete.
+
+L17 · 23 Dec 2026 · An engine change brought late words forward but left the plate behind them where it was, so about 110 labels showed bare words for a moment. The checks measured words, not what stands behind them. Rule: after an engine change look at a label while it arrives, not only when it stands, and run contrast.mjs (every word against its background) before the full render.
