@@ -37,7 +37,7 @@ function ref(r, sc) {
   if (!hit) { (window.MISS ||= []).push(sc.b + ':' + r); return sc.t0 + .5; }
   return hit.start + (+off || 0);
 }
-const lockT = () => WORDS.at(-1).end + .55;
+const lockT = () => WORDS.at(-1).end + .55 + (S0.hold || 0); // hold: seconds of quiet on the photograph, written by remains/hold.mjs
 async function boot(film, tl, picdir, cred) {
   TL = tl; WORDS = tl.words; DUR = tl.duration; S0 = tl.script; CRED = cred;
   document.body.innerHTML = '<canvas id="c" width="1080" height="1920"></canvas>'; CX = document.getElementById('c').getContext('2d');

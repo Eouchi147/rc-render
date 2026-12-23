@@ -40,7 +40,7 @@ env = np.convolve(np.abs(a), np.ones(320) / 320, 'same'); loud = np.where(env > 
 if not len(loud): raise SystemExit('the narration is silent')
 i0, i1 = max(0, loud[0] - 320), min(len(a), loud[-1] + 3200)   # 0.2 s: a soft last sound ("guess") was clipped at 0.04
 cut0, speech = i0 / SR, (i1 - i0) / SR
-duration = round(LEAD + speech + TAIL_PAUSE + TAIL, 3)
+duration = round(LEAD + speech + TAIL_PAUSE + TAIL + S.get('hold', 0), 3)   # hold: quiet on the last picture before the lockup
 chain = (f'atrim=start={cut0:.3f}:duration={speech:.3f},asetpts=PTS-STARTPTS,aresample=48000,highpass=f=75,'
          f'loudnorm=I=-18:TP=-1.5:LRA=11,aresample=48000,adelay={int(LEAD * 1000)}:all=1,apad=whole_dur={duration}')
 subprocess.run(['ffmpeg', '-nostdin', '-loglevel', 'error', '-y', '-i', src, '-af', chain, '-ac', '1', '-ar', '48000',

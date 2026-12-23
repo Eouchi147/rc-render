@@ -130,7 +130,7 @@ BPM = {'bright': 94, 'warm': 86, 'tense': 82, 'cine-tense': 62, 'cine-warm': 66,
 BEAT = 60 / BPM; BAR = 4 * BEAT; BARS = int(np.ceil(DUR / BAR)) + 2
 words = TL['words']; beats = TL['beats']
 nrm = lambda s: re.sub(r"[^a-z0-9%']", '', s.lower().replace('’', "'"))
-T_LOCK = words[-1]['end'] + .6   # kit.js, lockT
+T_LOCK = words[-1]['end'] + .6 + json.load(open(os.path.join(d, 'script.json'))).get('hold', 0)   # kit.js, lockT; hold: quiet on the last picture
 opens = lambda i: ' '.join(nrm(w['w']) for w in words if w['beat'] == i)
 B_REC = next((i for i in range(len(beats)) if opens(i).startswith('the record')), len(beats) - 2)     # cine: where the verdict is said
 B_END = next((i for i in range(len(beats)) if opens(i).startswith('what remains')), len(beats) - 1)   # cine: where the photograph comes

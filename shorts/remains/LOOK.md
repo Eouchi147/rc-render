@@ -37,3 +37,8 @@ wr-luzia (reopening year), wr-hokulea (still sailing), wr-timbuktu (the city's s
 ## The edit
 Scenes longer than about 6.4 seconds get closer shots by themselves, cut on the start of a phrase (shotsOf in core.js). `near: 0` on a scene keeps it wide,
 `near: [[x, zoom], [x, zoom]]` chooses what the closer shots look at. A scene whose `front` writes words is left alone, so its words are never cropped.
+
+## The quiet on the photograph (hold)
+
+The real voices are faster than the stand-in timing, and in 15 of 40 films the last words left the photograph on screen for less than 4.6 seconds. After check.py, run `node remains/hold.mjs $PWD <ids>` (needs PW): it writes `"hold"` into script.json, seconds of music without words before the lockup. align.py, sound.py and the engine read it; films without it are unchanged.
+`remains/stills.mjs` makes the opening and the ending picture of each film for the review page.
