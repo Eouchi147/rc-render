@@ -71,3 +71,8 @@ More quirks (from films 24 to 62)
 - `check.mjs` reports false contrast faults on outlined headlines unless CSS `stroke` is set as well as `-webkit-text-stroke`.
 - One strong material per film has worked best of all: mosaic, engraving, knitting, fresco, cut paper, tiles, stitched cloth, stained glass, wood inlay,
   pop-art print, lithograph poster and woodcut are now used. Find another one if the subject has one (never an invented sacred or indigenous pattern).
+- More used materials: gouache, modelled clay, blue-green silk painting, scratchboard, silkscreen poster, straw marquetry, neon signs, blue and white china.
+- Live SVG filters and large blurs are far too slow (1 to 5 s a frame): draw the filtered piece once into a canvas. Filter regions in percent make
+  straight lines vanish: use `userSpaceOnUse`. A hand-made text div needs `class="t n i"`.
+- `tx`, `num` or `.t` inside a wrapper div loses its position. Text that pops from scale 0 is reported as "0 px": start from 0.3.
+- Full-screen flashes: soft, and at most 3 a second. A quotation on a drawn page says "words real, page drawn here".
