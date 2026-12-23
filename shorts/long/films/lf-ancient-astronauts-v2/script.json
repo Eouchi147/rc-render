@@ -1,0 +1,604 @@
+{
+ "id": "lf-ancient-astronauts-v2",
+ "code": "23.79",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-wide",
+ "end_q": "Who gets your prize?",
+ "title": "And the Winner Is: Aliens?",
+ "yt_title": "Did Aliens Help the Ancients? The Awards Night",
+ "hook": "And the winner is: aliens?",
+ "claim": "Did visitors from space help the ancients?",
+ "verdict": "Ruled out",
+ "narrator": "d",
+ "mood": "bright",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Good evening, and welcome to the Ancient World Awards. Tonight, we give the prizes that these people never got. Best painting. Best carving.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Best drawing. And one nominee is on the list for every single prize. He comes from very far away. He is a visitor from space.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Since {1968|nineteen sixty-eight}, millions of people have believed that he helped to make the wonders of the ancient world. So tonight, we finally open the envelopes. And there is only one rule. To win, somebody must show that you were there.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The famous nominee",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "First, how did he get on the list? In {1968|nineteen sixty-eight}, the manager of a hotel in Switzerland published a book. His name was Erich von Däniken, and his idea was simple.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Long ago, visitors from space came to Earth. They taught our ancestors, and they left signs in old art and in old buildings.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The first printing was only six thousand books. Then came December. The book was a bestseller, and three men flew around the Moon for the very first time.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Just think about that. If we can visit the Moon, why can nobody visit us? That is a fair question. And it made a great story.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The story became a film. In {1971|nineteen seventy-one}, the film was nominated for an Oscar. A real one. It lost, to a film about the Woodstock festival. Then came television, again and again. One show about ancient aliens has run for more than twenty seasons.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Erich von Däniken died in January {2026|twenty twenty-six}. He was ninety, and he had sold more than sixty million books. He asked big questions all his life. So tonight, we take them seriously. The first envelope, please.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Best painting",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "The prize for best painting. We go to Algeria, to the high rocks of Tassili. There are more than fifteen thousand pictures here. One of them is a giant, several metres tall.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He has a big, round head. No eyes, no nose, no mouth. It looks like a helmet. So our visitor is already on his feet.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The name does not help. In {1956|nineteen fifty-six}, a French explorer called Henri Lhote came here with a team of artists.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He saw this giant, and he called him the great Martian god. It seems that he was half joking. But some readers did not laugh. They believed it.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now look at the other rocks. There is not one round head here. There are hundreds of them. Some of them dance, some of them run, and some of them wear horns or masks.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "This was simply how people here painted a person. Today, we draw a stick man. And nobody thinks that our arms are made of sticks.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They painted when the Sahara was green, more than seven thousand years ago. Sadly, the team of {1956|nineteen fifty-six} put water on the paintings, to make the colours stronger for their copies.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Many of them are weaker now. So, the winner is, the painters of Tassili. The visitor claps. He is very polite.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Best lighting",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "The prize for best lighting. We are in Egypt, in the temple of Dendera. Under the floor, there is a secret room, long and very narrow.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "On the wall, we see this. A long shape, like glass. A wavy line inside it, like the wire in a light bulb. A cable. It even has a stand.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So, did the Egyptians have electric lamps? The question is not silly. How do you paint a dark tomb, and leave no smoke on the ceiling?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Well, we have a receipt. Somebody wrote it on a broken piece of pot. It is for oil lamps, for a team of workers in the Valley of the Kings.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And now, look closer at our light bulb. There are words next to it. It has a label! The wavy line is a snake.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "He is a god called Harsomtus, and he comes out of a lotus flower, like the sun on the first morning. The label even gives the material, gold, and the size. Four palms. That is about thirty centimetres.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So, it is not a lamp. It is a picture of a small golden statue, in a room where the temple kept its treasures.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in all of Egypt, nobody has found one bulb, one wire, or one switch. The winner is, the young sun on his flower. It is still a picture about light. It just does not need a plug.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Best carving",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "The prize for best carving. We are in Palenque, in the south of Mexico. In {1952|nineteen fifty-two}, an archaeologist called Alberto Ruz came to the end of a secret stair, deep inside a pyramid.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "At the bottom, there was a king in a box of stone. And the lid of that box was more than three and a half metres long.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Turn the lid on its side, and you can see it too. A man leans forward. His hands are on the controls.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "His foot is on a pedal. There is fire behind him. It is a rocket! For this one, our visitor has even prepared a speech.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Now turn it back. Under the man, there is an open mouth, the door to the world of the dead. Behind him grows a tree in the shape of a cross, with a bird on the top.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in a temple nearby, his son put the same tree on his own wall. Nobody calls that one a rocket.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the man? The stone tells us. He is King Pakal. He ruled for sixty-eight years, and he died in {683|six eighty-three}. Experts still argue about one thing.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Is he going down to the dead, or coming back to life, like the young god of maize? But he is not a pilot. The winner is, the artists of Palenque.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Best drawing",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "The prize for best drawing. We are in the desert of Peru. About two thousand years ago, people drew on the ground here. A monkey. A spider.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A hummingbird, more than ninety metres long. Some lines go straight for kilometres. And the sky is the best place to see it all. So who was it for?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Some people saw an airport for visitors. But come and walk on it. Take away the dark stones, and the ground under them is light.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "It is like your finger on a dirty car. It is beautiful, but it is soft. Maria Reiche, who gave her life to these lines, was afraid that the spacemen would get stuck.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And you do not need to fly. In {1982|nineteen eighty-two}, an American called Joe Nickell took five people from his family to a field in Kentucky.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "They had pieces of wood, and some string. They copied the great condor of Nazca, in full size. Then a plane took a photo. It was almost perfect.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And there is news. With the help of AI, researchers found {303|three hundred and three} new pictures in six months. In {2025|twenty twenty-five}, they showed {248|two hundred and forty-eight} more.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Most of the new ones are small, and they sit next to old footpaths. You do not need a spaceship to see them. You need shoes. The winner is, everybody who walked here.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "Best special effects",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "The prize for best special effects. The first nominee comes from a mine in South Africa. Small, round balls, with neat lines around the middle.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The rock around them is about three billion years old. That is before animals, before trees, and before anybody. So who made them?",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Nobody did. Minerals can grow in soft ground, layer by layer, and make a ball. Where the layer was very fine, the ball grew more slowly. That makes the line. So this prize goes to the ground. The ground could not come tonight.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "The next one is better. In {1936|nineteen thirty-six}, a clay jar was found near Baghdad. Inside, there is a tube of copper, and a stick of iron.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "Put in some lemon juice, and it makes electricity. That is true. A normal copy gives about half a volt.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And in January {2026|twenty twenty-six}, a researcher made the clay jar work too, with a second liquid. That gave more than one point four volts.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "That is almost a battery from the shop. So, was it a battery? It can be one today. But nobody found a wire with it, or anything that it could turn on.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "So what was it? Jars like it held rolls of papyrus. Some archaeologists think that they were magic, to keep a house safe from bad spirits.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And we cannot look inside again. Since {2003|two thousand and three}, nobody knows where the jar is. So, this envelope stays closed.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, here are the results. Men from space in the paintings of Tassili? Ruled out. An electric lamp in Egypt? Ruled out.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "A rocket on the lid of the king? Ruled out. An airport in Peru? Ruled out. Machines that made the stone balls? Ruled out.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And the jar from Baghdad, as a real battery in its own time? Awaiting discovery. One jar with a wire would change everything. And what were the giant lines of Nazca for? Walks, prayers for water, or both? Open question.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "What would change our minds about the visitor? One object. It must come out of the ground in front of witnesses, from a layer with a date.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "And it must be made of something that nobody on Earth could make then. Bring us that, and we will open a new envelope.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "At the end of the night, the visitor walks to the stage. He has no prize, but he has a short speech. Thank you for thinking of me, he says.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    },
+    {
+     "say": "But they were there. And he points at the painters, the carvers, and the walkers. So the next time that somebody gives their prize away, stand up for them. Weigh it yourself.",
+     "draw": "Drawn in film.js, one scene or two for this beat."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Spacemen in Tassili paintings",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "An electric lamp in Egypt",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "A rocket on Pakal's lid",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "Baghdad jar, a used battery",
+   "grade": "Awaiting discovery"
+  },
+  {
+   "claim": "What the giant lines meant",
+   "grade": "Open question"
+  }
+ ],
+ "comment_prompt": "Which one did you believe the longest: the helmet, the light bulb, the rocket or the battery?",
+ "description": "Good evening, and welcome to the Ancient World Awards. One nominee is on the list for every prize: a visitor from space. So we open the envelopes, one by one: the giant painted in the Sahara, the light bulb on a temple wall in Egypt, the rocket on a king's lid in Mexico, the airport in the desert of Peru, the perfect stone balls, and the clay jar that makes electricity. There is one rule: to win, somebody must show that you were there.\n\n{chapters}\n\nThe verdicts\nSpacemen in the paintings of Tassili: Ruled out\nAn electric lamp at Dendera: Ruled out\nA rocket on the lid of King Pakal: Ruled out\nAn airport at Nazca: Ruled out\nMachine-made stone balls: Ruled out\nThe Baghdad jar as a battery in its own time: Awaiting discovery\nWhat the giant Nazca lines were for: Open question\n\nWhat would change our minds: one object from a dated layer, dug up in front of witnesses, made of something that nobody on Earth could make then.\n\nSources\nBazes, A. January 2026, Sino-Platonic Papers 377\nThe Art Newspaper, 14 August 2025\nHistory.com, The Baghdad Battery, 2026\nEncyclopedia.com, Nazca Spaceport\nvon Däniken 1968, Erinnerungen an die Zukunft\nBoston Globe, obituary 'Erich von Däniken, who claimed aliens visited Earth, dies at 90', 11 January 2026\nHistory Channel, Ancient Aliens\nNBC 1973, In Search of Ancient Astronauts\nNASA, Apollo 8 mission\nLhote 1958, À la découverte des fresques du Tassili\nKeenan 2000, doi:10.1017/S0003598X00059287\nKeenan 2002, doi:10.1179/pua.2002.2.3.131\nMercier et al. 2012, doi:10.1016/j.quageo.2011.11.010\nSoukopova 2012, Round Heads\nLe Quellec 2009, Des Martiens au Sahara\nWaitkus 1997, Die Texte in den unteren Krypten des Hathortempels von Dendera\nWaitkus 2002, 'Die Geburt des Harsomtus aus der Blüte', Studien zur Altägyptischen Kultur 30\nFeder 2014, Frauds, Myths, and Mysteries\nWeeks 1998, The Lost Tomb\nRuz Lhuillier 1973, El Templo de las Inscripciones, Palenque\nSchele & Freidel 1990, A Forest of Kings\nStuart & Stuart 2008, Palenque\nNickell 1983, 'The Nazca Drawings Revisited\nAveni 1990, The Lines of Nazca\nSakai et al. 2024, doi:10.1073/pnas.2407652121\nHeinrich 2008, The mysterious spheres of Klerksdorp, South Africa\nKönig 1938, 'Ein galvanisches Element aus der Partherzeit?', Forschungen und Fortschritte 14\nEggert 1996, 'The enigmatic battery of Baghdad', Skeptical Inquirer 20\nMythBusters 2005, Discovery Channel",
+ "caption": "Welcome to the Ancient World Awards. One nominee is on the list for every single prize: a visitor from space. So we opened the envelopes. The rocket on the Maya lid? The stone gives the king's name. The Egyptian light bulb? It has a label. The battery from Baghdad? A new copy made 1.4 volts in January, and it still has one big problem. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#AncientAliens #Archaeology #Nazca #AncientEgypt #Maya #WeighItYourself",
+ "sources": [
+  "Bazes, A. January 2026, Sino-Platonic Papers 377 (a new copy of the Baghdad jar, over 1.4 volts with a second cell of lye, solder and clay)",
+  "The Art Newspaper, 14 August 2025 (248 more Nazca figures, 893 known in all, beside old paths)",
+  "History.com, The Baghdad Battery, 2026 (W. B. Hafford on jars that keep a house safe from bad spirits)",
+  "Encyclopedia.com, Nazca Spaceport (Maria Reiche on the soft ground)",
+  "von Däniken 1968, Erinnerungen an die Zukunft (Econ, Düsseldorf); English edition Chariots of the Gods? (1969)",
+  "Boston Globe, obituary 'Erich von Däniken, who claimed aliens visited Earth, dies at 90', 11 January 2026",
+  "History Channel, Ancient Aliens (pilot 2009, series from 2010; 22 seasons listed)",
+  "NBC 1973, In Search of Ancient Astronauts (narrated by Rod Serling); In Search of (1977-1982, hosted by Leonard Nimoy)",
+  "NASA, Apollo 8 mission (first crewed lunar orbit, 24 December 1968)",
+  "Lhote 1958, À la découverte des fresques du Tassili (Arthaud)",
+  "Keenan 2000, Antiquity 74, doi:10.1017/S0003598X00059287",
+  "Keenan 2002, Public Archaeology 2(3): 131-150, doi:10.1179/pua.2002.2.3.131",
+  "Mercier et al. 2012, Quaternary Geochronology, doi:10.1016/j.quageo.2011.11.010",
+  "Soukopova 2012, Round Heads: The Earliest Rock Paintings in the Sahara (Cambridge Scholars Publishing)",
+  "Le Quellec 2009, Des Martiens au Sahara: chroniques d'archéologie romantique (Actes Sud)",
+  "Waitkus 1997, Die Texte in den unteren Krypten des Hathortempels von Dendera (MÄS 47, Philipp von Zabern)",
+  "Waitkus 2002, 'Die Geburt des Harsomtus aus der Blüte', Studien zur Altägyptischen Kultur 30: 373-394",
+  "Feder 2014, Frauds, Myths, and Mysteries: Science and Pseudoscience in Archaeology, 8th ed. (McGraw-Hill)",
+  "Weeks 1998, The Lost Tomb (KV 5); Theban Mapping Project, 'Tomb builders' (Qenherkhepeshef's lamp receipt)",
+  "Ruz Lhuillier 1973, El Templo de las Inscripciones, Palenque (INAH, Mexico)",
+  "Schele & Freidel 1990, A Forest of Kings: The Untold Story of the Ancient Maya (William Morrow)",
+  "Stuart & Stuart 2008, Palenque: Eternal City of the Maya (Thames & Hudson)",
+  "Nickell 1983, 'The Nazca Drawings Revisited: Creation of a Full-Sized Duplicate', Skeptical Inquirer 7(3): 36-44",
+  "Aveni 1990, The Lines of Nazca (American Philosophical Society)",
+  "Sakai et al. 2024, PNAS 121(40): e2407652121, doi:10.1073/pnas.2407652121",
+  "Heinrich 2008, The mysterious spheres of Klerksdorp, South Africa (petrographic study, after Heinrich 1996)",
+  "König 1938, 'Ein galvanisches Element aus der Partherzeit?', Forschungen und Fortschritte 14: 8-9",
+  "Eggert 1996, 'The enigmatic battery of Baghdad', Skeptical Inquirer 20(3): 31-34",
+  "MythBusters 2005, Discovery Channel (ten replica jars in series, 4.33 V)"
+ ],
+ "facts": [
+  {
+   "fact": "Chariots of the Gods appeared in German in 1968 as Erinnerungen an die Zukunft (Memories of the Future), from Econ; the first printing was 6,000 copies; by December 1968 it was a bestseller in Germany; the English translation followed the next year.",
+   "source": "Boston Globe obituary, 11 January 2026; von Däniken 1968"
+  },
+  {
+   "fact": "Von Däniken wrote the book while managing the Hotel Rosenhügel in Davos, Switzerland.",
+   "source": "Boston Globe obituary, 11 January 2026"
+  },
+  {
+   "fact": "Apollo 8 carried the first people around the Moon in December 1968 (lunar orbit on 24 December).",
+   "source": "NASA, Apollo 8 mission"
+  },
+  {
+   "fact": "The 1970 German documentary of the book was nominated for the Academy Award for best documentary feature (it lost to Woodstock).",
+   "source": "Boston Globe obituary, 11 January 2026; 43rd Academy Awards"
+  },
+  {
+   "fact": "NBC's 1973 special In Search of Ancient Astronauts, based on the book and film, was narrated by Rod Serling; the series In Search of, followed (1977 to 1982), hosted by Leonard Nimoy.",
+   "source": "NBC 1973 special; In Search of, series records (premiere given as 1977, some listings 1976)"
+  },
+  {
+   "fact": "Ancient Aliens began as a History Channel special in 2009, became a series in 2010, and has run to 22 seasons.",
+   "source": "History Channel, Ancient Aliens episode list"
+  },
+  {
+   "fact": "Sales of von Däniken's books are given differently: more than 63 million (his own account), 70 million or more (obituaries), 75 million (his agent); hence 'by most counts, more than sixty million'.",
+   "source": "Boston Globe obituary 2026; Wikipedia summary of his and his agent's figures"
+  },
+  {
+   "fact": "Erich von Däniken died in Interlaken, Switzerland, on 10 January 2026, aged 90.",
+   "source": "blue News / Keystone-SDA, 11 January 2026; Boston Globe obituary, 11 January 2026"
+  },
+  {
+   "fact": "Henri Lhote's expedition copied Tassili paintings over 16 months in 1956 and 1957 and published them in 1958; he called a giant Round Head figure at Jabbaren 'the great Martian god'. Whether he meant it seriously is read differently: the Short and Le Quellec treat it as a joke, other summaries say he publicised the idea; hence 'half in jest, it seems'.",
+   "source": "Lhote 1958; Le Quellec 2009; Short 'tassili' (films/rewrite/tassili.json)"
+  },
+  {
+   "fact": "Round Head figures range from a few centimetres to about four metres (the Jabbaren painting is given as about six by three metres); hence 'several metres tall'.",
+   "source": "Soukopova 2012 (Round Head catalogue); Short 'tassili' (up to 5 m)"
+  },
+  {
+   "fact": "The temple of Hathor at Dendera was begun around 54 BCE under Ptolemy XII Auletes, Cleopatra VII's father; its crypt reliefs date to the late Ptolemaic period.",
+   "source": "Dendera temple literature (Cauville); summarised in Waitkus 1997"
+  },
+  {
+   "fact": "The 'Dendera light' reliefs show Harsomtus as a snake rising from a lotus flower inside an oval hn-container, supported by a djed pillar; their captions give each statue's material and height: gold and metal, four palms; gold and precious stones, three palms; gold, one cubit. The crypts stored cult statues.",
+   "source": "Waitkus 1997; Waitkus 2002, SAK 30: 373-394"
+  },
+  {
+   "fact": "An ostracon written by the scribe Qenherkhepeshef, found in KV 5 in the Valley of the Kings, is a receipt for oil lamps used to light the work in that tomb.",
+   "source": "Weeks 1998, The Lost Tomb; Theban Mapping Project, 'Tomb builders'"
+  },
+  {
+   "fact": "No physical remains of electric lighting (glass, metal sockets, filaments, wiring) have been found in Egypt.",
+   "source": "Feder 2014"
+  },
+  {
+   "fact": "Salt-treated wicks or torches have been suggested as a way the ancient Egyptians kept lampblack down (a suggestion, hence 'some suggest').",
+   "source": "Feder 2014"
+  },
+  {
+   "fact": "Alberto Ruz Lhuillier found the stairway in the Temple of the Inscriptions in 1948 and opened Pakal's tomb in 1952; the lid is about 3.6 to 3.8 m long (sources differ).",
+   "source": "Ruz Lhuillier 1973; Stuart & Stuart 2008"
+  },
+  {
+   "fact": "K'inich Janaab Pakal lived 603 to 683 CE and ruled 68 years from 615; the lid shows him at the base of the cruciform World Tree with the celestial bird on top and the jaws of the underworld below; readings differ: falling into the underworld (Schele) or rebirth as the maize god.",
+   "source": "Schele & Freidel 1990; Stuart & Stuart 2008"
+  },
+  {
+   "fact": "In the Temple of the Cross at Palenque, built by Pakal's son K'inich Kan Bahlam II, the central tablet shows the same cross-shaped World Tree between two images of Kan Bahlam.",
+   "source": "Stuart & Stuart 2008; Schele & Freidel 1990"
+  },
+  {
+   "fact": "Nazca lines are shallow (about 10 to 15 cm) clearings of reddish-brown, iron-oxide coated stones exposing paler ground; the hummingbird is about 93 m long, the condor about 134 m.",
+   "source": "Aveni 1990; Nazca survey literature"
+  },
+  {
+   "fact": "On 7 August 1982 Joe Nickell and five relatives duplicated the 134 m (440 ft) Nazca condor in a field near West Liberty, Kentucky, with wooden stakes, cord and a wooden T, plotting 165 points from a centre line in about nine hours; aerial photographs showed it accurate.",
+   "source": "Nickell 1983, Skeptical Inquirer 7(3): 36-44"
+  },
+  {
+   "fact": "In 2024 an AI-assisted survey found 303 new figurative geoglyphs in six months of fieldwork, nearly doubling the 430 known after almost a century; the small relief-type figures lie on average about 43 m from ancient trails.",
+   "source": "Sakai et al. 2024, PNAS, doi:10.1073/pnas.2407652121"
+  },
+  {
+   "fact": "The Klerksdorp spheres come from about 3-billion-year-old pyrophyllite near Ottosdal, South Africa; they are 0.5 to 10 cm across, hematite or wollastonite concretions; their grooves follow fine-grained laminations where growth was slower; none measured harder than 5 on the Mohs scale (softer than steel).",
+   "source": "Heinrich 2008; Short 'ooparts' (films/rewrite/ooparts.json)"
+  },
+  {
+   "fact": "The 'Baghdad battery' was found in 1936 at Khujut Rabu near Baghdad and described by Wilhelm König in 1938: a clay jar about 15 cm tall holding a copper cylinder (26 mm across, 9 cm tall) with an iron rod, sealed with bitumen; no wires or electroplating of that time and place are known; similar vessels from Seleucia held papyrus rolls.",
+   "source": "König 1938; Eggert 1996, Skeptical Inquirer 20(3)"
+  },
+  {
+   "fact": "Replica jars filled with acid make a small voltage: ten in series made 4.33 V (about 0.4 V each); a torch (AA) cell gives 1.5 V.",
+   "source": "MythBusters 2005; Eggert 1996 (current small and short-lived)"
+  },
+  {
+   "fact": "Dating: Parthian (König) or Sasanian (St John Simpson, British Museum, from the pottery); the record of the find is poor; hence the film says 'in its own time' rather than a date.",
+   "source": "Eggert 1996; British Museum (Simpson)"
+  },
+  {
+   "fact": "The new Baghdad copy: iron and copper inner cell about 0.4 V, plus an outer cell (tin solder, clay jar, 25 percent potassium hydroxide lye) for over 1.4 V in all. The author calls the outer cell a hypothesis; the paper is not proof of ancient use.",
+   "source": "Bazes 2026, Sino-Platonic Papers 377"
+  },
+  {
+   "fact": "The jar has had no known location since the 2003 invasion of Iraq. Ten similar jars were found before it at Seleucia and Ctesiphon, some with bronze cylinders and papyrus rolls.",
+   "source": "Baghdad Battery literature (Eggert 1996; Waterman 1931)"
+  },
+  {
+   "fact": "Nazca: 248 more figures shown in July 2025, 893 known in all.",
+   "source": "The Art Newspaper, 14 August 2025"
+  },
+  {
+   "fact": "Maria Reiche: I am afraid the spacemen would have gotten stuck.",
+   "source": "Encyclopedia.com, Nazca Spaceport"
+  },
+  {
+   "fact": "The awards show, the visitor in a dinner jacket and his speech are our invention and are drawn as a stage show.",
+   "source": "this film"
+  }
+ ],
+ "names": [
+  {
+   "name": "Erich von Däniken",
+   "say": "EH-rik fon DEN-ih-ken (erich, däniken in LEX)"
+  },
+  {
+   "name": "Memories of the Future",
+   "say": "plain English (the German title in translation)"
+  },
+  {
+   "name": "Apollo 8",
+   "say": "uh-POL-oh EIGHT"
+  },
+  {
+   "name": "Rod Serling",
+   "say": "ROD SUR-ling"
+  },
+  {
+   "name": "Leonard Nimoy",
+   "say": "LEN-erd NIM-oy"
+  },
+  {
+   "name": "Ancient Aliens",
+   "say": "plain English (the TV series)"
+  },
+  {
+   "name": "Tassili n'Ajjer",
+   "say": "ta-SEE-lee na-JAIR (in LEX)"
+  },
+  {
+   "name": "Henri Lhote",
+   "say": "on-REE LOHT"
+  },
+  {
+   "name": "Tuareg",
+   "say": "TWAH-reg (in LEX)"
+  },
+  {
+   "name": "Hathor",
+   "say": "HATH-or"
+  },
+  {
+   "name": "Dendera",
+   "say": "DEN-der-uh"
+  },
+  {
+   "name": "Cleopatra",
+   "say": "klee-oh-PAT-ruh"
+  },
+  {
+   "name": "Harsomtus",
+   "say": "har-SOM-tus"
+  },
+  {
+   "name": "Palenque",
+   "say": "pah-LENG-kay"
+  },
+  {
+   "name": "Alberto Ruz",
+   "say": "al-BAIR-toh ROOS"
+  },
+  {
+   "name": "Pakal",
+   "say": "pah-KAHL (in LEX)"
+  },
+  {
+   "name": "Nazca",
+   "say": "NAHZ-kuh (in LEX)"
+  },
+  {
+   "name": "Joe Nickell",
+   "say": "JOH NIK-ul"
+  },
+  {
+   "name": "Klerksdorp",
+   "say": "KLERKS-dorp (in LEX)"
+  },
+  {
+   "name": "Baghdad",
+   "say": "BAG-dad"
+  },
+  {
+   "name": "Seleucia",
+   "say": "seh-LOO-shuh"
+  }
+ ],
+ "say_as": {
+  "von Däniken": "fon Den-ih-ken",
+  "Erich": "Eh-rik",
+  "Tassili": "Tah-see-lee",
+  "Lhote": "Loht",
+  "Dendera": "Den-deh-rah",
+  "Harsomtus": "Har-som-tus",
+  "Palenque": "Pah-len-kay",
+  "Ruz": "Roose",
+  "Pakal": "Pah-kahl",
+  "Nazca": "Nahz-kah",
+  "Reiche": "Rye-kuh",
+  "Nickell": "Nickel"
+ },
+ "pictures": [],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Who had the idea of ancient astronauts?"
+  },
+  {
+   "chapter": 2,
+   "question": "Is there a spaceman in the Sahara?"
+  },
+  {
+   "chapter": 3,
+   "question": "Did Egypt have a light bulb?"
+  },
+  {
+   "chapter": 4,
+   "question": "Is there a rocket on a Maya lid?"
+  },
+  {
+   "chapter": 5,
+   "question": "Were the Nazca lines an airport?"
+  },
+  {
+   "chapter": 6,
+   "question": "Is the Baghdad battery real?"
+  }
+ ],
+ "words": 1632
+}
