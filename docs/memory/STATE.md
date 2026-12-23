@@ -22,6 +22,13 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 - narrators/: the three narrators the owner picked on 6 Dec 2026 (A, D, F, free OpenRouter models). The secret OPENROUTER_API_KEY is not in this repo, so takes come from KINOFORGE's voice lane (D8).
 - assets/ finds pictures on Commons (public domain, CC0, CC BY; no share-alike), research/ reads public view counts.
 
+## Sky, earth and myths shorts (batch 21, added 23 Dec 2026)
+
+- One hundred films, codes 21.01 to 21.100, ids in shorts/b21/topics.json, each in shorts/films/<id>/ with a source per claim in notes.md. Seven formats: Myth or Not, Night Shift, The Day, Earth's Receipts, Laughed At, Why Is It Like That, Time Twist. Page look: shorts/engine-sky/.
+- How they were made: shorts/b21/ (SCRIPT_GUIDE.md, DRAW_GUIDE.md, the two briefs, lint.py for words, check.mjs for pictures, takes_dir.py for voices, review.py for the review page).
+- Voices: films 1 to 48 from the release rc-voices, the rest from the kinoforge branch claude/project-thread-howbsv (D21.1). Do not delete that branch: voice.txt points there.
+- Output only in the draft release rc-shorts. NOT approved by the owner: never in films or the studio plan.
+
 ## Not verified on 17 Nov
 
 - The runner queue and the latest runs.

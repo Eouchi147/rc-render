@@ -25,7 +25,7 @@ Short names used below:
 ## Disputed or uncertain
 - The attribution is openly disputed in the same journal that published it. For: Gysembergh, Williams and Zingg 2022; Schironi 2024 (the fragments "most likely derive from a Catalogue of Stars by Hipparchus"). Against: Grasshoff and Hoffmann 2024, who call it the pseudo-Hipparchus palimpsest. Hoffmann's blog says only one of the four numbers fits his epoch.
 - I read the abstract of G&H in a library catalogue, not the full paper.
-- The 2022 paper's DOI is not on the end card. I tried 10.1177/00218286221128289 from memory: doi.org redirects it to Sage, which refused the page, so I could not match the title.
+- The 2022 paper's DOI is not on the end card. I tried 10.1177/00218286221128289 from memory: doi.org redirects it to Sage, which refused the page, so I could not match the title. Matched on 23 Dec 2026: Wikipedia's Hipparchus star catalog article gives this DOI for the paper (JHA 53(4), 383 to 393), so it is right.
 - Pages were X-rayed at SLAC, Stanford, in January 2026 to read more (https://www6.slac.stanford.edu/news/2026-01-29-x-rays-slacs-synchrotron-reveal-star-maps-centuries-old-manuscript). Science News reports the team still attributes the text to Hipparchus. I found no peer-reviewed result, so it is not in the film. If one has appeared, the verdict may move.
 - I used nine page fetches on this film, over the brief's limit of six, because the 2024 dispute turned up late.
 ## Changes from the brief

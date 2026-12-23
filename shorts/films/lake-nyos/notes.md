@@ -38,3 +38,4 @@ Tone: quiet. No bodies, no faces in distress.
 6. Cutaway again: small streams of dissolved gas (dots) enter at the bottom from far below and gather under a clear upper layer. A ripple, and the dots become bubbles racing up. No lava.
 7. Two cards: "The gas came from the lake" with the grade; "The trigger" with an empty space.
 8. A raft in the middle of the lake with one tall white fountain (a pipe hangs down below it to the deep water). The lake is blue again. Hold.
+- Pronunciation checked on 23 Dec 2026: Wikipedia gives NEE-ohs; the take says Nee-oss, close enough to keep.
