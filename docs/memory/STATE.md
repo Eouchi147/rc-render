@@ -27,10 +27,11 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 - The runner queue and the latest runs.
 - Whether the pushtest branch holds work that main lacks.
 
-## Second Look (updated 24 Dec 2026, 00:15 UTC), branch claude/project-thread-njsj3l
+## Second Look (updated 24 Dec 2026, 04:00 UTC), branch claude/project-thread-njsj3l
 
 - 48 remade shorts in shorts/films/*-v2 on engine-second (23.01 to 23.48): rendered and checked, in the draft release rc-shorts.
-- 33 remade long films in shorts/long/films/lf-*-v2 (23.49 to 23.81), 1920x1080, lane in shorts/long-wide with shorts/engine-wide and long-wide.yml. 23.49 to 23.60 are rendered and checked. 23.61 has its voice and waits for a render. 23.62 to 23.81 are written and drawn, their voices are still to make (292 parts; lists in kinoforge, same branch, social/busier-stories/rc/ready/second-look-voices-a.json and -b.json; rc/shard.py voices a whole list on four runners).
-- Six more shorts, 23.82 to 23.87, are written and drawn, voices still to make (in list b). Corrected after the Islam check, new voice and render still to make: 23.29, 23.39, 23.49, 23.59 (OPEN.md).
+- 33 remade long films in shorts/long/films/lf-*-v2 (23.49 to 23.81), 1920x1080, lane in shorts/long-wide with shorts/engine-wide and long-wide.yml. 23.49 to 23.60 are rendered. 23.61 to 23.81 have their voices, word-checked and joined, and every scene was looked at on the real timing: they only need the render.
+- Six more shorts, 23.82 to 23.87, have their voices (voice.txt) and are ready to render. Corrected after the Islam check and ready to render again: 23.29, and 23.49 with a new part 02. 23.39 and 23.59 wait for the owner (OPEN.md).
+- voices.json in each film folder names the picked takes; voice.wav and timeline.json are built from it by voice.py join (the render does this itself).
 - All remakes are drafts: films already published keep their files.
-- rc-shorts held 996 files on 23 Dec, 03:08 UTC. GitHub allows 1,000 in a release, so 27 new renders are on hold.
+- rc-shorts held 1,000 files on 24 Dec, 04:00 UTC, GitHub's limit for one release, so 27 new renders are on hold.
