@@ -40,7 +40,7 @@ Then `python3 shorts/tools/pick.py --get titanic`, look at /tmp/pics/titanic/she
 
 ## 5. Voice (free; about 4 min a batch)
 In your kinoforge branch: `python3 <rc-render>/shorts/tools/takes.py . <job name> <id> <id> ...`, commit social/, push. The job name must be new each time.
-Up to about 13 films a job. When the run ends: `python3 shorts/tools/check.py <id> ...` word-checks both takes and writes voice.txt and the real timeline.
+Up to about 13 films a job. When the run ends: `VOICE_BRANCH=<your kinoforge branch> python3 shorts/tools/check.py <id> ...` word-checks both takes and writes voice.txt and the real timeline.
 Read the differences: "54" for "fiftyfour" is fine, a wrong name is not (add `say_as`, voice again). Voices run faster than the stand-in: look at still.sh again.
 
 ## 6. Render and check
@@ -56,9 +56,9 @@ Keep the closing lockup at the last word's end + 0.55 s: the music's last chord 
 Push `shorts/publish/<name>.json` {"films": [...], "approved": "date, by the owner"}: it copies the films to the release `films`. Then add their entries to studio/plan.json in residual-continuum. Never before the approval.
 
 ## Room for files
-ON HOLD (23 Dec 2026): the owner has not yet approved the second releases. Push no job that saves a new file in rc-shorts or rc-voices until then: it would create one.
-GitHub allows 1,000 files a release. rc-shorts and rc-voices reached it on 23 Dec 2026, so every lane saves through `shorts/tools/rel.py`: when
-rc-shorts is full the film goes to rc-shorts-2 (also a draft), then rc-shorts-3; films goes on in films-2, which the studio reads too. You keep saying
+GitHub allows 1,000 files a release. rc-shorts reached it on 23 Dec 2026, so every lane saves through `shorts/tools/rel.py`: when rc-shorts is
+full the film goes to rc-shorts-2, a private draft too (owner, 25 Dec 2026). films goes on in films-2, public, only after residual-continuum
+PR 15 is live. rc-voices is full as well: the voice lane keeps its takes in your kinoforge branch, so run check.py with VOICE_BRANCH=<that branch>. You keep saying
 "rc-shorts": final.py, check.py and the publish lane look in the whole family. `python3 shorts/tools/rel.py room rc-shorts` shows what is used.
 In a lane of your own, save with `python3 shorts/tools/rel.py put rc-shorts "out/$ID.mp4"` instead of `gh release upload`. Never delete files to make room.
 

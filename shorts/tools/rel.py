@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """rel.py: one name for a release that can outgrow GitHub's limit of 1,000 files.
 
-"rc-shorts" means rc-shorts, rc-shorts-2, rc-shorts-3 and so on: the next one is made when the last one is nearly full, and it is a
-draft when the first one is a draft. Every name exists once in the whole family: a new file goes to the first release with room, and a
+"rc-shorts" means rc-shorts, rc-shorts-2, rc-shorts-3 and so on: the next one is made when the last one is nearly full. The owner approved
+this on 25 Dec 2026: the next ones are private drafts, and only the next one of films, which the site posts from, is public. films-2 waits
+for the site's studio that reads it (residual-continuum PR 15): set FILMS_2 below to True once that is live. Every name exists once in the whole family: a new file goes to the first release with room, and a
 file that is already there is replaced where it is, so its address never changes.
 
   rel.py put <release> <file>...            save files
@@ -13,6 +14,7 @@ file that is already there is replaced where it is, so its address never changes
 
 It needs gh, and curl plus GH_TOKEN to save. Another repository: GH_REPO=owner/name."""
 import json, os, re, subprocess, sys, time, urllib.parse
+FILMS_2 = False
 CAP = int(os.environ.get('REL_CAP', 960))      # below 1,000: up to 40 machines may save at the same moment
 
 
@@ -66,6 +68,7 @@ def fetch(asset, path):
 
 
 def create(tag, draft):
+    if tag.startswith('films-') and not FILMS_2: raise SystemExit('films is full and the live site cannot read films-2 yet (residual-continuum PR 15)')
     try: api('releases', '-X', 'POST', '-f', f'tag_name={tag}', '-f', f'name={tag}', '-F', f'draft={str(draft).lower()}', '-f', 'make_latest=false',
              '-f', f'body=More room for {re.sub("-[0-9]+$", "", tag)}: GitHub allows 1,000 files a release. Made by shorts/tools/rel.py.', tries=1)
     except RuntimeError as e: print('create', tag, e)       # another machine made it first: the caller lists the family again
@@ -101,7 +104,7 @@ def put(base, path, name=None):
             r = next((r for r, L in held if len(L) < CAP + 25 and any(a['name'].split('.')[0] == stem for a in L)), None) or next((r for r, L in held if len(L) < CAP), None)
             if not r:
                 n = max(int((re.search(r'-([2-9])$', x['tag'][len(base):]) or [0, 1])[1]) for x in fam) + 1
-                create(f'{base}-{n}', fam[0]['draft']); time.sleep(3); continue
+                create(f'{base}-{n}', base != 'films'); time.sleep(3); continue
         s = send(r['id'], name, path)
         if s == 'ok': print(f"{name} saved in {r['tag']} ({os.path.getsize(path) / 1e6:.1f} MB)", flush=True); return r['tag']
         print(f"{name}: {r['tag']} answered {s}, trying again", flush=True); time.sleep(4)
