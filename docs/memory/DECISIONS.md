@@ -22,3 +22,7 @@ D8 · 22 Dec 2026 · The narrations for the New Evidence shorts are recorded in 
 
 D9 · 22 Dec 2026 · The land around Jerusalem is called Palestine, not Israel, in every film, caption and note. The names of institutions and ancient inscriptions keep their own wording. Source: the owner's message of 22 Dec 2026 (the second sentence is Claude's reading, for the owner to correct).
 D10 · 23 Dec 2026 · The remakes follow the shared faith rule (residual-continuum `api/_faith.js`): earlier human species are named, never called our relatives or ancestors, and claims about human origins are reported as the researchers' view. Reason: the owner's standing rule of that date. The present renders of 23.29, 23.39 and 23.49 are superseded.
+
+D11 · 25 Dec 2026 · A second draft release, rc-shorts-2, takes the renders that no longer fit in rc-shorts (1,000 files, GitHub's limit); a public second store is allowed for the store the studio posts from. Both render lanes on this branch save through shorts/tools/rel.py. Source: the owner's answer of 25 Dec 2026 ("Yes, create them").
+
+D12 · 25 Dec 2026 · Remakes 23.39 and 23.59 do not say that early humans mixed with Neanderthals or Denisovans, or that their DNA is in people today. Reason: Muslim scholars differ on the point. The answer covers these two films only. Source: the owner's answer of 25 Dec 2026 ("Cut those lines").
