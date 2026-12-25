@@ -12,7 +12,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: {sparse-checkout: dark/publish}
+        with: {sparse-checkout: "dark/publish\nshorts/tools"}
       - env: {GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
         run: |
           set -e
@@ -20,6 +20,6 @@ jobs:
             film=$(basename "$f" .txt); id=$(head -1 "$f" | tr -d '[:space:]')
             gh release download dark-films -p "$film.mp4" -p "$film.thumb.jpg" -D in --clobber
             mkdir -p out && cp "in/$film.mp4" "out/$id.mp4" && cp "in/$film.thumb.jpg" "out/$id.thumb.jpg"
-            gh release upload films "out/$id.mp4" "out/$id.thumb.jpg" --clobber
+            python3 shorts/tools/rel.py put films "out/$id.mp4" "out/$id.thumb.jpg"
             echo "published $film as $id"
           done
