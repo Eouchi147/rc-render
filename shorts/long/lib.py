@@ -21,6 +21,11 @@ def flat_beats(s):
     return [dict(chapter=c, k=k, say=b['say']) for c, C in enumerate(s['chapters']) for k, b in enumerate(C['beats'])]
 def parts(s):
     """Voice parts: [{"id": "<film>-p01", "chapter": c, "beats": [global indices]}]."""
+    if s.get('part_sizes'):      # beats in each part, fixed by hand: a small change of words must not move the borders of takes that are already recorded
+        fb, out, g = flat_beats(s), [], 0
+        for k in s['part_sizes']: out.append(dict(id=f"{s['id']}-p{len(out) + 1:02d}", chapter=fb[g]['chapter'], beats=list(range(g, g + k)))); g += k
+        assert g == len(fb) and all(fb[q]['chapter'] == p['chapter'] for p in out for q in p['beats']), 'part_sizes does not fit the chapters'
+        return out
     out, cur, n = [], None, 0
     for g, b in enumerate(flat_beats(s)):
         w = nwords(b['say'])

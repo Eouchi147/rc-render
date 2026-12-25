@@ -12,6 +12,8 @@ for p in range(1, 11):
     if len(t) < 100: break
 B = 'claude/project-thread-7fu5d3'; K = 'social/busier-stories/rc/takes'; sha = gh(f'repos/Eouchi147/kinoforge/commits/{B}', '.sha')[0]      # a take on the branch is newer than any in the release
 A += [[f, '9', f'https://raw.githubusercontent.com/Eouchi147/kinoforge/{sha}/{K}/{f}'] for f in gh(f'repos/Eouchi147/kinoforge/git/trees/{sha}?recursive=1', f'.tree[]|select(.path|startswith("{K}/lf-"))|.path|split("/")|last') if f]
+B2 = 'claude/project-thread-kzr0ky'; sha = gh(f'repos/Eouchi147/kinoforge/commits/{B2}', '.sha')[0]      # the pyramid rule of 25 Dec 2026: takes with a sentence cut or voiced again, newer than all others
+A += [[f, '99', f'https://raw.githubusercontent.com/Eouchi147/kinoforge/{sha}/{K}/{f}'] for f in gh(f'repos/Eouchi147/kinoforge/git/trees/{sha}?recursive=1', f'.tree[]|select(.path|startswith("{K}/lf-"))|.path|split("/")|last') if f]
 pick, gone = [], []
 for p in parts(s):
     c = [a for a in A if a[0].startswith(p['id'] + '__')]; w = want.get(p['id'][-3:]); c = [a for a in c if a[0].rsplit('.', 1)[0].endswith('__' + w)] if w else c

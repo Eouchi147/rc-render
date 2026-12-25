@@ -1,4 +1,5 @@
 {
+ "part_sizes": [4, 5, 3, 4, 4, 4, 3, 5, 3, 5, 3, 6, 1],
  "id": "lf-egypt-tech-v2",
  "code": "23.52",
  "series": "Deep Dive",
@@ -86,7 +87,7 @@
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "It is called core seven. When you push a pastry cutter into dough, a round piece stays inside. This is that round piece, but in granite. Flinders Petrie picked it up at Giza in {1881|eighteen eighty-one}. It was rubbish, from the age of the pyramids.",
+     "say": "It is called core seven. When you push a pastry cutter into dough, a round piece stays inside. This is that round piece, but in granite. Flinders Petrie picked it up at Giza in {1881|eighteen eighty-one}. It was rubbish.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
@@ -136,7 +137,7 @@
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "And who lost it? Some people say, someone older than Egypt. But some of the boxes have names on them. Amasis. Cambyses. Khababash. Three kings. When they lived, the pyramids were already about two thousand years old.",
+     "say": "And who lost it? Some people say, someone older than Egypt. But some of the boxes have names on them. Amasis. Cambyses. Khababash. Three kings.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {

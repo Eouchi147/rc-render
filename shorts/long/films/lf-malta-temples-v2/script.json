@@ -1,4 +1,5 @@
 {
+ "part_sizes": [4, 5, 3, 5, 1, 5, 5, 5, 2, 5, 3, 5, 1, 5, 1],
  "id": "lf-malta-temples-v2",
  "code": "23.75",
  "series": "Deep Dive",
@@ -10,7 +11,7 @@
  "engine": "engine-wide",
  "end_q": "One sentence. What do you say?",
  "title": "The First Rock Show",
- "yt_title": "The First Rock Show: Malta, Older Than the Pyramids",
+ "yt_title": "The First Rock Show: Malta, Older Than Stonehenge",
  "hook": "This rock show is 5,600 years old.",
  "claim": "Who built the temples of Malta, and when?",
  "verdict": "Established",
@@ -30,7 +31,7 @@
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "This show opened about {5,600|five thousand six hundred} years ago. There were no pyramids at Giza. There were no big stones at Stonehenge.",
+     "say": "This show opened about {5,600|five thousand six hundred} years ago. There were no big stones at Stonehenge.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
@@ -102,7 +103,7 @@
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "The first temples are two thousand years older than those graves in Greece. They are older than the pyramids of Giza. So this was not a cover band. It was an original.",
+     "say": "The first temples are two thousand years older than those graves in Greece. So this was not a cover band. It was an original.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     }
    ]
@@ -309,7 +310,7 @@
   }
  ],
  "comment_prompt": "You get one sentence in a room that remembers it for sixteen seconds. What do you say?",
- "description": "One, two. One, two. This is the sound check for a very old rock show: the temples of Malta. They opened about 5,600 years ago, and they are older than the pyramids of Giza. Who is the band? Is it a cover band? Is there a hidden track under the sea? Where is the crowd? And is there really a room under the ground that sings?\n\n{chapters}\n\nThe verdicts\nBuilt by farmers on Malta, from about 3600 BC: Established\nThe standing temples are from the Ice Age: Ruled out\nA temple under the sea: Awaiting discovery\nThe Hypogeum tuned for sound: Open question\nThe temples as a school for the stars: Open question\n\nWhat would change our minds: a fire from the Ice Age, sealed under a temple floor; a straight wall on the new map of the sea floor; or a fair test of the notes of the Hypogeum against pure luck.\n\nSources\nSilva, F. & Lomsdalen, T. 2025, No easy way from the earth to the stars, Archaeological and Anthropological Sciences\nCNR & OGS 2026, press release on the BRIDGES survey by the ship Gaia Blu, 9 September 2026\nRenfrew, C. 1973, Before Civilization\nRenfrew, C. 1986, The prehistoric Maltese achievement and its interpretation, in Bonanno, A.\nEvans, J. D. 1971, The Prehistoric Antiquities of the Maltese Islands\nTrump, D. H. 1966, Skorba\nTrump, D. H. 2002, Malta\nMcLaughlin et al. 2020, doi:10.17863/CAM.59611\nMalone et al. 2020, doi:10.17863/CAM.62641\nStoddart et al. 2022, doi:10.17863/CAM.91914\nGroucutt et al. 2022, doi:10.3389/feart.2021.771683\nAriano et al. 2022, doi:10.1016/j.cub.2022.04.069\nScerri et al. 2025, doi:10.1038/s41586-025-08780-y\nRossi et al. 2025, doi:10.1002/esp.6061\nTill 2017, doi:10.15184/aqy.2016.258\nWolfe et al. 2020, doi:10.1016/j.jasrep.2020.102623\nCook et al. 2008, doi:10.2752/175169608783489099\nDebertolis, P., Coimbra, F. & Eneix, L. 2015, Archaeoacoustic analysis of the Hal Saflieni Hypogeum in Malta, Journal of Anthropology and Archaeology 3(1): 59-79\nAzzopardi, G. 2007, Cremation burials in early Bronze Age Malta\nZammit, T. 1910, first excavation report on the Hal Saflieni Hypogeum, Paola\nGriffiths, W. A. 1920, National Geographic Magazine, as cited by Till 2017 and Debertolis et al. 2015\nHancock, G. 2002, Underworld\nAncient Apocalypse, season 1, episode 3, 'Sirius Rising'\nHeritage Malta 2020, Debunking urban legends: The Hypogeum myths, The Malta Independent, 10 December 2020\nUNESCO World Heritage List no. 130, Ħal Saflieni Hypogeum",
+ "description": "One, two. One, two. This is the sound check for a very old rock show: the temples of Malta. They opened about 5,600 years ago, long before the big stones of Stonehenge. Who is the band? Is it a cover band? Is there a hidden track under the sea? Where is the crowd? And is there really a room under the ground that sings?\n\n{chapters}\n\nThe verdicts\nBuilt by farmers on Malta, from about 3600 BC: Established\nThe standing temples are from the Ice Age: Ruled out\nA temple under the sea: Awaiting discovery\nThe Hypogeum tuned for sound: Open question\nThe temples as a school for the stars: Open question\n\nWhat would change our minds: a fire from the Ice Age, sealed under a temple floor; a straight wall on the new map of the sea floor; or a fair test of the notes of the Hypogeum against pure luck.\n\nSources\nSilva, F. & Lomsdalen, T. 2025, No easy way from the earth to the stars, Archaeological and Anthropological Sciences\nCNR & OGS 2026, press release on the BRIDGES survey by the ship Gaia Blu, 9 September 2026\nRenfrew, C. 1973, Before Civilization\nRenfrew, C. 1986, The prehistoric Maltese achievement and its interpretation, in Bonanno, A.\nEvans, J. D. 1971, The Prehistoric Antiquities of the Maltese Islands\nTrump, D. H. 1966, Skorba\nTrump, D. H. 2002, Malta\nMcLaughlin et al. 2020, doi:10.17863/CAM.59611\nMalone et al. 2020, doi:10.17863/CAM.62641\nStoddart et al. 2022, doi:10.17863/CAM.91914\nGroucutt et al. 2022, doi:10.3389/feart.2021.771683\nAriano et al. 2022, doi:10.1016/j.cub.2022.04.069\nScerri et al. 2025, doi:10.1038/s41586-025-08780-y\nRossi et al. 2025, doi:10.1002/esp.6061\nTill 2017, doi:10.15184/aqy.2016.258\nWolfe et al. 2020, doi:10.1016/j.jasrep.2020.102623\nCook et al. 2008, doi:10.2752/175169608783489099\nDebertolis, P., Coimbra, F. & Eneix, L. 2015, Archaeoacoustic analysis of the Hal Saflieni Hypogeum in Malta, Journal of Anthropology and Archaeology 3(1): 59-79\nAzzopardi, G. 2007, Cremation burials in early Bronze Age Malta\nZammit, T. 1910, first excavation report on the Hal Saflieni Hypogeum, Paola\nGriffiths, W. A. 1920, National Geographic Magazine, as cited by Till 2017 and Debertolis et al. 2015\nHancock, G. 2002, Underworld\nAncient Apocalypse, season 1, episode 3, 'Sirius Rising'\nHeritage Malta 2020, Debunking urban legends: The Hypogeum myths, The Malta Independent, 10 December 2020\nUNESCO World Heritage List no. 130, Ħal Saflieni Hypogeum",
  "caption": "One, two. One, two. Can you hear me at the back? This is the sound check for a rock show that opened about 5,600 years ago, on a small island in the Mediterranean Sea. The stones are as heavy as three elephants. The crowd is under your feet. And one room still answers when you talk to it. What do you say? Weigh it yourself: residualcontinuum.com",
  "hashtags": "#Malta #Hypogeum #Archaeology #History #Megaliths #WeighItYourself",
  "sources": [
