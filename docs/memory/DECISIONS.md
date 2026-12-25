@@ -21,3 +21,5 @@ D7 · 21 Dec 2026 · Pictures are public domain, CC0 or CC BY only, with the cre
 D8 · 22 Dec 2026 · The narrations for the New Evidence shorts are recorded in KINOFORGE's voice lane (its branch claude/project-thread-xda1aa, stories rc-*); no key is added here. The picked take of each film is listed in shorts/voices.json. Source: the owner's answer on 22 Dec 2026.
 
 D9 · 22 Dec 2026 · The land around Jerusalem is called Palestine, not Israel, in every film, caption and note. The names of institutions and ancient inscriptions keep their own wording. Source: the owner's message of 22 Dec 2026 (the second sentence is Claude's reading, for the owner to correct).
+
+D10 · 25 Dec 2026 · The films do not say that people today carry DNA of earlier humans (Neanderthals, Denisovans), in words, captions or drawings. In batch 19 only oldest-needle (19.95) said it. Source: the owner's answer "Yes, take it out everywhere", 25 Dec 2026.
