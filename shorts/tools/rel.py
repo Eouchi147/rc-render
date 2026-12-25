@@ -2,8 +2,8 @@
 """rel.py: one name for a release that can outgrow GitHub's limit of 1,000 files.
 
 "rc-shorts" means rc-shorts, rc-shorts-2, rc-shorts-3 and so on: the next one is made when the last one is nearly full. The owner approved
-this on 25 Dec 2026: the next ones are private drafts, and only the next one of films, which the site posts from, is public. films-2 waits
-for the site's studio that reads it (residual-continuum PR 15): set FILMS_2 below to True once that is live. Every name exists once in the whole family: a new file goes to the first release with room, and a
+this on 25 Dec 2026: the next ones are private drafts, and only the next one of films, which the site posts from, is public. The site's
+studio reads films-2 since 25 Dec 2026 (residual-continuum PR 15). Every name exists once in the whole family: a new file goes to the first release with room, and a
 file that is already there is replaced where it is, so its address never changes.
 
   rel.py put <release> <file>...            save files
@@ -14,7 +14,6 @@ file that is already there is replaced where it is, so its address never changes
 
 It needs gh, and curl plus GH_TOKEN to save. Another repository: GH_REPO=owner/name."""
 import json, os, re, subprocess, sys, time, urllib.parse
-FILMS_2 = False
 CAP = int(os.environ.get('REL_CAP', 960))      # below 1,000: up to 40 machines may save at the same moment
 
 
@@ -68,7 +67,6 @@ def fetch(asset, path):
 
 
 def create(tag, draft):
-    if tag.startswith('films-') and not FILMS_2: raise SystemExit('films is full and the live site cannot read films-2 yet (residual-continuum PR 15)')
     try: api('releases', '-X', 'POST', '-f', f'tag_name={tag}', '-f', f'name={tag}', '-F', f'draft={str(draft).lower()}', '-f', 'make_latest=false',
              '-f', f'body=More room for {re.sub("-[0-9]+$", "", tag)}: GitHub allows 1,000 files a release. Made by shorts/tools/rel.py.', tries=1)
     except RuntimeError as e: print('create', tag, e)       # another machine made it first: the caller lists the family again

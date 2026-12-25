@@ -57,8 +57,8 @@ Push `shorts/publish/<name>.json` {"films": [...], "approved": "date, by the own
 
 ## Room for files
 GitHub allows 1,000 files a release. rc-shorts reached it on 23 Dec 2026, so every lane saves through `shorts/tools/rel.py`: when rc-shorts is
-full the film goes to rc-shorts-2, a private draft too (owner, 25 Dec 2026). films goes on in films-2, public, only after residual-continuum
-PR 15 is live. rc-voices is full as well: the voice lane keeps its takes in your kinoforge branch, so run check.py with VOICE_BRANCH=<that branch>. You keep saying
+full the film goes to rc-shorts-2, a private draft too (owner, 25 Dec 2026). films goes on in films-2, public; the site's
+studio reads both. rc-voices is full as well: the voice lane keeps its takes in your kinoforge branch, so run check.py with VOICE_BRANCH=<that branch>. You keep saying
 "rc-shorts": final.py, check.py and the publish lane look in the whole family. `python3 shorts/tools/rel.py room rc-shorts` shows what is used.
 In a lane of your own, save with `python3 shorts/tools/rel.py put rc-shorts "out/$ID.mp4"` instead of `gh release upload`. Never delete files to make room.
 
