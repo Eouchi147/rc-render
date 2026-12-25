@@ -190,15 +190,15 @@
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "And then, there is us. Our people walked into Asia, and we met them. And there were children again. Today, in Papua New Guinea, about four parts in every hundred of a person's DNA are Denisovan. And some people in the Philippines have even more.",
+     "say": "And her father? Far back in his own family, there was a Neanderthal too. So it had happened before. And we almost missed her. That bone was one of more than two thousand little pieces, most of them from animals. A student tested them, one by one.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "Do you remember that cave, with the thin air? Today, most people in Tibet have a special version of one gene. It helps them to live up there, where a visitor gets sick. And it came from the Denisovans, or from somebody very close to them.",
+     "say": "Do you remember that cave, with the thin air? They did not just visit. Their DNA is still in the dirt of the floor. Some of it is about a hundred thousand years old, and some about sixty thousand. And one of their ribs is younger than that. So they lived up there, again and again, where a visitor today gets sick.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "In {2026|twenty twenty-six}, a big study found more of these old pieces. They change how the body answers an infection. So look at your drawing. And then look in a mirror. For millions of people, this is a rare portrait.",
+     "say": "And in {2025|twenty twenty-five}, scientists read the DNA in a man's tooth from Siberia. It is about two hundred thousand years old. The same first cave, but another group of Denisovans. So there was never just one face. Yours is one person, out of many thousands. And for now, it is a rare portrait.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     }
    ]
@@ -212,7 +212,7 @@
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "A real people, who lived in Asia, and who left some of their DNA in us? Ink. Established. The big jaw, with the big teeth? Strong evidence. And the face from the well? Strong evidence, too. But keep the pencil close.",
+     "say": "A real people, who lived in Asia for a very long time? Ink. Established. The big jaw, with the big teeth? Strong evidence. And the face from the well? Strong evidence, too. But keep the pencil close.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
@@ -220,7 +220,7 @@
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "And the last line is the hardest one. Where did they go? The youngest bones are around forty thousand years old. After that, there is nothing. Did they disappear? Or did they slowly become a part of us? Open question.",
+     "say": "And the last line is the hardest one. Where did they go? The youngest bones are around forty thousand years old. After that, there is nothing. Was it the cold? Was it hunger? Or were there just too few of them? Nobody can say. Open question.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
@@ -236,7 +236,7 @@
  ],
  "ledger": [
   {
-   "claim": "A lost people, still in us",
+   "claim": "A lost people of Asia",
    "grade": "Established"
   },
   {
@@ -257,9 +257,9 @@
   }
  ],
  "comment_prompt": "Show us your drawing. Then one word: ink, or pencil?",
- "description": "Get a pencil. In ten minutes you will draw a human that nobody alive has ever seen: a Denisovan. We start with the tip of one little finger, and add a jaw from Tibet, a face from a well, two very long legs, and four big finds from 2026. One rule: what we know goes in ink, what we only think stays in pencil.\n\n{chapters}\n\nThe verdicts\nA distinct people whose DNA lives on in us: Established\nThe jaws from Tibet and Taiwan: Strong evidence\nThe Harbin skull as a Denisovan face: Strong evidence\nPeople up to about 1.9 m tall: Plausible (two leg bones, a study not yet peer reviewed)\nGiants: Awaiting discovery\nWhere they went: Open question\n\nWhat would change our minds: one whole skeleton, from head to feet.\n\nSources\nBianfu Cave team 2026, doi:10.1038/s41586-026-10997-4\nXing et al. 2026, doi:10.1038/s41586-026-11132-z\nXing et al. 2026, doi:10.1038/s41586-026-11341-6\nReilly et al. 2026, doi:10.1126/science.adr6749\nYoneda, M. et al. 2026, Habitat and feeding ecology of a Denisovan from Taiwan, bioRxiv preprint, not reviewed\nKrause et al. 2010, doi:10.1038/nature08976\nReich et al. 2010, doi:10.1038/nature09710\nMeyer et al. 2012, doi:10.1126/science.1224344\nBennett et al. 2019, doi:10.1126/sciadv.aaw3950\nDouka et al. 2019, doi:10.1038/s41586-018-0870-z\nBrown et al. 2016, doi:10.1038/srep23559\nSlon et al. 2018, doi:10.1038/s41586-018-0455-x\nLarena et al. 2021, doi:10.1016/j.cub.2021.07.022\nJacobs et al. 2019, doi:10.1016/j.cell.2019.02.035\nHuerta-Sanchez et al. 2014, doi:10.1038/nature13408\nChen et al. 2019, doi:10.1038/s41586-019-1139-x\nZhang et al. 2020, doi:10.1126/science.abb6320\nXia et al. 2024, doi:10.1038/s41586-024-07612-9\nShao et al. 2021, doi:10.1016/j.xinn.2021.100131\nFu et al. 2025, doi:10.1126/science.adu9677\nFu et al. 2025, doi:10.1016/j.cell.2025.05.040\nDemeter et al. 2022, doi:10.1038/s41467-022-29923-z\nTsutaya et al. 2025, doi:10.1126/science.ads3888\nKaifu et al. 2026, doi:10.64898/2026.08.07.743438\nPeyregne et al. 2025, doi:10.1101/2025.10.20.683404",
+ "description": "Get a pencil. In ten minutes you will draw a human that nobody alive has ever seen: a Denisovan. We start with the tip of one little finger, and add a jaw from Tibet, a face from a well, two very long legs, and four big finds from 2026. One rule: what we know goes in ink, what we only think stays in pencil.\n\n{chapters}\n\nThe verdicts\nA distinct people who lived in Asia: Established\nThe jaws from Tibet and Taiwan: Strong evidence\nThe Harbin skull as a Denisovan face: Strong evidence\nPeople up to about 1.9 m tall: Plausible (two leg bones, a study not yet peer reviewed)\nGiants: Awaiting discovery\nWhere they went: Open question\n\nWhat would change our minds: one whole skeleton, from head to feet.\n\nSources\nBianfu Cave team 2026, doi:10.1038/s41586-026-10997-4\nXing et al. 2026, doi:10.1038/s41586-026-11132-z\nXing et al. 2026, doi:10.1038/s41586-026-11341-6\nYoneda, M. et al. 2026, Habitat and feeding ecology of a Denisovan from Taiwan, bioRxiv preprint, not reviewed\nKrause et al. 2010, doi:10.1038/nature08976\nReich et al. 2010, doi:10.1038/nature09710\nMeyer et al. 2012, doi:10.1126/science.1224344\nBennett et al. 2019, doi:10.1126/sciadv.aaw3950\nDouka et al. 2019, doi:10.1038/s41586-018-0870-z\nBrown et al. 2016, doi:10.1038/srep23559\nSlon et al. 2018, doi:10.1038/s41586-018-0455-x\nChen et al. 2019, doi:10.1038/s41586-019-1139-x\nZhang et al. 2020, doi:10.1126/science.abb6320\nXia et al. 2024, doi:10.1038/s41586-024-07612-9\nShao et al. 2021, doi:10.1016/j.xinn.2021.100131\nFu et al. 2025, doi:10.1126/science.adu9677\nFu et al. 2025, doi:10.1016/j.cell.2025.05.040\nDemeter et al. 2022, doi:10.1038/s41467-022-29923-z\nTsutaya et al. 2025, doi:10.1126/science.ads3888\nKaifu et al. 2026, doi:10.64898/2026.08.07.743438\nPeyregne et al. 2025, doi:10.1101/2025.10.20.683404",
  "caption": "Get a pencil: in 10 minutes you will draw a human nobody alive has ever seen. We start with one fingertip, then add a jaw, a face from a well, and two very long legs. What we know goes in ink. What we only think stays in pencil. Show us yours! Verdict on the Denisovans: Established. Weigh it yourself: residualcontinuum.com",
- "hashtags": "#Denisovans #DrawWithMe #HumanOrigins #Archaeology #AncientDNA #WeighItYourself",
+ "hashtags": "#Denisovans #DrawWithMe #IceAge #Archaeology #AncientDNA #WeighItYourself",
  "sources": [
   "Krause, J., Fu, Q., Good, J. M., Viola, B., Shunkov, M. V., Derevianko, A. P. & Paabo, S. 2010, The complete mitochondrial DNA genome of an unknown hominin from southern Siberia, Nature 464: 894-897, doi:10.1038/nature08976",
   "Reich, D. et al. 2010, Genetic history of an archaic hominin group from Denisova Cave in Siberia, Nature 468: 1053-1060, doi:10.1038/nature09710",
@@ -268,9 +268,6 @@
   "Douka, K. et al. 2019, Age estimates for hominin fossils and the onset of the Upper Palaeolithic at Denisova Cave, Nature 565: 640-644, doi:10.1038/s41586-018-0870-z",
   "Brown, S. et al. 2016, Identification of a new hominin bone from Denisova Cave, Siberia using collagen fingerprinting and mitochondrial DNA analysis, Scientific Reports 6: 23559, doi:10.1038/srep23559",
   "Slon, V. et al. 2018, The genome of the offspring of a Neanderthal mother and a Denisovan father, Nature 561: 113-116, doi:10.1038/s41586-018-0455-x",
-  "Larena, M. et al. 2021, Philippine Ayta possess the highest level of Denisovan ancestry in the world, Current Biology 31: 4219-4230, doi:10.1016/j.cub.2021.07.022",
-  "Jacobs, G. S. et al. 2019, Multiple deeply divergent Denisovan ancestries in Papuans, Cell 177: 1010-1021, doi:10.1016/j.cell.2019.02.035",
-  "Huerta-Sanchez, E. et al. 2014, Altitude adaptation in Tibetans caused by introgression of Denisovan-like DNA, Nature 512: 194-197, doi:10.1038/nature13408",
   "Chen, F. et al. 2019, A late Middle Pleistocene Denisovan mandible from the Tibetan Plateau, Nature 569: 409-412, doi:10.1038/s41586-019-1139-x",
   "Zhang, D. et al. 2020, Denisovan DNA in Late Pleistocene sediments from Baishiya Karst Cave on the Tibetan Plateau, Science 370: 584-587, doi:10.1126/science.abb6320",
   "Xia, H. et al. 2024, Middle and Late Pleistocene Denisovan subsistence at Baishiya Karst Cave, Nature 632: 108-113, doi:10.1038/s41586-024-07612-9",
@@ -284,7 +281,6 @@
   "Hominin fossils and tools from Bianfu Cave: Denisovans from southwestern China and their subsistence strategies 2026, Nature, doi:10.1038/s41586-026-10997-4",
   "Xing, S. et al. 2026, The proteome of Middle Pleistocene Xujiayao and common Denisovan morphology, Nature, doi:10.1038/s41586-026-11132-z",
   "Xing, S. et al. 2026, Middle-Late Pleistocene Denisovans and unresolved Homo in southern China, Nature, doi:10.1038/s41586-026-11341-6",
-  "Reilly, P. F. et al. 2026, Long-term isolation and archaic introgression shape functional genetic variation in Near Oceania, Science 392, doi:10.1126/science.adr6749",
   "Yoneda, M. et al. 2026, Habitat and feeding ecology of a Denisovan from Taiwan, bioRxiv preprint, not reviewed"
  ],
  "facts": [
@@ -325,28 +321,8 @@
    "source": "Slon et al. 2018, Nature, doi:10.1038/s41586-018-0455-x; Slon, Behind the paper (Springer Nature Communities, 2018); Douka et al. 2019"
   },
   {
-   "fact": "Denisovans contributed 4 to 6% of the genomes of present-day Melanesians (Reich 2010); the high-coverage genome gives 6.0% for Papuans (Meyer 2012).",
-   "source": "Reich et al. 2010, doi:10.1038/nature09710; Meyer et al. 2012, doi:10.1126/science.1224344"
-  },
-  {
    "fact": "In 2012 the high-coverage genome of the finger bone showed alleles that in present-day humans are associated with dark skin, brown hair and brown eyes.",
    "source": "Meyer et al. 2012, Science 338: 222-226, doi:10.1126/science.1224344"
-  },
-  {
-   "fact": "The genomes of Han Chinese and other mainland Asian populations, and of Native Americans, contain about 0.2% Denisovan ancestry.",
-   "source": "Prufer et al. 2014, Nature 505: 43-49, doi:10.1038/nature12886; Max Planck Institute press release, 18 December 2013"
-  },
-  {
-   "fact": "The Ayta Magbukon of the Philippines have the highest level of Denisovan ancestry known, about 30 to 40% greater than that of Australians and Papuans, consistent with a separate admixture event.",
-   "source": "Larena et al. 2021, Current Biology, doi:10.1016/j.cub.2021.07.022"
-  },
-  {
-   "fact": "Papuans carry Denisovan ancestry from two deeply divergent Denisovan lineages (D1, D2), which split from the Altai Denisovan about 283,000 and 363,000 years ago; the D1 introgression is estimated at about 29,800 years ago (95% interval 14,400 to 50,400), suggesting Denisovans may have lived in New Guinea or nearby islands until then. East Asians carry two pulses of Denisovan ancestry.",
-   "source": "Jacobs, G. S. et al. 2019, Cell, doi:10.1016/j.cell.2019.02.035; Browning et al. 2018, Cell, doi:10.1016/j.cell.2018.02.031"
-  },
-  {
-   "fact": "The EPAS1 gene (hypoxia pathway, linked to haemoglobin levels at altitude) carries in Tibetans a haplotype that can only be convincingly explained by introgression from Denisovans or Denisovan-related people; it is found at high frequency in Tibetans and at very low frequency in Han Chinese; the Tibetan version raises haemoglobin only slightly at high altitude.",
-   "source": "Huerta-Sanchez et al. 2014, Nature 512: 194-197, doi:10.1038/nature13408; UC Berkeley news release, 2 July 2014"
   },
   {
    "fact": "The Xiahe mandible, the right half of a lower jaw with two molars, was found in 1980 by a local monk in Baishiya Karst Cave (Xiahe, Gansu) at 3,280 m altitude, and passed to Lanzhou University by the Sixth Gung-Thang Living Buddha; ancient proteins from a molar's dentine place it with Denisovans; U-series dating of the adhering carbonate crust gives a minimum age of about 160,000 years (164,500 +/- 6,200).",
@@ -393,7 +369,7 @@
    "source": "Kaifu et al. 2026, bioRxiv, doi:10.64898/2026.08.07.743438; Smithsonian Magazine, August 2026"
   },
   {
-   "fact": "A 200,000-year-old Denisovan molar (Denisova 25) yielded a high-coverage genome showing at least two distinct Denisovan groups at Denisova Cave over time and at least three Denisovan sources of ancestry in present-day people.",
+   "fact": "A 200,000-year-old Denisovan molar (Denisova 25), from a man, yielded a high-coverage genome showing at least two distinct Denisovan groups at Denisova Cave over time.",
    "source": "Peyregne et al. 2025, bioRxiv, doi:10.1101/2025.10.20.683404"
   },
   {
@@ -415,10 +391,6 @@
   {
    "fact": "The Harbin skull has a receding forehead, very large square eye sockets, the longest brow ridge on record, a large nasal opening, flat cheekbones and a flat midface, with a brain of about 1,420 ml.",
    "source": "Ji et al. 2021; Wikipedia, Harbin cranium (stored copy of 19 Oct 2026)"
-  },
-  {
-   "fact": "Of 177 genomes from 12 Near Oceanian populations, introgressed Denisovan variants that change gene expression are linked to the interferon gamma immune pathway, tested in a laboratory assay.",
-   "source": "Reilly et al. 2026, Science 392, adr6749"
   },
   {
    "fact": "The height estimates for the Penghu leg bones may be biased: trawl nets favour large bones and most known Denisovan fossils are male.",
@@ -457,14 +429,6 @@
   {
    "name": "Neanderthal",
    "say": "nee-AN-der-tahl"
-  },
-  {
-   "name": "Papua New Guinea",
-   "say": "PAP-oo-uh new GIN-ee"
-  },
-  {
-   "name": "Ayta Magbukon",
-   "say": "EYE-tah mahg-BOO-kon"
   },
   {
    "name": "Harbin",
@@ -509,5 +473,5 @@
    "question": "Who were Denny's parents?"
   }
  ],
- "words": 1640
+ "words": 1673
 }

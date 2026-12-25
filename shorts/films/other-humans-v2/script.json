@@ -15,7 +15,7 @@
  },
  "beats": [
   {
-   "say": "Not so long ago, you could have met another kind of human. Some of your ancestors did."
+   "say": "Not so long ago, you could have met another kind of human. And one of them could have looked at your bad tooth."
   },
   {
    "say": "Go back {60,000|sixty thousand} years. There were at least five kinds of human, alive at the same time."
@@ -30,7 +30,7 @@
    "say": "And the Denisovans. For years, they were a finger bone and a string of DNA. Then, in {2025|twenty twenty-five}, an old skull from China gave them a face."
   },
   {
-   "say": "So where did they all go? Partly, into us. If your family comes from outside Africa, about two percent of your DNA is Neanderthal. In parts of the Pacific, there is Denisovan too."
+   "say": "So where did they all go? Around {40,000|forty thousand} years ago, the trail goes cold. After that, nothing. Was it the climate? Were there simply too few of them? That is still an open question."
   },
   {
    "say": "A crowded planet? Strong evidence, from bones, proteins and DNA."
@@ -39,8 +39,8 @@
    "say": "Now there is only one. If another kind of human knocked on your door tonight, what would you say first?"
   }
  ],
- "caption": "Sixty thousand years ago at least five kinds of human were alive at once. One of them drilled a tooth to treat an ache. One stood a metre tall. And two of them are still in our DNA. If another kind knocked on your door tonight, what would you say?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
- "hashtags": "#Neanderthal #Denisovan #DNA #WeighItYourself",
- "sources": "Zubova et al. 2026, PLOS ONE (Chagyrskaya molar) · Fu et al. 2025, Cell and Science (Harbin skull) · Détroit et al. 2019, Nature (Homo luzonensis) · Smithsonian Magazine, 2026 review",
+ "caption": "Sixty thousand years ago at least five kinds of human were alive at once. One of them drilled a tooth to treat an ache. One stood a metre tall. Then, around 40,000 years ago, the trail goes cold. If another kind knocked on your door tonight, what would you say?\n\nVerdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Neanderthal #Denisovan #IceAge #WeighItYourself",
+ "sources": "Zubova et al. 2026, PLOS ONE (Chagyrskaya molar) · Fu et al. 2025, Cell and Science (Harbin skull) · Détroit et al. 2019, Nature (Homo luzonensis) · Smithsonian Magazine, 2026 review · Higham et al. 2014, Nature (Neanderthal end dates) · Xia et al. 2024, Nature (youngest Denisovan rib)",
  "engine": "engine-second"
 }
