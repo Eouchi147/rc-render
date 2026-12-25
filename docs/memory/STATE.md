@@ -27,7 +27,7 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 - The runner queue and the latest runs.
 - Whether the pushtest branch holds work that main lacks.
 
-## Second Look (updated 25 Dec 2026, 09:40 UTC), branch claude/project-thread-njsj3l
+## Second Look (updated 25 Dec 2026, 10:45 UTC), branch claude/project-thread-njsj3l
 
 - 54 remade shorts (shorts/films/*-v2 on engine-second: 23.01 to 23.48, 23.82 to 23.87) and 33 remade long films (shorts/long/films/lf-*-v2, 23.49 to 23.81, 1920x1080, lane shorts/long-wide with shorts/engine-wide). All are voiced, rendered and checked, except the ones named in OPEN.md.
 - Drafts only: they are in the draft releases rc-shorts (full, 1,000 files) and rc-shorts-2 (D11). Films already published keep their files.
