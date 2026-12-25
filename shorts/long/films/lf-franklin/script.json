@@ -1,0 +1,458 @@
+{
+ "id": "lf-franklin",
+ "code": "25.16",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-long",
+ "title": "Franklin's Lost Ships: The Inuit Knew",
+ "yt_title": "What Happened to Franklin's Lost Expedition? The Inuit Knew",
+ "hook": "They knew where the ships were.",
+ "claim": "What happened to Franklin's 129 men, and did the Inuit know all along?",
+ "verdict": "Strong evidence",
+ "narrator": "f",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "HMS Erebus was lying in eleven metres of water. For more than a hundred and sixty years, she'd been one of the most wanted shipwrecks on Earth. And for nearly all that time, people had been saying where to look.",
+     "draw": "HERO, fully drawn from the first frame: a wooden three-masted ship upright on a pale sea floor, kelp on her deck, sunlight coming down from a surface very close above. A depth bar '11 m' beside a three-storey house for scale."
+    },
+    {
+     "say": "They lived there. They had met the crew, found the dead and walked on the ship. They told anyone who asked. In London, the most famous writer in England called them savages.",
+     "draw": "Above the water, an Inuit family stands on the shore ice with a sledge, seen from behind, looking out over the exact spot. Then a London desk with a gaslight and a pen scratching. No name yet."
+    },
+    {
+     "say": "Franklin's lost ships: the Inuit knew. This is what they said, and what happened when somebody finally checked.",
+     "draw": "Title card 'Franklin's Lost Ships: The Inuit Knew' over the hull seen from above through clear ice."
+    }
+   ]
+  },
+  {
+   "title": "The best ships in the world",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "HMS Erebus and HMS Terror leave the Thames in May {1845|eighteen forty-five}, under Sir John Franklin. The job is to finish the map: to find the Northwest Passage, the sea route over the top of North America.",
+     "draw": "The Thames, two sturdy three-masted ships under a May sky, crowds on the bank. Then the map: a dashed line looks for a way from Baffin Bay to the Bering Strait, with a gap in the middle marked '?'."
+    },
+    {
+     "say": "They're the moon rockets of their day. Hulls armoured with iron. Steam engines, borrowed from the railway. Hot water heating. Food for three years, much of it in tins. Around three thousand books and magazines, from Shakespeare to Charles Dickens. And a hand organ on each ship that can play fifty tunes.",
+     "draw": "Cutaway of HMS Erebus: iron plates on the bow, a small steam locomotive engine in the hold with a propeller, heating pipes, a wall of tins, a bookcase (one spine reads 'Dickens'), a hand organ. Each pops as named."
+    },
+    {
+     "say": "In late July, two whaling captains see them in Baffin Bay, tied to an iceberg, waiting for the ice to open. A hundred and twenty-nine men, in good spirits. No European ever sees the ships sail again.",
+     "draw": "Map: Baffin Bay (about 74.8 N 66.2 W). Two ships moored to an iceberg, two whalers passing. The counter shows 129. The whalers sail away, and mist closes over the picture."
+    },
+    {
+     "say": "The first sign of them is three graves. On tiny Beechey Island, where they spent their first winter, lie John Torrington, John Hartnell and William Braine. All three died in the first months of {1846|eighteen forty-six}, and were buried with care by their friends.",
+     "draw": "Beechey Island (74.7 N 91.8 W): a bare gravel shore, three simple headboards in low sun. The names appear one at a time. No remains shown."
+    },
+    {
+     "say": "And then, nothing. No wreck, no survivor. The British send ship after ship to look for them, and Lady Franklin sends her own. More ships get lost looking for Franklin than Franklin had to lose.",
+     "draw": "The map of the Arctic fills with search tracks in many thin colours, more every second. Small ship icons blink out among them. The middle, around King William Island, stays blank."
+    },
+    {
+     "say": "The searchers asked the ice, and the ice said nothing. It was years before somebody listened to the neighbours.",
+     "draw": "The blank area on the map: inside it, small warm lights of snow houses appear, one after another. They were there all along."
+    }
+   ]
+  },
+  {
+   "title": "What the Inuit told Doctor Rae",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "John Rae is a Scottish doctor who travels the Arctic the way that Inuit do, on foot, light, with a few companions. In the spring of {1854|eighteen fifty-four}, he meets Inuit who have a story to tell.",
+     "draw": "A small figure on snowshoes with a light sledge crosses a huge white plain. Label 'John Rae, 1854'. A snow house glowing in the dusk, people talking inside, seen as warm silhouettes."
+    },
+    {
+     "say": "Some winters ago, they say, some forty white men were seen walking south, dragging a boat. Their ships had been crushed by ice. They were thin, and they bought a seal to eat. Later that year, around thirty bodies were found.",
+     "draw": "Map of King William Island: a line of about 40 small dots pulls a boat-shaped mark south along the west and south shore towards the mouth of the Back River (67.2 N 95.3 W). The dots thin out. The number 30 appears quietly."
+    },
+    {
+     "say": "And one thing more. From what they had seen of the bodies, and of the cooking pots, the last of the starving men had eaten their dead.",
+     "draw": "A single iron cooking pot on snow, lid on. Nothing else drawn. Wind moves over it."
+    },
+    {
+     "say": "They had something to show for it. Rae buys silver spoons and forks from them, with officers' crests, and a small silver plate. It's engraved: Sir John Franklin.",
+     "draw": "Silver forks and spoons laid out on fur, then a small round plate turns to the light and the engraved name 'Sir John Franklin' shines."
+    },
+    {
+     "say": "London explodes. Franklin's widow, Jane, won't have it. And in his own magazine, Charles Dickens goes to war. Yes, the same Dickens whose books had been on those ships. His argument at its strongest: this is hearsay, through an interpreter, and Rae never saw the place himself. That was true.",
+     "draw": "A Victorian front page unfolds. A writing desk with the magazine 'Household Words', December 1854, label 'Charles Dickens'. A fair chain is drawn: Inuit witness, interpreter, Rae, London, with a gap at 'the place itself'."
+    },
+    {
+     "say": "But then he went further. Every savage, he wrote, was covetous, treacherous and cruel. Perhaps they'd murdered the men themselves. Englishmen, he was sure, would rather have starved.",
+     "draw": "The ink from the pen spreads over the page and over the snow-house scene, blotting it. The three quoted adjectives appear in period type inside quotation marks, small and cold."
+    },
+    {
+     "say": "Rae stood by his witnesses. It cost him dearly. And in the snow, under a pile of stones, there was a piece of paper that would back them up.",
+     "draw": "Rae alone on a street with his back to a door closing. Cut to a stone cairn on a bare shore, a tin cylinder just visible between the stones."
+    }
+   ]
+  },
+  {
+   "title": "One page, two messages",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Victory Point, on King William Island, May {1859|eighteen fifty-nine}. A search party paid for by Lady Franklin opens a pile of stones, and finds a tin with a single sheet inside. It's a printed form, and it's been used twice.",
+     "draw": "A cairn on a gravel shore (69.6 N 98.3 W). A hand opens a tin cylinder and unrolls one sheet: a printed Admiralty form with handwriting in the middle and more squeezed around the edges."
+    },
+    {
+     "say": "The first message is from May {1847|eighteen forty-seven}. Sir John Franklin commanding the expedition. All well. And that's more or less it.",
+     "draw": "Close on the centre of the page: handwriting draws itself, 'Sir John Franklin commanding the Expedition. All well.'"
+    },
+    {
+     "say": "The second is written eleven months later, around the margins, because there was no room left. Read it like a telegram. Ships stuck in the ice since September {1846|eighteen forty-six}. Sir John Franklin dead since the {11th|eleventh} of June. Twenty-four men dead in all.",
+     "draw": "The page turns slowly as the writing runs round its edges. Facts lift off as tags: 'beset since 12 September 1846', 'Franklin died 11 June 1847', '24 dead: 9 officers, 15 men'. Counter falls from 129 to 105."
+    },
+    {
+     "say": "The ships are abandoned. A hundred and five people are going to walk, towards a river on the mainland. It's signed by the two captains left, Francis Crozier and James Fitzjames.",
+     "draw": "Map: from the ships northwest of King William Island (about 70.1 N 98.4 W) a dashed route runs down the coast to the Back River, hundreds of kilometres. Two signatures draw themselves."
+    },
+    {
+     "say": "Two weeks after that All well, their leader was dead. Eleven months after it, they were walking. And the only written account of the disaster fits in a coat pocket.",
+     "draw": "The page folds up small and slides into a coat pocket. Two dates above it, 28 May and 11 June 1847, a bracket: '14 days'."
+    },
+    {
+     "say": "It doesn't say how the walk ended. For that, there were only two kinds of witness. The Inuit, and the bones.",
+     "draw": "The dashed route fades out halfway. At its end, two small lamps: a snow house, and a low cairn."
+    }
+   ]
+  },
+  {
+   "title": "The bones answer",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Lead, said the bones, or so it seemed. In the {1980s|nineteen eighties}, a team led by the anthropologist Owen Beattie opened the three graves on Beechey Island. The permafrost had kept the young men almost as they were. Their tissues were full of lead.",
+     "draw": "The three headboards again. Below ground, only layers: gravel, ice, a closed coffin outline with a blanket of frost. A periodic-table tile 'Pb' lights up. No remains shown."
+    },
+    {
+     "say": "It made a perfect story. The tins had been sealed with lead solder. The wonder food had poisoned the crew, clouded their minds, and marched them to their deaths.",
+     "draw": "A Victorian food tin in cutaway, a thick grey bead of solder dripping inside the seam. A lilac dashed line runs from the tin to the lost route."
+    },
+    {
+     "say": "In {2018|twenty eighteen}, Canadian scientists tested it. Bone keeps a diary: it records what your body takes in, layer by layer. If the ships were poisoning them, the men who lived longest should have the most lead. They didn't. The lead was real. But other sailors of the time carried about as much.",
+     "draw": "A bone cross-section with growth rings like a tree, two of them side by side: 'died 1846' and 'died 1848'. The lead bars beside them settle at similar heights. Chip '2018'."
+    },
+    {
+     "say": "So go back to what Rae was told. In {1997|nineteen ninety-seven}, the anthropologist Anne Keenleyside published her study of bones from a camp on King William Island. That one site has now given {451|four hundred and fifty-one}, from at least thirteen men. Almost one in four has cut marks.",
+     "draw": "Map pin at Erebus Bay, King William Island. A simple grid of 451 small pale marks fills the panel, just under a quarter of them turn amber. No bones drawn in detail."
+    },
+    {
+     "say": "Later work found bones cracked and boiled for the marrow. That's the last thing people do, when there is nothing left at all. The Inuit had said so for a hundred and forty years. They'd described it down to the pots.",
+     "draw": "The iron cooking pot from the earlier chapter returns, same framing. An arrow of time runs from 1854 to 1997. The ink blot over the snow house slowly lifts."
+    },
+    {
+     "say": "In {2024|twenty twenty-four}, DNA put a name to one of those men. James Fitzjames. The captain whose signature is in the margin of that page.",
+     "draw": "A DNA ladder links a living relative's branch on a family tree to one small light at the camp. The signature 'James Fitzjames' from the page draws itself again."
+    },
+    {
+     "say": "It's no reason to look away from him. He had led a hundred and five people off the ice, and tried to walk them home. And the team that found his name noticed something. At the end, neither rank nor status decided what happened to anyone.",
+     "draw": "A quiet stone cairn with a plaque at dusk, one lamp burning by it. Rank badges, an officer's and a sailor's, lie side by side on the stones."
+    }
+   ]
+  },
+  {
+   "title": "Follow the neighbours",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Inukpujijuk was an Inuk who knew these shores, and in {1869|eighteen sixty-nine} he did something wonderful. He took a chart, and he marked the place where one of the ships had gone down. It was far to the south of where the crew had left her.",
+     "draw": "Lamplight in a snow house: a hand with a pencil makes a small mark on an Admiralty chart. Map: the mark glows northeast of O'Reilly Island, off the Adelaide Peninsula, far south of the point of abandonment."
+    },
+    {
+     "say": "There was more. Inuit said that they had found the ship in the ice one spring, gone aboard, and seen a dead man inside. If they were right, the page from Victory Point isn't the end of the story. Somebody had gone back to the ship, and perhaps even sailed her.",
+     "draw": "The ship frozen in at night, deck covered with snow; a hatch open with faint light below. A line of footprints leads up to it. No body drawn."
+    },
+    {
+     "say": "Louie Kamookak, a teacher from Gjoa Haven, spent more than thirty years collecting what the elders remembered. He helped the searchers put the stories on the map. In {2014|twenty fourteen}, Parks Canada's sonar passed over a shape. It was Erebus, in the area the Inuit had described.",
+     "draw": "Gjoa Haven (68.6 N 95.9 W): a man at a kitchen table with an elder, a map and a tape recorder, warm light. Then a sonar image scrolls, and the sharp outline of a ship appears. The 1869 pencil mark sits beside it."
+    },
+    {
+     "say": "Then came Terror. In {2016|twenty sixteen}, a hunter named Sammy Kogvik joined a search ship, and told its leader a secret. Some years before, out fishing, he'd seen a big piece of wood standing up out of the sea ice. He'd had his picture taken, hugging it. Then he lost the camera.",
+     "draw": "A snowmobile on white sea ice, a man with his arms round a dark timber standing out of the ice, a friend holding up a camera. The camera slips away. Label 'Sammy Kogvik'."
+    },
+    {
+     "say": "He hadn't told people, because he was afraid that they wouldn't believe him. This time, somebody did. They changed course, and in a few hours, there she was. Masts standing, hatches shut. The place was already called Terror Bay.",
+     "draw": "The search ship's track bends sharply on the map. Below, HMS Terror stands upright on the sea floor at about 24 m, masts broken short but standing, windows still glazed. Label 'Terror Bay' (68.9 N 98.9 W) lights up on an old map."
+    },
+    {
+     "say": "Since then, divers have brought up hundreds of objects from Erebus. Plates, pistols, a sailor's chest. And in {2022|twenty twenty-two}, a leather folder, with a quill pen tucked inside the cover. It still had pages in it. They're in the laboratory. It could be a journal. It could also, the diver admits, be a laundry list.",
+     "draw": "A diver's lamp moves over a shelf on the wreck: plates, a pair of pistols, an open wooden chest, then an embossed leather folder with a feather quill in its cover, page edges just visible. A lilac thought bubble flips between 'journal?' and 'shirts, 4'."
+    },
+    {
+     "say": "One written page tells us the story, so far. The rest may still be down there, in the dark, in a closed drawer.",
+     "draw": "The drawer, closed. The light holds on its handle, then goes out."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, weigh it. Both ships lay where Inuit knowledge led the searchers: Established.",
+     "draw": "A balance scale. Two small hulls settle on the pan next to the pencilled chart. Stamp 'Established'."
+    },
+    {
+     "say": "The last survivors ate their dead, as Rae was told: Strong evidence. The cut marks say so, and the story said it first.",
+     "draw": "The iron pot settles on the scale, very quietly. Stamp 'Strong evidence'."
+    },
+    {
+     "say": "Lead poisoning as the thing that doomed them: Mixed record. It was in their bones, but it doesn't seem to have been what killed them. Hunger, cold, illness and exhaustion are enough, and we may never know the exact order.",
+     "draw": "The tin of food wobbles on the scale. Four small icons, an empty plate, a snowflake, a drop, a worn boot, gather on the other pan. Stamp 'Mixed record'."
+    },
+    {
+     "say": "The Inuit as murderers, as Dickens hinted: Ruled out. And Franklin's own grave: Awaiting discovery.",
+     "draw": "The magazine page is lifted off the scale and folded away, stamp 'Ruled out'. An empty cairn outline on a shore, stamp 'Awaiting discovery'."
+    },
+    {
+     "say": "So, did the Inuit know what happened? Strong evidence. They got some details wrong, like all witnesses do. The ships hadn't been crushed, for one. They got the big things right, and they said them first.",
+     "draw": "The words 'Strong evidence' in the channel's verdict style above the shore ice and the family from the opening, now facing us, lit warmly."
+    },
+    {
+     "say": "What would change our minds? One log book. A letter in a drawer on Terror. The names are still coming, too. In {2026|twenty twenty-six}, DNA identified four more of these men. One is Harry Peglar, who seems to have died alone. His own papers were lying with him, and for more than a century, experts doubted that it was him.",
+     "draw": "A drawer slides open and a book glows inside, dashed, not yet real. Then four name plates light up among 129 small lamps: Harry Peglar, William Orren, David Young, John Bridgens."
+    },
+    {
+     "say": "They had the best ships in the world. What they didn't have was the habit of asking the people who lived there.",
+     "draw": "The two great ships on one side, a small snow house with a lit window on the other. The distance between them is short."
+    },
+    {
+     "say": "So tell us this. Whose knowledge are we ignoring today, that will look obvious in a hundred and sixty years? Weigh it yourself.",
+     "draw": "The wreck from the first shot, seen from above through clear water; the light on the surface becomes the end card with the channel mark."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Ships where the Inuit said",
+   "grade": "Established"
+  },
+  {
+   "claim": "The last survivors ate their dead",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "Lead poisoning doomed them",
+   "grade": "Mixed record"
+  },
+  {
+   "claim": "Franklin's own grave",
+   "grade": "Awaiting discovery"
+  },
+  {
+   "claim": "The Inuit killed them",
+   "grade": "Ruled out"
+  }
+ ],
+ "comment_prompt": "Whose knowledge are we ignoring today, that will look obvious in 160 years?",
+ "description": "In 1845, two of the best-equipped ships of their age sailed into the Arctic under Sir John Franklin, with 129 men. None came home. In 1854, Inuit told the traveller John Rae what they had seen, and Victorian London refused to believe them.\n\nThis film sets their testimony beside the evidence: the one page the crew left behind, the bones, the lead, the DNA that put a name to a captain in 2024 and to four more men in 2026, and the two wrecks found in 2014 and 2016, with the help of Louie Kamookak, Sammy Kogvik and generations of Inuit knowledge.\n\nChapters\n{chapters}\n\nSources\nRae 1854, letter to the Secretary of the Admiralty and letters to The Times, October 1854 (canadianmysteries.ca, University of Victoria)\nDickens 1854, The Lost Arctic Voyagers, Household Words, 2 and 9 December 1854\nCrozier & Fitzjames 1848, the Victory Point note, found by W. R. Hobson in 1859 (Royal Museums Greenwich)\nParks Canada, Wrecks of HMS Erebus and HMS Terror National Historic Site: Inuit traditional knowledge, and exploration reports\nKeenleyside, Bertulli & Fricke 1997, The Final Days of the Franklin Expedition: New Skeletal Evidence, Arctic 50(1), 36 to 46, doi:10.14430/arctic1089\nMays & Beattie 2016, International Journal of Osteoarchaeology 26(5), doi:10.1002/oa.2479\nSwanston et al. 2018, PLOS ONE 13(8), e0202983, doi:10.1371/journal.pone.0202983\nStenton, Fratpietro & Park 2024, Journal of Archaeological Science: Reports 59, 104748, doi:10.1016/j.jasrep.2024.104748\nStenton, Fratpietro, Gorsalitz & Park 2026, Polar Record 62, doi:10.1017/S003224742610031X\n\nMore cases, weighed: residualcontinuum.com",
+ "caption": "Two of the best ships of their age vanished in the Arctic with 129 men. The Inuit told London what had happened, and London refused to believe them. Then the ships were found. Verdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#FranklinExpedition #Inuit #Arctic #History #Shipwreck #WeighItYourself",
+ "sources": [
+  "Rae 1854, letter to the Secretary of the Admiralty and letters to The Times, October 1854 (canadianmysteries.ca, University of Victoria)",
+  "Dickens 1854, The Lost Arctic Voyagers, Household Words, 2 and 9 December 1854",
+  "Crozier & Fitzjames 1848, the Victory Point note, found by W. R. Hobson in 1859 (Royal Museums Greenwich)",
+  "Parks Canada, Wrecks of HMS Erebus and HMS Terror National Historic Site: Inuit traditional knowledge, and exploration reports",
+  "Keenleyside, Bertulli & Fricke 1997, The Final Days of the Franklin Expedition: New Skeletal Evidence, Arctic 50(1), 36 to 46, doi:10.14430/arctic1089",
+  "Mays & Beattie 2016, International Journal of Osteoarchaeology 26(5), doi:10.1002/oa.2479",
+  "Swanston et al. 2018, PLOS ONE 13(8), e0202983, doi:10.1371/journal.pone.0202983",
+  "Stenton, Fratpietro & Park 2024, Journal of Archaeological Science: Reports 59, 104748, doi:10.1016/j.jasrep.2024.104748",
+  "Stenton, Fratpietro, Gorsalitz & Park 2026, Polar Record 62, doi:10.1017/S003224742610031X"
+ ],
+ "facts": [
+  {
+   "fact": "Inuit told Rae in 1854 of about 40 white men seen heading south, and about 30 bodies found near the mouth of the Back River",
+   "source": "Parks Canada, Wrecks of HMS Erebus and HMS Terror NHS, Inuit traditional knowledge"
+  },
+  {
+   "fact": "Inukpujijuk told Charles Francis Hall in 1869 that a wreck lay northeast of O'Reilly Island and marked it on an Admiralty chart",
+   "source": "Parks Canada, Wrecks of HMS Erebus and HMS Terror NHS, Inuit traditional knowledge"
+  },
+  {
+   "fact": "Inuit told Hall that an Inuk found a ship afloat in the ice, deserted, with the body of a crew member inside",
+   "source": "Parks Canada, Wrecks of HMS Erebus and HMS Terror NHS, Inuit traditional knowledge"
+  },
+  {
+   "fact": "Louie Kamookak of Gjoa Haven recorded Inuit stories for over 30 years; Erebus found 2014",
+   "source": "Royal Museums Greenwich, 20 September 2017 (Amber Lincoln); Parks Canada, Wrecks of HMS Erebus and HMS Terror NHS, Inuit traditional knowledge"
+  },
+  {
+   "fact": "Sammy Kogvik saw a mast in the ice of Terror Bay about six years before 2016, was photographed hugging it, lost the camera, and did not tell people because he feared he would not be believed; Terror found about 2 and a half hours after the ship changed course, 3 September 2016",
+   "source": "CBC News, September 2016"
+  },
+  {
+   "fact": "NgLj-2: 451 bones, at least 13 men, nearly one-quarter with cut marks, at least four men; Fitzjames identified 2024 by Y-chromosome DNA; cut marks on his mandible",
+   "source": "University of Waterloo, 24 September 2024; doi:10.1016/j.jasrep.2024.104748"
+  },
+  {
+   "fact": "Rae's report, as quoted by Dickens: 'the contents of the kettles', 'driven to the last resource'; Dickens, 2 December 1854: 'We believe every savage to be in his heart covetous, treacherous and cruel'; he called the testimony very loose and unreliable, given through an interpreter, and would not exclude that the men had been 'set upon and slain by the Esquimaux themselves'",
+   "source": "Household Words 245, 361 to 365, canadianmysteries.ca"
+  },
+  {
+   "fact": "Sailed from Greenhithe 19 May 1845; 129 men after five were sent home; last seen by the whalers Prince of Wales and Enterprise about 26 July 1845; steam engines converted from railway locomotives; three years of food",
+   "source": "Wikipedia, Franklin's lost expedition, citing Cookman, Savours and others"
+  },
+  {
+   "fact": "About 3,000 books and magazines on the two ships together, including Shakespeare and Charles Dickens; a hand organ with 50 tunes on each ship",
+   "source": "Parks Canada, Fighting the Arctic blues"
+  },
+  {
+   "fact": "Torrington died 1 January, Hartnell 4 January, Braine 3 April 1846; Beechey Island",
+   "source": "Wikipedia, citing Beattie & Geiger"
+  },
+  {
+   "fact": "Victory Point note: 28 May 1847 'All well'; 25 April 1848: deserted 22 April, beset since 12 September 1846, Franklin died 11 June 1847, losses 9 officers and 15 men, 105 souls, start for Back's Fish River; found by W. R. Hobson, May 1859",
+   "source": "The note itself, Royal Museums Greenwich; Wikipedia"
+  },
+  {
+   "fact": "Lead: distribution similar in bones from Beechey and King William Island; no higher than a Royal Navy comparison group from Antigua; no support for lead as pivotal",
+   "source": "Swanston et al. 2018, abstract, doi:10.1371/journal.pone.0202983"
+  },
+  {
+   "fact": "Cut marks on about one-quarter of the remains support the Inuit accounts",
+   "source": "Keenleyside et al. 1997, canadianmysteries.ca; doi:10.14430/arctic1089"
+  },
+  {
+   "fact": "'Neither rank nor status was the governing principle in the final desperate days' (Stenton)",
+   "source": "University of Waterloo, 24 September 2024"
+  },
+  {
+   "fact": "2022: 275 artefacts in 56 dives; a leather folio with pages inside and a quill pen in the cover, from the steward's pantry of Erebus, about 11 m down; Ryan Harris said that it could also be an inventory or a laundry list",
+   "source": "CBC News, December 2022"
+  },
+  {
+   "fact": "2023: 68 dives; seaman's chest with pistols, footwear, medicine bottles and coins",
+   "source": "Parks Canada news release, January 2024"
+  },
+  {
+   "fact": "Erebus found 7 September 2014 in about 11 m of water; Terror found 3 September 2016 in Terror Bay, about 24 m",
+   "source": "Wikipedia; CBC News; Parks Canada"
+  },
+  {
+   "fact": "Peglar: skeleton found by McClintock's party 1859 near Gladman Point with a steward's clothes and Peglar's papers; long attributed to another man; mitochondrial DNA matches a descendant of his sister",
+   "source": "Stenton et al. 2026, Polar Record, doi:10.1017/S003224742610031X"
+  },
+  {
+   "fact": "2026: Harry Peglar (Terror), William Orren, David Young, John Bridgens (Erebus) identified by DNA; six identified in all",
+   "source": "University of Waterloo, 6 May 2026; National Geographic, May 2026; doi:10.1017/S003224742610031X"
+  }
+ ],
+ "names": [
+  {
+   "name": "Inuit",
+   "say": "IN-oo-it"
+  },
+  {
+   "name": "Erebus",
+   "say": "ERR-e-bus"
+  },
+  {
+   "name": "John Rae",
+   "say": "ray"
+  },
+  {
+   "name": "Inukpujijuk",
+   "say": "ee-nook-poo-yee-yook"
+  },
+  {
+   "name": "Louie Kamookak",
+   "say": "LOO-ee KAM-oo-kak"
+  },
+  {
+   "name": "Gjoa Haven",
+   "say": "JOE HAY-ven"
+  },
+  {
+   "name": "Sammy Kogvik",
+   "say": "KOG-vik"
+  },
+  {
+   "name": "Crozier",
+   "say": "KROH-zher"
+  },
+  {
+   "name": "Fitzjames",
+   "say": "fits-JAYMZ"
+  },
+  {
+   "name": "Beechey",
+   "say": "BEE-chee"
+  },
+  {
+   "name": "Torrington",
+   "say": "TORR-ing-ton"
+  },
+  {
+   "name": "Hartnell",
+   "say": "HART-nel"
+  },
+  {
+   "name": "Beattie",
+   "say": "BEE-tee"
+  },
+  {
+   "name": "Keenleyside",
+   "say": "KEEN-lee-side"
+  },
+  {
+   "name": "Peglar",
+   "say": "PEG-lar"
+  }
+ ],
+ "say_as": {
+  "Inukpujijuk": "Inook-poo-yee-yook",
+  "Kamookak": "Kamoo-kak",
+  "Gjoa Haven": "Joe Haven",
+  "Beattie": "Beetee"
+ },
+ "pictures": [
+  "HMS Erebus and HMS Terror 1845 engraving",
+  "John Franklin portrait daguerreotype 1845",
+  "Victory Point note Crozier Fitzjames",
+  "Beechey Island graves Franklin expedition",
+  "John Rae explorer portrait",
+  "James Fitzjames daguerreotype",
+  "Francis Crozier daguerreotype",
+  "Franklin expedition relics Illustrated London News",
+  "King William Island Nunavut aerial",
+  "Household Words Charles Dickens 1854",
+  "Inuit snow house 19th century engraving Charles Francis Hall",
+  "Jane Franklin portrait"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "How do you lose two ships and 129 men?"
+  },
+  {
+   "chapter": 2,
+   "question": "Why did Dickens attack the Inuit?"
+  },
+  {
+   "chapter": 3,
+   "question": "The one page Franklin's crew left behind?"
+  },
+  {
+   "chapter": 4,
+   "question": "Did lead kill Franklin's men?"
+  },
+  {
+   "chapter": 5,
+   "question": "Who really found Franklin's lost ships?"
+  }
+ ],
+ "words": 1575
+}

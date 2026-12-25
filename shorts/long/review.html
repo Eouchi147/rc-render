@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Long films to review</title>
+<meta name="claude:search" content="One of three review pages for 21 new long films of about ten minutes on ancient mysteries, lost places and disasters: thumbnail or film, six stills, title, verdict on every claim, draft YouTube description, pinned question, social caption and sources, with copy buttons.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800&family=Hanken+Grotesk:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#161616,#f3f1ee);--mut:light-dark(#5a5a5a,#b0aca6);--line:light-dark(#d8d5d0,#383634);--pan:light-dark(#f3f0ec,#1d1c1b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+header{background:#d8371a;color:#fff}
+header>div,main{max-width:1240px;margin:auto;padding-inline:16px}
+header>div{padding-block:36px 24px}
+h1{font:800 clamp(44px,9vw,92px)/.95 "Big Shoulders Display",Impact,sans-serif;margin:0 0 12px;text-wrap:balance}
+header p{margin:0;max-width:60ch;font-size:17px}
+#parts{display:flex;flex-wrap:wrap;gap:8px;max-width:1240px;margin:auto;padding:0 16px 24px}#parts a{display:flex;align-items:center;min-height:44px;padding:0 14px;border:2px solid #fff;border-radius:3px;color:#fff;font-weight:700;text-decoration:none}#parts a[aria-current]{background:#fff;color:#8f1f0b}
+#wall{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;max-width:none;padding:0}
+#wall a{display:block}#wall img,video,.p,.s{width:100%;display:block}#wall img,video,.p{aspect-ratio:16/9;object-fit:cover;background:#000}
+@media(max-width:600px){#wall{grid-template-columns:repeat(3,minmax(0,1fr))}}
+header a:focus-visible{outline-color:#fff!important}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #d8371a;outline-offset:2px}
+article{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:12px 32px;padding-block:40px;border-bottom:1px solid var(--line);align-items:start}
+@media(max-width:820px){article{grid-template-columns:minmax(0,1fr)}}
+.s{margin-top:4px}
+h2{font:800 clamp(32px,4.4vw,46px)/1 "Big Shoulders Display",Impact,sans-serif;margin:4px 0 10px;text-wrap:balance}
+.k,.n{color:var(--mut);font-size:14px;margin:0}.n{margin-top:8px}
+ul{list-style:none;margin:14px 0;padding:0}li{display:flex;justify-content:space-between;gap:16px;padding:7px 0;border-top:1px solid var(--line);font-size:15px}li b{flex:none;text-align:right}
+details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:11px 0;font-weight:600}
+.t{white-space:pre-line;margin:0 0 12px;font-size:15px;overflow-wrap:anywhere;background:var(--pan);padding:14px}
+button{font:600 15px "Hanken Grotesk",system-ui,sans-serif;min-height:44px;padding:0 16px;border:0;background:var(--ink);color:var(--bg);border-radius:3px;cursor:pointer;margin:0 0 14px}
+</style></head><body>
+<header><div><h1>21 long films</h1><p id="n">About nine minutes each. Nothing here is published. To change anything, name the film by its code.</p></div><nav id="parts" aria-label="Parts of this review"></nav><div id="wall"></div></header>
+<main id="list"></main>
+<script>{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),$=i=>document.getElementById(i),mm=s=>Math.floor(s/60)+' min '+String(Math.round(s%60)).padStart(2,'0')+' s';
+Promise.all(['films.json','parts.json'].map(u=>fetch(u).then(r=>r.json()))).then(([F,P])=>{
+ $('parts').innerHTML=P.list.map((x,i)=>i===P.here?`<a href="#list" aria-current="page">${esc(x.name)}</a>`:x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.name)}</a>`:'').join('');
+ const r=F.filter(f=>f.ready).length,box=(f,k,name)=>`<details><summary>${name}</summary><p class="t">${esc(f[k])}</p>${k==='sources'?'':`<button data-i="${esc(f.id)}" data-k="${k}">Copy</button>`}</details>`;
+ $('n').textContent=(r===F.length?'All '+F.length+' films in this part are ready to watch, about nine minutes each. ':r?r+' ready to watch so far, about ten minutes each. ':'About nine minutes each. The films appear here as they finish. ')+'Nothing here is published. To change anything, name the film by its code.';
+ $('wall').innerHTML=F.map(f=>`<a href="#${esc(f.id)}"><img src="t/${esc(f.id)}.jpg" alt="${esc(f.yt_title)}"></a>`).join('');
+ $('list').innerHTML=F.map(f=>`<article id="${esc(f.id)}"><div>${f.ready?`<video controls playsinline preload="none" poster="t/${esc(f.id)}.jpg" src="v/${esc(f.id)}.mp4"></video>`:`<img class="p" loading="lazy" src="t/${esc(f.id)}.jpg" alt="Thumbnail">`}<img class="s" loading="lazy" src="s/${esc(f.id)}.jpg" alt="Six stills from the film"><p class="n">${f.ready?'Small copy; the posting file is 1920 x 1080.':'Thumbnail and six stills. Film still to come.'}</p></div>
+ <div><p class="k">${esc(f.code)}${f.ready?' · '+mm(f.sec):''}</p><h2>${esc(f.yt_title)}</h2><p>${esc(f.lead)}</p><ul>${f.ledger.map(l=>`<li><span>${esc(l.claim)}</span><b>${esc(l.grade)}</b></li>`).join('')}</ul>${box(f,'youtube','YouTube description')}${box(f,'pin','Pinned question')}${box(f,'caption','Caption for the other channels')}${box(f,'sources','Sources')}</div></article>`).join('');
+ if(location.hash)$(location.hash.slice(1))?.scrollIntoView();
+ $('list').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;navigator.clipboard.writeText(F.find(x=>x.id===b.dataset.i)[b.dataset.k]).then(()=>b.textContent='Copied',()=>b.textContent='Select the text to copy')};
+ $('list').addEventListener('play',e=>document.querySelectorAll('video').forEach(v=>v!==e.target&&v.pause()),true);
+}).catch(()=>$('list').textContent='The film list did not load. Reload the page.');
+}</script></body></html>

@@ -1,0 +1,463 @@
+{
+ "id": "lf-black-death",
+ "code": "25.13",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-long",
+ "title": "Where Did the Black Death Begin?",
+ "yt_title": "Where Did the Black Death Begin? Two Graveyards Answered",
+ "hook": "This gravestone names the killer",
+ "claim": "Where did the plague that became the Black Death start?",
+ "verdict": "Strong evidence",
+ "narrator": "d",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "The carving on this gravestone names the killer. The year is {1338|thirteen thirty-eight}. The place is a green valley in the heart of Asia. The man is called Sanmaq, and the stone says what took him: pestilence.",
+     "draw": "A single rough river boulder fills the frame, a cross and lines of Syriac letters cut into it (use the real photograph of the Sanmaq stone if licensed, otherwise a drawn boulder). The date 1338 lights up, then the word 'pestilence' glows as it is said. Mountains and a green valley behind."
+    },
+    {
+     "say": "Eight years later, plague is on the Black Sea. Then it is in Italy, in France, in England. Nobody there knows where it came from. For more than six hundred years, nobody will.",
+     "draw": "Map of Eurasia. A red dot appears at Caffa (45.03 N, 35.38 E) with the date 1346, then the red spreads to Italy 1347, France and England 1348. East of the Black Sea the map stays dark, with one question mark."
+    },
+    {
+     "say": "So where did the Black Death begin? Two graveyards, seven people and one very old germ are about to give us an address.",
+     "draw": "Title card: 'Where Did the Black Death Begin?' over the dark map. Three small icons arrive in turn: two graveyard crosses, seven small lamps, one rod-shaped bacterium."
+    }
+   ]
+  },
+  {
+   "title": "The man who blamed a catapult",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Caffa, {1346|thirteen forty-six}. A rich port on the Black Sea, run by merchants from Genoa, with a Mongol army camped outside its walls. Then the army starts to die.",
+     "draw": "Wide drawn view of a walled port on a bay in Crimea, ships at anchor, Genoese flags. Outside the wall a camp of tents. One by one the camp fires go out."
+    },
+    {
+     "say": "An Italian notary, Gabriele de' Mussi, tells what happens next. The besiegers load their dead into catapults and throw them over the wall, so that the stench will kill everyone inside.",
+     "draw": "A trebuchet in silhouette swings its arm against the dusk. Do not show bodies: only the arm, the arc as a dashed line and the city wall. Lines of handwritten Latin appear beside it, labelled 'as told by de' Mussi'."
+    },
+    {
+     "say": "Then ships carry the sickness home to Italy. As stories go, it has everything. A villain, a weapon and a date. It is still told today.",
+     "draw": "Dashed lilac route from Caffa through the Bosporus to Genoa and Venice. Three stamps drop: villain, weapon, date."
+    },
+    {
+     "say": "There is one problem with the witness. De' Mussi spent those years at home, in Piacenza, in northern Italy. That is about two thousand kilometres from the catapults.",
+     "draw": "Map: a pin at Piacenza (45.05 N, 9.70 E) with a small man at a desk, a pin at Caffa. A ruler stretches between them and counts up to about 2,000 km."
+    },
+    {
+     "say": "In {2021|twenty twenty-one}, the historian Hannah Barker followed the grain instead. In {1346|thirteen forty-six}, Venice, Genoa and the Mongols were in a trade war, so the grain ships stopped. And plague stopped with them. In {1347|thirteen forty-seven} they made peace. The grain moved again. So did the plague.",
+     "draw": "A harbour chain across a port: closed in 1346, ships of grain idle behind it, a red glow stuck on the far shore. The date flips to 1347, the chain drops, the ships sail and the red goes with them."
+    },
+    {
+     "say": "And Italy was desperate for that grain. Tree rings in the Spanish Pyrenees record cold, wet summers from {1345|thirteen forty-five}, probably after a volcano. Harvests failed. The cities sent for wheat. They got the wheat.",
+     "draw": "Close view of a pine trunk section; three pale blue rings light up in a row with the dates 1345, 1346, 1347. Cut to an empty Italian granary, then a ship unloading sacks. On the last sentence one small flea sits on a sack."
+    },
+    {
+     "say": "So plague probably wasn't thrown into Europe. It was ordered, paid for and unloaded. Which only moves the question. How did it reach the Black Sea?",
+     "draw": "The ship at the quay, a bill of lading with a red seal. The camera pulls back over the Black Sea and turns east, to the dark half of the map."
+    }
+   ]
+  },
+  {
+   "title": "Half of Europe, or not?",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "The Black Death crossed Europe in about six years, from {1347|thirteen forty-seven} to {1353|thirteen fifty-three}. The usual bill is between a third and a half of everyone alive. Walk down your street, and close every second door.",
+     "draw": "A street of simple house fronts at dusk with lit windows. Every second door closes and its window goes dark, in rhythm. Dates 1347 to 1353 run along the bottom."
+    },
+    {
+     "say": "But who counted? Most of that world never took a census. So one team asked a stranger witness: pollen. Every summer, fields and forests dust the lakes. The mud keeps it, year after year, like a diary written by plants.",
+     "draw": "Cross-section of a lake: pollen grains fall from a wheat field and a wood, sink and settle in thin layers. A coring tube goes down and pulls out a striped cylinder."
+    },
+    {
+     "say": "If half the farmers die, the wheat should fade from the mud, and the forest should come creeping back. The team checked more than {1,600|sixteen hundred} samples, from {261|two hundred and sixty-one} places across Europe.",
+     "draw": "Map of Europe filling with 261 small dots. Inset: a farm where the field shrinks and saplings advance. Counters: 1,634 samples, 261 cores."
+    },
+    {
+     "say": "In southern Sweden, in central Italy, in Greece, that is what the mud shows. Fields shrink. Trees return. Then look at Poland, Ireland and much of Spain. The farms carry on. In places, they grow.",
+     "draw": "Map with southern Sweden, central Italy and Greece shaded dark red, then Poland, Ireland and Iberia shaded wheat gold. Two small core diagrams side by side: one with the cereal band thinning, one with it steady."
+    },
+    {
+     "say": "Pollen counts fields, not people, so this is not a headcount. But one flat rule, half of everybody, everywhere? The mud doesn't show it.",
+     "draw": "The even red wash over Europe, labelled '50% everywhere', breaks into a patchwork of dark and light."
+    },
+    {
+     "say": "Did the survivors pass something on? In {2022|twenty twenty-two}, a study of ancient DNA said yes: one version of an immune gene, a useful one against plague, seemed to jump. The next year, another team reran the numbers and the jump mostly melted away. Mixed record.",
+     "draw": "A family line across the plague years. One gene marker turns gold in more and more people after 1348, then the gold fades back to a hesitant flicker as a second magnifying glass passes over. The grade Mixed record appears."
+    },
+    {
+     "say": "Same germ, same years, very different bills. And the germ kept a record of its own. In London, somebody was about to read it.",
+     "draw": "The patchwork map closes in on London. A single tooth, drawn small and respectfully, glows from inside."
+    }
+   ]
+  },
+  {
+   "title": "The germ in the London teeth",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "East Smithfield, London, beside the Tower. In the winter that ended {1348|thirteen forty-eight}, the city opened a new cemetery here, just for the dead of the plague.",
+     "draw": "Map of medieval London with the Tower and, just north east of it, a plot marked 'East Smithfield, late 1348 or early 1349'. Rows of neat graves shown as plain rectangles, each with a small lamp."
+    },
+    {
+     "say": "When plague gets into the blood, it gets into the teeth. And a tooth is like a locked drawer. Six centuries on, there can still be a letter inside.",
+     "draw": "Cross-section of a tooth: enamel, dentine, the pulp chamber with tiny rod-shaped bacteria. It turns into a small drawer that slides open on a folded letter."
+    },
+    {
+     "say": "In {2011|twenty eleven}, a team led by Kirsten Bos and Johannes Krause read that letter. From London teeth they rebuilt the genome of the Black Death: Yersinia pestis, the bacterium of plague. For almost everyone, that argument was over.",
+     "draw": "Short fragments of DNA slide together into one long ring labelled 'Yersinia pestis'. Tag: 2011, Nature. A stamp: 'the cause: Established'."
+    },
+    {
+     "say": "Now, bacteria copy themselves like tired monks copying a book. Every so often, a typo. The typo gets copied too. Line up the typos, and you can draw a family tree.",
+     "draw": "Four monks at desks in a row, each copying the last one's page. One letter turns red on the second page and stays red on the next ones. The pages rearrange into a branching tree."
+    },
+    {
+     "say": "And the tree of plague has something very odd in it. For a long time, one quiet trunk. Then, at a single knot, four branches at once. Researchers call it the Big Bang of plague.",
+     "draw": "The family tree grows upward: one trunk labelled Branch 0, then at one glowing knot four branches, 1 to 4, burst out together."
+    },
+    {
+     "say": "The London germ sits just above that knot. So find a plague grave that sits right on it, and you are standing close to where it all began. But where do you dig? It helps to have a graveyard with too many stones.",
+     "draw": "A marker 'London, 1348' lights up just above the knot. The knot itself is empty and pulses. The tree tilts down and becomes roots over a map of Asia."
+    }
+   ]
+  },
+  {
+   "title": "The valley of too many graves",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "The Chu Valley, in Kyrgyzstan, west of the great lake Issyk-Kul. In {1885|eighteen eighty-five}, two old graveyards came to light here, full of river stones carved with crosses.",
+     "draw": "Map: Kyrgyzstan, Lake Issyk-Kul, pins at Kara-Djigach (near Bishkek) and Burana (near Tokmok). Then the valley: green floor, snow on the Tian Shan, boulders with carved crosses in the grass."
+    },
+    {
+     "say": "They belonged to a Christian community on the trade roads of Asia. And they did something wonderful for historians. They put dates on their dead.",
+     "draw": "Caravan route lines cross the valley, a small string of camels. Three carved stones stand up in turn, each with its year lighting up."
+    },
+    {
+     "say": "Odd dates, though. Sanmaq's stone actually says {1649|sixteen forty-nine}. The carvers were still using a calendar that began with one of Alexander the Great's generals, more than three centuries before the common era. Do the sum, and you land in {1338|thirteen thirty-eight}.",
+     "draw": "The year 1649 on the stone. A number line slides back to 312 BCE, where a small Hellenistic coin portrait marks the start of the Seleucid calendar, then counts forward 1,649 years and stops at 1338."
+    },
+    {
+     "say": "The historian Philip Slavin counted those dates. In an ordinary year, about four stones. In the year that ran from {1338|thirteen thirty-eight} to {1339|thirteen thirty-nine}: seventy-four.",
+     "draw": "Bar chart built of small gravestones along a time line from 1295 to 1345: about 4 a year, 31 in 1337/38, then a tower of 74 in 1338/39. The number 74 counts up."
+    },
+    {
+     "say": "Ten of the stones say why. A maiden called Qiz Terim: died of pestilence. A man called Qutluq, and with him his wife, Mengu Qalqa. One year, one stone, two names.",
+     "draw": "Ten stones glow among the rest. The names Qïz Terim, then Qutluq and Mengü Qalqa, appear beside two of them. Held still and quiet, one lamp for each name."
+    },
+    {
+     "say": "But pestilence is a word, not a diagnosis. In the {1330s|thirteen thirties}, it could mean almost anything that emptied a town. You can't send a word to a laboratory.",
+     "draw": "The Syriac word for pestilence, mawtana, lifts off the stone and splits into four labelled question marks: plague, smallpox, typhus, something else."
+    },
+    {
+     "say": "People, though, you can ask. The excavators had carried some of the remains to Saint Petersburg, and a museum there had kept them for more than a century. The teeth were still in place.",
+     "draw": "Map arrow from the Chu Valley to Saint Petersburg. A quiet museum storeroom, wooden boxes with paper labels, lamplight. No remains shown."
+    }
+   ]
+  },
+  {
+   "title": "Two letters from London",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "One of the people from that valley was a woman called Qutluq Terim. She died in her fifties, in the plague year. Her gravestone gives her name and the date. It doesn't mention plague. Her teeth do.",
+     "draw": "One carved stone with the name Qutluq Tärim and the year. A beat of stillness. Then a thin red thread of DNA letters runs out from beneath the stone."
+    },
+    {
+     "say": "In {2022|twenty twenty-two}, a team led by Maria Spyrou, with Slavin and Krause, tested teeth from seven people. Three carried the DNA of plague. All three were women, buried in that same deadly stretch of {1338|thirteen thirty-eight} and {1339|thirteen thirty-nine}.",
+     "draw": "Seven small lamps in a row. Three turn red. Label: Spyrou and others, Nature, 2022. The span 1338 to 1339 brackets the three."
+    },
+    {
+     "say": "Then they put the germ on the family tree. It landed on the knot. Right below the four branches, and just two known letters away from the germ that killed London, in a genome of more than four million.",
+     "draw": "The tree again: a new light labelled 'Chu Valley, 1338' drops exactly onto the empty knot, which flares. A gauge between it and 'London, 1348' reads '2 letters'."
+    },
+    {
+     "say": "Did it start in this valley, or was it only passing through? For that, look at who carries its oldest cousins today: marmots, fat, whistling ground squirrels, in the Tian Shan mountains, right above the graves.",
+     "draw": "The valley from above; the mountains rise behind it. A marmot stands up on a rock and whistles. Blue shading over eastern Kazakhstan, eastern Kyrgyzstan and Xinjiang labelled 'closest living relatives'."
+    },
+    {
+     "say": "Not everyone is satisfied. The historians Monica Green and Nahyan Fancy accept that plague struck this valley. But they don't accept that its germ is the mother of all the others. The tree, they argue, may have split as much as a century earlier, in the age of the Mongol conquests.",
+     "draw": "The same map with an alternative route in dashed lilac: arrows from the Tian Shan spreading west and east, dated '1200s?'. The Chu Valley becomes one station on the line."
+    },
+    {
+     "say": "If they are right, this valley is one stop on a much longer road. They also point to a gap that cuts both ways: nobody has yet recovered a single plague genome from the century before.",
+     "draw": "An archive drawer labelled '1200s' slides open: empty. The two rival routes, solid and dashed, glow on either side of it."
+    },
+    {
+     "say": "And from the lake to the Black Sea is three thousand kilometres, and eight years. Whoever carried it, traders, soldiers or the animals of the steppe, nobody has yet found a dated plague grave from the road in between.",
+     "draw": "Map: the line from Kara-Djigach to Caffa, about 3,000 km, stays dark. A year counter runs 1338 to 1346 along it. Small unlit lamps wait along the road."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, let's weigh it. The bacterium of plague caused the Black Death: Established. It was killing people by this lake in {1338|thirteen thirty-eight}, eight years before Caffa: Established, too. The stones and the teeth agree.",
+     "draw": "A balance scale. A gravestone goes on one pan, a tooth and a DNA ring on the other: it settles level. Two ledger rows light up."
+    },
+    {
+     "say": "The story that catapults brought it to Europe? Mixed record. One account, written by a man who wasn't there.",
+     "draw": "The trebuchet drawing on a ledger card with one thin witness mark beside it. The grade Mixed record appears."
+    },
+    {
+     "say": "How it crossed three thousand kilometres to the sea? Open question. We have both ends of the road, and no dated plague grave from the years between.",
+     "draw": "The dark road on the map with a light at each end. The grade Open question appears."
+    },
+    {
+     "say": "And did the Black Death begin here, in or near the Tian Shan mountains? Strong evidence. The right germ, in the right year, in the right place on the tree.",
+     "draw": "The knot of the tree overlaid on the map of the Tian Shan. The headline grade Strong evidence lands."
+    },
+    {
+     "say": "And this very valley as the first spark, rather than an early stop? Plausible, no more than that. It's the oldest scene we have. It may not be the first.",
+     "draw": "The headline grade stays; a smaller card, 'this valley was the very first', takes the grade Plausible. Behind it the road continues, dashed, off the edge of the map."
+    },
+    {
+     "say": "What would change our minds? One older grave. A plague genome from China, Mongolia or Iran, from before {1338|thirteen thirty-eight}, sitting on that knot or below it. Then the address moves.",
+     "draw": "Three empty pins hover over China, Mongolia and Iran. The light on the knot flickers, as if ready to move."
+    },
+    {
+     "say": "So tell us who you'd blame. The catapult, the grain ship or the marmot? The marmot has so far declined to comment.",
+     "draw": "Three portraits side by side as if in a police line-up: a trebuchet, a grain ship, a marmot looking innocent."
+    },
+    {
+     "say": "Somebody in that valley cut into stone what had happened to Sanmaq. It took the rest of us six hundred and eighty-four years to check. Weigh it yourself.",
+     "draw": "Back to the first stone at dusk, the letters lit from the side. The years 1338 and 2022 stand at either end of a thin line. Fade on the stone."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Plague bacterium caused the Black Death",
+   "grade": "Established"
+  },
+  {
+   "claim": "Plague in the Chu Valley, 1338",
+   "grade": "Established"
+  },
+  {
+   "claim": "It began near the Tian Shan",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "Catapults brought it to Europe",
+   "grade": "Mixed record"
+  },
+  {
+   "claim": "How it reached the Black Sea",
+   "grade": "Open question"
+  }
+ ],
+ "comment_prompt": "Who would you blame: the catapult, the grain ship or the marmot? And where should the next grave be tested?",
+ "description": "In 1338, somebody in a valley in Kyrgyzstan carved a cause of death on a gravestone: pestilence. Eight years later, plague reached the Black Sea, and then Europe. For centuries nobody could say where it had come from.\n\nThis film follows the trail backwards. A notary who blamed a catapult from about two thousand kilometres away. Grain ships, tree rings and 1,634 samples of old mud. A germ read from London teeth, a family tree with a burst in the middle, and a graveyard with seventeen times too many stones. What is established, what is still argued, and what would change our minds.\n\nChapters\n{chapters}\n\nSources\nSpyrou et al. 2022, Nature 606, doi:10.1038/s41586-022-04800-3\nSlavin 2019, Journal of Interdisciplinary History 50, doi:10.1162/jinh_a_01376\nBos et al. 2011, Nature 478, doi:10.1038/nature10549\nBarker 2021, Speculum 96, doi:10.1086/711596\nWheelis 2002, Emerging Infectious Diseases 8, doi:10.3201/eid0809.010536\nIzdebski et al. 2022, Nature Ecology & Evolution 6, doi:10.1038/s41559-021-01652-4\nBauch and Büntgen 2025, Communications Earth & Environment 6, doi:10.1038/s43247-025-02964-0\nGreen and Fancy 2024, Medical History 68, doi:10.1017/mdh.2024.29\nKlunk et al. 2022, Nature 611, doi:10.1038/s41586-022-05349-x\nBarton et al. 2025, Nature 638, 19-22 (preprint 2023), doi:10.1038/s41586-024-08496-5\n\nDrawings are reconstructions. More at residualcontinuum.com",
+ "caption": "A gravestone from 1338, in a valley in Kyrgyzstan, names the killer: pestilence. Nearly seven centuries later, the teeth of the people buried there gave the Black Death an address. Verdict: Strong evidence. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#BlackDeath #Plague #MedievalHistory #AncientDNA #Kyrgyzstan #WeighItYourself",
+ "sources": [
+  "Spyrou et al. 2022, Nature 606, 718-724, doi:10.1038/s41586-022-04800-3",
+  "Slavin 2019, Journal of Interdisciplinary History 50(1), 59-90, doi:10.1162/jinh_a_01376",
+  "Bos et al. 2011, Nature 478, 506-510, doi:10.1038/nature10549",
+  "Barker 2021, Speculum 96(1), 97-126, doi:10.1086/711596",
+  "Wheelis 2002, Emerging Infectious Diseases 8(9), 971-975, doi:10.3201/eid0809.010536",
+  "Izdebski et al. 2022, Nature Ecology & Evolution 6, 297-306, doi:10.1038/s41559-021-01652-4",
+  "Bauch and Büntgen 2025, Communications Earth & Environment 6, doi:10.1038/s43247-025-02964-0",
+  "Green and Fancy 2024, Medical History 68(4), 411-435, doi:10.1017/mdh.2024.29",
+  "Klunk et al. 2022, Nature 611, 312-319, doi:10.1038/s41586-022-05349-x",
+  "Barton et al. 2025, Nature 638, 19-22 (preprint 2023), doi:10.1038/s41586-024-08496-5"
+ ],
+ "facts": [
+  {
+   "fact": "Tombstone of the believer Sanmaq, Seleucid year 1649 (AD 1337/8, given as AD 1338 in the figure caption), says he died of pestilence (mawtana)",
+   "source": "Spyrou et al. 2022, Fig. 1d and Supplementary Information 1"
+  },
+  {
+   "fact": "Cemeteries of Kara-Djigach (found June 1885) and Burana (October 1885), Chu Valley, west of Lake Issyk-Kul",
+   "source": "Spyrou et al. 2022, Supplementary Information 1"
+  },
+  {
+   "fact": "439 of about 620 stones carry dates between 1248 and 1345; the average is 4.4 a year from 1295 to 1345; 31 in 1337/8 and 74 in 1338/9, nearly 17 times normal; ten say 'died of pestilence'",
+   "source": "Slavin 2019, doi:10.1162/jinh_a_01376"
+  },
+  {
+   "fact": "Spyrou et al. count 456 dated stones at Kara-Djigach (114 from 1338-9) and 11 at Burana (4 from 1338-9)",
+   "source": "Spyrou et al. 2022, Supplementary Information 1"
+  },
+  {
+   "fact": "Maiden Qiz Terim 'who died of pestilence'",
+   "source": "Slavin 2019 (translation)"
+  },
+  {
+   "fact": "Qutluq died of plague with his wife Mengu Qalqa, Grave 30, year 1650 (1338/9)",
+   "source": "Spyrou et al. 2022, Supplementary Information 1"
+  },
+  {
+   "fact": "Seven people tested (five Kara-Djigach, two Burana); three, BSK001, BSK003 and BSK007, carried Yersinia pestis; all three women, dated 1338-9",
+   "source": "Spyrou et al. 2022 and Supplementary Information 1"
+  },
+  {
+   "fact": "BSK007 is Qutluq Tarim, aged 50 to 60, Grave 9; her stone gives 1650 (1338/9) and no plague death",
+   "source": "Spyrou et al. 2022, Supplementary Information 1"
+  },
+  {
+   "fact": "The strain sits on the node just before branches 1 to 4 split, two SNPs from the Black Death genomes of London and western Europe",
+   "source": "Spyrou et al. 2022"
+  },
+  {
+   "fact": "All 164 located living strains of the closest older lineage (0.ANT) come from eastern Kazakhstan, eastern Kyrgyzstan and Xinjiang, mostly from marmots and their parasites; 'consistent with a local emergence within the extended Tian Shan region'",
+   "source": "Spyrou et al. 2022"
+  },
+  {
+   "fact": "De' Mussi 'spent the 1340s in Piacenza; he had no direct knowledge of events in Caffa'; embargoes in 1346 held back grain and plague, peace in 1347 released both",
+   "source": "Barker 2021, abstract"
+  },
+  {
+   "fact": "'they ordered corpses to be placed in catapults' in the hope that 'the intolerable stench would kill everyone inside'",
+   "source": "De' Mussi, translated by Horrox, in Wheelis 2002"
+  },
+  {
+   "fact": "Cold wet summers 1345 to 1347 in Pyrenean tree rings (blue rings), a probable eruption around 1345, grain imports from the Golden Horde in 1347",
+   "source": "Bauch and Büntgen 2025, as summarised by the University of Cambridge"
+  },
+  {
+   "fact": "1,634 pollen samples, 261 cores, 19 modern countries, 21 regions; strong decline in southern Sweden, France, western Germany, Greece, central Italy; continuity or growth in Poland, Ireland, Iberia",
+   "source": "Izdebski et al. 2022"
+  },
+  {
+   "fact": "Draft genome of Yersinia pestis from victims buried at East Smithfield, London, a burial ground set up in late 1348 or early 1349; 30-fold average coverage",
+   "source": "Bos et al. 2011"
+  },
+  {
+   "fact": "Piacenza to Caffa (Feodosia) about 2,000 km; Kara-Djigach to Caffa about 3,100 km in a straight line",
+   "source": "Calculated from coordinates 45.05N 9.70E, 45.03N 35.38E, 42.8N 74.7E"
+  },
+  {
+   "fact": "Green and Fancy accept that the 1338-9 deaths at Kara-Djigach were plague, reject the claim that its strain was ancestral to the Big Bang, and argue the lineage had split perhaps a century before 1347/8; 'no Y. pestis genomes from the thirteenth century have yet been retrieved'",
+   "source": "Green and Fancy 2024, doi:10.1017/mdh.2024.29"
+  },
+  {
+   "fact": "The Sanmaq stone is dated 1649 in the Seleucid era, which began in 312/311 BCE; 1649 minus 311 gives 1337/8",
+   "source": "Spyrou et al. 2022, Fig. 1d and Supplementary Information 1"
+  },
+  {
+   "fact": "Claimed selection on immune genes, including ERAP2, from 206 ancient DNA extracts in London and Denmark; reanalysis titled 'Insufficient evidence for natural selection associated with the Black Death'",
+   "source": "Klunk et al. 2022; Barton et al. 2025 (preprint 2023)"
+  }
+ ],
+ "names": [
+  {
+   "name": "Sanmaq",
+   "say": "SAN-mak"
+  },
+  {
+   "name": "Caffa",
+   "say": "KAF-uh"
+  },
+  {
+   "name": "Gabriele de' Mussi",
+   "say": "gab-ree-EL-ay day MOO-see"
+  },
+  {
+   "name": "Piacenza",
+   "say": "pya-CHEN-tsa"
+  },
+  {
+   "name": "Yersinia pestis",
+   "say": "yer-SIN-ee-uh PES-tis"
+  },
+  {
+   "name": "Issyk-Kul",
+   "say": "ISS-ik KOOL"
+  },
+  {
+   "name": "Qiz Terim",
+   "say": "KIZ teh-RIM"
+  },
+  {
+   "name": "Qutluq",
+   "say": "KOOT-look"
+  },
+  {
+   "name": "Mengu Qalqa",
+   "say": "MEN-goo KAL-ka"
+  },
+  {
+   "name": "Tian Shan",
+   "say": "tyen SHAN"
+  },
+  {
+   "name": "Nahyan Fancy",
+   "say": "nah-YAHN FAN-see"
+  },
+  {
+   "name": "Slavin",
+   "say": "SLAV-in"
+  },
+  {
+   "name": "Spyrou",
+   "say": "SPEE-roo"
+  },
+  {
+   "name": "Krause",
+   "say": "KROW-zuh, row as in how"
+  },
+  {
+   "name": "Pyrenees",
+   "say": "PIRR-uh-neez"
+  }
+ ],
+ "say_as": {
+  "Qutluq": "Kutluk",
+  "Qiz": "Kiz",
+  "Qalqa": "Kalka",
+  "Sanmaq": "Sanmak",
+  "Caffa": "Kaffa"
+ },
+ "pictures": [
+  "Nestorian gravestone Issyk Kul Syriac inscription",
+  "Burana Tower Kyrgyzstan",
+  "Chuy Valley Kyrgyzstan mountains",
+  "Genoese fortress Feodosia Caffa",
+  "Yersinia pestis micrograph",
+  "Marmota baibacina Tian Shan",
+  "Piacenza medieval city",
+  "East Smithfield Royal Mint London plague cemetery",
+  "Issyk-Kul lake",
+  "Triumph of Death Palermo fresco",
+  "Trebuchet reconstruction"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Did a catapult start the Black Death?"
+  },
+  {
+   "chapter": 2,
+   "question": "Did it really kill half of Europe?"
+  },
+  {
+   "chapter": 3,
+   "question": "How do you read a 670-year-old germ?"
+  },
+  {
+   "chapter": 4,
+   "question": "Why were there 17 times too many graves?"
+  },
+  {
+   "chapter": 5,
+   "question": "Who carried the first Black Death germ?"
+  }
+ ],
+ "words": 1476
+}

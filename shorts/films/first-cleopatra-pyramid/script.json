@@ -1,0 +1,70 @@
+{
+ "id": "first-cleopatra-pyramid",
+ "code": "22.13",
+ "series": "Which Came First?",
+ "engine": "engine-quiz",
+ "title": "Cleopatra Is Closer to the Moon Landing",
+ "hook": "Pyramid or Moon: which is nearer to her?",
+ "claim": "Did Cleopatra live closer in time to the Moon landing than to the building of the Great Pyramid?",
+ "verdict": "Established",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Cleopatra, queen of Egypt. Was she closer in time to the building of the Great Pyramid, or to the first Moon landing?"
+  },
+  {
+   "say": "Think about it. Pharaohs, pyramids, Cleopatra: one long ancient world. And then a rocket, in {1969|nineteen sixty-nine}."
+  },
+  {
+   "say": "Is it A, the pyramid? Or B, the Moon?"
+  },
+  {
+   "say": "Three. Two. One."
+  },
+  {
+   "say": "B. The Moon. By about {500|five hundred} years."
+  },
+  {
+   "say": "The Great Pyramid was finished around {2560|twenty-five sixty} BCE. Cleopatra was born in {69|sixty-nine} BCE. That is a gap of about {2,500|two and a half thousand} years."
+  },
+  {
+   "say": "She died in {30|thirty} BCE. From there to Apollo {11|eleven}, in {1969|nineteen sixty-nine}: about {2,000|two thousand} years."
+  },
+  {
+   "say": "So the pyramid was older to Cleopatra than Cleopatra is to us. To her, it was already ancient history."
+  },
+  {
+   "say": "Closer to the Moon than to the pyramid? Established. It is simple arithmetic, and it still feels wrong."
+  },
+  {
+   "say": "Egypt lasted so long that its last queen looked back on her own antiquity. Which fact about time bends your brain like this one? Tell us."
+  }
+ ],
+ "caption": "Cleopatra was born in 69 BCE. The Great Pyramid was already about 2,500 years old, and the Moon landing was only about 2,000 years away. The pyramid was older to her than she is to us. Which fact about time bends your brain like this one?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Cleopatra #GreatPyramid #MoonLanding #WhichCameFirst #WeighItYourself",
+ "sources": "World History Encyclopedia, Cleopatra VII and Great Pyramid of Giza · NASA, Apollo 11",
+ "checks": [
+  {
+   "claim": "Cleopatra VII was born in 69 BCE, died in 30 BCE, and was the last ruler of Egypt before Rome annexed it",
+   "source": "https://www.worldhistory.org/Cleopatra_VII/",
+   "quote": "Born 69 BCE, died 30 BCE. She ruled 51-30 BCE / the last ruler of Egypt before it was annexed as a province of Rome"
+  },
+  {
+   "claim": "The Great Pyramid was built in the reign of Khufu (2589 to 2566 BCE), dated about 2560 BCE",
+   "source": "https://www.worldhistory.org/Great_Pyramid_of_Giza/",
+   "quote": "built over a twenty-year period during the reign of the king Khufu (2589-2566 BCE, also known as Cheops) / c. 2560 BCE"
+  },
+  {
+   "claim": "Apollo 11 landed on the Moon on 20 July 1969; Neil Armstrong was the first person to step onto it",
+   "source": "https://www.nasa.gov/mission/apollo-11/",
+   "quote": "July 20, 1969: One Giant Leap For Mankind / the first human to set foot on the Moon"
+  },
+  {
+   "claim": "Arithmetic from those dates: 2560 BCE to 69 BCE is 2,491 years; 30 BCE to 1969 CE is 1,998 years; 69 BCE to 2026 CE is 2,094 years",
+   "source": "https://www.worldhistory.org/Cleopatra_VII/",
+   "quote": "Born 69 BCE, died 30 BCE (no year zero between 1 BCE and 1 CE, so one year is taken off each span that crosses it)"
+  }
+ ],
+ "ask": "Which fact about time bends your brain like this one?"
+}

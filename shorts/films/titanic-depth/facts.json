@@ -1,0 +1,25 @@
+{
+ "checked": "2026-12-22",
+ "facts": [
+  {"claim": "The wreck lies at about 3,800 m", "source": "NOAA Ocean Exploration", "url": "https://oceanexplorer.noaa.gov/multimedia/daily-image/media/20210415.html", "quote": "the depth of the Titanic is 3,800 meters (12,467 feet)."},
+  {"claim": "About 3,800 m (second source)", "source": "Woods Hole Oceanographic Institution, 40th anniversary release", "url": "https://www.whoi.edu/press-room/news-release/titanic-40th/", "quote": "about 12,500 feet (3,800 meters) beneath the surface of the North Atlantic"},
+  {"claim": "Sank on 15 April 1912", "source": "NOAA Ocean Exploration", "url": "https://oceanexplorer.noaa.gov/multimedia/daily-image/media/20210415.html", "quote": "The page says the ship sank on April 15, 1912, after striking an iceberg (as summarised by the fetch tool)"},
+  {"claim": "About 400 nautical miles off Newfoundland", "source": "NPR, 20 May 2023", "url": "https://www.npr.org/2023/05/20/1177056829/titanic-scan", "quote": "some 12,500 feet underwater and 400 nautical miles off the coast of Newfoundland, Canada."},
+  {"claim": "Found on 1 September 1985, just after 1 a.m.; 73 years after 1912", "source": "Woods Hole Oceanographic Institution", "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/ocean-human-lives/underwater-archaeology/rms-titanic/1985-discovery-of-rms-titanic/", "quote": "Just after 1:00 a.m. on September 1, 1985."},
+  {"claim": "Led by Robert Ballard (WHOI) and Jean-Louis Michel (IFREMER)", "source": "Woods Hole Oceanographic Institution", "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/ocean-human-lives/underwater-archaeology/rms-titanic/1985-discovery-of-rms-titanic/", "quote": "Team leaders Dr. Robert D. Ballard of WHOI and Jean Louis Michel of IFREMER."},
+  {"claim": "A towed camera called Argo; the first thing identified was a boiler", "source": "Woods Hole Oceanographic Institution", "url": "https://www.whoi.edu/know-your-ocean/ocean-topics/ocean-human-lives/underwater-archaeology/rms-titanic/1985-discovery-of-rms-titanic/", "quote": "the newly developed deep-towed sonar and video camera system Argo ... one of the Titanic's boilers was identified, confirming the wreck had been found."},
+  {"claim": "Ballard was on a secret US Navy mission surveying two sunken nuclear submarines (Thresher and Scorpion)", "source": "National Geographic", "url": "https://www.nationalgeographic.com/history/article/titanic-nuclear-submarine-scorpion-thresher-ballard", "quote": "a secret United States Navy investigation of two wrecked nuclear submarines"},
+  {"claim": "He had 12 days left over", "source": "National Geographic", "url": "https://www.nationalgeographic.com/history/article/titanic-nuclear-submarine-scorpion-thresher-ballard", "quote": "With just 12 days left over in his mission, Ballard began searching for the Titanic,"},
+  {"claim": "He looked for the debris trail rather than the hull", "source": "National Geographic", "url": "https://www.nationalgeographic.com/history/article/titanic-nuclear-submarine-scorpion-thresher-ballard", "quote": "He speculated that the ship had broken in half and left a debris trail as it sank."},
+  {"claim": "In summer 2022 the whole wreck was scanned from more than 715,000 images (Magellan, with Atlantic Productions)", "source": "NPR, 20 May 2023", "url": "https://www.npr.org/2023/05/20/1177056829/titanic-scan", "quote": "more than 715,000 still images and 4k video footage ... Flash forward to the summer of 2022. Scientists spent six weeks capturing scans of the site."},
+  {"claim": "In 2024 part of the bow railing (port side) was found to have fallen off", "source": "NPR, 2 September 2024, quoting RMS Titanic Inc.", "url": "https://www.npr.org/2024/09/02/nx-s1-5097403/titanic-dive-reveal-photo-research-discovery-statue", "quote": "We discovered when we reached the wreck last month that the port side railing has fallen off."},
+  {"claim": "Eiffel Tower is 330 m (1,083 ft), so 3,800 m is about 11.5 towers: 'more than 11'", "source": "Eiffel Tower official site, key figures", "url": "https://www.toureiffel.paris/en/the-monument/key-figures", "quote": "Main figures: current height 1,083 feet"},
+  {"claim": "Wreck coordinates 41 43 32 N, 49 56 49 W; bow and stern about 600 m apart (data only, not spoken)", "source": "Wikipedia, Wreck of the Titanic (overview cross-check)", "url": "https://en.wikipedia.org/wiki/Titanic_wreck", "quote": "It lies in two main pieces about 2,000 feet (600 m) apart."}
+ ],
+ "unsure": [
+  "How long the wreck will last: published guesses range from the 2030s to decades more, so the script says nobody can say.",
+  "The 2024 expedition month is not stated on the page read; the script says only 'two years later' (2022 to 2024).",
+  "Rust-eating bacteria (Halomonas titanicae) left out of the narration: only seen on the overview page, not on a primary page."
+ ],
+ "overlap": "none: no Titanic film in the catalogue. Sister films in this batch: bismarck-titanic (18.61, which is deeper) and titanic-radio (18.86, the salvage debate); this one owns the depth, the 1985 find and the decay."
+}

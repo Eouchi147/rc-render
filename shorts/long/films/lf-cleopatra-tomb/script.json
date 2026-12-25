@@ -1,0 +1,490 @@
+{
+ "id": "lf-cleopatra-tomb",
+ "code": "25.04",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-long",
+ "title": "Where Is Cleopatra's Tomb?",
+ "yt_title": "Where Is Cleopatra's Tomb? Two Rival Answers, Weighed",
+ "hook": "How do you lose Cleopatra?",
+ "claim": "Was Cleopatra buried in Alexandria's royal quarter, now partly under the harbour, or at the temple of Taposiris Magna?",
+ "verdict": "Awaiting discovery",
+ "narrator": "d",
+ "mood": "warm",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Cleopatra hauls her dying lover into her own tomb, by rope. It is August, {30|thirty} BCE. Rome is at the gates of Alexandria, and the doors of this building, once shut, cannot be opened again.",
+     "draw": "Dusk over ancient Alexandria. A tall, square, unfinished stone tomb, its top course missing. A man on a litter rises on ropes along its face towards a high opening where three women pull. The man is a dark silhouette, no wound shown. Small label: Alexandria, August 30 BCE."
+    },
+    {
+     "say": "Days later she is dead too, and the two of them are buried together. Then the most famous grave in the world does something odd. It vanishes.",
+     "draw": "Same tomb, night. Two lamps burn side by side at its foot, quietly. On 'vanishes' the stone blocks dissolve from the top down until only a dashed outline of the building is left."
+    },
+    {
+     "say": "No wall, no coffin, no name on a stone. How do you lose Cleopatra?",
+     "draw": "The dashed outline alone on dark ground; one gold question mark pops where the door was."
+    },
+    {
+     "say": "Where is Cleopatra's tomb? Two rival answers, one drowned, one buried, and exactly what has been found at each.",
+     "draw": "Title card over a simple coast map: Alexandria pinned at right (31.21 N, 29.90 E), Taposiris Magna pinned at left (30.95 N, 29.52 E), a dashed line between them."
+    }
+   ]
+  },
+  {
+   "title": "The tomb with no roof",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Cleopatra built her own tomb, and ancient writers tell us where to look. Plutarch calls it lofty and beautiful. He says it stood near a temple of Isis, the Egyptian goddess she modelled herself on.",
+     "draw": "A papyrus roll opens at left with the name Plutarch. At right a tall tomb draws itself beside a small Egyptian temple with the throne-shaped sign of Isis over its door."
+    },
+    {
+     "say": "Cassius Dio adds the address. She was building it, he writes, in the royal grounds. That means the palace quarter of Alexandria, down by the harbour.",
+     "draw": "Plan of ancient Alexandria: the grid, the Pharos island, the eastern harbour. The palace quarter along the harbour's east side fills with gold. A second roll, Cassius Dio, points to it."
+    },
+    {
+     "say": "Dio also gives us a builder's detail. The top was not finished, and ropes were hanging there to lift the stone blocks. So the last journey of Mark Antony, who had once ruled half the Roman world, was made by builder's hoist.",
+     "draw": "Cross-section of the tomb: ground-floor doors shut and barred, an open top edge, a simple hoist with ropes. A stone block swings on one rope, then the rope holds a litter instead."
+    },
+    {
+     "say": "Neither man saw it. Plutarch wrote more than a century later, and Dio more than two. But Plutarch says he used an account by Olympus, the queen's own doctor. Second hand, from a very good first hand.",
+     "draw": "Timeline: 30 BCE (tomb), about 100 to 120 CE (Plutarch), early 200s CE (Dio). A dotted line runs from a small figure tagged 'Olympus, her doctor' at 30 BCE up to Plutarch."
+    },
+    {
+     "say": "A third writer, Suetonius, tells us how it ended. Octavian, the winner, let them share one tomb, with honour, and ordered the unfinished building to be completed. So in the year she died, Rome knew exactly where she was.",
+     "draw": "The missing top courses of the tomb slide into place, block by block, under a small Roman standard. Label: 'finished by order of Octavian'."
+    },
+    {
+     "say": "Then Octavian went sightseeing. He viewed the body of Alexander the Great, and was offered Cleopatra's royal ancestors as well. No thanks. I wished to see a king, he said, not corpses.",
+     "draw": "A figure in Roman dress stands before a glowing glass or gold coffin in silhouette, head bowed. Behind him a long row of plain doorways; he waves them away."
+    },
+    {
+     "say": "Rude, but useful. It places a whole royal dynasty in this city, with Alexander. And not one of those tombs has been identified. We haven't lost a grave. We've lost a royal cemetery.",
+     "draw": "Row of tomb doorways labelled Alexander, Ptolemy I and so on to Cleopatra VII; each one turns into a dashed outline, one after another, until the row is empty. Counter: tombs identified, 0."
+    },
+    {
+     "say": "So where does a royal cemetery go? In Alexandria, you have to look down. And then you have to hold your breath.",
+     "draw": "The palace quarter in side view; the water line rises slowly over it until the camera is under water."
+    }
+   ]
+  },
+  {
+   "title": "The palace under the harbour",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Alexandria's eastern harbour looks like any city bay, with fishing boats and a noisy road. A few metres under the boats lies a royal quarter.",
+     "draw": "Split view: modern skyline and boats above the water line, dark blocks, columns and paving below it. Depth marker: 'about 6 metres' beside the ruins."
+    },
+    {
+     "say": "In the {1990s|nineteen nineties}, the French explorer Franck Goddio and his team began to map it, first with instruments, then with divers. Out of the murk came quays, paved ground, fallen columns, sphinxes. A whole lost shoreline.",
+     "draw": "Sonar-style sweep crosses the harbour plan and leaves outlines behind it: a sunken headland, quays, an island. Icons pop: a column drum, a paved floor, a sphinx."
+    },
+    {
+     "say": "One piece was an island. Ancient visitors called it Antirhodos, and wrote that it had a royal palace and its own little harbour. There it was, on the sea floor.",
+     "draw": "Map of the eastern harbour with the sunken island of Antirhodos glowing in its middle, a T-shaped island with a small harbour. Label: Antirhodos."
+    },
+    {
+     "say": "How does a palace become a reef? Stand on wet sand and it holds you. Wiggle your feet, and you sink. Much of this shore rests on soft ground. For centuries earthquakes shook it, while the sea crept up. The great wave of {365|three sixty-five} CE was one blow in a long beating.",
+     "draw": "Left: two feet on wet sand, firm, then sinking as the sand jiggles. Right: cross-section of the harbour edge, buildings on soft sediment; three quake pulses drop them step by step below the water line. Tag: 365 CE."
+    },
+    {
+     "say": "Now the exciting part. On that island, the team uncovered a sanctuary linked to Cleopatra herself, who was worshipped as the new Isis. A temple of Isis, inside the royal grounds. Plutarch's clue and Dio's clue, on the same patch of seabed.",
+     "draw": "The two clue cards, 'near a temple of Isis' and 'in the royal grounds', slide across the map and land on Antirhodos, overlapping. The Isis sanctuary lights up."
+    },
+    {
+     "say": "And they are still finding things there. In {2025|twenty twenty-five}, the timbers of a pleasure barge about {35|thirty-five} metres long. In {2026|twenty twenty-six}, a bronze ring engraved with the great lighthouse. But the barge belongs to early Roman times. Right harbour, wrong half-century.",
+     "draw": "A wide flat-bottomed barge with a central cabin draws itself on the seabed, scale bar 35 metres. Then a small bronze ring with the Pharos lighthouse on its face. A stamp on the barge: 'early Roman, first century CE'; a small crown tagged 30 BCE stands apart to its left."
+    },
+    {
+     "say": "Nothing yet carries the words we need. An earthquake threw that sanctuary into the harbour within a century of her death. And there is a duller danger. Old Alexandria was a quarry for new Alexandria. Her tomb may be holding up somebody's cellar.",
+     "draw": "The sanctuary's columns topple into the water, tag: about 50s CE. Then blocks lift out of the dashed tomb outline and stack into the wall of a later cellar."
+    },
+    {
+     "say": "So the best address in the ancient world has nobody home. And that gap is where a lawyer walked in.",
+     "draw": "The outline of the tomb on the seabed, empty; a figure with a briefcase and a trowel appears at the map's left edge, on dry land."
+    }
+   ]
+  },
+  {
+   "title": "The lawyer's theory",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Kathleen Martinez was a criminal lawyer in the Dominican Republic. She read Cleopatra's last days like a case file, and asked a lawyer's question. What if the witnesses had been fooled?",
+     "draw": "A case file opens on a desk: a coin portrait of Cleopatra clipped to the first page, three names listed as witnesses: Plutarch, Dio, Suetonius. A pencil circles them."
+    },
+    {
+     "say": "Her theory is clever. Cleopatra presented herself as Isis, and Antony as Osiris, the murdered god whom Isis brings back. So don't look near a palace. Look for a temple of Isis and Osiris, somewhere Rome would not think to search.",
+     "draw": "Two profiles, Cleopatra and Antony, then behind each the outline of a god: Isis with the throne crown, Osiris with the tall crown. A dashed arrow leaves the city and runs west along the coast."
+    },
+    {
+     "say": "Her answer stands about {45|forty-five} kilometres to the west, on a ridge between the sea and an old lake. Taposiris Magna. Its name is often explained as the great tomb of Osiris.",
+     "draw": "Map of the coast from Alexandria to Taposiris Magna, 45 km scale line, Lake Mareotis behind the ridge. The big square temple enclosure rises on the ridge."
+    },
+    {
+     "say": "She has dug there since {2005|two thousand and five}, and the place keeps giving. A plaque naming Isis. A bust of a king. Hundreds of burials. And in {2021|twenty twenty-one}, a mummy with a golden tongue.",
+     "draw": "Finds pop one by one on a sand-coloured tray: an inscribed plaque, a small stone royal head, then a single small tongue-shaped piece of gold foil, shown alone with dignity, no remains drawn."
+    },
+    {
+     "say": "It is a slip of gold foil, placed in the mouth. The idea seems to be that you will need to speak well when you meet Osiris. Two thousand years later, that is still a lovely thing to do for somebody.",
+     "draw": "Close-up of the small gold foil tongue glowing. Behind it, faint, the judgement scene: a seated Osiris and an empty place before him."
+    },
+    {
+     "say": "And there are coins, many of them, with Cleopatra's own face. That dates the place to her world. It doesn't put her in it. Find a coin with a king on it in your sofa, and nobody starts digging for the king.",
+     "draw": "A pile of bronze coins, one turns to show Cleopatra's profile. Then a sofa, a coin between the cushions, and one small spade beside it with a red cross over it."
+    },
+    {
+     "say": "The former antiquities minister Zahi Hawass has raised a blunter objection: Egyptians did not bury people inside temples. But that is not airtight. Centuries earlier, some kings were buried inside temple walls, at Tanis and at Sais.",
+     "draw": "Plan of a temple enclosure with a red cross over a grave inside it. Then two pins on a Delta map, Tanis and Sais, each with a small tomb inside a temple wall; the red cross fades."
+    },
+    {
+     "say": "So the theory is alive. What it lacked was somewhere to hide a queen. Then the ground opened.",
+     "draw": "The temple in cross-section on its ridge. A crack of darkness opens far below it, and the camera starts to sink."
+    }
+   ]
+  },
+  {
+   "title": "A tunnel to the sea",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Under Taposiris Magna, about {13|thirteen} metres down, runs a tunnel cut through solid rock. Announced in {2022|twenty twenty-two}, it is two metres high and {1,305|thirteen hundred and five} metres long.",
+     "draw": "Cross-section: the temple on its ridge, a shaft down, a depth bar counting to 13 m, then a long straight tunnel drawing itself, counter running to 1,305 m. A standing person for scale, tunnel 2 m high."
+    },
+    {
+     "say": "That is a quarter of an hour's walk, part of it under water. The mission compared it to a wonder of Greek engineering: the tunnel of Eupalinos, on the island of Samos.",
+     "draw": "The tunnel in long section with part of it flooded blue. Below it, at the same scale, a second tunnel through a mountain on Samos, 1,036 m, labelled Eupalinos."
+    },
+    {
+     "say": "A secret passage under a temple, heading for the sea! You can see why people held their breath. But look at what the famous twin on Samos was for. It carried the town's drinking water.",
+     "draw": "The Samos tunnel fills with a running clay water pipe along its side, ending in a town fountain."
+    },
+    {
+     "say": "Early reports say this one carried water too, for thousands of people. A temple town on a dry ridge needs a drink before it needs a mystery. Secret tunnel makes a great headline. Plumbing makes a great civilisation.",
+     "draw": "The Taposiris tunnel: a blue line of water runs along its floor, up a shaft, into jars. Two headline cards on a balance: 'secret tunnel' and 'water supply'; the second sinks lower."
+    },
+    {
+     "say": "But here is the strongest card on that side. In {2012|twenty twelve}, a team of geophysicists published a scan of the ground below the temple. Between {25|twenty-five} and {45|forty-five} metres down, something resists their signal. It could be a cavity, they wrote. It could even be her tomb.",
+     "draw": "Section below the temple: signal waves sink through layers; a block between 25 m and 45 m depth stays pale and is outlined in dashed lilac with a question mark. Tag: published 2012."
+    },
+    {
+     "say": "Could be. Their three test drillings never got that deep, so nobody has touched it. A scan like that is a doctor saying, I'd like to take another look. It is not a diagnosis.",
+     "draw": "Three thin drill lines go down beside the dashed block and stop well above it. A small stethoscope icon rests on the surface."
+    },
+    {
+     "say": "Then a small marble face turned up, with a royal band in its hair. Martinez sees Cleopatra. The ministry said others see another royal woman. Zahi Hawass said it is Roman. One face, three opinions, no name. The lawyer needed a better witness. She called the man who found the Titanic.",
+     "draw": "A small white marble head on an open palm, turning slowly. Three speech tags pop around it: 'Cleopatra', 'another royal woman', 'Roman'. The name plate stays blank. Then the scene cools to blue: a survey ship, a sonar fan below."
+    }
+   ]
+  },
+  {
+   "title": "The port nobody wrote about",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Robert Ballard found the Titanic. For Kathleen Martinez, he scanned the sea off Taposiris Magna, with help from the Egyptian Navy. In {2025|twenty twenty-five} came the news. The seabed was not empty.",
+     "draw": "A survey ship tows a sonar over a dark sea floor off a low coast; the fan paints straight-edged shapes. Label: off Taposiris Magna, 2025."
+    },
+    {
+     "say": "About twelve metres down there were structures as tall as a house, a polished floor, columns, anchors, and storage jars of Cleopatra's age. Egypt's ministry announced a sunken port.",
+     "draw": "Diver's view: rows of blocky structures over 6 m tall, a smooth floor, a column base, an anchor, a cluster of amphorae; each lights up as it is named. Depth marker: about 12 m."
+    },
+    {
+     "say": "Now for a puzzle. The geographer Strabo lived in Alexandria a few years after Cleopatra died. Taposiris, he writes, is not on the sea. And the harbour archaeologists already knew here lies on the other side, on the lake, and it was dug long after her time.",
+     "draw": "A papyrus roll, Strabo, with the words 'not on the sea'. Then the ridge in plan: the known harbour basin on the lake side, tagged '2nd century CE', and the new shapes on the sea side, tagged 'announced 2025'."
+    },
+    {
+     "say": "So did Strabo miss a port? Did he only mean the temple? Or are some of those shapes not what they seem? We found no excavation report in print yet. A press release is where a discovery starts.",
+     "draw": "Three branching paths from the port outline, each with a small question mark. Then a stack: 'announcement', and two empty dashed steps above it, 'excavation report' and 'independent check'."
+    },
+    {
+     "say": "The Oxford professor Andrew Meadows puts the case against in one breath. Was she buried there? We have absolutely no ancient literary or documentary evidence to suggest so. A port shows that ships came. It doesn't tell us who was on board.",
+     "draw": "Night: a small torch procession in silhouette passes along the tunnel towards a waiting boat, drawn in dashed lilac as a claim. On the last line the boat stays, the figures fade."
+    },
+    {
+     "say": "And the fairest sentence in the whole search comes from Martinez herself. We have changed the history of the area so far, she said, even though we have not discovered the tomb of Cleopatra. Both halves of that hold up.",
+     "draw": "The quote sets itself in two halves on a balance, left 'we have changed the history of the area', right 'we have not discovered the tomb'. The beam stays level."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, put it all on the scales. Cleopatra and Antony shared one tomb, and Rome knew about it. Strong evidence. Three ancient writers say so, and none of them hints at a secret.",
+     "draw": "The balance. First weight, a pair of small lamps in one tomb, lands: 'one shared tomb', grade Strong evidence."
+    },
+    {
+     "say": "That tomb stood in Alexandria's royal quarter. Strong evidence, because of Dio's address. That it lies on the harbour floor today? Plausible. It could also be under modern streets, or taken apart.",
+     "draw": "Harbour plan with three possible spots glowing: seabed, under the city, scattered blocks. Grades set beside them: Strong evidence for the quarter, Plausible for the seabed."
+    },
+    {
+     "say": "Buried at Taposiris Magna instead? Open question. The temple, the tunnel and the coins are real. The link to her body is not there yet. And that anyone has already found her? Ruled out.",
+     "draw": "Taposiris temple with its tunnel in solid line, a dashed lilac line from it to a tomb outline that never closes. Then a red stamp over a fake headline 'Tomb found': Ruled out."
+    },
+    {
+     "say": "So, the verdict. Where is Cleopatra's tomb? Awaiting discovery.",
+     "draw": "Verdict card: Awaiting discovery, over the dashed outline of the tomb from the opening."
+    },
+    {
+     "say": "What would change our minds? Not a pretty face, and not another coin. Her name, carved on a tomb or a coffin, still in its place. Or the grave of any one of her royal ancestors. Find one Ptolemy, and the rest may be neighbours.",
+     "draw": "Magnifier passes over a head, a coin, both fade. Then a carved oval name ring with Cleopatra's name on a stone in a wall, and behind it a row of doorways lights up one by one."
+    },
+    {
+     "say": "A drill through that patch under the temple could move the scales too. So could a proper report on the port.",
+     "draw": "A drill line finally reaches the dashed block between 25 and 45 m; beside it a bound report drops onto the pan and the beam trembles."
+    },
+    {
+     "say": "So you have one permit and one season. Do you dive in the harbour at Alexandria, or dig at the temple in the west? Tell us which, and why. Weigh it yourself.",
+     "draw": "The opening map returns: two pins pulsing, a diver's mask at Alexandria, a trowel at Taposiris Magna, one permit card hovering between them."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "She shared one tomb with Antony",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "It stood in Alexandria's royal quarter",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "It lies under the harbour today",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "She was buried at Taposiris Magna",
+   "grade": "Open question"
+  },
+  {
+   "claim": "Someone has already found it",
+   "grade": "Ruled out"
+  }
+ ],
+ "comment_prompt": "You have one permit and one season: do you dive in the harbour at Alexandria, or dig at Taposiris Magna? Which, and why?",
+ "description": "Cleopatra and Mark Antony were buried together in Alexandria in 30 BCE, and the Romans knew where. Then the most famous grave in the ancient world vanished. This film weighs the two rival answers: the drowned royal quarter under Alexandria's eastern harbour, mapped by Franck Goddio's team, and the temple of Taposiris Magna, 45 kilometres to the west, where Kathleen Martinez has found coins of Cleopatra, a 1,305 metre tunnel and, in 2025, signs of a sunken port.\n\nWe keep what was found apart from what is hoped for: what Plutarch, Suetonius and Cassius Dio really say, what a 2012 ground scan reported and never drilled, and why no tomb of any Ptolemy has been identified yet. We found no published excavation report for the port when this film was made (December 2026).\n\nChapters\n{chapters}\n\nSources\nPlutarch, Life of Antony 74 to 86 (trans. B. Perrin, Loeb Classical Library)\nSuetonius, Life of Augustus 17 to 18\nCassius Dio, Roman History 51.8 to 51.16 (trans. E. Cary, Loeb Classical Library)\nStrabo, Geography 17.1.9 and 17.1.14\nAbbas et al. 2012, NRIAG Journal of Astronomy and Geophysics, doi:10.1016/j.nrjag.2012.11.001\nGoddio, The Iseum of the Royal Island of Antirhodos, Oxford Centre for Maritime Archaeology, 2025\nRobinson and Goddio, on the pleasure barge of Antirhodos, The Conversation, December 2025\nInstitut Européen d'Archéologie Sous-Marine, news of 7 October 2026 (ring with the lighthouse)\nBoussac and El Amouri 2010, The Lake Structures at Taposiris, in Lake Mareotis: Reconstructing the Past\nEgyptian Ministry of Tourism and Antiquities, announcements of November 2022, December 2024 and September 2025\nNational Geographic, 18 September 2025, and Live Science, September 2025 (interviews with Martinez, Meadows and others)\n\nWeigh it yourself: residualcontinuum.com",
+ "caption": "She was buried beside Mark Antony in 30 BCE, and Rome knew exactly where. Then the most famous grave in the world vanished. One answer lies under Alexandria's harbour, the other at a temple with a 1,305 metre tunnel. Verdict: Awaiting discovery. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Cleopatra #AncientEgypt #Archaeology #Alexandria #TaposirisMagna #WeighItYourself",
+ "sources": [
+  "Plutarch, Life of Antony 74 to 86 (trans. B. Perrin, Loeb)",
+  "Suetonius, Life of Augustus 17 to 18",
+  "Cassius Dio, Roman History 51.8 to 51.16 (trans. E. Cary, Loeb)",
+  "Strabo, Geography 17.1.9, 17.1.14 (trans. H. L. Jones, Loeb)",
+  "Abbas et al. 2012, NRIAG Journal of Astronomy and Geophysics, doi:10.1016/j.nrjag.2012.11.001",
+  "Goddio 2025, The Iseum of the Royal Island of Antirhodos, Oxford Centre for Maritime Archaeology",
+  "Robinson and Goddio 2025, The Conversation (pleasure barge of Antirhodos)",
+  "Boussac and El Amouri 2010, The Lake Structures at Taposiris, in Lake Mareotis: Reconstructing the Past, BAR",
+  "Egyptian Ministry of Tourism and Antiquities, announcements of 2022, 2024 and 2025",
+  "National Geographic, 18 September 2025",
+  "Live Science, September 2025 (interviews on the documentary Cleopatra's Final Secret)"
+ ],
+ "facts": [
+  {
+   "fact": "Cleopatra had a tomb and monument 'built surpassingly lofty and beautiful, which she had erected near the temple of Isis'",
+   "source": "Plutarch, Antony 74 (Perrin); text checked at lexundria.com"
+  },
+  {
+   "fact": "She was constructing her tomb 'in the royal grounds'; its doors 'once closed, could not be opened again'; the upper part next to the roof was not yet completed; Antony was hoisted by ropes hanging there to lift the stone blocks",
+   "source": "Cassius Dio 51.8 and 51.10 (Cary); text checked at penelope.uchicago.edu"
+  },
+  {
+   "fact": "Both 'were embalmed in the same fashion and buried in the same tomb'",
+   "source": "Cassius Dio 51.15"
+  },
+  {
+   "fact": "Octavian allowed them a joint burial with honour and ordered the mausoleum they had begun to be finished",
+   "source": "Suetonius, Augustus 17.4; checked at lexundria.com"
+  },
+  {
+   "fact": "Octavian viewed Alexander's body and declined to see the Ptolemies: 'I wished to see a king, not corpses'",
+   "source": "Cassius Dio 51.16.5; also Suetonius, Augustus 18"
+  },
+  {
+   "fact": "Plutarch cites a published account by Olympus, Cleopatra's physician",
+   "source": "Plutarch, Antony 82 (cited from the known text, page not re-opened)"
+  },
+  {
+   "fact": "Antirhodos had a royal palace and a small harbour",
+   "source": "Strabo 17.1.9 (cited from the known text)"
+  },
+  {
+   "fact": "The sanctuary on Antirhodos is linked to the personal cult of Ptolemy XII and Cleopatra VII, Nea Isis; excavated since 1996; destroyed by an earthquake in the mid-50s CE",
+   "source": "Goddio, Iseum summary (franckgoddio.org) and Hilti Foundation 2025 review"
+  },
+  {
+   "fact": "Pleasure barge, about 35 m by 7 m, announced December 2025; graffiti of the first half of the first century CE; found near the Isis temple. Robinson and Goddio give the preserved timbers as about 28 m long",
+   "source": "Hilti Foundation 2025; Robinson and Goddio, The Conversation / Divernet, 24 December 2025"
+  },
+  {
+   "fact": "Bronze ring-signet with the lighthouse of Alexandria, from the palace on Antirhodos, announced 7 October 2026, 'the first of its kind known to exist'",
+   "source": "franckgoddio.org newsletter, 7 October 2026"
+  },
+  {
+   "fact": "Royal quarter lies about 5 to 6 m under water",
+   "source": "National Geographic 2025 (about 20 feet)"
+  },
+  {
+   "fact": "Martinez, a former criminal lawyer from the Dominican Republic, has dug at Taposiris Magna since October 2005; the plaque names Isis; hundreds of human remains",
+   "source": "National Geographic, 18 September 2025"
+  },
+  {
+   "fact": "Gold foil tongue amulet found in one mummy among 16 burials, announced by the ministry in early 2021",
+   "source": "Smithsonian Magazine, February 2021, from the ministry statement"
+  },
+  {
+   "fact": "Tunnel: 1,305 m long, 2 m high, 13 m deep (Live Science gives about 20 m), partly under water; compared to the Tunnel of Eupalinos on Samos (1,036 m); reported to have carried water for thousands of people",
+   "source": "Heritage Daily and ScienceAlert, November 2022; Live Science, November 2022"
+  },
+  {
+   "fact": "VLF-EM survey: a highly resistive zone 25 to 45 m under the Osiris temple which the authors say could be the tomb of Cleopatra and Antony; three boreholes did not reach it",
+   "source": "Abbas et al. 2012, doi:10.1016/j.nrjag.2012.11.001"
+  },
+  {
+   "fact": "White marble head announced December 2024 with 337 coins; Hawass: 'It is not Cleopatra at all; it is Roman'; the ministry said other archaeologists see another royal woman or princess",
+   "source": "Live Science, December 2024; Smithsonian Magazine, 8 January 2025"
+  },
+  {
+   "fact": "Port announced 18 September 2025: structures over 6 m high, polished floor, columns, anchors, amphorae; about 12 m (40 feet) down",
+   "source": "National Geographic; Archaeology Magazine (archaeologymag.com), September 2025"
+  },
+  {
+   "fact": "Strabo: 'and then to Taposeiris, not on the sea, which holds a great public festival'",
+   "source": "Strabo 17.1.14; checked at penelope.uchicago.edu"
+  },
+  {
+   "fact": "The known closed harbour of Taposiris is on Lake Mareotis; its channel was dug in the first half of the second century CE",
+   "source": "Boussac and El Amouri 2010"
+  },
+  {
+   "fact": "Meadows: 'Was she buried there? We have absolutely no ancient literary or documentary evidence to suggest so.'",
+   "source": "Live Science, September 2025"
+  },
+  {
+   "fact": "Martinez: 'We have changed the history of the area so far, even though we have not discovered the tomb of Cleopatra.'",
+   "source": "National Geographic, 18 September 2025"
+  },
+  {
+   "fact": "Kings buried inside temple precincts: the royal tombs of Tanis, and the Saite kings at Sais",
+   "source": "Herodotus 2.169 for Sais; the Tanis necropolis lies inside the Amun precinct"
+  }
+ ],
+ "names": [
+  {
+   "name": "Taposiris Magna",
+   "say": "tap-oh-SY-ris MAG-na"
+  },
+  {
+   "name": "Plutarch",
+   "say": "PLOO-tark"
+  },
+  {
+   "name": "Suetonius",
+   "say": "swee-TOH-nee-us"
+  },
+  {
+   "name": "Cassius Dio",
+   "say": "CASS-ee-us DEE-oh"
+  },
+  {
+   "name": "Octavian",
+   "say": "ok-TAY-vee-an"
+  },
+  {
+   "name": "Antirhodos",
+   "say": "an-tee-ROH-doss"
+  },
+  {
+   "name": "Franck Goddio",
+   "say": "frank GOD-ee-oh"
+  },
+  {
+   "name": "Martinez",
+   "say": "mar-TEE-ness"
+  },
+  {
+   "name": "Eupalinos",
+   "say": "yoo-pa-LEE-noss"
+  },
+  {
+   "name": "Samos",
+   "say": "SAH-moss"
+  },
+  {
+   "name": "Zahi Hawass",
+   "say": "ZAH-hee ha-WAHSS"
+  },
+  {
+   "name": "Osiris",
+   "say": "oh-SY-ris"
+  },
+  {
+   "name": "Isis",
+   "say": "EYE-sis"
+  },
+  {
+   "name": "Sais",
+   "say": "SAY-iss"
+  },
+  {
+   "name": "Tanis",
+   "say": "TAN-iss"
+  },
+  {
+   "name": "Ptolemy",
+   "say": "TOL-uh-mee"
+  }
+ ],
+ "say_as": {
+  "Antirhodos": "Anti-Rhodos",
+  "Sais": "Say-iss",
+  "Ptolemy": "Tolemy"
+ },
+ "pictures": [
+  "Taposiris Magna temple",
+  "Cleopatra VII coin",
+  "Berlin Cleopatra bust Altes Museum",
+  "Taposiris Magna lighthouse Abusir tower",
+  "Alexandria Eastern Harbour",
+  "Tunnel of Eupalinos Samos",
+  "Antirhodos underwater sphinx Alexandria",
+  "Cleopatra and Caesarion Dendera relief",
+  "Franck Goddio",
+  "Mark Antony bust",
+  "Augustus of Prima Porta"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "What did ancient writers say about Cleopatra's tomb?"
+  },
+  {
+   "chapter": 2,
+   "question": "Is Cleopatra's tomb under Alexandria's harbour?"
+  },
+  {
+   "chapter": 3,
+   "question": "Did Cleopatra trick Rome about her grave?"
+  },
+  {
+   "chapter": 4,
+   "question": "Where does this 1,305 metre tunnel lead?"
+  },
+  {
+   "chapter": 5,
+   "question": "Did a sunken port hide Cleopatra's last journey?"
+  }
+ ],
+ "words": 1634
+}

@@ -1,0 +1,44 @@
+{
+ "id": "pyramid-north",
+ "code": "21.93",
+ "series": "Night Shift",
+ "engine": "engine-sky",
+ "title": "How Did the Pyramid Builders Find North?",
+ "hook": "No compass. Almost no error.",
+ "claim": "How did the builders of the Great Pyramid find true north?",
+ "verdict": "Open question",
+ "narrator": "a",
+ "mood": "warm",
+ "beats": [
+  {
+   "say": "The Great Pyramid faces true north to within a fifteenth of a degree. And we don't know how they did it."
+  },
+  {
+   "say": "This is Giza, about {4,500|four thousand five hundred} years ago. No compass. And no bright star marking north."
+  },
+  {
+   "say": "The error is about an eighth of a full Moon's width."
+  },
+  {
+   "say": "One idea: a weight on a string. Two stars, {Kochab|Koh-kab} and {Mizar|My-zar}, circle the pole. When both touch the string, it points north."
+  },
+  {
+   "say": "In {2000|the year two thousand}, Kate Spence used that to date the pyramid. Others said another pair of stars fits better."
+  },
+  {
+   "say": "Another idea: the Sun. At the equinox, the tip of a rod's shadow draws a nearly straight line, west to east."
+  },
+  {
+   "say": "In {2016|twenty sixteen}, Glen Dash tried it at home in Connecticut. He was off by about an eighth of a degree, leaning the same way as the pyramid."
+  },
+  {
+   "say": "So, how did they find north? Open question. No plans have been found."
+  },
+  {
+   "say": "The stars have shifted since. The pyramid still faces north."
+  }
+ ],
+ "caption": "The Great Pyramid faces true north with an error of about a fifteenth of a degree, and its builders had no compass. One idea uses two stars and a string. Another uses the Sun and a stick, and it was tested at a house in Connecticut. Which would you trust to line up a pyramid: the stars or the shadow?\n\nVerdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#GreatPyramid #Giza #AncientEgypt #Astronomy #WeighItYourself",
+ "sources": "Spence 2000, Nature 408 (doi:10.1038/35042510) · Rawlins & Pickering 2001, Nature 412 (doi:10.1038/35089138) · Dash 2017, Journal of Ancient Egyptian Architecture 2"
+}

@@ -1,0 +1,89 @@
+{
+ "id": "caral",
+ "code": "18.57",
+ "series": "Pick One",
+ "format": "VS",
+ "engine": "engine-lw",
+ "title": "Which Is Older: The Great Pyramid or a City in Peru?",
+ "hook": "Egypt or Peru? Pick now.",
+ "claim": "Is Caral in Peru older than the Great Pyramid of Giza?",
+ "verdict": "Plausible",
+ "narrator": "a",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Which is older: the Great Pyramid of Giza, or Caral, a desert city in Peru? Pick now."
+  },
+  {
+   "say": "The Great Pyramid. A tomb for King Khufu, and for more than three thousand years the tallest thing people had ever built."
+  },
+  {
+   "say": "Caral. Six big platform mounds in a dry valley north of Lima. The largest is {18|eighteen} metres tall, on a base nearly as big as four football fields."
+  },
+  {
+   "say": "Locked in? Three. Two. One."
+  },
+  {
+   "say": "Caral, by a whisker. Its oldest date in the first study: about {2627|twenty-six twenty-seven} BCE. The Great Pyramid: about {2560|twenty-five sixty} BCE."
+  },
+  {
+   "say": "How do we know? Bags. Caral's builders carried stones in bags of woven reeds, and left the bags in the walls. Reeds can be radiocarbon dated."
+  },
+  {
+   "say": "So is Caral really older? Plausible. The dates are so close that new ones could flip it."
+  },
+  {
+   "say": "Two peoples, an ocean apart, building big at the same moment. Peru's left {32|thirty-two} bone flutes. Did you get it? Be honest."
+  }
+ ],
+ "shots": [
+  "HOOK, split screen thumbnail: left the Great Pyramid against a hot sky, letter A 'EGYPT'; right a stepped, flat-topped stone platform with a sunken circular plaza in front, letter B 'PERU'. Text 'Egypt or Peru? Pick now.' Badge 'Pick One'.",
+  "Option A: the Great Pyramid of Khufu, camera at the foot, a person for scale; label 'Great Pyramid, Giza'. No date yet.",
+  "Option B: the main pyramid of Caral, wide, stepped, with a central stair and a round sunken plaza; height line '18 m'; four football pitches laid over its base. Locator map of Peru, pin 'Caral', Lima marked. No date yet.",
+  "Both cards, countdown ring on 'Three. Two. One.' Text 'Locked in?'",
+  "One timeline, two markers sliding in from the ends and stopping almost on top of each other: 'Caral 2627 BCE' just ahead of 'Great Pyramid about 2560 BCE'. Card B lights up.",
+  "THE STRIKING IMAGE: cross-section of a Caral platform wall: dozens of net bags of twisted reed, each full of stones, stacked like sandbags. One bag is lifted out, a fibre goes to a small chip '14C date'.",
+  "Verdict ladder: Plausible. Question: 'Is Caral older?' The two markers with blurred edges that overlap. Sub line: 'Too close to be sure.'",
+  "Night: the plaza at Caral with small fires, a flute of pelican bone in the foreground, counter to 32. Closing question card: 'Did you get it? Be honest.'"
+ ],
+ "geo": {
+  "lat": -10.893,
+  "lon": -77.52,
+  "label": "Caral",
+  "region": "Supe Valley, Peru"
+ },
+ "data": {
+  "options": [
+   {
+    "name": "Great Pyramid of Giza",
+    "value": 2560,
+    "unit": "BCE, about"
+   },
+   {
+    "name": "Caral",
+    "value": 2627,
+    "unit": "BCE, oldest date in the 2001 study"
+   }
+  ],
+  "winner": "Caral, narrowly",
+  "caral_range_bce": [
+   2627,
+   1977
+  ],
+  "mounds": 6,
+  "main_mound_height_m": 18,
+  "central_zone_ha": 65,
+  "km_from_sea": 23,
+  "flutes": 32,
+  "giza": {
+   "lat": 29.979,
+   "lon": 31.134
+  }
+ },
+ "caption": "Which is older: the Great Pyramid of Giza, or Caral, a city in Peru with six big mounds of its own? The reeds in its walls were dated to about 2627 BCE, just ahead of Egypt, though it is close. Did you get it? Be honest.\n\nVerdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Caral #Peru #Pyramids #Egypt #WeighItYourself",
+ "sources": "Shady, Haas & Creamer 2001, Science 292, 723 to 726 · Smithsonian Magazine, First City in the New World",
+ "say_as": {
+  "Caral": "Kah-rahl"
+ }
+}

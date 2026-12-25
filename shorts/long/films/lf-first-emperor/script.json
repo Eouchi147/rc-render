@@ -1,0 +1,510 @@
+{
+ "id": "lf-first-emperor",
+ "code": "25.21",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-long",
+ "title": "Why Won't China Open This Tomb?",
+ "yt_title": "Why Won't China Open the First Emperor's Tomb?",
+ "hook": "They know where he is. Nobody will look.",
+ "claim": "Is the First Emperor's tomb really filled with rivers of mercury, and why has nobody opened it?",
+ "verdict": "Plausible",
+ "narrator": "f",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "China knows exactly where its first emperor is buried. Nobody will open the door.",
+     "draw": "A grassy, flat-topped pyramid hill at dusk, wheat fields round it. The camera sinks through the turf and stops at a sealed gate drawn in pale line. The gate stays shut."
+    },
+    {
+     "say": "Outside stand about {8,000|eight thousand} clay soldiers. Inside, an ancient historian wrote, there are rivers of mercury. And above the hill, the air really does carry mercury.",
+     "draw": "Split build: ranks of clay soldiers multiply to 8,000 on the right; a silver river map glints in the sealed chamber; faint grey vapour lifts off the hill."
+    },
+    {
+     "say": "So ask what any child would ask. It's the most tempting door on Earth. Why doesn't somebody just look?",
+     "draw": "A small child's silhouette in front of the huge gate, one hand raised to knock."
+    },
+    {
+     "say": "Why won't China open the First Emperor's tomb? The answer is in a book, in the soil, and in four terrible minutes.",
+     "draw": "Title card: WHY WON'T CHINA OPEN THIS TOMB? Three small icons drawn in line under it: a bamboo-slip book, a soil core, a clock at four minutes."
+    }
+   ]
+  },
+  {
+   "title": "The missing army",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "In March {1974|nineteen seventy-four}, near the city of Xi'an, farmers are digging a well. Their tools hit baked clay. It isn't a pot. It's a person.",
+     "draw": "Cross-section of a well shaft going down through yellow loess, spades at the bottom, and the broken shoulder of a clay soldier appearing at the edge of the shaft. Label: Lintong, near Xi'an, March 1974 (34.38 N, 109.28 E)."
+    },
+    {
+     "say": "They've struck the edge of a buried pit more than two football pitches long. Inside, in battle order, stand life-size soldiers of fired clay.",
+     "draw": "Pull back from the well to a plan of Pit 1, 230 m by 62 m, with two football pitches laid end to end beside it for scale; eleven corridors fill with soldiers."
+    },
+    {
+     "say": "Three pits hold the army. Around two thousand soldiers have come out so far. The estimate for all the figures is about {8,000|eight thousand}. The rest are still down there, waiting in the dark.",
+     "draw": "Counter: 2,000 figures light up in colour, then 6,000 more appear as grey outlines still under the soil. Label the pits 1, 2 and 3."
+    },
+    {
+     "say": "A kilometre and a half to the west rises what they guard: a green hill about fifty metres high, made by hand. Under it lies Qin Shi Huang, who in {221|two twenty-one} BCE became the first ruler of a united China.",
+     "draw": "Map view: the pits at right, a line 1.5 km long running west to the mound. The mound shown in section, 50 m, beside a 16-storey building. Date label 221 BCE."
+    },
+    {
+     "say": "Work on the tomb began soon after he took the throne of his own kingdom, as a boy of thirteen. It went on for about {38|thirty-eight} years. He was already dead when it stopped.",
+     "draw": "Timeline: 246 BCE a boy king, 221 BCE emperor, 210 BCE his death, about 208 BCE work stops. The hill grows along the line."
+    },
+    {
+     "say": "We know much of this from one man: Sima Qian, court historian of the next dynasty, writing about a century after the burial. He describes the ceiling, the lamps, the treasure, even the traps.",
+     "draw": "An old scholar's hands writing vertical characters on bamboo slips by lamplight; four small drawings lift off the slips: a starry ceiling, a lamp, a treasure vessel, a crossbow."
+    },
+    {
+     "say": "What he never mentions is the army. The most famous thing about the place today, and not one word.",
+     "draw": "The bamboo text scrolls past; where the soldiers should be, a gap in the shape of a clay soldier."
+    },
+    {
+     "say": "So there are two ways to read him. Either he didn't know the tomb very well. Or he knew it, and what was inside was better.",
+     "draw": "Two doors side by side: one opens on a shrug (empty dark), the other leaks silver light."
+    }
+   ]
+  },
+  {
+   "title": "The tomb in the book",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Sima Qian's great history gives the First Emperor's tomb barely a paragraph. It may be the most exciting paragraph in archaeology.",
+     "draw": "A long bundle of bamboo slips unrolls; only a few slips glow. Label: Shiji, Records of the Grand Historian, about 100 BCE."
+    },
+    {
+     "say": "More than seven hundred thousand men were sent to work, he says. They dug down through three springs, and poured in copper for the outer coffin. They filled the vault with palaces, towers and officials in miniature, and with rare and precious things.",
+     "draw": "Cross-section: a shaft passes three blue water layers; molten copper lines a coffin space; tiny palaces and officials assemble round it. Label: what the text says."
+    },
+    {
+     "say": "Above, the heavens. Below, the earth, with the empire's rivers and its great sea made of mercury, set flowing by machinery. And lamps, burning the fat of a creature called the man-fish.",
+     "draw": "The chamber: a star map on the ceiling, a relief map of China on the floor, silver rivers creeping along the Yellow River and the Yangtze to an eastern sea, driven by a turning wheel. Lamps along the wall."
+    },
+    {
+     "say": "What was a man-fish? Guesses run from whales to giant salamanders, which tells you how sure the guessers are.",
+     "draw": "A whale and a giant salamander drawn side by side with a question mark and an equals sign between them, a lamp under each."
+    },
+    {
+     "say": "Then, the part every adventure film remembers. Craftsmen set up crossbows to shoot anyone who dug their way in. And once the emperor was in place, the gates came down, with the craftsmen still inside.",
+     "draw": "A row of loaded crossbows aimed down a dark passage; then a heavy gate drops, and the lamplight behind it goes out. Treat with restraint: silhouettes only."
+    },
+    {
+     "say": "The case for him is strong. He had the court's archives. And Qin crossbows were real: the soldiers' pits have given up a small arsenal of their bronze triggers, made to a startling standard.",
+     "draw": "A bronze crossbow trigger in exploded view, five parts, snapping together; then a grid of identical triggers."
+    },
+    {
+     "say": "But the bows were wood and the strings were not bronze. In the pits, they've rotted to stains in the soil. A trap may well have been set. Whether it could still fire is another matter.",
+     "draw": "A crossbow in the soil fades to a brown stain while the bronze trigger stays sharp."
+    },
+    {
+     "say": "And there's an awkward line in another chapter. There, a rebel general is accused of digging the First Emperor's tomb up, and helping himself.",
+     "draw": "A second bundle of slips; a torchlit silhouette with a spade approaches the hill. Label: an accusation, reported by Sima Qian."
+    },
+    {
+     "say": "One book. One sealed room. One possible burglary. What we need is a witness that can't exaggerate. Luckily, one has been sitting on top of the tomb all along.",
+     "draw": "The book, the sealed room and the spade line up; then the camera drops to a handful of plain soil on the hill."
+    }
+   ]
+  },
+  {
+   "title": "The hill that breathes",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "On the First Emperor's hill, in the early {1980s|nineteen eighties}, geochemists drill small holes and test the soil for mercury.",
+     "draw": "A grid of small boreholes spreads over the top of the mound; a soil core slides out of one."
+    },
+    {
+     "say": "Mercury is a metal that behaves badly. It's liquid at room temperature, and it slowly turns to vapour, like perfume in a bottle with a loose cap. If there's a lot of it below, a little should escape.",
+     "draw": "A perfume bottle with a loose cap, faint scent rising; the bottle morphs into the sealed chamber, wisps rising through the soil."
+    },
+    {
+     "say": "Ordinary soil nearby holds about thirty parts in a billion. Over the tomb, the average is about {205|two hundred and five}. In {2003|two thousand and three}, another team tests again. Same hill, same answer.",
+     "draw": "Two bars: 30 and 205 parts per billion. A heat map of the mound glows. A second survey, 2003, overlays and matches."
+    },
+    {
+     "say": "Then, in {2016|twenty sixteen}, scientists from China and Sweden park a truck near the mound and fire a laser through the air. Mercury atoms swallow one exact colour of ultraviolet. The more light goes missing, the more mercury is in the way.",
+     "draw": "A truck about 650 m from the mound sends a thin violet beam just over the slope; dots of mercury dim the beam as it passes."
+    },
+    {
+     "say": "Normal air there holds five to ten nanograms in a cubic metre. Near the tomb, they measure up to {27|twenty-seven}. Tiny amounts. But in the right place.",
+     "draw": "A cubic metre of air drawn as a glass cube with 5 to 10 dots, then a second cube with 27 dots over the mound. Label: billionths of a gram."
+    },
+    {
+     "say": "So how much is down there? One archaeologist put the ceiling at a hundred tonnes. The laser team, working back from the leak, got something like one. And one tonne of mercury is so heavy it would only half fill a bathtub.",
+     "draw": "Two volumes to scale: 100 tonnes as a 7 cubic metre block, 1 tonne as 74 litres of silver liquid in a bathtub."
+    },
+    {
+     "say": "Rivers, then? Some see China's great waterways in the pattern of the hot spots. Others say the chamber leaked long ago, and the pattern only shows where the leak went. And later pollution could blur the picture.",
+     "draw": "The mercury heat map with the outlines of the Yellow River and the Yangtze laid over it, loosely matching; then the same map with plain cracks instead."
+    },
+    {
+     "say": "Still, a man wrote mercury, and there is mercury. The book has passed its first test. So why not dig, and give it the second? Because of what happened to the soldiers.",
+     "draw": "A check mark drawn beside the mercury line of the bamboo text. Then a painted clay face turns toward us out of the dark."
+    }
+   ]
+  },
+  {
+   "title": "Four minutes",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Every soldier in the terracotta army was once painted. Pink faces, red cords, green coats, and a man-made purple, baked from copper and barium in a furnace.",
+     "draw": "A grey clay soldier fills with colour from the boots up: green coat, red cords, pink face, purple trousers. Real photograph of surviving pigment if available."
+    },
+    {
+     "say": "Under the paint went two thin coats of lacquer, the sap of a tree. Then came twenty-two centuries in damp earth, soaking, like a leaf at the bottom of a pond.",
+     "draw": "Magnified section: clay, two brown lacquer coats, a paint layer. Water fills the lacquer. A leaf at the bottom of a pond beside it."
+    },
+    {
+     "say": "Then somebody opens the pit, and dry air gets in. The lacquer shrinks, cracks and rolls up, taking the paint with it. It can begin in fifteen seconds. In four minutes, the colour can be gone.",
+     "draw": "The same section dries: the lacquer curls off like a pencil shaving with the paint on it. A clock runs from 0 to 15 seconds, then to 4:00."
+    },
+    {
+     "say": "Think about that. A face keeps its colour for twenty-two hundred years, and loses it before the kettle boils.",
+     "draw": "A painted clay face beside a kettle on a stove. As steam starts, the face has gone grey."
+    },
+    {
+     "say": "China had already learned this lesson once, and it was worse. In {1956|nineteen fifty-six}, near Beijing, archaeologists began to open Dingling, the tomb of the Wanli Emperor of the Ming dynasty. Nobody had robbed it. It was a triumph.",
+     "draw": "Map jump from Xi'an to Beijing. Cross-section of the marble vault at Dingling with its great stone doors opening. Date 1956."
+    },
+    {
+     "say": "Inside were some three thousand objects, with silks among them. There was no good way to keep them. Cloth that had waited three centuries spoiled in storage. And in the Cultural Revolution, the remains of the emperor and his two empresses were burned.",
+     "draw": "A bolt of bright silk loses colour and stiffens. Then a plain, respectful image: three empty places in the vault, a single light. No remains shown."
+    },
+    {
+     "say": "After that, China chose a rule. Dig when something is in danger. Don't open an emperor's tomb because you're curious.",
+     "draw": "Two scenes side by side: a rescue dig ahead of a road, going ahead; an intact imperial mound, a hand lowering a trowel."
+    },
+    {
+     "say": "Duan Qingbo, who led the digging around the First Emperor's tomb for ten years, gave the reason plainly. There's no mature technology yet to protect what's inside. The door isn't locked by a curse. It's locked by lacquer.",
+     "draw": "The sealed gate again. A thin curl of lacquer forms the shape of a padlock on it."
+    }
+   ]
+  },
+  {
+   "title": "What patience bought",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Bronze swords came out of the terracotta pits still bright, and for forty years they carried an astonishing claim.",
+     "draw": "A long bronze sword lifted from the soil, shining. Label: Pit 1."
+    },
+    {
+     "say": "There was chromium on the metal. Chromium coatings against rust are a modern invention. Had Qin smiths beaten us to it by two thousand years?",
+     "draw": "A sword surface zoomed to show chromium atoms; a chrome car bumper beside it with an equals sign and a question mark. Timeline 210 BCE and the twentieth century."
+    },
+    {
+     "say": "In {2019|twenty nineteen}, a team tested {464|four hundred and sixty-four} bronze pieces. Chromium turned up on {37|thirty-seven}. On the blades, none. It sat on the fittings that had touched lacquered wood, and the lacquer was full of it.",
+     "draw": "A grid of 464 small bronze pieces; 37 light up, all handles, fittings and triggers. Every blade stays dark. A lacquered scabbard bleeds a stain onto a fitting."
+    },
+    {
+     "say": "So the lost anti-rust secret was a stain. Good bronze and kind soil did the rest. Nobody needed another sword to work that out. They needed a better look at the ones they had.",
+     "draw": "The word CHROME fades to a smudge on a fitting; the drawer of swords stays closed while a scanner passes over it."
+    },
+    {
+     "say": "The same goes for the faces. Researchers built digital models and compared the soldiers' ears, because ears are almost as personal as fingerprints. They found variety from man to man, the way you would in a real crowd.",
+     "draw": "A grid of clay ears, each traced by a contour line; the lines laid over each other do not line up."
+    },
+    {
+     "say": "Now physicists have a gentle idea for the tomb itself. Muons are particles that rain down from the sky and pass through rock. Where there's a hollow, more get through. Count them, and a hill shows its insides, like a hand under an X-ray.",
+     "draw": "Muon tracks rain through the mound into detectors at its foot; the hollow chamber shows as a brighter patch. A hand under X-ray beside it."
+    },
+    {
+     "say": "In a {2022|twenty twenty-two} simulation, the method placed the buried chamber to within about seven per cent. It's only a computer model, so far.",
+     "draw": "Computer model of the mound: a true chamber outline and a reconstructed one slightly off, 7 per cent marked."
+    },
+    {
+     "say": "But it suggests something lovely. The first person to see inside the First Emperor's tomb may never have to set foot in it.",
+     "draw": "A visitor stands on the grass of the hill looking at a glowing outline on a tablet; below, the gate is still shut."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Let's weigh it. Established: a vast tomb made by hand, and an army that its own historian leaves out.",
+     "draw": "The scale. The mound and the pits settle on the established side."
+    },
+    {
+     "say": "Mercury under the hill? Strong evidence. Two surveys of the soil and one of the air, by different teams, point at the same spot.",
+     "draw": "Three rings, soil, soil and air, close on the same point of the mound."
+    },
+    {
+     "say": "Rivers of it, laid out like a map of China? Plausible. The metal fits the book. The shape, nobody has seen.",
+     "draw": "Silver river lines appear dotted, not solid, in the chamber."
+    },
+    {
+     "say": "Crossbows still ready to fire? Open question, though time is not on their side. And a two-thousand-year-old secret of chromium plating? Ruled out.",
+     "draw": "A crossbow with a dotted string; the chrome sword stamped RULED OUT."
+    },
+    {
+     "say": "So the headline, for the historian's rivers of mercury: Plausible. And the reason the door stays shut isn't fear. The people who know this tomb best don't yet know how to open it without losing what's inside.",
+     "draw": "Verdict chip: Rivers of mercury, Plausible. The gate, a hand resting on it, not pushing."
+    },
+    {
+     "say": "What would change our minds? A muon scan that shows the chamber, whole or collapsed. A sample of its air. And one day, mercury lying in channels, or lying in a puddle.",
+     "draw": "Three small panels build: a muon image, a hair-thin air probe, then two floors, one with silver channels, one with a silver puddle."
+    },
+    {
+     "say": "So here's the question. The door is in front of you. Beyond it are colours nobody has seen for {2,200|two thousand two hundred} years, and you may have four minutes. Do you open it? Weigh it yourself.",
+     "draw": "The child's silhouette from the cold open at the gate again, hand raised. A clock beside it reads 4:00 and does not start."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Mercury under the hill",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "Rivers of mercury inside",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "Crossbows still ready to fire",
+   "grade": "Open question"
+  },
+  {
+   "claim": "Ancient chromium plating on swords",
+   "grade": "Ruled out"
+  }
+ ],
+ "comment_prompt": "The door is in front of you. The colours inside may last four minutes. Do you open it, or do you wait?",
+ "description": "About 8,000 clay soldiers stand near a tomb that archaeologists have never opened. An ancient historian wrote that China's First Emperor lies inside with rivers of mercury and crossbows set to shoot intruders. The soil and the air above the hill really do carry mercury.\n\nSo why does nobody look? We weigh the book against the soil tests, follow the four minutes that cost the terracotta soldiers their colours, and meet the particles from space that may one day show us the chamber without a single spade.\n\nChapters\n{chapters}\n\nSources\nSima Qian, about 100 BCE, Records of the Grand Historian (Shiji), chapters 6 and 8\nZhao et al. 2020, Scientific Reports, doi:10.1038/s41598-020-67305-x\nMartinon-Torres et al. 2019, Scientific Reports, doi:10.1038/s41598-019-40613-7\nBevan et al. 2014, Journal of Archaeological Science\nSu et al. 2022, Acta Physica Sinica, doi:10.7498/aps.71.20211582\nBall, Flowing rivers of mercury, Chemistry World (interviews with Duan Qingbo and Zhang Yinglan)\nLarmer 2012, National Geographic, Terra-Cotta Warriors in Color\nVeazey 2004, Materials Performance (Blaensdorf and Langhals on the lacquer)",
+ "caption": "China knows exactly where its first emperor lies, and nobody will open the door. An old book says rivers of mercury, and the hill above really does breathe mercury. Verdict: Plausible. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#FirstEmperor #TerracottaArmy #QinShiHuang #China #Archaeology #WeighItYourself",
+ "sources": [
+  "Sima Qian, about 100 BCE, Records of the Grand Historian (Shiji), chapter 6 (the tomb) and chapter 8 (the accusation against Xiang Yu)",
+  "Zhao et al. 2020, Scientific Reports 10, doi:10.1038/s41598-020-67305-x",
+  "Martinon-Torres et al. 2019, Scientific Reports 9, doi:10.1038/s41598-019-40613-7",
+  "Bevan et al. 2014, Journal of Archaeological Science 49, doi:10.1016/j.jas.2014.05.014",
+  "Su, Liu, Wang and Cheng 2022, Acta Physica Sinica 71, doi:10.7498/aps.71.20211582",
+  "Ball, Chemistry World, Flowing rivers of mercury",
+  "Larmer 2012, National Geographic, June 2012",
+  "Veazey 2004, Materials Performance, April 2004, pages 16 to 19",
+  "China Daily 2022, 14 April 2022, on Dingling"
+ ],
+ "facts": [
+  {
+   "fact": "The Terracotta Army was found on 29 March 1974 by farmers digging a well in Lintong, east of Xi'an, about 1.5 km east of the tomb mound",
+   "source": "Emperor Qinshihuang's Mausoleum Site Museum; UNESCO World Heritage List, no. 441"
+  },
+  {
+   "fact": "Pit 1 is about 230 m by 62 m, with eleven corridors; more than two football pitches of 105 m in length",
+   "source": "Emperor Qinshihuang's Mausoleum Site Museum"
+  },
+  {
+   "fact": "Over 2,000 warriors excavated, several thousand more estimated to remain buried",
+   "source": "Martinon-Torres et al. 2019, Scientific Reports, doi:10.1038/s41598-019-40613-7"
+  },
+  {
+   "fact": "About 8,000 figures estimated in all",
+   "source": "Portal 2007, The First Emperor: China's Terracotta Army, British Museum Press; Chemistry World gives at least 8,000"
+  },
+  {
+   "fact": "The mound's present height is about 50 metres (other figures exist, 51 m and 76 m, depending on where it is measured from)",
+   "source": "Zhao et al. 2020, Scientific Reports, doi:10.1038/s41598-020-67305-x"
+  },
+  {
+   "fact": "Ying Zheng became king of Qin in 246 BCE aged about thirteen, emperor in 221 BCE, and died in 210 BCE",
+   "source": "Sima Qian, Records of the Grand Historian (Shiji), chapter 6"
+  },
+  {
+   "fact": "Work went on for about 38 years, from about 246 to about 208 BCE",
+   "source": "Shiji 6; the approved short emperor-mercury gives 38 years"
+  },
+  {
+   "fact": "Sima Qian does not mention the terracotta army",
+   "source": "Shiji 6; Portal 2007, page 17"
+  },
+  {
+   "fact": "More than 700,000 men sent to work on the tomb (a figure nobody can check, probably rounded)",
+   "source": "Sima Qian, Records of the Grand Historian (Shiji), chapter 6"
+  },
+  {
+   "fact": "Three springs, copper for the outer coffin, palaces, towers and officials, rare and precious things, mercury for the rivers and the great sea set flowing by machinery, heavens above and earth below, man-fish fat for lamps, crossbows made by craftsmen, craftsmen sealed inside",
+   "source": "Sima Qian, Records of the Grand Historian (Shiji), chapter 6"
+  },
+  {
+   "fact": "In Shiji chapter 8, Liu Bang accuses Xiang Yu of having dug up the First Emperor's tomb and taken its goods",
+   "source": "Sima Qian, Shiji, chapter 8 (Annals of Gaozu)"
+  },
+  {
+   "fact": "Crossbow trigger mechanisms are among more than 40,000 bronze weapon items recovered from the pits; wooden bows have decayed",
+   "source": "Martinon-Torres et al. 2019, Scientific Reports, doi:10.1038/s41598-019-40613-7"
+  },
+  {
+   "fact": "First mercury survey of the soil, early 1980s, over about 12,000 square metres; surroundings average about 30 parts per billion",
+   "source": "Ball, Flowing rivers of mercury, Chemistry World (interviews with Duan Qingbo and Zhang Yinglan)"
+  },
+  {
+   "fact": "Earlier soil study over the tomb: average 205 parts per billion, up to 1,440. Chemistry World gives an average of 250 and up to 1,500",
+   "source": "Zhao et al. 2020, Scientific Reports, doi:10.1038/s41598-020-67305-x"
+  },
+  {
+   "fact": "A second survey in 2003, by a different team that included Duan Qingbo, found much the same",
+   "source": "Ball, Flowing rivers of mercury, Chemistry World (interviews with Duan Qingbo and Zhang Yinglan)"
+  },
+  {
+   "fact": "Laser radar measurements from a mobile laboratory, 24 July to 12 August 2016: up to 27 nanograms per cubic metre against a background of 5 to 10",
+   "source": "Zhao et al. 2020, Scientific Reports, doi:10.1038/s41598-020-67305-x"
+  },
+  {
+   "fact": "The laser team estimates the liquid mercury at the order of 1 ton, with large uncertainty",
+   "source": "Zhao et al. 2020, Scientific Reports, doi:10.1038/s41598-020-67305-x"
+  },
+  {
+   "fact": "Duan Qingbo estimated at most about 100 tons, about 7 cubic metres",
+   "source": "Ball, Flowing rivers of mercury, Chemistry World (interviews with Duan Qingbo and Zhang Yinglan)"
+  },
+  {
+   "fact": "One tonne of mercury fills about 74 litres (density 13.5 kg per litre); a bathtub holds about 150 litres",
+   "source": "Arithmetic from the density of mercury"
+  },
+  {
+   "fact": "Duan sees a loose match with the Yellow River and the Yangtze; Zhang Yinglan doubts it and argues the chamber collapsed long ago and the mercury spread into the soil",
+   "source": "Ball, Flowing rivers of mercury, Chemistry World (interviews with Duan Qingbo and Zhang Yinglan)"
+  },
+  {
+   "fact": "Two thin coats of East Asian lacquer under the paint; it shrinks and cracks as soon as the humidity falls",
+   "source": "Technical University of Munich, conservation of the polychromy; Veazey 2004, Materials Performance"
+  },
+  {
+   "fact": "The lacquer can curl in fifteen seconds and flake off in four minutes",
+   "source": "Larmer 2012, National Geographic, June 2012, page 86"
+  },
+  {
+   "fact": "Chinese purple is a synthetic barium copper silicate, found on the warriors",
+   "source": "Larmer 2012, National Geographic; Veazey 2004 for the other pigments"
+  },
+  {
+   "fact": "Dingling, tomb of the Wanli Emperor, excavated from 1956 to 1957 or 1958; more than 3,000 relics; many badly damaged; remains of the emperor and two empresses burned in the Cultural Revolution",
+   "source": "China Daily, 14 April 2022; Beijing Ming Tombs Office"
+  },
+  {
+   "fact": "After Dingling the policy became to excavate only for rescue; no proposal to open an imperial tomb has been approved since",
+   "source": "China Daily, 14 April 2022"
+  },
+  {
+   "fact": "Duan Qingbo led excavations at the site from 1998 to 2008 and said there are no mature technologies or effective measures to protect the relics",
+   "source": "Ball, Flowing rivers of mercury, Chemistry World (interviews with Duan Qingbo and Zhang Yinglan)"
+  },
+  {
+   "fact": "464 bronze weapon parts tested; chromium at or above 0.1 per cent on 37 of them (8 per cent); none on sword or lance blades; the lacquer was rich in chromium",
+   "source": "Martinon-Torres et al. 2019, Scientific Reports, doi:10.1038/s41598-019-40613-7"
+  },
+  {
+   "fact": "Preservation is explained mainly by soil pH and particle size and by the bronze's composition",
+   "source": "Martinon-Torres et al. 2019, Scientific Reports, doi:10.1038/s41598-019-40613-7"
+  },
+  {
+   "fact": "Digital models of the ears of a sample of Pit 1 warriors show variation that may reflect real individuals, workshop practice, or both",
+   "source": "Bevan et al. 2014, Journal of Archaeological Science"
+  },
+  {
+   "fact": "Muon radiography simulation of the underground palace, two viewpoints, errors of about 7 per cent in position and wall lengths",
+   "source": "Su et al. 2022, Acta Physica Sinica, doi:10.7498/aps.71.20211582"
+  }
+ ],
+ "names": [
+  {
+   "name": "Xi'an",
+   "say": "shee-AHN"
+  },
+  {
+   "name": "Qin Shi Huang",
+   "say": "chin shur hwahng"
+  },
+  {
+   "name": "Qin",
+   "say": "chin"
+  },
+  {
+   "name": "Sima Qian",
+   "say": "suh-mah chyen"
+  },
+  {
+   "name": "Duan Qingbo",
+   "say": "dwahn ching-bwaw"
+  },
+  {
+   "name": "Dingling",
+   "say": "ding-ling"
+  },
+  {
+   "name": "Wanli",
+   "say": "wahn-lee"
+  },
+  {
+   "name": "Ming",
+   "say": "ming"
+  },
+  {
+   "name": "nanograms",
+   "say": "NAN-oh-grams"
+  },
+  {
+   "name": "Muons",
+   "say": "MYOO-onz"
+  },
+  {
+   "name": "Shiji (on screen only)",
+   "say": "shur-jee"
+  }
+ ],
+ "say_as": {
+  "Qin": "Chin",
+  "Duan Qingbo": "Dwan Chingbo"
+ },
+ "pictures": [
+  "Mausoleum of the First Qin Emperor mound",
+  "Terracotta Army Pit 1",
+  "Terracotta Army kneeling archer green face paint",
+  "Qin bronze sword Terracotta Army",
+  "Qin crossbow trigger bronze",
+  "Dingling underground palace",
+  "Sima Qian portrait",
+  "Shiji manuscript",
+  "Terracotta warriors faces close-up",
+  "Qin bronze chariot"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Why did history forget eight thousand clay soldiers?"
+  },
+  {
+   "chapter": 2,
+   "question": "What does the old book say is inside?"
+  },
+  {
+   "chapter": 3,
+   "question": "Is the First Emperor's hill leaking mercury?"
+  },
+  {
+   "chapter": 4,
+   "question": "What happens when you open a tomb?"
+  },
+  {
+   "chapter": 5,
+   "question": "Did ancient China invent chrome plating?"
+  }
+ ],
+ "words": 1556
+}

@@ -1,0 +1,463 @@
+{
+ "id": "lf-scablands",
+ "code": "25.08",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-long",
+ "title": "The Flood Too Big to Believe",
+ "yt_title": "The Flood Too Big to Believe: Was the Outcast Right?",
+ "hook": "This is a waterfall with no water.",
+ "claim": "Did a flood of impossible size carve eastern Washington, as one outcast geologist said in 1923?",
+ "verdict": "Established",
+ "narrator": "f",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "This is a waterfall with no water. A cliff more than five kilometres wide, and over {120|one hundred and twenty} metres high. Niagara would look like a garden feature beside it.",
+     "draw": "Dry Falls, Washington State (47.60 N, 119.36 W), at sunrise: a scalloped wall of dark basalt with still blue pools at its foot. A bracket draws '5.6 km' along the lip and '120 m' down the face; Niagara, to scale, slides in beside it."
+    },
+    {
+     "say": "There is no river here. There is barely a stream. So, a child asks: who turned it off?",
+     "draw": "The dry lip in close-up, sagebrush and one lizard. The camera looks back upstream along an empty canyon floor to the horizon."
+    },
+    {
+     "say": "In {1923|nineteen twenty-three}, one man said he knew. It took his profession around forty years to agree.",
+     "draw": "A lone figure with a rucksack and a hammer at the edge of the cliff. The years 1923 to 1965 tick past while the figure stays put and clouds race over."
+    },
+    {
+     "say": "The flood too big to believe. A true story about being right too early, and about what it costs to change your mind.",
+     "draw": "Title beat: 'The Flood Too Big to Believe' over the dry cliff. For one breath a dotted ghost of brown water pours over the whole width, then it is dry again."
+    }
+   ]
+  },
+  {
+   "title": "Ground that breaks the rules",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "In the summer of {1922|nineteen twenty-two}, a geologist called J Harlen Bretz led a party of students into eastern Washington.",
+     "draw": "A 1920s field party with canvas packs walks through dry scrub. Inset map of the north-western United States with eastern Washington marked."
+    },
+    {
+     "say": "Bretz had once taught high school science in Seattle. He was stubborn, blunt, and he trusted his boots more than his books.",
+     "draw": "A pair of worn boots, a hammer and a field notebook on a rock. Behind them, a blackboard outline of the same landscape."
+    },
+    {
+     "say": "Farmers called this country the scablands, because the skin of good soil had been torn off, right down to the black rock. And the rock was cut in ways that made no sense.",
+     "draw": "Cross-section: a thick pale coat of windblown soil over black basalt. A strip of soil is ripped away and the bare rock beneath is pitted and grooved."
+    },
+    {
+     "say": "Rivers have manners. A river stays in its valley and digs. But these channels went up and over the hills between the valleys, split, joined again, and simply stopped.",
+     "draw": "Aerial drawing: first a normal river winding in one valley; then the scabland pattern, a braid of dry channels crossing ridges and rejoining, drawn in sequence as each verb is said."
+    },
+    {
+     "say": "Think of a bath left running. While it is filling, the water goes where the bath tells it to. Once it spills over, it goes everywhere at once. To Bretz, this looked like the everywhere at once.",
+     "draw": "A bathtub overflows on all sides at the same moment; the picture turns into the plateau, with water spilling across every low point of the ridges."
+    },
+    {
+     "say": "He found holes drilled deep into solid rock, and gravel heaped up like the bar in a riverbed, only as high as a building. So in {1923|nineteen twenty-three}, he wrote it down. A flood did this. One flood, huge, and quick.",
+     "draw": "A deep round pothole in basalt with a person at its rim, then a great smooth gravel bar with a house beside it. A journal page: 'The Channeled Scablands of the Columbia Plateau, 1923'."
+    },
+    {
+     "say": "There was just one hole in his theory. He had the biggest flood anybody had ever described. And he had no idea where the water came from.",
+     "draw": "The dry channels traced back north and east on the map to a blank white patch with a question mark."
+    }
+   ]
+  },
+  {
+   "title": "The night they took him apart",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "On the evening of {12|the twelfth of} January {1927|nineteen twenty-seven}, geologists filled a room at the Cosmos Club in Washington, D C, to hear Bretz defend his flood.",
+     "draw": "A panelled club room with gas-style lamps, rows of men in dark suits, a lantern-slide projector throwing the scabland map on a screen. Date tag '12 January 1927'."
+    },
+    {
+     "say": "He said later that they let him talk for two hours, and then they opened fire. One after another, men from the United States Geological Survey stood up to take it apart.",
+     "draw": "Silhouettes rise from their chairs one by one, facing the small figure by the screen."
+    },
+    {
+     "say": "And here is their case at its best. Geology had become a science by giving up on sudden disasters. Small forces, working for a very long time, can do almost anything. A drip can hollow out a stone.",
+     "draw": "A drop falls on a stone step; the years race and a hollow deepens. Then a small river cuts a canyon layer by layer."
+    },
+    {
+     "say": "So where, they asked, was all this water? Melt the ice as fast as you like. Light a volcano underneath it. It still was not enough. One of them did the sums.",
+     "draw": "A blackboard: an ice sheet with a sun over it, then with a volcano under it; each gives a modest blue jug. Beside them stands a jug the height of the board, 'what Bretz needs'."
+    },
+    {
+     "say": "It was a good question, and Bretz had no good answer. Mind you, one leading critic had never visited the area at all. He thought his objections were very serious all the same.",
+     "draw": "A railway map of the United States: a dotted line from Washington, D C, to Washington State, with an unused ticket lying across it."
+    },
+    {
+     "say": "Bretz later wrote that ideas without precedent are generally looked on with disfavour. Which is a very polite way to describe that evening.",
+     "draw": "Bretz's field notebook under a lamp, the quoted words written out line by line: 'Ideas without precedent are generally looked on with disfavor.' (original spelling)."
+    },
+    {
+     "say": "Yet one geologist at the same Survey had already met the missing water. Joseph Pardee had been mapping a lake in Montana that was no longer there.",
+     "draw": "Among the seated silhouettes, one lamp-lit figure holds a folded map on their knee; its corner shows a many-armed blue lake."
+    }
+   ]
+  },
+  {
+   "title": "The lake that isn't there",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Stand in the town of Missoula, Montana, and look up at the hills. They are ruled with faint lines, dozens of them, dead level, one above another.",
+     "draw": "Missoula, Montana (46.87 N, 113.99 W): the grassy slopes of Mount Jumbo above the rooftops, low sun picking out dozens of horizontal lines."
+    },
+    {
+     "say": "They are the tide marks of a giant bath. Each one is an old shoreline. In {1910|nineteen ten}, Pardee described the lake that made them.",
+     "draw": "Water rises up the hillside, pausing at each line; the last stands hundreds of metres above the town. A bathtub with rings sits in the corner. Tag 'Pardee, 1910'."
+    },
+    {
+     "say": "A tongue of ice, creeping south from Canada, had corked the valley. Behind it, the lake grew until it held about {2,500|two thousand five hundred} cubic kilometres. That is more than Lake Erie and Lake Ontario put together.",
+     "draw": "Map: the Purcell Trench ice lobe plugs the Clark Fork valley near Lake Pend Oreille; the many-armed blue lake fills behind it, counter to '2,500 cubic km'. Lakes Erie and Ontario pour into it with room to spare."
+    },
+    {
+     "say": "But ice has a weakness, as anyone with a cold drink knows. It floats. Let the water get deep enough, and it starts to lift the dam.",
+     "draw": "A glass with ice cubes bobbing. Then the ice dam in cross-section, water more than 600 m deep behind it; the foot of the ice lifts and a dark gap opens."
+    },
+    {
+     "say": "In June {1940|nineteen forty}, at a meeting in Seattle, Pardee showed what happened next. He gave his talk the mildest title in science. Ripple marks, question mark, in glacial Lake Missoula.",
+     "draw": "A typed programme page: 18 June 1940, Seattle, J. T. Pardee, 'Ripple marks (?) in glacial Lake Missoula'. A pencil circles the question mark."
+    },
+    {
+     "say": "You have seen ripples on a beach, as high as your finger. These, on the old lake floor, stand up to {15|fifteen} metres high, and as much as {150|one hundred and fifty} metres apart.",
+     "draw": "Beach ripples beside a finger. The camera pulls out and the same shapes become the Camas Prairie ripples, Montana (47.6 N, 114.6 W): 15 m high beside a five-storey building, 150 m from crest to crest."
+    },
+    {
+     "say": "On foot, they are only hills. From the air, there is no mistaking them. A whole lake had left in a hurry, and scribbled its signature on the way out.",
+     "draw": "A walker between low grassy hills. The view climbs straight up until the hills become perfect parallel ripples from edge to edge."
+    }
+   ]
+  },
+  {
+   "title": "The telegram",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "When the ice dam at Lake Missoula failed, the water left at up to about twenty million cubic metres every second.",
+     "draw": "The ice dam bursts in cross-section. A counter races to '20,000,000 cubic metres a second'."
+    },
+    {
+     "say": "Add up every river on Earth today, the Amazon, the Congo, the lot. You would need at least ten of those sets to match it.",
+     "draw": "A world map with all its rivers glowing blue; they gather into one stream, then the stream is stacked ten times and more to match the flood."
+    },
+    {
+     "say": "It crossed what is now Idaho and Washington, tore off the soil, plucked out the rock in blocks, and drowned the valleys all the way to the Pacific.",
+     "draw": "Map animation: brown water runs from the dam past Spokane, spreads across the plateau, squeezes through Wallula Gap and the Columbia River Gorge, and reaches the ocean near Astoria."
+    },
+    {
+     "say": "Take Dry Falls, our waterfall with no water. You might imagine a neat curtain of water, fit for a postcard. But the National Park Service puts the flood here about ninety metres deep, over the top of it. The great cliff was just a step on the bottom.",
+     "draw": "Cross-section of Dry Falls: a neat curtain of water is drawn, then crossed through; the real flood surface rises about 90 m above the lip and the cliff becomes a step on the bed."
+    },
+    {
+     "say": "Bretz went back in {1952|nineteen fifty-two}, almost seventy, and found more giant ripples in the scablands themselves. Slowly, the doubters got older, or went to look. The looking is what did it.",
+     "draw": "An older figure with the same hammer kneels in fresh-cut gravel. Beside it, an air photograph of ripples; gold crest lines draw over them."
+    },
+    {
+     "say": "In {1965|nineteen sixty-five}, a party of geologists toured the scablands. That done, they sent Bretz a telegram. Greetings and salutations. We are all now catastrophists.",
+     "draw": "A field bus on a dusty road beside a coulee wall. A telegram form types itself out: 'GREETINGS AND SALUTATIONS. WE ARE ALL NOW CATASTROPHISTS!'"
+    },
+    {
+     "say": "In {1979|nineteen seventy-nine}, in his late nineties, he was given the highest medal in American geology. The story goes that he told his son: all my enemies are dead, so I have nobody to gloat over.",
+     "draw": "The Penrose Medal in an open case on a small table, an empty armchair and a hammer beside it. '1979'."
+    }
+   ]
+  },
+  {
+   "title": "What he got wrong",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "In a canyon cut through old flood mud in southern Washington, the geologist Richard Waitt counted the layers. And in {1980|nineteen eighty}, the simple version of the story was over.",
+     "draw": "Burlingame Canyon, Washington: a narrow gully with walls of neatly stacked pale beds. A figure with a tape measure counts upward."
+    },
+    {
+     "say": "Each flood had left its own bed of sand and silt. Waitt found about forty. Not one flood. Forty. The dam broke, the ice crept back, the lake refilled, and it all happened again.",
+     "draw": "The beds light up one at a time as the counter runs to 40. In a small loop above, the lake fills, the dam lifts, the lake empties, the ice returns."
+    },
+    {
+     "say": "A review in {2020|twenty twenty} went higher. Dozens of floods, and probably more than a hundred, between about twenty and fourteen thousand years ago.",
+     "draw": "The stack grows and the counter passes 100. A timeline from 20,000 to 14,000 years ago fills with thin blue ticks."
+    },
+    {
+     "say": "That changes the canyons too. It is tempting to fill them to the brim, and say: that is how big the flood was. But that is like finding a deep path across a lawn, and deciding that one enormous person walked there once.",
+     "draw": "A canyon filled to the brim with dotted water. Then a garden lawn with a worn path, and a single comic giant footprint fading as many ordinary feet cross."
+    },
+    {
+     "say": "In {2016|twenty sixteen}, Isaac Larsen and Michael Lamb showed that smaller floods, one after another, could have cut one of the great canyons deeper, step by step. Each may have been five to ten times smaller than the brimful guess. Still monstrous.",
+     "draw": "A canyon cross-section deepens in stages, each flood filling only part of it. Tag 'Larsen and Lamb, 2016'."
+    },
+    {
+     "say": "So the outcast was right about the water, and wrong about the number. And the critics, who said the land needed more time, had been holding a small piece of the truth all along.",
+     "draw": "Two halves of a torn drawing slide together: Bretz's huge flood on one, a long row of tick marks on the other. They fit."
+    },
+    {
+     "say": "Once geologists knew what a megaflood looks like, they started to find them everywhere. One of them was hiding under the busiest shipping lane in Europe.",
+     "draw": "The scabland braid lifts off the map as a transparent stencil and glides across the globe, coming to rest over the Strait of Dover."
+    }
+   ]
+  },
+  {
+   "title": "The flood that made an island",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "Under the sea between Dover and Calais, there is a row of enormous holes. In the nineteen sixties, engineers planning the Channel Tunnel ran into them, and had to steer around.",
+     "draw": "The Strait of Dover (51.0 N, 1.4 E) with the water made transparent: seven dark pits in a line across the chalk. The tunnel route bends past them."
+    },
+    {
+     "say": "Back when the ice was at its greatest, Britain was joined to France by a ridge of chalk. Behind it, where the North Sea is now, a great lake was rising.",
+     "draw": "Map of north-west Europe about 450,000 years ago: ice to the north, a chalk ridge from Kent to Artois, the lake filling behind it."
+    },
+    {
+     "say": "In {2017|twenty seventeen}, Sanjeev Gupta and his colleagues set out the evidence that these are plunge pools, dug by giant waterfalls as the lake spilled over the top. Some are about {80|eighty} metres deep, cut into solid rock.",
+     "draw": "The ridge in cross-section: a line of waterfalls drops over the chalk and drills pits at its foot; one is measured at 'about 80 m'. Tag 'Gupta and others, 2017'."
+    },
+    {
+     "say": "Later, another flood seems to have finished the job. Nobody has dated it directly yet. But that is one way to become an island.",
+     "draw": "A second surge widens the gap into a straight valley; the last of the ridge goes and the sea arrives. Date tags 'about 450,000 years ago?' and 'about 160,000?' with question marks."
+    },
+    {
+     "say": "Similar scars lie in the Altai mountains of Siberia, and even on Mars. So does Bretz mean every outcast is a genius? Sadly not. They laughed at Bretz. They also laughed at a great many people who were simply wrong.",
+     "draw": "Giant ripples in the Altai, then an outflow channel on Mars with teardrop islands. Then a line of figures on soapboxes, one of whom is standing on actual rock."
+    },
+    {
+     "say": "The difference is that Bretz could say: do not take my word for it. Go and look. And when people went, it was there.",
+     "draw": "A signpost in the scablands reading 'Go and look'. Small figures walk past it towards the great dry cliff."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "Let's weigh the flood. Did sudden, gigantic floods carve the scablands? Established. The lake has shorelines, the dam has a mechanism, the ripples have a shape that only fast, deep water makes.",
+     "draw": "A balance. Three small models land on one pan in turn: a ruled hillside, a lifting ice dam, a giant ripple. Stamp 'Established'."
+    },
+    {
+     "say": "Many floods, and not one? Established too. That part, Bretz did not see at first.",
+     "draw": "The stack of forty beds slides onto the pan. Stamp 'Established'."
+    },
+    {
+     "say": "One single flood that did it all, as he first wrote? Ruled out, by the layers. And how large the largest one was? Open question. The answer depends on how deep the canyons were when the water came.",
+     "draw": "The lone 1923 flood drawing gets 'Ruled out'. Beside it, one canyon at three depths with three different water levels, 'Open question'."
+    },
+    {
+     "say": "A megaflood that made Britain an island? Strong evidence, still waiting for a date from the rock itself.",
+     "draw": "The Dover pits with an empty date tag dangling from a drill core. Stamp 'Strong evidence'."
+    },
+    {
+     "say": "So was the outcast right? On the thing that mattered, yes. A flood too big to believe: Established.",
+     "draw": "The dry cliff at evening; the ghost water returns, solid this time, and the headline 'Established' sets over it."
+    },
+    {
+     "say": "What would change our minds? Bury a hundred flood beds, and you expect a hundred quiet gaps between them. If those gaps turned out to be hours long, instead of years, we would be back to fewer, longer floods. Cores from the sea floor off Oregon could help to count them.",
+     "draw": "Close on two flood beds with a thin quiet layer between them; a clock and a calendar hover beside it. Then a drill ship off the Oregon coast lifts a banded core."
+    },
+    {
+     "say": "And here is one for the comments. What idea do people laugh at today that you think will look obvious in forty years? Bring evidence. Weigh it yourself.",
+     "draw": "A wall of telegram forms, all blank except for the first word, 'GREETINGS'. A hand uncaps a pen. Closing line 'Weigh it yourself.'"
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "Giant floods carved the scablands",
+   "grade": "Established"
+  },
+  {
+   "claim": "Many floods, not one",
+   "grade": "Established"
+  },
+  {
+   "claim": "One flood did it all",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "Size of the largest flood",
+   "grade": "Open question"
+  },
+  {
+   "claim": "A megaflood made Britain an island",
+   "grade": "Strong evidence"
+  }
+ ],
+ "comment_prompt": "What idea do people laugh at today that you think will look obvious in forty years? Bring evidence.",
+ "description": "In the dry country of eastern Washington there is a waterfall more than five kilometres wide, with no river. In 1923 J Harlen Bretz said a flood of impossible size had made it. His colleagues took him apart in public, and it was around forty years before a telegram arrived.\n\nThis is the story of that flood, the vanished lake behind it, the ripples you can only see from the air, and the part Bretz got wrong. It ends under the English Channel, with the flood that may have made Britain an island.\n\nChapters\n{chapters}\n\nSources\nBretz J H. 1923, The Journal of Geology 31: 617-649, doi:10.1086/623053\nPardee J. T. 1910, The Journal of Geology 18: 376-386, doi:10.1086/621747\nPardee J. T. 1942, Geological Society of America Bulletin 53: 1569-1600, doi:10.1130/GSAB-53-1569\nBaker V. R. 2008, The Spokane Flood debates, Geological Society, London, Special Publications 301: 33-50, doi:10.1144/SP301.3\nLegacy: J Harlen Bretz, The University of Chicago Magazine, December 2009\nWaitt R. B. 1980, The Journal of Geology 88: 653-679, doi:10.1086/628553\nO'Connor J. E. et al. 2020, Earth-Science Reviews 208: 103181, doi:10.1016/j.earscirev.2020.103181\nBalbas A. M. et al. 2017, Geology 45: 583-586, doi:10.1130/G38956.1\nLarsen I. J., Lamb M. P. 2016, Nature 538: 229-232, doi:10.1038/nature19817\nGupta S. et al. 2017, Nature Communications 8: 15101, doi:10.1038/ncomms15101\nDry Falls Heritage Area, Washington State Parks\nGlacial Lake Missoula National Natural Landmark, National Park Service",
+ "caption": "A waterfall more than five kilometres wide, and no river. In 1923 one geologist said a flood too big to believe had made it, and his colleagues took him apart. Forty years later they went to look, and sent him a telegram. Verdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#IceAge #Geology #Megaflood #DryFalls #History #Science #WeighItYourself",
+ "sources": [
+  "Bretz J H. 1923, The Journal of Geology 31: 617-649, doi:10.1086/623053",
+  "Pardee J. T. 1910, The Journal of Geology 18: 376-386, doi:10.1086/621747",
+  "Pardee J. T. 1942, Geological Society of America Bulletin 53: 1569-1600, doi:10.1130/GSAB-53-1569",
+  "Baker V. R. 2008, The Spokane Flood debates, Geological Society, London, Special Publications 301: 33-50, doi:10.1144/SP301.3",
+  "Legacy: J Harlen Bretz, The University of Chicago Magazine, December 2009",
+  "Waitt R. B. 1980, The Journal of Geology 88: 653-679, doi:10.1086/628553",
+  "O'Connor J. E. et al. 2020, Earth-Science Reviews 208: 103181, doi:10.1016/j.earscirev.2020.103181",
+  "Balbas A. M. et al. 2017, Geology 45: 583-586, doi:10.1130/G38956.1",
+  "Larsen I. J., Lamb M. P. 2016, Nature 538: 229-232, doi:10.1038/nature19817",
+  "Gupta S. et al. 2017, Nature Communications 8: 15101, doi:10.1038/ncomms15101",
+  "Dry Falls Heritage Area, Washington State Parks",
+  "Glacial Lake Missoula National Natural Landmark, National Park Service"
+ ],
+ "facts": [
+  {
+   "fact": "Dry Falls: 3.5 miles (5.6 km) wide, more than 400 feet (about 120 m) high; Niagara one mile wide, 165 feet",
+   "source": "Washington State Parks, Dry Falls Heritage Area brochure"
+  },
+  {
+   "fact": "Bretz taught high school science in Seattle about 1909; field parties from summer 1922; flood first set out in the Journal of Geology, 1923",
+   "source": "Baker 2008, The Spokane Flood debates, doi:10.1144/SP301.3"
+  },
+  {
+   "fact": "12 January 1927, 423rd meeting of the Geological Society of Washington, Cosmos Club; critics Alden, Gilluly, McKnight, Mansfield, Meinzer; Alden had not visited the field area; Gilluly calculated that warming or a volcano under the ice could not supply the water",
+   "source": "Baker 2008"
+  },
+  {
+   "fact": "'Ideas without precedent are generally looked on with disfavor' (Bretz)",
+   "source": "Quoted in Baker 2008"
+  },
+  {
+   "fact": "Pardee described glacial Lake Missoula in 1910, wrote to Bretz in 1925 suggesting it as the source, and spoke in Seattle on 18 June 1940: 'Ripple marks (?) in glacial Lake Missoula'; ripples up to 15 m high and up to 150 m apart",
+   "source": "Baker 2008; Pardee 1942"
+  },
+  {
+   "fact": "Lake Missoula about 2,500 cubic km at most, 650 m or more deep at the dam; peak about 20 million cubic metres a second near the outlet, 5 to 15 million downstream; dozens and probably more than 100 floods between about 20,000 and 14,000 years ago",
+   "source": "O'Connor et al. 2020, Earth-Science Reviews 208: 103181"
+  },
+  {
+   "fact": "All rivers on Earth together carry roughly 1.2 million cubic metres a second (about 37,000 cubic km a year)",
+   "source": "standard hydrology figure; the USGS puts the flood at about 10 times all the world's rivers for a lower peak"
+  },
+  {
+   "fact": "Lake Erie about 480 and Lake Ontario about 1,640 cubic km, together about 2,120",
+   "source": "US EPA Great Lakes physical features"
+  },
+  {
+   "fact": "Return to the field in 1952 with Smith and Neff; giant ripples published 1956",
+   "source": "Baker 2008"
+  },
+  {
+   "fact": "1965 telegram: 'Greetings and Salutations. We are all now catastrophists!'",
+   "source": "University of Chicago Magazine, December 2009"
+  },
+  {
+   "fact": "Penrose Medal 1979; age given as 96 (Washington State Parks) and 97 (University of Chicago); born 1882",
+   "source": "both institutions"
+  },
+  {
+   "fact": "About 40 flood beds, about 40 fillings and emptyings",
+   "source": "Waitt 1980, doi:10.1086/628553"
+  },
+  {
+   "fact": "Largest dated flood about 18,200 years ago, last Missoula floods about 14,700 years ago (beryllium dating of boulders)",
+   "source": "Balbas et al. 2017, doi:10.1130/G38956.1"
+  },
+  {
+   "fact": "Dry Falls under 300 feet (about 90 m) of water at the height of a flood; outburst about 10 times the combined flow of all the rivers of the world; Bretz on 1927: they were all loaded for me and after letting me talk for two hours they opened fire",
+   "source": "National Park Service, Ice Age Floods study"
+  },
+  {
+   "fact": "Moses Coulee: discharges five to ten times smaller than brim-full estimates, canyon cut step by step",
+   "source": "Larsen and Lamb 2016, doi:10.1038/nature19817"
+  },
+  {
+   "fact": "Engineers first met the pits in 1960s surveys and moved the tunnel route; Alec Smith proposed waterfalls in 1985",
+   "source": "Imperial College London news, 4 April 2017"
+  },
+  {
+   "fact": "Dover Strait: seven major depressions, about 80 to 90 m deep, read as plunge pools of a lake spilling over a chalk ridge, about 450,000 years ago; second stage plausibly about 160,000; neither directly dated",
+   "source": "Gupta et al. 2017, doi:10.1038/ncomms15101"
+  }
+ ],
+ "names": [
+  {
+   "name": "J Harlen Bretz",
+   "say": "jay HAR-lun BRETS"
+  },
+  {
+   "name": "Missoula",
+   "say": "mi-ZOO-luh"
+  },
+  {
+   "name": "Pardee",
+   "say": "par-DEE"
+  },
+  {
+   "name": "Waitt",
+   "say": "WAIT"
+  },
+  {
+   "name": "Altai",
+   "say": "AL-tie"
+  },
+  {
+   "name": "Sanjeev Gupta",
+   "say": "sun-JEEV GOOP-tuh"
+  },
+  {
+   "name": "Calais",
+   "say": "CAL-ay"
+  }
+ ],
+ "say_as": {
+  "Waitt": "Wait",
+  "Pardee": "Pardee",
+  "Altai": "Al-tie",
+  "J Harlen Bretz": "Jay Harlen Bretz"
+ },
+ "pictures": [
+  "Dry Falls Washington panorama",
+  "Camas Prairie Montana giant current ripples aerial",
+  "J Harlen Bretz geologist",
+  "Glacial Lake Missoula shorelines Mount Jumbo",
+  "Palouse Falls Washington",
+  "Grand Coulee Washington aerial",
+  "Burlingame Canyon Touchet beds",
+  "Wallula Gap Columbia River",
+  "Strait of Dover satellite",
+  "Kasei Valles Mars outflow channel",
+  "Kuray ripples Altai",
+  "Glacial erratic boulder Washington scablands"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "What tore the skin off eastern Washington?"
+  },
+  {
+   "chapter": 2,
+   "question": "Why did geologists attack the man who was right?"
+  },
+  {
+   "chapter": 3,
+   "question": "Where did a lake that size go?"
+  },
+  {
+   "chapter": 4,
+   "question": "How big was the flood too big to believe?"
+  },
+  {
+   "chapter": 5,
+   "question": "What did the outcast get wrong?"
+  },
+  {
+   "chapter": 6,
+   "question": "Did a flood turn Britain into an island?"
+  }
+ ],
+ "words": 1559
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lost worlds films</title>
+<meta name="claude:search" content="Review page for 100 short vertical films about lost cities, shipwrecks and new archaeological finds: opening frame or film, title, verdict, draft caption and sources, with a button to copy each caption.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@1&family=Schibsted+Grotesk:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f8f7,#0d1a20);--ink:light-dark(#0f2027,#eef4f1);--mut:light-dark(#4d6067,#a3b5b8);--line:light-dark(#cbd6d6,#2b3f47);--hot:light-dark(#c8371b,#ff8a63)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:124px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+header{background:#0f4a52;color:#f3f7ef;padding:28px 0 0;overflow:hidden}
+header>div,main,.bar{max-width:1240px;margin:auto;padding-inline:16px}
+h1{font:400 clamp(40px,9vw,80px)/1.02 Anton,Impact,sans-serif;margin:0 0 10px}
+header p{margin:0 0 20px;max-width:58ch}
+#wall{display:flex;gap:6px;padding:0;max-width:none!important}
+#wall img{width:clamp(74px,12.5vw,150px);aspect-ratio:9/13;object-fit:cover;object-position:top;flex:none}
+nav{position:sticky;top:0;background:var(--bg);z-index:2;border-bottom:1px solid var(--line)}
+.bar{display:flex;gap:8px;overflow-x:auto;padding-block:10px}
+.bar+.bar{padding-top:0}
+input{font:inherit;color:inherit;background:none;border:1.5px solid var(--line);border-radius:3px;min-height:44px;padding:0 12px;width:100%;max-width:420px}
+button{font-family:inherit;font-size:15px;font-weight:600;min-height:44px;padding:0 16px;border:1.5px solid var(--line);background:none;color:inherit;border-radius:3px;cursor:pointer;flex:none}
+:is(button,input,summary):focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,540px),1fr));gap:36px 32px;padding-block:24px 72px}
+article{display:grid;grid-template-columns:minmax(0,210px) minmax(0,1fr);gap:18px;align-items:start}
+video,.p{width:100%;aspect-ratio:9/16;display:block;background:#000}
+figure{margin:0}figcaption{color:var(--mut);font-size:14px;margin-top:4px}
+h2{font-size:22px;line-height:1.18;margin:4px 0 6px;text-wrap:balance}
+.k{color:var(--mut);font-size:14px;margin:0}.v{font:italic 400 22px/1.2 "Instrument Serif",serif;color:var(--hot);margin:0 0 10px}
+.c{white-space:pre-line;margin:0 0 8px;font-size:15px}.h,details{color:var(--mut);font-size:14px;margin:0 0 12px;overflow-wrap:anywhere}
+summary{cursor:pointer;padding:6px 0}
+@media(max-width:560px){article{grid-template-columns:1fr}video,.p{width:min(100%,340px)}}
+</style></head><body>
+<header><div><h1>Lost worlds</h1><p><b id="n"></b> Read the draft captions, play the films that are ready, and name anything to change by its code. Nothing here is published. These are small copies; the posting files are full size.</p></div><div id="wall"></div></header>
+<nav><div class="bar" id="tabs" role="group" aria-label="Format"></div><div class="bar"><input id="q" type="search" placeholder="Find a film, place or code" aria-label="Find a film, place or code"></div></nav><main id="list"></main>
+<script>{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),$=i=>document.getElementById(i);
+Promise.all(['films.json','posters.json'].map(u=>fetch(u).then(r=>r.json()))).then(([F,P])=>{
+ const ready=F.filter(f=>f.ready),kinds=['All',...(ready.length&&ready.length<F.length?['Ready to watch']:[]),...new Set(F.map(f=>f.series))];let on='All';
+ const of=k=>k==='All'?F:k==='Ready to watch'?ready:F.filter(f=>f.series===k);
+ $('n').textContent=F.length+' films, '+(ready.length===F.length?'all ready to watch.':ready.length?ready.length+' ready to watch so far.':'being recorded and rendered now; opening frames shown.');
+ $('wall').innerHTML=F.filter((_,i)=>i%4===1).slice(0,24).map(f=>`<img src="${esc(P[f.id])}" alt="">`).join('');
+ const draw=()=>{const q=$('q').value.trim().toLowerCase(),L=of(on).filter(f=>!q||(f.code+' '+f.title+' '+f.caption+' '+f.hashtags).toLowerCase().includes(q));
+  $('tabs').innerHTML=kinds.map(k=>`<button aria-pressed="${k===on}">${esc(k)} ${of(k).length}</button>`).join('');
+  $('list').innerHTML=L.map(f=>`<article id="f${esc(f.code.replace('.','-'))}">${f.ready?`<video controls playsinline preload="none" poster="${esc(P[f.id])}" src="v/${esc(f.id)}.mp4"></video>`:`<figure><img class="p" loading="lazy" src="${esc(P[f.id])}" alt="Opening frame"><figcaption>Opening frame. Film still to come.</figcaption></figure>`}<div><p class="k">${esc(f.code)} · ${esc(f.series)}${f.sec?` · ${f.sec} s`:''}</p><h2>${esc(f.title)}</h2><p class="v">${esc(f.verdict)}</p><p class="c">${esc(f.caption)}</p><p class="h">${esc(f.hashtags)}</p><details><summary>Sources</summary>${esc(f.sources)}</details><button data-i="${esc(f.id)}">Copy caption</button></div></article>`).join('')||'<p>No film matches that search. Clear it to see all of them.</p>'};
+ draw();$('q').oninput=draw;
+ $('tabs').onclick=e=>{const i=[...$('tabs').children].indexOf(e.target.closest('button'));if(i>=0){const x=$('tabs').scrollLeft;on=kinds[i];draw();$('tabs').scrollLeft=x;scrollTo({top:document.querySelector('nav').offsetTop})}};
+ $('list').onclick=e=>{const b=e.target.closest('[data-i]');if(!b)return;const f=F.find(x=>x.id===b.dataset.i);navigator.clipboard.writeText(f.caption+'\n\n'+f.hashtags).then(()=>b.textContent='Copied',()=>b.textContent='Select the text to copy')};
+ $('list').addEventListener('play',e=>document.querySelectorAll('video').forEach(v=>v!==e.target&&v.pause()),true);
+}).catch(()=>$('list').textContent='The film list did not load. Reload the page.');
+}</script></body></html>

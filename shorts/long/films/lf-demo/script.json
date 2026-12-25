@@ -1,0 +1,27 @@
+{
+ "id": "lf-demo", "code": "25.00", "series": "Deep Dive", "format": "long", "size": [1920, 1080], "engine": "engine-long",
+ "title": "Who Shot the Iceman?", "yt_title": "Demo: the widescreen engine", "hook": "A cold case, five thousand years cold.",
+ "claim": "Was Ötzi killed by an arrow?", "verdict": "Established", "narrator": "d", "mood": "tense",
+ "chapters": [
+  {"title": "Cold open", "mood": "tense", "beats": [
+   {"say": "A man lies face down in the ice. He has been there for {5,300|five thousand three hundred} years."},
+   {"say": "Two hikers find him in {1991|nineteen ninety-one}. The police think he died last winter."},
+   {"say": "Who shot the Iceman? One body, one arrow, and every clue weighed."}]},
+  {"title": "The body in the ice", "mood": "warm", "beats": [
+   {"say": "Ötzi was found high in the Alps, close to the border of Italy and Austria. His copper came from Tuscany, far to the south."},
+   {"say": "He lay in a gully about {3|three} metres deep, rock below him, old ice around him, snow on top."},
+   {"say": "He is older than Stonehenge. He is far older than the Great Pyramid."},
+   {"say": "He stood about {160|one hundred and sixty} centimetres tall, with {61|sixty-one} tattoos."},
+   {"say": "His last meal was ibex, deer and wheat, still inside him."},
+   {"say": "His genome, read again in {2023|twenty twenty-three}, is about {92%|ninety-two per cent} early farmer. Only {8%|eight per cent} is hunter."},
+   {"say": "An accident, or a killing? For ten years, people argued. Then an X-ray found the arrowhead, in his left shoulder."}]},
+  {"title": "The weighing", "mood": "warm", "beats": [
+   {"say": "So, the arrow. Established. The motive is an open question."},
+   {"say": "Killed by an arrow: established. Farmer's blood: strong evidence. Who did it: an open question."},
+   {"say": "What would change our minds? A second body. A matching bow. Or a trace of someone else on the shaft."},
+   {"say": "We don't know who, and that is the best part. Weigh it yourself."}]}
+ ],
+ "ledger": [{"claim": "Killed by an arrow", "grade": "Established"}, {"claim": "Mostly farmer ancestry", "grade": "Strong evidence"}, {"claim": "Who did it, and why", "grade": "Open question"}],
+ "sources": ["Wang et al. 2023, Cell Genomics, doi:10.1016/j.xgen.2023.100377", "Maixner et al. 2018, Current Biology, doi:10.1016/j.cub.2018.05.067", "South Tyrol Museum of Archaeology"],
+ "say_as": {}, "words": 221
+}

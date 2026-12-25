@@ -1,0 +1,10 @@
+import { createRequire } from 'module'; import fs from 'fs'; import path from 'path'; import { pathToFileURL } from 'url';
+// thin19.mjs <film>...: like tools/thin.mjs, for any engine: it loads the page named in the film's script.json ("engine").
+// miss must be 0 (a word or a picture that is not there); long `thin` runs are near-empty moments (every 0.4 s). Needs films/<film>/timeline.json.
+const { chromium } = createRequire(import.meta.url)(process.env.PW || '/opt/node22/lib/node_modules/playwright'); const S = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..'); const b = await chromium.launch(process.env.CHROME ? { channel: process.env.CHROME } : {});
+for (const id of process.argv.slice(2)) { const d = S + '/films/' + id, sc = JSON.parse(fs.readFileSync(d + '/script.json')), [W, H] = sc.size || [1080, 1920], p = await b.newPage({ viewport: { width: W, height: H } }); const tl = JSON.parse(fs.readFileSync(d + '/timeline.json')); tl.sources = sc.sources; const errs = []; p.on('pageerror', e => errs.push(e.message));
+  await p.goto(pathToFileURL(S + '/' + (sc.engine || 'engine') + '/page.html').href); await p.addScriptTag({ path: d + '/film.js' });
+  const info = await p.evaluate(([t, u, c]) => boot(FILM, t, u, c), [tl, pathToFileURL(S + '/pics').href, Object.assign({}, ...['.', ...fs.readdirSync(S + '/pics')].map(d => S + '/pics/' + d + '/credits.json').filter(f => fs.existsSync(f)).map(f => JSON.parse(fs.readFileSync(f))))]);
+  await p.addStyleTag({ content: '#cap,#grain,#prog{display:none!important}' }); const out = []; for (let t = 0; t < info.duration - 3.5; t += .4) { await p.evaluate(t => seek(t), t); const n = (await p.screenshot({ type: 'jpeg', quality: 40 })).length; if (n < 26000) out.push(t.toFixed(1) + ':' + (n / 1000 | 0)); }
+  console.log(id, 'miss', info.miss.length, info.miss.length ? JSON.stringify(info.miss) : '', '| scenes', info.scenes.length, '|', info.duration.toFixed(1) + ' s', '| thin:', out.join(' '), errs.length ? '| PAGE ERRORS ' + JSON.stringify(errs) : ''); await p.close(); }
+await b.close();

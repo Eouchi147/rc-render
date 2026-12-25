@@ -1,0 +1,74 @@
+{
+ "id": "wr-royal-cache",
+ "code": "24.05",
+ "series": "What Remains",
+ "no": 5,
+ "title": "A Second Funeral for the Kings",
+ "hook": "One family kept this secret for ten years.",
+ "claim": "Did a village family find a hidden tomb full of royal mummies and keep it secret for ten years?",
+ "verdict": "Established",
+ "narrator": "f",
+ "hold": 1.6,
+ "mood": "cine-tense",
+ "beats": [
+  {
+   "say": "Women run along the riverbank, tearing their hair. Men fire guns into the air. Out on the Nile, a steamer is carrying dead kings."
+  },
+  {
+   "say": "Ten years earlier, {1871|eighteen seventy-one}. In the cliffs near Luxor, Ahmed Abd el-Rassul finds a shaft. At the bottom, coffins, piled one on another."
+  },
+  {
+   "say": "His family tells no one. Three times in ten years they climb down, always at night. Each winter, tourists buy what they bring up."
+  },
+  {
+   "say": "In April {1881|eighteen eighty-one}, Ahmed is arrested. Held for two months, he admits nothing. Then his eldest brother, Mohammed, talks."
+  },
+  {
+   "say": "Émile Brugsch of the Cairo museum goes down the shaft. These are the great names of Egypt. Thutmose the Third. Ramesses the Second."
+  },
+  {
+   "say": "The secret is out. Three hundred men empty the tomb in two days: over fifty mummies. Nobody stops to draw a plan."
+  },
+  {
+   "say": "The record? Established. But one tale is only a tale: that Cairo customs, finding no entry for mummies, put the kings down as salted fish."
+  },
+  {
+   "say": "What remains? Ramesses the Second himself, over three thousand years old, in the National Museum of Egyptian Civilization, Cairo."
+  },
+  {
+   "say": "Egypt had given its kings a second funeral."
+  }
+ ],
+ "shots": [
+  "Late sun on the Nile: a paddle steamer in silhouette, long shapes under canvas on deck. On the near bank women in black run, men raise rifles, small puffs of smoke.",
+  "Pink cliffs at Deir el-Bahri at dawn, a lone man at the lip of a dark shaft, dropping a stone. On screen: 1871.",
+  "Night: three figures, one rope, one lamp going down into the rock. Then a hotel terrace, a small object passing from hand to hand.",
+  "A bare cell with one high window, a man seated and silent on the floor, the light moving from morning to dusk. A second man stands in a doorway. On screen: two months.",
+  "Lamplight in a low passage: a man crouched between stacked coffins, the beam sliding over one painted face after another. On screen: Thutmose III, Ramesses II.",
+  "Wide, blazing day: a line of tiny figures carrying coffins across the plain to the river, dust behind them. On screen: 300 men, two days.",
+  "A customs desk by the river, an open ledger, a pen hovering over a blank line. On screen: 'salted fish', and below it: a story.",
+  "A map of the Nile, the route running from Luxor to Cairo, then a quiet dark gallery with one lit glass case.",
+  "Real photograph: the coffin of Ramesses II from the cache (or the 1881 to 1889 photograph of the finds). The coffin rather than the face."
+ ],
+ "remains": {
+  "what": "The mummy of Ramesses II",
+  "where": "National Museum of Egyptian Civilization, Cairo",
+  "date": "Died about 1213 BC; found in the cache in 1881"
+ },
+ "say_as": {
+  "Rassul": "Rah-SOOL",
+  "Brugsch": "Broogsh",
+  "Émile": "Ay-MEEL",
+  "Thutmose": "TOOT-mohz",
+  "Ramesses": "RAM-uh-seez"
+ },
+ "engine": "engine-remains",
+ "caption": "For ten years, one family near Luxor knew where the kings of Egypt were hidden, and sold their treasures to tourists. Then one brother talked. If your family had found that shaft, who would you have told?\n\nThe record: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#WhatRemains #AncientEgypt #RamessesII #Mummies #History #WeighItYourself",
+ "sources": [
+  "Gaston Maspero, Les momies royales de Deir el-Bahari (Cairo, 1889), extracts in English at https://www.anonymousswisscollector.com/2016/04/19th-century-tomb-robbers-the-royal-mummies-of-deir-el-bahari-by-gaston-maspero-1889.html",
+  "New Lines Magazine: How a goat discovered Luxor's ancient Egyptian treasures, https://newlinesmag.com/essays/how-a-goat-discovered-luxors-ancient-egyptian-treasures/",
+  "Ancient Egypt Magazine: The Royal Cache at Deir el-Bahri, 1881, https://the-past.com/ancient-egypt/135/the-picture-desk/the-royal-cache-at-deir-el-bahri-1881/",
+  "National Geographic: Egypt's royal mummies are on the move, and it's not their first road trip, https://www.nationalgeographic.com/history/article/egyptian-royal-mummies-are-moving-not-first-road-trip"
+ ]
+}

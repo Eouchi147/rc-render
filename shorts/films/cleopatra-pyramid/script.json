@@ -1,0 +1,35 @@
+{
+ "id": "cleopatra-pyramid",
+ "code": "21.04",
+ "series": "Time Twist",
+ "engine": "engine-sky",
+ "title": "Cleopatra Is Closer to Apollo Than to Giza",
+ "hook": "The Moon wins by 500 years.",
+ "claim": "Did Cleopatra live closer in time to the Moon landing than to the building of the Great Pyramid?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "bright",
+ "beats": [
+  {
+   "say": "Cleopatra lived closer to the Moon landing than to the building of the Great Pyramid."
+  },
+  {
+   "say": "The pyramid went up at Giza about {4,500|four and a half thousand} years ago."
+  },
+  {
+   "say": "Cleopatra died in {30|thirty} BCE. The last of a Greek dynasty, and reportedly the only one who learned Egyptian."
+  },
+  {
+   "say": "Now count. Pyramid to her: about {2,500|twenty-five hundred} years. Cleopatra to Apollo {11|eleven}, in {1969|nineteen sixty-nine}: about {2,000|two thousand}. The Moon wins by roughly five centuries."
+  },
+  {
+   "say": "We file it all under ancient Egypt. But to her, the pyramid was more ancient than she is to us."
+  },
+  {
+   "say": "Closer to the Moon landing? Established. She stays closer to us than to the pyramid for about four hundred more years."
+  }
+ ],
+ "caption": "From the Great Pyramid to Cleopatra: about 2,500 years. From Cleopatra to the Moon landing: about 2,000. To her, the pyramid was already more ancient than she is to us. Which two things in history did you think were neighbours, until you checked the dates?\n\nVerdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Cleopatra #AncientEgypt #Pyramids #Apollo11 #WeighItYourself",
+ "sources": "Ancient Egypt Research Associates, How Old Are the Pyramids? · National Geographic, Who was the real Cleopatra? · NASA, Apollo 11 Mission Overview"
+}

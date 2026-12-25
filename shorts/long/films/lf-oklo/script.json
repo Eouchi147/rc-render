@@ -1,0 +1,547 @@
+{
+ "id": "lf-oklo",
+ "code": "25.11",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-long",
+ "title": "Who Built the First Reactor?",
+ "yt_title": "Who Built a Nuclear Reactor 2 Billion Years Ago?",
+ "hook": "This uranium was already used.",
+ "claim": "Who, or what, ran a nuclear reactor in Gabon about two billion years ago?",
+ "verdict": "Established",
+ "narrator": "d",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "This uranium came out of the ground already used. Part of its fuel was gone, burned away as only a nuclear reactor burns it.",
+     "draw": "Hero image from the first frame: a black, heavy lump of uranium ore on a lit bench, a thin green-gold glow in its cracks. On 'already used', a fuel gauge drawn over the lump drops from full to a little below full."
+    },
+    {
+     "say": "And the rock it came from, in Gabon, in central Africa, is about two billion years old. No people then. No animals. Not so much as a leaf.",
+     "draw": "Pull back from the lump to a globe, pin on Gabon (about 1.4 S, 13.2 E). A long timeline runs left: people, dinosaurs, first animals and first land plants all bunched near the right-hand end; the Oklo marker sits alone far to the left at 2 billion years."
+    },
+    {
+     "say": "So the child's question is a good one. Who left the reactor on?",
+     "draw": "A bare, lifeless river landscape at night under stars. One warm light glows under the ground, like a lamp left on in an empty house."
+    },
+    {
+     "say": "Who built the first reactor? We'll follow the missing atoms to the scene, meet the culprit, and check on the waste it left behind.",
+     "draw": "Title card 'Who Built the First Reactor?' over the dimmed landscape with the underground glow."
+    }
+   ]
+  },
+  {
+   "title": "Three missing atoms",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "At Pierrelatte, in the south of France, in {1972|nineteen seventy-two}, Henri Bouzigues is checking a uranium sample. It should be the dullest number in the building.",
+     "draw": "Map of France, pin on Pierrelatte in the Rhone valley (44.4 N, 4.7 E). Cut to a 1970s laboratory bench with a mass spectrometer and a paper chart printing a flat line. Tag '1972'."
+    },
+    {
+     "say": "Uranium comes in two main kinds. The rare one, uranium {235|two thirty-five}, splits easily, and runs reactors. Count out a hundred thousand uranium atoms, and seven hundred and twenty will be the rare kind.",
+     "draw": "A square field of 100,000 tiny grey dots fills the screen; 720 of them turn gold and gather in a corner. Counter: '720 in 100,000' and small below it '0.7202%'."
+    },
+    {
+     "say": "It's the same in ordinary mines all over the Earth. It's the same in Moon rock, and in meteorites.",
+     "draw": "Three objects in a row, a mine, a Moon rock, a meteorite; the same chip '720' lands under each with the same click."
+    },
+    {
+     "say": "This sample has seven hundred and seventeen. Three atoms short, in a hundred thousand.",
+     "draw": "The gold corner again: three gold dots go out, one by one. Counter falls 720, 719, 718, 717. Small label '0.7171%'."
+    },
+    {
+     "say": "Most of us would blame the machine. But the same small hole kept turning up. In about seven hundred tonnes of uranium, some two hundred kilograms of the rare kind had gone missing.",
+     "draw": "The chart recorder prints the same small dip again and again. Then a tall stack of drums '700 tonnes' with a small bright gap in it, '200 kg missing'."
+    },
+    {
+     "say": "On paper, enough for about half a dozen nuclear bombs. Not a thing to lose down the back of the sofa.",
+     "draw": "Six dark outlined slots stand in a row above the gap in the stack, each with a small question mark. No weapon detail."
+    },
+    {
+     "say": "Had used fuel from a modern reactor leaked in? That carries a tell-tale, uranium {236|two thirty-six}, like dye on stolen banknotes. They looked. No dye.",
+     "draw": "A banknote with a purple dye splash, tag 'uranium 236'; beside it the sample under the same purple lamp stays clean. Tag 'not found'."
+    },
+    {
+     "say": "So they walked the trail backwards, across the sea, to one corner of one mine. Oklo. In some of that ore, more than a third of the rare atoms were gone. The theft had happened inside the rock.",
+     "draw": "Map: a dotted line runs backwards from Pierrelatte to the Atlantic, down the African coast to Gabon, and stops at Oklo near Franceville. Then a drill core slides out of the ground with one dark band; gauge falls from 0.72% to 0.44%."
+    }
+   ]
+  },
+  {
+   "title": "Fingerprints in the rock",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "In an open pit at Oklo, near Franceville in Gabon, the dark seams of ore are covered in fingerprints.",
+     "draw": "Section through an open pit: green forest on top, tilted sandstone beds (about 45 degrees), dark lens-shaped seams of ore. A lens passes over one seam and a fingerprint pattern appears in it. Photograph of the Oklo reactor zone if available."
+    },
+    {
+     "say": "When a uranium atom splits, it leaves smaller atoms behind, the way a dropped plate leaves pieces. And a chain reaction always leaves the same mix of pieces.",
+     "draw": "One heavy atom is struck by a small particle and breaks in two; the pieces fall into labelled trays. Repeat faster: the trays fill to the same uneven heights each time."
+    },
+    {
+     "say": "Take neodymium, the metal in the magnets of many headphones. In ordinary rock it comes in seven kinds, and one of them is about a quarter of the lot. Splitting atoms make the other six, and practically none of that one.",
+     "draw": "Seven columns, masses 142, 143, 144, 145, 146, 148, 150. Left panel 'ordinary rock': the first column tall (about 27%). Right panel 'made by splitting atoms': the first column empty."
+    },
+    {
+     "say": "In the richest Oklo ore, that kind almost disappears. The rest matches what a reactor leaves behind.",
+     "draw": "A third panel 'Oklo ore' builds: first column almost gone, the other six rising to match the right panel. The two panels slide over each other and lock."
+    },
+    {
+     "say": "Now give the builder a fair hearing. Rich fuel. Cooling water. Clay wrapped around it, like a lining. And it ran for longer than our species has kept records. Far longer.",
+     "draw": "Lilac dashed plan of an imagined power station laid over the ore lens: 'fuel', 'cooling water', 'lining' light up one by one and fit. Two bars: a tiny one 'a modern station, under 100 years' and one that runs off the screen."
+    },
+    {
+     "say": "So look for the workshop. No pipe. No wall. No tool. Just lenses of ore, some about ten metres long and less than a metre thick. And the clay? The hot water made it, eating away the sandstone.",
+     "draw": "The lilac plan fades. A true-scale lens of ore, 10 m long and under 1 m thick, with a person beside it for scale. Hot water arrows dissolve pale sand grains round it and leave a dark clay halo."
+    },
+    {
+     "say": "And the power? On average, probably under a hundred kilowatts. Enough, one of the scientists wrote, to run a few dozen toasters. If somebody crossed the stars for this, they really wanted breakfast.",
+     "draw": "A dial climbs to 'under 100 kW'. Then rows of small toasters pop up, about forty, each glowing. One slice jumps."
+    },
+    {
+     "say": "No builder, then. But that makes it stranger. Today you could pile natural uranium into plain water all day, and nothing would start. So how did a wet rock manage it?",
+     "draw": "A tank of water with a growing pile of uranium: the gauge 'chain reaction' never leaves zero. Dissolve to the wet ore lens underground, whose gauge flicks up on its own."
+    }
+   ]
+  },
+  {
+   "title": "A recipe from Arkansas",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "In Arkansas, in {1956|nineteen fifty-six}, the chemist Paul Kuroda publishes a recipe for a nuclear reactor with no builder. It fits on two pages.",
+     "draw": "Map of the United States, pin on Fayetteville, Arkansas. A two-page journal paper turns into a recipe card with three empty lines. Tag '1956'."
+    },
+    {
+     "say": "First, rich fuel. The rare kind of uranium fades faster than the common kind, so its share keeps shrinking, like sand leaving the top of an hourglass. Turn it back two billion years, and it climbs from under one per cent to nearly four. Today, that strength comes from a factory.",
+     "draw": "An hourglass with gold sand runs backwards while a year counter goes from today to 2 billion years ago. Gauge climbs from 0.72% to about 3.7%. A tag 'modern reactor fuel: about 3 to 5%' lights at the same level. Recipe line one fills."
+    },
+    {
+     "say": "Second, water. Atoms are split by tiny particles called neutrons, and fresh ones move too fast to do it well. Water slows them, like a crowd slowing a runner, and then they hit.",
+     "draw": "Fast white streaks shoot straight past uranium atoms. Blue water fills the frame, the streaks bounce, slow down and strike; each hit sends out more. Recipe line two fills."
+    },
+    {
+     "say": "Third, a thick, rich seam, half a metre or more, with nothing in it that swallows neutrons. He has the list. He doesn't have the place.",
+     "draw": "A scale bar grows through an ore seam to about half a metre and turns green. Recipe line three fills. A blank map pin hangs in the air."
+    },
+    {
+     "say": "So who stocked the kitchen? With oxygen in the water, uranium dissolves and travels. Where the oxygen runs out, it drops, and piles up in one rich layer.",
+     "draw": "Cross-section: a river carries yellow dissolved uranium grains from bare hills into a delta; where the water meets dark, oxygen-poor mud, the grains fall out and build a thick black seam."
+    },
+    {
+     "say": "And oxygen only began to build up in the air about two point four billion years ago, as a waste gas from microbes that live on sunlight.",
+     "draw": "Shallow sea with green microbial mats, bubbles rising. A curve 'oxygen in the air' stays flat for ages and steps up at about 2.4 billion years ago."
+    },
+    {
+     "say": "So there's a window. Much earlier, rich ore is hard to make. Much later, the fuel is too weak. Oklo sits in the gap.",
+     "draw": "One timeline, two curves: oxygen rising, uranium 235 share falling. Between the two, a gold band lights up, and the Oklo pin drops into it at about 2 billion years."
+    },
+    {
+     "say": "Did anybody help to build it, then? In a way. Pond slime did. And sixteen years after the recipe, someone found the kitchen. Nobody expected it to have a timer.",
+     "draw": "The green mat gets a tiny hard hat outline drawn in chalk. The blank pin from before lands on Oklo, tag '1972'. A kitchen timer begins to tick beside the glowing seam."
+    }
+   ]
+  },
+  {
+   "title": "Thirty minutes on",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "In Saint Louis, in {2004|two thousand and four}, Alexander Meshik's team opens mineral grains from Oklo, the natural reactor in Gabon, and finds a gas locked in for two billion years.",
+     "draw": "Map pin on Saint Louis, Missouri. A mineral grain under a microscope; a pinpoint of heat touches it and a wisp of gas curls out. Tag 'xenon'."
+    },
+    {
+     "say": "The gas is xenon, another piece of split uranium. But its different kinds don't turn up together. One is there in about a minute. Another takes about an hour. Others take days.",
+     "draw": "A split atom sends off runners along four tracks; clocks above the tracks read 'about a minute', 'about an hour', 'days', 'days'. Each runner turns into a xenon atom as it arrives."
+    },
+    {
+     "say": "Now picture a theatre that locks its doors. See who got a seat, and you know when they closed. In these grains, the quick kinds are scarce, and the slow ones plentiful.",
+     "draw": "A small theatre seen from above; guests in two colours, gold for quick, blue for slow. The doors shut; the seats inside are mostly blue. The theatre shrinks into the mineral grain."
+    },
+    {
+     "say": "So while the rock was hot, the gas got away. When it cooled, the doors shut. Work it through, and out comes a rhythm. On for about thirty minutes. Off for about two and a half hours. On again.",
+     "draw": "The grain glows red with gas leaving, then cools to blue with gas trapped. Below it a pulse trace draws itself to scale: 30 minutes high, 2.5 hours low, repeating."
+    },
+    {
+     "say": "The reaction heats the water. The water boils away. With no water, the neutrons run too fast, and it stops. The rock cools, water seeps back, and off it goes. A geyser that runs on atoms.",
+     "draw": "Cutaway of the seam in a continuous loop: water in, glow, steam out, dark, water in. The pulse trace keeps time underneath."
+    },
+    {
+     "say": "That's eight times a day, for tens of thousands of years, perhaps far longer. If it kept up that beat, it switched itself on at least seventy million times.",
+     "draw": "A day dial with eight ticks lights round. Then a counter races to 'at least 70,000,000'. Tag 'if the beat held'."
+    },
+    {
+     "say": "And notice what isn't here. A crater. The harder it ran, the faster it lost its own water. Engineers build that habit into reactors today, and call it a safety feature.",
+     "draw": "Side by side: the ore seam and a simple modern reactor vessel. In both, heat rises, the water thins and the power needle falls back by itself."
+    },
+    {
+     "say": "One caution. The beat was read in a single reactor zone, out of sixteen or so. And one day, it didn't switch back on. All that was left was the waste.",
+     "draw": "Plan of the ore field with about sixteen small zones; only one pulses. Its pulse slows, stops, and the glow fades to grey ash."
+    }
+   ]
+  },
+  {
+   "title": "The oldest nuclear waste",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "The oldest nuclear waste we know of lies in Gabon, and nobody ever wrapped it up.",
+     "draw": "The dark seam alone, no barrel, no concrete; a dotted outline of a waste canister appears round it and dissolves."
+    },
+    {
+     "say": "Our own waste stays dangerous for longer than any building has stood, so engineers plan for times nobody can test. Oklo is the test. The same atoms, no canister, two billion years.",
+     "draw": "Scale of time as a long corridor: the pyramids at 4,500 years are a step from the door; '100,000 years' a little further; the Oklo seam glows at the far, far end."
+    },
+    {
+     "say": "The good news first. Plutonium formed in there, and it loses half of itself every twenty-four thousand years. It mostly sat still until it was gone.",
+     "draw": "Close on the seam: purple dots labelled 'plutonium' fade in place to grey 'uranium' without moving. Gold dots 'neodymium' stay put."
+    },
+    {
+     "say": "Now the part that tends to be left out. Caesium and strontium: about ninety-five per cent of them went. And those are the very ones people worry about when a reactor leaks.",
+     "draw": "Red dots labelled 'caesium', 'strontium', 'barium' stream out along cracks with blue water until about one in twenty is left. Gauge: '95% gone'."
+    },
+    {
+     "say": "Then, in {2018|twenty eighteen}, researchers in Washington mapped a chip of Oklo ore about the size of a lentil. In specks of ruthenium metal, they found some of the lost caesium.",
+     "draw": "A lentil and an ore chip side by side (3 by 4 mm). Zoom into the chip: pale metal specks between dark grains; tiny red points light up inside the specks."
+    },
+    {
+     "say": "Caesium turns into barium on a strict timetable, so the mix in a speck is like a receipt with the time printed on it. It was caught about five years after the reactor shut down.",
+     "draw": "A till receipt prints out of the speck; the line at the bottom reads 'about 5 years after shutdown'."
+    },
+    {
+     "say": "A trap that closed in five years, and stayed shut for two billion. So does rock keep waste safe? It depends on the rock, and on the atom. Clay guarded. Water stole.",
+     "draw": "The speck as a tiny closed safe with the red points inside. Around it, a split picture: brown clay plates holding gold dots, blue threads of water carrying red dots away."
+    },
+    {
+     "say": "But that same ash has been asked a bigger question, about the universe itself.",
+     "draw": "The camera leaves the grey seam, rises through the forest floor and out into a sky full of stars."
+    }
+   ]
+  },
+  {
+   "title": "Did the rules ever change?",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "In {1976|nineteen seventy-six}, a young physicist near Leningrad, Alexander Shlyakhter, sees in some very old ore from Gabon a test for the laws of nature.",
+     "draw": "Map pin just south of Leningrad (today Saint Petersburg), at Gatchina. A desk lamp over tables of isotope numbers; one line of the table lifts off the page and becomes a constellation. Tag '1976'."
+    },
+    {
+     "say": "Are the rules of physics the same as two billion years ago? If they drifted, very slowly, how would anybody know?",
+     "draw": "A ruler against the stars; its marks creep apart almost too slowly to see. A question mark at the 2-billion-year end."
+    },
+    {
+     "say": "Ask samarium. One kind of it swallows neutrons greedily, but only near one exact energy, like a radio tuned to a single station. Nudge the rules by a hair, and it slips off.",
+     "draw": "An old radio dial with one sharp peak labelled 'samarium 149'. The needle sits on the peak; a tiny nudge and the sound turns to static."
+    },
+    {
+     "say": "In the Oklo ore, that samarium is nearly all used up, just as in a reactor today. Two billion years ago, the radio was on the same station.",
+     "draw": "The ore panel: the samarium 149 column drains almost to nothing. The radio dial from 2 billion years ago and today's dial slide together and match."
+    },
+    {
+     "say": "In {1996|nineteen ninety-six}, Thibault Damour and Freeman Dyson worked out how tight that is. The number that sets the strength of electricity had moved by no more than about one part in ten million.",
+     "draw": "The fine-structure constant as a level line running from 2 billion years ago to today, with a very thin band round it: 'steady to about 1 part in 10 million'."
+    },
+    {
+     "say": "That's like measuring from London to New York, and being out by less than the length of your arm.",
+     "draw": "Great-circle line from London to New York (about 5,570 km); at the far end, a small forearm-length gap, magnified."
+    },
+    {
+     "say": "Then came a wobble. In {2004|two thousand and four}, two physicists thought they saw a change after all. Later teams modelled the reactor in more detail, and didn't find it.",
+     "draw": "The level line shivers at '2004', then settles as three later points land on it."
+    },
+    {
+     "say": "A puddle of hot rock in Africa ran an experiment on the universe. It even kept the notes.",
+     "draw": "The ore seam as an open notebook glowing in the dark, the level line running out of it into the stars."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, who built the first reactor? A natural chain reaction in Gabon, about two billion years ago: Established. The missing fuel, the broken pieces and the age all tell one story.",
+     "draw": "Ledger board. Row one lights with a small atom icon; chip 'Established'. Three small pictures join it: the gap in the fuel, the seven columns, the timeline."
+    },
+    {
+     "say": "That it pulsed, about every three hours: Strong evidence, from one zone. That it shows buried waste stays put: Mixed record. The plutonium stayed. Most of the caesium didn't.",
+     "draw": "Row two with the pulse trace, chip 'Strong evidence'. Row three with the clay and water picture, chip 'Mixed record'."
+    },
+    {
+     "say": "A builder, from another world or a lost civilisation: Ruled out. Everything a builder would bring is missing, and everything the rock needed was already there.",
+     "draw": "Row four: the lilac plan of the power station, chip 'Ruled out'. The three recipe lines glow beneath it."
+    },
+    {
+     "say": "Others, anywhere else on Earth: Awaiting discovery. Rock that old rarely survives to tell us.",
+     "draw": "Row five: a globe with one lit pin in Gabon and faint question marks on other old continents. Chip 'Awaiting discovery'."
+    },
+    {
+     "say": "So the headline, a reactor that nobody built: Established.",
+     "draw": "The board folds away; one large chip 'Established' over the glowing seam."
+    },
+    {
+     "say": "What would change our minds? Uranium in that ore richer than nature allowed at the time, because somebody had enriched it. Or one shaped part, sealed in the seam. Find either, and we'll make the sequel.",
+     "draw": "Two dashed empty boxes: 'uranium richer than its age allows' and 'one shaped part, sealed in the ore'. Both stay empty."
+    },
+    {
+     "say": "Nature ran a reactor by accident, and left the waste in wet rock. So, would you trust deep rock to guard our waste for a hundred thousand years? Tell us why, or why not. Weigh it yourself.",
+     "draw": "The seam under the forest, quiet. A long corridor of time stretches ahead of a modern canister placed beside it. Hold for the end card."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "A natural reactor in Gabon",
+   "grade": "Established"
+  },
+  {
+   "claim": "It pulsed every three hours",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "Buried waste stays put",
+   "grade": "Mixed record"
+  },
+  {
+   "claim": "Somebody built it",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "Natural reactors elsewhere on Earth",
+   "grade": "Awaiting discovery"
+  }
+ ],
+ "comment_prompt": "Nature left its nuclear waste in wet rock for two billion years. Would you trust deep rock to guard ours for 100,000 years? Why, or why not?",
+ "description": "In 1972 a French uranium plant found that part of its fuel had already been used. The trail led to Oklo, in Gabon, and to rock about two billion years old. No people, no animals, and yet a nuclear reactor had been running there. So who built it?\n\nWe follow three missing atoms back to the mine, give the lost builder a fair hearing, and then watch nature do it alone: rich old uranium, water, and oxygen made by microbes. One reactor zone seems to have switched itself on for about 30 minutes and off for about two and a half hours, like a geyser. Then we check on its waste, which partly stayed and partly escaped, and on what the ore says about the laws of physics. A natural reactor: Established. A builder: Ruled out. Buried waste stays put: Mixed record.\n\nChapters\n{chapters}\n\nSources\nCowan 1976, A natural fission reactor, Scientific American 235(1): 36-47, doi:10.1038/scientificamerican0776-36\nKuroda 1956, Journal of Chemical Physics 25: 781-782, doi:10.1063/1.1743058\nGauthier-Lafaye, Holliger and Blanc 1996, Geochimica et Cosmochimica Acta 60: 4831-4852, doi:10.1016/S0016-7037(96)00245-1\nGauthier-Lafaye and Weber 2003, Precambrian Research 120: 81-100, doi:10.1016/S0301-9268(02)00163-8\nCoogan and Cullen 2009, GSA Today 19(10): 4-10, doi:10.1130/GSATG41A.1\nMeshik, Hohenberg and Pravdivtseva 2004, Physical Review Letters 93: 182302, doi:10.1103/PhysRevLett.93.182302\nMeshik 2005, The workings of an ancient nuclear reactor, Scientific American 293(5): 82-91\nGroopman et al. 2018, PNAS 115: 8676-8681, doi:10.1073/pnas.1807267115\nShlyakhter 1976, Nature 264: 340, doi:10.1038/264340a0\nDamour and Dyson 1996, Nuclear Physics B 480: 37-54, doi:10.1016/S0550-3213(96)00467-1\nLamoreaux and Torgerson 2004, Physical Review D 69: 121701, doi:10.1103/PhysRevD.69.121701\nGould, Sharapov and Lamoreaux 2006, Physical Review C 74: 024607, doi:10.1103/PhysRevC.74.024607\nDavis and Hamdan 2015, Physical Review C 92: 014319, doi:10.1103/PhysRevC.92.014319\nBarre 2005, on the natural reactors of Oklo, in French (contribution to the public debate on the PNGMDR)",
+ "caption": "In 1972 a French plant found uranium that had already been used. The rock was about two billion years old. Nobody built that reactor: water, rich old uranium and pond slime did. Verdict: Established. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#Oklo #Gabon #NuclearReactor #Geology #Physics #WeighItYourself",
+ "sources": [
+  "Cowan, G. A. 1976, A natural fission reactor, Scientific American 235(1): 36-47, doi:10.1038/scientificamerican0776-36",
+  "Barre, B. 2005, Les reacteurs naturels d'Oklo (Gabon), reprinted as a contribution to the French public debate on radioactive waste (PNGMDR), in French",
+  "Kuroda, P. K. 1956, On the nuclear physical stability of the uranium minerals, Journal of Chemical Physics 25: 781-782, doi:10.1063/1.1743058",
+  "Gauthier-Lafaye, F., Holliger, P. and Blanc, P.-L. 1996, Natural fission reactors in the Franceville basin, Gabon, Geochimica et Cosmochimica Acta 60: 4831-4852, doi:10.1016/S0016-7037(96)00245-1",
+  "Gauthier-Lafaye, F. and Weber, F. 2003, Natural nuclear fission reactors: time constraints for occurrence, and their relation to uranium and manganese deposits and to the evolution of the atmosphere, Precambrian Research 120: 81-100, doi:10.1016/S0301-9268(02)00163-8",
+  "Coogan, L. A. and Cullen, J. T. 2009, Did natural reactors form as a consequence of the emergence of oxygenic photosynthesis during the Archean?, GSA Today 19(10): 4-10, doi:10.1130/GSATG41A.1",
+  "Meshik, A. P., Hohenberg, C. M. and Pravdivtseva, O. V. 2004, Record of cycling operation of the natural nuclear reactor in the Oklo/Okelobondo area in Gabon, Physical Review Letters 93: 182302, doi:10.1103/PhysRevLett.93.182302",
+  "Meshik, A. P. 2005, The workings of an ancient nuclear reactor, Scientific American 293(5): 82-91",
+  "Groopman, E. E. et al. 2018, Discovery of fissionogenic Cs and Ba capture five years after Oklo reactor shutdown, PNAS 115: 8676-8681, doi:10.1073/pnas.1807267115",
+  "Shlyakhter, A. I. 1976, Direct test of the constancy of fundamental nuclear constants, Nature 264: 340, doi:10.1038/264340a0",
+  "Damour, T. and Dyson, F. 1996, The Oklo bound on the time variation of the fine-structure constant revisited, Nuclear Physics B 480: 37-54, doi:10.1016/S0550-3213(96)00467-1",
+  "Lamoreaux, S. K. and Torgerson, J. R. 2004, Neutron moderation in the Oklo natural reactor and the time variation of alpha, Physical Review D 69: 121701, doi:10.1103/PhysRevD.69.121701",
+  "Gould, C. R., Sharapov, E. I. and Lamoreaux, S. K. 2006, Time variability of alpha from realistic models of Oklo reactors, Physical Review C 74: 024607, doi:10.1103/PhysRevC.74.024607",
+  "Davis, E. D. and Hamdan, L. 2015, Reappraisal of the limit on the variation in alpha implied by the Oklo natural fission reactors, Physical Review C 92: 014319, doi:10.1103/PhysRevC.92.014319"
+ ],
+ "facts": [
+  {
+   "fact": "In 1972 H. Bouzigues, at the Pierrelatte plant, measured 0.7171% uranium 235 in a standard sample instead of 0.7202% (717 instead of 720 atoms in 100,000). The month is given as May (Cowan 1976, Meshik 2005) or June (Barre 2005), so the film says only 1972.",
+   "source": "Cowan 1976; Barre 2005; Meshik 2005"
+  },
+  {
+   "fact": "The uranium 235 share is the same in the Earth's crust, the Moon and meteorites (0.720%).",
+   "source": "Meshik 2005"
+  },
+  {
+   "fact": "About 700 tonnes of uranium delivered from 1970 to 1972 carried a deficit of about 200 kg of uranium 235, enough for half a dozen or so nuclear bombs.",
+   "source": "Cowan 1976; Meshik 2005 (the bombs)"
+  },
+  {
+   "fact": "Contamination by reprocessed fuel was excluded because no uranium 236 was found.",
+   "source": "Barre 2005"
+  },
+  {
+   "fact": "One core contained only 0.44% uranium 235: about 39% of the rare kind missing.",
+   "source": "Cowan 1976"
+  },
+  {
+   "fact": "Neodymium has seven natural stable isotopes; fission makes practically none of mass 142, which is about 27% of ordinary neodymium; after correction, the Oklo neodymium matches fission.",
+   "source": "Cowan 1976; IUPAC isotopic abundances (142Nd 27.2%)"
+  },
+  {
+   "fact": "Reactor zone 2 is a lens about 10 to 12 m long with a core 20 to 50 cm thick, locally about 1 m; the clay halo formed when hot fluids removed silica from the sandstone.",
+   "source": "Gauthier-Lafaye et al. 1996; Cowan 1976"
+  },
+  {
+   "fact": "Average power probably below 100 kW, enough to run a few dozen toasters; about 15,000 megawatt-years in all.",
+   "source": "Meshik 2005; Cowan 1976"
+  },
+  {
+   "fact": "The reactions lasted from tens to hundreds of thousands of years, depending on the zone (Barre: 150,000 to 850,000 years; Groopman et al. give about 24,200 years for zone 13; Meshik et al. an effective 150,000 years).",
+   "source": "Gauthier-Lafaye et al. 1996; Barre 2005; Groopman et al. 2018; Meshik et al. 2004"
+  },
+  {
+   "fact": "Kuroda, at the University of Arkansas, published the conditions for a natural reactor in 1956, on two pages (781-782). Wetherill and Inghram had raised the idea in 1953.",
+   "source": "Kuroda 1956; Cowan 1976; Meshik 2005"
+  },
+  {
+   "fact": "Two billion years ago uranium 235 was about 3.7% of uranium (half-lives about 704 million and 4,470 million years).",
+   "source": "Gauthier-Lafaye et al. 1996"
+  },
+  {
+   "fact": "Conditions: a seam at least about half a metre to two thirds of a metre thick, water as moderator, few neutron absorbers.",
+   "source": "Cowan 1976; Meshik 2005"
+  },
+  {
+   "fact": "Uranium is insoluble without oxygen and mobile with it; widespread oxygen in the air began about 2.4 to 2.3 billion years ago; it was made by photosynthesising bacteria. Coogan and Cullen argue that oxygen oases might have allowed earlier reactors, so the film says rich ore was 'hard to make' earlier, not impossible.",
+   "source": "Coogan and Cullen 2009; Gauthier-Lafaye and Weber 2003; Cowan 1976"
+  },
+  {
+   "fact": "Xenon in aluminium phosphate grains from reactor zone 13: 30 minute pulses separated by dormant periods of about 2.5 hours; 16 zones known.",
+   "source": "Meshik et al. 2004"
+  },
+  {
+   "fact": "Xenon 136 begins to appear about one minute after fission, xenon 134 about an hour later, xenon 132 and 131 some days later.",
+   "source": "Meshik 2005"
+  },
+  {
+   "fact": "At least 70 million cycles: 8 a day for 24,200 years (Groopman et al. for zone 13) is about 71 million; for 150,000 years (Meshik et al., effective) about 438 million. The film gives the lower figure, with 'if it kept up that beat'.",
+   "source": "Computed from Groopman et al. 2018 and Meshik et al. 2004"
+  },
+  {
+   "fact": "Plutonium 239 (half-life about 24,000 years) stayed put until it had decayed.",
+   "source": "Cowan 1976"
+  },
+  {
+   "fact": "About 95% of the rubidium, strontium, barium and caesium was lost; rare earths and zirconium were mostly retained.",
+   "source": "Gauthier-Lafaye et al. 1996"
+  },
+  {
+   "fact": "In a 3 by 4 mm sample of reactor zone 13, caesium and barium were found in ruthenium aggregates, captured 4.98 plus or minus 0.56 years after criticality ended.",
+   "source": "Groopman et al. 2018 (Naval Research Laboratory, Washington)"
+  },
+  {
+   "fact": "Shlyakhter (Leningrad Nuclear Physics Institute, Gatchina, near Leningrad) used samarium 149 in 1976 to test the constancy of nuclear constants.",
+   "source": "Shlyakhter 1976"
+  },
+  {
+   "fact": "Damour and Dyson: the fine-structure constant changed by between minus 0.9 and plus 1.2 parts in ten million since Oklo.",
+   "source": "Damour and Dyson 1996"
+  },
+  {
+   "fact": "Lamoreaux and Torgerson (2004) read the data as a decrease; Gould, Sharapov and Lamoreaux (2006) and Davis and Hamdan (2015) found results consistent with no change, the last at about 1.1 parts in a hundred million.",
+   "source": "Papers cited; Hamdan and Davis arXiv:1510.00856"
+  },
+  {
+   "fact": "London to New York is about 5,570 km; one part in ten million of that is about 56 cm.",
+   "source": "Computed"
+  }
+ ],
+ "names": [
+  {
+   "name": "Oklo",
+   "say": "OK-loh"
+  },
+  {
+   "name": "Gabon",
+   "say": "ga-BON"
+  },
+  {
+   "name": "Pierrelatte",
+   "say": "pyair-LAT"
+  },
+  {
+   "name": "Henri Bouzigues",
+   "say": "on-REE boo-ZEEG"
+  },
+  {
+   "name": "Franceville",
+   "say": "FRONSS-veel"
+  },
+  {
+   "name": "Paul Kuroda",
+   "say": "koo-ROH-da"
+  },
+  {
+   "name": "Meshik",
+   "say": "MESH-ik"
+  },
+  {
+   "name": "neodymium",
+   "say": "nee-oh-DIM-ee-um"
+  },
+  {
+   "name": "ruthenium",
+   "say": "roo-THEE-nee-um"
+  },
+  {
+   "name": "samarium",
+   "say": "suh-MAIR-ee-um"
+  },
+  {
+   "name": "Alexander Shlyakhter",
+   "say": "SHLYAKH-ter"
+  },
+  {
+   "name": "Thibault Damour",
+   "say": "tee-BOH da-MOOR"
+  },
+  {
+   "name": "Freeman Dyson",
+   "say": "DY-sun"
+  },
+  {
+   "name": "caesium",
+   "say": "SEE-zee-um"
+  },
+  {
+   "name": "xenon",
+   "say": "ZEN-on"
+  }
+ ],
+ "say_as": {
+  "Caesium": "Cesium",
+  "caesium": "cesium"
+ },
+ "pictures": [
+  "Oklo natural nuclear reactor",
+  "Oklo reactor zone 15 Gabon",
+  "Oklo ore sample Natural History Museum Vienna",
+  "uraninite pitchblende Gabon",
+  "Franceville Gabon landscape",
+  "Moanda Mounana Gabon mine",
+  "Tricastin Pierrelatte uranium enrichment plant",
+  "Paul Kuroda chemist",
+  "cyanobacteria microbial mat",
+  "stromatolites Shark Bay",
+  "Old Faithful geyser eruption",
+  "Freeman Dyson"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Who stole three atoms of uranium?"
+  },
+  {
+   "chapter": 2,
+   "question": "Did aliens build this nuclear reactor?"
+  },
+  {
+   "chapter": 3,
+   "question": "Can a rock become a nuclear reactor?"
+  },
+  {
+   "chapter": 4,
+   "question": "Why did it switch on every three hours?"
+  },
+  {
+   "chapter": 5,
+   "question": "Can rock guard nuclear waste for ever?"
+  },
+  {
+   "chapter": 6,
+   "question": "Were the laws of physics always the same?"
+  }
+ ],
+ "words": 1650
+}

@@ -1,0 +1,11 @@
+import { createRequire } from 'module'; import fs from 'fs'; import path from 'path'; import { pathToFileURL } from 'url';
+// thin.mjs <film>...: missing words or pictures (miss must be 0), page errors, and near-empty moments every 0.4 s, for any engine named in script.json.
+const { chromium } = createRequire(import.meta.url)(process.env.PW || '/opt/node22/lib/node_modules/playwright'); const S = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..'); const b = await chromium.launch();
+for (const id of process.argv.slice(2)) { const d = S + '/films/' + id, p = await b.newPage({ viewport: { width: 1080, height: 1920 } }); const sc = JSON.parse(fs.readFileSync(d + '/script.json')); let errs = [];
+  if (!fs.existsSync(d + '/timeline.json')) { console.log(id, 'no timeline.json: run provisional.py'); continue; }
+  const tl = JSON.parse(fs.readFileSync(d + '/timeline.json')); tl.sources = sc.sources; p.on('pageerror', e => errs.push(e.message));
+  await p.goto(pathToFileURL(S + '/' + (sc.engine || 'engine') + '/page.html').href); await p.addScriptTag({ path: d + '/film.js' });
+  let info; try { info = await p.evaluate(([t, u, c]) => boot(FILM, t, u, c), [tl, pathToFileURL(S + '/pics').href, Object.assign({}, ...['.', ...fs.readdirSync(S + '/pics')].map(d => S + '/pics/' + d + '/credits.json').filter(f => fs.existsSync(f)).map(f => JSON.parse(fs.readFileSync(f))))]); } catch (e) { console.log(id, 'BOOT ERROR', e.message.split('\n')[0], errs.join(' | ')); await p.close(); process.exitCode = 1; continue; }
+  await p.addStyleTag({ content: '#cap,#grain,#prog{display:none!important}' }); let out = []; for (let t = 0; t < info.duration - 3.5; t += .4) { try { await p.evaluate(t => seek(t), t); } catch (e) { errs.push('seek ' + t.toFixed(1) + ': ' + e.message.split('\n')[0]); break; } const n = (await p.screenshot({ type: 'jpeg', quality: 40 })).length; if (n < 26000) out.push(t.toFixed(1) + ':' + (n / 1000 | 0)); }
+  console.log(id, 'miss', info.miss.length, info.miss.join(' '), '| scenes', info.scenes.length, '| longest scene', Math.max(...info.scenes.map(s => s[1] - s[0])).toFixed(1) + ' s', '| thin:', out.join(' '), errs.length ? '| ERRORS: ' + [...new Set(errs)].join(' | ') : ''); if (info.miss.length || errs.length) process.exitCode = 1; await p.close(); }
+await b.close();

@@ -1,0 +1,449 @@
+{
+ "id": "lf-mary-celeste",
+ "code": "25.17",
+ "series": "Deep Dive",
+ "format": "long",
+ "size": [
+  1920,
+  1080
+ ],
+ "engine": "engine-long",
+ "title": "Why Did They Abandon the Mary Celeste?",
+ "yt_title": "Why Did the Crew Abandon the Mary Celeste? Weighed",
+ "hook": "A ship is sailing herself.",
+ "claim": "Why did ten people leave the Mary Celeste, a ship that was still afloat, in November 1872?",
+ "verdict": "Open question",
+ "narrator": "f",
+ "mood": "tense",
+ "chapters": [
+  {
+   "title": "Cold open",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "A ship is sailing herself across the Atlantic. It's December {1872|eighteen seventy-two}, between the Azores and Portugal. Some of her sails are set, some hang in rags, and nobody is at the wheel.",
+     "draw": "HERO, fully drawn from the first frame: a two-masted brigantine side-on in grey swell, a few sails set, two torn and flapping, the ship's wheel turning slowly by itself. No figures. Label 'December 1872'."
+    },
+    {
+     "say": "Sailors from another ship climb aboard. The cargo's there. There's food for six months. The crew's clothes are still in their chests. The one small boat is gone. And so are ten people, one of them two years old.",
+     "draw": "The deck and cabin in cutaway. Items light up as named: barrels in the hold, a food store, open sea chests with folded clothes. Then an empty space on the main hatch shaped like a boat. Ten small lamps go out softly, the last one tiny."
+    },
+    {
+     "say": "Why did the crew abandon the Mary Celeste? We'll follow the court records. But first we have to throw away the most famous part of the story.",
+     "draw": "Title card 'Why Did They Abandon the Mary Celeste?' over the dimmed ship. A bound court record opens underneath, beside a steaming cup of tea that gets pushed off the page."
+    }
+   ]
+  },
+  {
+   "title": "The breakfast that never was",
+   "mood": "bright",
+   "beats": [
+    {
+     "say": "The breakfast on the Mary Celeste is the part that everybody knows. Tea still warm in the cups. Plates half finished. Every lifeboat hanging in its place. As if ten people had simply been switched off.",
+     "draw": "A cosy cabin table drawn in lilac dashed 'story' style: steaming cups, half-eaten plates, and through the window a row of boats on their hooks. Label 'the legend'."
+    },
+    {
+     "say": "Now look for that breakfast in the court record. It isn't there. Oliver Deveau, one of the men who boarded her, was asked under oath. There was nothing to eat or drink on that table. Everything in the cabin was wet.",
+     "draw": "The same cabin redraws in solid ink as Deveau described it: bare table, wet bedding, water on the floor. The lilac cups fade one by one. Label 'Oliver Deveau, under oath'."
+    },
+    {
+     "say": "In the galley, the stove had been knocked out of its place, and the pots were washed up. And in the captain's bed there was a small hollow, where Deveau guessed that a child had slept.",
+     "draw": "The galley: a stove shifted sideways, clean pots stacked. Then, softly, the captain's bunk with a small hollow in the blankets and a knitted toy beside it."
+    },
+    {
+     "say": "So who laid the table? Meet a young doctor with literary hopes. In {1884|eighteen eighty-four}, a London magazine prints a survivor's confession, with no author's name on it. It's fiction. The doctor is Arthur Conan Doyle, three years before Sherlock Holmes.",
+     "draw": "A Victorian desk: a magazine page with the heading 'J. Habakuk Jephson's Statement', January 1884. The empty byline fills with 'Arthur Conan Doyle'. A tiny deerstalker silhouette appears in the inkwell's shadow with the tag '1887'."
+    },
+    {
+     "say": "His story hangs the boats back on the ship. It even changes her name, from Mary to Marie. If you've ever said Marie Celeste, you've probably been quoting Conan Doyle.",
+     "draw": "The name board on the stern: 'MARY CELESTE'. The Y is painted over, 'MARIE CELESTE'. Boats pop back onto their hooks in lilac."
+    },
+    {
+     "say": "The warm tea was poured later, by other writers, and it has been getting warmer ever since.",
+     "draw": "A stack of old newspapers and paperbacks grows, a cup of tea on top; with each new layer the steam gets thicker."
+    },
+    {
+     "say": "Strip all that away, and the mystery gets smaller. It also gets stranger. These people didn't vanish in the middle of breakfast. They took the boat, the ship's papers and the navigation instruments, and they left.",
+     "draw": "The lilac layer peels off the ship like wallpaper. Left behind, solid: empty boat space, an empty shelf with the outlines of a sextant and a chronometer, an open drawer for papers."
+    },
+    {
+     "say": "So the question isn't where did they go. It's this. What on that ship was more frightening than the open sea?",
+     "draw": "From the water's edge: a tiny open boat beside the tall hull, grey swell all round."
+    }
+   ]
+  },
+  {
+   "title": "A letter to his mother",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "New York, November {1872|eighteen seventy-two}. The captain's cabin of the Mary Celeste has a little organ in it, because this is a family trip. Benjamin Briggs, thirty-seven, has bought a share in the ship. He's taking his wife Sarah to Italy, and their daughter Sophia, who has just turned two.",
+     "draw": "Pier on the East River. Through the cabin window, a small reed organ (a melodeon) with sheet music. Three figures at the rail seen from behind: a man, a woman, a small child on her arm. Label 'Pier 50, New York'."
+    },
+    {
+     "say": "Their son Arthur is seven, and he's at his grandmother's, because of school. We both have missed Arthur, the captain writes to her. He would have sent for him, he says, if he could have thought of a good place to stow him away. There wasn't room. It saved the boy's life.",
+     "draw": "A hand writes a letter by lamplight, dated 'New York, Nov. 3, 1872'. The words 'missed Arthur' glow. Cut to a small boy on a porch in Massachusetts with a satchel and a pair of skates. Label 'Arthur, 7, Marion, Massachusetts'."
+    },
+    {
+     "say": "Seven men sail with them. Albert Richardson, Andrew Gilling and Edward Head. The brothers Volkert and Boz Lorenzen. Arian Martens and Gottlieb Goudschaal. By most accounts, a decent crew and a careful captain.",
+     "draw": "A crew list writes itself in period handwriting, one name per beat of the voice, seven lines."
+    },
+    {
+     "say": "Below deck, packed tight, are {1,701|seventeen hundred and one} barrels of raw alcohol for Genoa. The ship's in beautiful trim, his letter says. But he has never sailed in her before.",
+     "draw": "Cutaway of the hold: barrels fill it row by row, counter rolls to 1,701. The letter again: 'in beautiful trim'."
+    },
+    {
+     "say": "For more than two weeks, she fights her way east through rough weather. Then, on the morning of the {25th|twenty-fifth} of November, somebody chalks up a routine note. An island of the Azores is in sight, a few miles away.",
+     "draw": "Map of the North Atlantic, New York (40.7 N 74.0 W) to the Azores: the track draws day by day through storm swirls, reaching Santa Maria (37.0 N 25.1 W). A log slate appears with a chalk line and '25 November, 8 am'."
+    },
+    {
+     "say": "That's the last entry. Nine days later, she's found some four hundred nautical miles further east, with nobody aboard.",
+     "draw": "The track turns dashed and continues east to 38.3 N 17.2 W, about 740 km. Label 'found 4 December'. The slate stays blank below its last line."
+    },
+    {
+     "say": "So whatever happened probably happened right there, that same day, within sight of land. And to a certain lawyer in Gibraltar, that looked like murder.",
+     "draw": "The island of Santa Maria on the horizon in morning light, the ship before it. The picture freezes and becomes a print, held by a hand in a lawyer's cuff."
+    }
+   ]
+  },
+  {
+   "title": "The prosecutor's sword",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Gibraltar, December {1872|eighteen seventy-two}. The sailors who found the Mary Celeste have brought her in, hoping for a reward. Waiting for them is the attorney general, Frederick Solly-Flood. He doesn't see a mystery. He sees a crime scene.",
+     "draw": "The Rock of Gibraltar, a harbour, the brigantine at anchor. A courtroom in warm lamplight; a figure in a barrister's wig stands up, his shadow large on the wall. Label 'Frederick Solly-Flood'."
+    },
+    {
+     "say": "And look at what he has. A sword under the captain's bed, with reddish stains on the blade. Strange cuts on both sides of the bow. And a hold full of alcohol.",
+     "draw": "Three exhibits land on a table with numbered tags: 1, a sheathed sword with rust-red marks; 2, a piece of bow planking with a long cut; 3, a barrel."
+    },
+    {
+     "say": "His theory writes itself. The crew get at the barrels. They murder the officers and the family in a drunken frenzy, damage the bow to make it look like an accident, and flee in the boat.",
+     "draw": "A lilac dashed storyboard of four panels, no violence shown: an opened barrel, a dark stairway, an axe at the bow, a boat leaving. A lilac 'theory' tag on each."
+    },
+    {
+     "say": "Then the exhibits start to fall. The stains are tested, and they aren't blood. An American navy captain studies the bow, and blames the sea. There's no sign of a fight. And robbers don't usually leave the valuables, or a fortune in cargo.",
+     "draw": "Exhibits 1 and 2 lift off the table one at a time: under a lens the red marks turn to rust-brown, tag 'not blood'; the bow plank shows splintering along the grain, tag 'the sea'. The cabin with a small box of valuables still shut."
+    },
+    {
+     "say": "What about a plot, between Briggs and the captain who found him? It's the favourite of the armchair detective. But Briggs owned part of this ship. He'd be cheating himself, and hiding for ever, with a toddler, and leaving a son behind.",
+     "draw": "Two captains' silhouettes linked by a dashed line with a coin. The coin splits: a slice of it drops back into Briggs's own pocket. On the right, the boy on the porch again, small."
+    },
+    {
+     "say": "In the end, the court paid the finders about {1,700|seventeen hundred} pounds, somewhere between a fifth and a sixth of what the ship and cargo were worth. Many read that as a raised eyebrow. Nobody was ever charged.",
+     "draw": "A pile of coins as a pie of the ship and cargo's value; a slice of between one sixth and one fifth lights up, tag '1,700 pounds'. A judge's eyebrow, nothing else, lifts in the shadow above."
+    },
+    {
+     "say": "So Flood had a ship, a sword and no crime. But when the barrels were finally unloaded in Genoa, nine of them were empty.",
+     "draw": "Barrels rolled out onto a quay, a tally in chalk. The counter stops; nine barrels are turned towards us, hollow and dark."
+    }
+   ]
+  },
+  {
+   "title": "The fire that leaves no mark",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Nine empty barrels, in the hold of a wooden ship, in the dark. Those nine were listed as red oak. The full ones were white oak. And red oak is full of tiny open tubes. It leaks like a bundle of drinking straws.",
+     "draw": "Two barrel staves in close-up cross-section: red oak with open round pores, white oak with plugged ones. A drop of alcohol creeps through the red oak's tubes; vapour rises from it."
+    },
+    {
+     "say": "So picture the vapour gathering under the deck. One spark, from a lamp, or from metal on metal, and a blast throws open the hatches. The captain thinks, she's about to blow. Everybody into the boat, now.",
+     "draw": "Cutaway of the hold: a faint blue haze fills the space above the barrels. A small spark; the haze flashes blue and the fore hatch cover flips up. Figures hurry to a boat, small and far."
+    },
+    {
+     "say": "It explains the panic beautifully. One problem. Fire burns things. And nobody who boarded her reported so much as a scorch mark.",
+     "draw": "A magnifying glass slides along the clean timbers of the hold, a blank report line 'burn marks:' stays empty."
+    },
+    {
+     "say": "In {2006|two thousand and six}, the chemist Andrea Sella tested that, at University College London. He built a small hold, filled it with paper cubes for barrels, let in gas, and lit it. A fireball rolled right through. And the paper wasn't even singed. The most compelling explanation, he called it.",
+     "draw": "A bench model: a wooden box with hatch covers and white paper cubes. A blue and orange flame rushes through and lifts the covers. Slow zoom on the cubes: clean and white. Chip '2006, UCL'."
+    },
+    {
+     "say": "Think of a Christmas pudding. You pour on the brandy, you light it, blue flames run all over it, and the pudding is fine.",
+     "draw": "A Christmas pudding, blue flame running over it, a sprig of holly. The flame goes out; the pudding is untouched."
+    },
+    {
+     "say": "Sella used butane. In {2026|twenty twenty-six}, two chemists in Manchester, Jack Rowbotham and Frank Mair, showed it on a model ship with alcohol vapour, the real suspect. So a flash with no scars? It can happen.",
+     "draw": "A model brigantine on a laboratory bench; a flash runs under its deck, hatch covers jump. Chip '2026, Manchester'."
+    },
+    {
+     "say": "But a model shows what's possible, not what happened. Two hatches were found open, yes. The big main hatch, right above the cargo, was still shut and secure. A strong blast should have had something to say about that.",
+     "draw": "Deck plan from above: the fore hatch and the small stern hatch open with covers beside them, the large main hatch in the middle closed, with a gold outline and a small padlock-like tag 'secure'."
+    },
+    {
+     "say": "And there's something else, lying on the deck in plain sight. It's not a weapon. It's a stick.",
+     "draw": "The deck at eye level, wet boards. A thin rod with a line tied to it lies by the pump. Slow push in."
+    }
+   ]
+  },
+  {
+   "title": "A number on a stick",
+   "mood": "tense",
+   "beats": [
+    {
+     "say": "Every wooden ship leaks, so the Mary Celeste carried a sounding rod. It works like the dipstick in a car. You drop it down beside the pump, pull it up, and read how deep the water is. It was found on deck, next to a pump that had been taken apart.",
+     "draw": "Section of a hull: a rod on a line drops down a narrow pipe to the bottom, comes up wet, a mark shows the depth. Beside it a car dipstick with an oil line. Then the pump on deck, its parts laid out on the boards."
+    },
+    {
+     "say": "In {2007|two thousand and seven}, the film maker Anne MacGregor asked why. She found that the ship had just been rebuilt, and that the cargo before this one was coal. Sawdust and coal dust are the kind of thing that chokes a pump.",
+     "draw": "Section of the pump pipe: black dust and wood shavings swirl in and settle until the flow stops. Chip '2007'."
+    },
+    {
+     "say": "Then she redrew the last days from the log. The ship seems to have been about a hundred and twenty miles west of where the captain believed he was. At sea, you find that position with a clock, and his was probably wrong.",
+     "draw": "Chart of the approach to the Azores: a solid track and a ghost track 120 miles (about 190 km) to the east of it, a gap bar between them. A ship's chronometer in its box with a hand slightly off."
+    },
+    {
+     "say": "Now stand beside him. The land you expected three days ago has only just appeared. Your clock's lying to you. Your pump is dead. You can't see the bottom of a packed hold. And the stick comes up wet.",
+     "draw": "View over the shoulder at the rail, morning of 25 November: the island a few miles off, in one hand the rod with a dark wet line high on it, the open pump at his feet. A child's shawl over the rail."
+    },
+    {
+     "say": "There's an island over there, and a two-year-old in the cabin. So perhaps you launch the boat, while you still can.",
+     "draw": "The small boat goes over the side towards the grey outline of the island. Ten lamps in it, one tiny."
+    },
+    {
+     "say": "Deveau, who had stood on that deck, offered the court much the same guess: a bad reading, and a panic. Here's the cruel part. The water he found was about three and a half feet deep, and the ship was fit to sail round the world. With two other men, he took her six hundred miles to Gibraltar.",
+     "draw": "The hull in section: water about 1.1 m deep in a hold about 5 m deep. Then the map: a steady line from the finding place to Gibraltar (36.1 N 5.4 W), '600 nautical miles, 3 men'."
+    },
+    {
+     "say": "They may have left a ship that wasn't sinking, because of a number on a stick.",
+     "draw": "The rod alone on the wet deck. The ship sails out of frame, away from the little boat."
+    }
+   ]
+  },
+  {
+   "title": "The weighing",
+   "mood": "warm",
+   "beats": [
+    {
+     "say": "So, weigh it. The warm breakfast, and the boats still in place: Ruled out. That was fiction.",
+     "draw": "The lilac teacup lands on the scale and floats off, weightless. Stamp 'Ruled out'."
+    },
+    {
+     "say": "Pirates: Ruled out. They don't leave the cargo. Mutiny? Nobody can exclude it, but there's nothing on the scale. No blood, no fight, no thief.",
+     "draw": "A chest of cargo stays put as a pirate flag folds away, stamp 'Ruled out'. An empty pan for mutiny, tag 'no evidence'."
+    },
+    {
+     "say": "Ten living people got into that boat on purpose: Strong evidence. Boat, papers and instruments all went with them.",
+     "draw": "Boat, papers, sextant outline settle on the scale together. Stamp 'Strong evidence'."
+    },
+    {
+     "say": "A flash of alcohol vapour: Plausible. A false alarm about sinking: Plausible, and it fits the stick, the pump and the island. The two could even have happened together.",
+     "draw": "Two pans rise level: a blue flame and the sounding rod. Stamp 'Plausible' on each. They tilt towards each other."
+    },
+    {
+     "say": "But why they really left is still an Open question. That's our verdict. After a hundred and fifty years, the best anyone has is a very good guess.",
+     "draw": "The words 'Open question' in the channel's verdict style above the empty deck."
+    },
+    {
+     "say": "What would change our minds? The original log, which has been lost. A piece of that boat. Or a ship's clock, with a number on it, in somebody's attic in the Azores.",
+     "draw": "Three outlines waiting to be filled: a log book, a plank with a brass plate, a boxed chronometer in an attic with a view of the sea."
+    },
+    {
+     "say": "The Mary Celeste herself sailed on for twelve more years. Then her last captain ran her onto a reef off Haiti, on purpose, for the insurance. So there was a fraud in the end. Just not this one.",
+     "draw": "Map to Haiti, Rochelois Bank near Port-au-Prince (18.6 N 73.2 W). The ship heels on a reef, crates marked as fine goods spill out junk. Chip 'January 1885'."
+    },
+    {
+     "say": "So you're on that deck. An island on the horizon, water below, a strange smell from the hold, and a two-year-old holding your hand. Do you stay with the ship, or do you take the boat? Weigh it yourself.",
+     "draw": "The rail, the island, the boat swinging on its rope. A small hand in a big one, seen from behind. End card with the channel mark."
+    }
+   ]
+  }
+ ],
+ "ledger": [
+  {
+   "claim": "They left alive, in the boat",
+   "grade": "Strong evidence"
+  },
+  {
+   "claim": "A false alarm about sinking",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "A flash of alcohol vapour",
+   "grade": "Plausible"
+  },
+  {
+   "claim": "Pirates",
+   "grade": "Ruled out"
+  },
+  {
+   "claim": "The warm breakfast",
+   "grade": "Ruled out"
+  }
+ ],
+ "comment_prompt": "An island on the horizon, water below, a strange smell from the hold, and a two-year-old holding your hand. Do you stay with the ship, or take the boat?",
+ "description": "In December 1872, a ship was found sailing herself between the Azores and Portugal. Her cargo was in the hold and there was food for six months. Her boat was gone, and so were ten people: Captain Benjamin Briggs, his wife Sarah, their two-year-old daughter Sophia, and seven crew.\n\nThis film throws out the warm breakfast that novelists added, then weighs murder, piracy, fraud, exploding alcohol and a broken pump against what was said under oath in Gibraltar, and against two laboratory experiments, the newest from 2026.\n\nChapters\n{chapters}\n\nSources\nVice-Admiralty Court of Gibraltar, December 1872 to March 1873, salvage hearing of the Mary Celeste (testimony of Oliver Deveau and others; copy at Dalhousie University Archives, MS 2 518)\nRoyal Museums Greenwich, The mystery of the Mary Celeste (Andrew Choong Han Lin)\nBlumberg 2007, Abandoned Ship: The Mary Celeste, Smithsonian Magazine, with the research of Anne MacGregor\nUniversity College London 2006, Solved: the mystery of the Mary Celeste (Andrea Sella's experiment)\nChemistry World 2026, on the experiment of Jack Rowbotham and Frank Mair, University of Manchester\nConan Doyle 1884, J. Habakuk Jephson's Statement, Cornhill Magazine\n\nMore cases, weighed: residualcontinuum.com",
+ "caption": "A ship sailing herself across the Atlantic. Cargo in the hold, food for six months, ten people gone. The warm breakfast is fiction, but the stick on the deck is real. Verdict: Open question. Weigh it yourself: residualcontinuum.com",
+ "hashtags": "#MaryCeleste #GhostShip #History #Mystery #Ships #WeighItYourself",
+ "sources": [
+  "Vice-Admiralty Court of Gibraltar, December 1872 to March 1873, salvage hearing of the Mary Celeste (testimony of Oliver Deveau and others; copy at Dalhousie University Archives, MS 2 518)",
+  "Royal Museums Greenwich, The mystery of the Mary Celeste (Andrew Choong Han Lin)",
+  "Blumberg 2007, Abandoned Ship: The Mary Celeste, Smithsonian Magazine, with the research of Anne MacGregor",
+  "University College London 2006, Solved: the mystery of the Mary Celeste (Andrea Sella's experiment)",
+  "Chemistry World 2026, on the experiment of Jack Rowbotham and Frank Mair, University of Manchester",
+  "Conan Doyle 1884, J. Habakuk Jephson's Statement, Cornhill Magazine"
+ ],
+ "facts": [
+  {
+   "fact": "Found about 1 pm on 4 December 1872 (5 December by sea time) at about 38 20 N, 17 15 W by the Dei Gratia, Captain David Morehouse",
+   "source": "Wikipedia, Mary Celeste, citing the court records and Begg 2007, Hicks 2004"
+  },
+  {
+   "fact": "1,701 barrels of alcohol for Genoa; left New York harbour about 7 November 1872; nine barrels empty at Genoa",
+   "source": "Wikipedia, Mary Celeste, citing the court records and Begg 2007, Hicks 2004; Blumberg 2007, Smithsonian Magazine"
+  },
+  {
+   "fact": "Nine empty barrels recorded as red oak, the others white oak",
+   "source": "Blumberg 2007, Smithsonian Magazine"
+  },
+  {
+   "fact": "Aboard: Benjamin Spooner Briggs (born 24 April 1835, 37), Sarah, Sophia Matilda (born October 1870), and Albert G. Richardson, Andrew Gilling, Edward William Head, Volkert and Boz Lorenzen, Arian Martens, Gottlieb Goudschaal. Arthur, 7, stayed in Marion, Massachusetts",
+   "source": "Wikipedia, Mary Celeste, citing the court records and Begg 2007, Hicks 2004; Blumberg 2007, Smithsonian Magazine"
+  },
+  {
+   "fact": "Last slate entry 25 November 1872, 8 am (the Smithsonian article says 5 am), off Santa Maria, Azores; found about 400 nautical miles away",
+   "source": "Wikipedia, Mary Celeste, citing the court records and Begg 2007, Hicks 2004; Blumberg 2007, Smithsonian Magazine"
+  },
+  {
+   "fact": "Fore and lazarette hatches open, main hatch secure; about 3.5 ft of water; sounding rod on deck; yawl, papers and navigation instruments missing",
+   "source": "Wikipedia, Mary Celeste, citing the court records and Begg 2007, Hicks 2004; Royal Museums Greenwich"
+  },
+  {
+   "fact": "One of the two pumps partly taken apart",
+   "source": "Blumberg 2007, Smithsonian Magazine; Royal Museums Greenwich"
+  },
+  {
+   "fact": "Briggs probably 120 miles west of where he thought; expected land three days earlier; previous cargo coal; recent refit",
+   "source": "Blumberg 2007, Smithsonian Magazine (Anne MacGregor)"
+  },
+  {
+   "fact": "Solly-Flood's theory of a drunken mutiny; stains tested, not blood; Captain R. W. Shufeldt, US Navy, put the bow marks down to the sea",
+   "source": "Wikipedia, Mary Celeste, citing the court records and Begg 2007, Hicks 2004"
+  },
+  {
+   "fact": "Award 1,700 pounds, 8 April 1873: about one-fifth of the value (Wikipedia, Begg) or one-sixth of the 46,000 dollars insured (Smithsonian)",
+   "source": "Wikipedia, Mary Celeste, citing the court records and Begg 2007, Hicks 2004; Blumberg 2007, Smithsonian Magazine"
+  },
+  {
+   "fact": "The cabin: a melodeon opposite the captain's bed; the bed had been slept in by a child, Deveau guessed; nothing to eat or drink on the table; everything wet; the stove out of its place, pots washed up; one of the boarders called the ship fit to go round the world",
+   "source": "American Heritage, Mystery of the Mary Celeste; maryceleste.net, Facts not fiction, citing the testimony"
+  },
+  {
+   "fact": "Briggs to his mother, New York, 3 November 1872: 'We both have missed Arthur and I believe we should have sent for him if I could of thought of a good place to stow him away'; 'Our vessel is in beautiful trim'; 'I have never been in her before and cant say how she'll sail'; 'We enjoy our melodeon'. He had bought an interest in the ship",
+   "source": "maryceleste.net, Briggs page"
+  },
+  {
+   "fact": "Sella used butane and paper cubes: a pressure wave, no soot, burning or scorching",
+   "source": "University College London news, May 2006; maryceleste.net"
+  },
+  {
+   "fact": "Rowbotham and Mair, University of Manchester, 2026: explosion of ethanol vapour on a model ship, shown in a Channel 5 documentary",
+   "source": "Chemistry World 2026"
+  },
+  {
+   "fact": "J. Habakuk Jephson's Statement, Cornhill Magazine, January 1884, by Arthur Conan Doyle; A Study in Scarlet followed in 1887",
+   "source": "Wikipedia, Mary Celeste, citing the court records and Begg 2007, Hicks 2004"
+  },
+  {
+   "fact": "Wrecked on purpose by Captain Gilman C. Parker on the Rochelois Bank, Haiti, 3 January 1885; cargo insured for 30,000 dollars; the jury could not agree",
+   "source": "Wikipedia, Mary Celeste, citing the court records and Begg 2007, Hicks 2004"
+  }
+ ],
+ "names": [
+  {
+   "name": "Mary Celeste",
+   "say": "MAIR-ee se-LEST"
+  },
+  {
+   "name": "Deveau",
+   "say": "de-VOH"
+  },
+  {
+   "name": "Solly-Flood",
+   "say": "SOL-ee FLUD"
+  },
+  {
+   "name": "Volkert Lorenzen",
+   "say": "FOL-kert lo-REN-tsen"
+  },
+  {
+   "name": "Boz Lorenzen",
+   "say": "boz lo-REN-tsen"
+  },
+  {
+   "name": "Arian Martens",
+   "say": "AH-ree-an MAR-tens"
+  },
+  {
+   "name": "Gottlieb Goudschaal",
+   "say": "GOT-leeb GOWT-shahl"
+  },
+  {
+   "name": "Genoa",
+   "say": "JEN-oh-a"
+  },
+  {
+   "name": "Azores",
+   "say": "a-ZORZ"
+  },
+  {
+   "name": "Andrea Sella",
+   "say": "an-DRAY-a SEL-a"
+  },
+  {
+   "name": "Rowbotham",
+   "say": "ROH-both-am"
+  },
+  {
+   "name": "Mair",
+   "say": "mair"
+  },
+  {
+   "name": "MacGregor",
+   "say": "ma-GREG-or"
+  }
+ ],
+ "say_as": {
+  "Deveau": "Devoh",
+  "Goudschaal": "Gowt-shahl",
+  "Volkert": "Folkert"
+ },
+ "pictures": [
+  "Mary Celeste ship painting Amazon 1861",
+  "Benjamin Briggs captain Mary Celeste",
+  "Sarah Briggs Mary Celeste",
+  "Cornhill Magazine 1884 J. Habakuk Jephson's Statement",
+  "Arthur Conan Doyle young",
+  "Rock of Gibraltar 19th century harbour",
+  "Santa Maria Island Azores",
+  "Brigantine sailing ship 19th century",
+  "Marine chronometer 19th century",
+  "Ship bilge pump wooden sailing ship",
+  "Christmas pudding flaming"
+ ],
+ "clips": [
+  {
+   "chapter": 1,
+   "question": "Who invented the Mary Celeste's warm breakfast?"
+  },
+  {
+   "chapter": 2,
+   "question": "Who was aboard the Mary Celeste?"
+  },
+  {
+   "chapter": 3,
+   "question": "Was it murder on the Mary Celeste?"
+  },
+  {
+   "chapter": 4,
+   "question": "Can an explosion leave no burn marks?"
+  },
+  {
+   "chapter": 5,
+   "question": "Did a stick empty the Mary Celeste?"
+  }
+ ],
+ "words": 1628
+}

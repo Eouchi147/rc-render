@@ -1,0 +1,23 @@
+{
+"lf-pyramid-builders": {"t": ["He kept", "a diary"], "ph": "face", "pos": "50% 40%"},
+"lf-tutankhamun": {"t": ["Five", "causes", "of death"], "hot": 0, "ph": "mask2", "pos": "50% 30%", "x": 330},
+"lf-pharaohs-curse": {"t": ["Who", "actually", "died?"], "hot": 2, "ph": "maskwide", "pos": "100% 40%"},
+"lf-cleopatra-tomb": {"t": ["Still", "missing"], "ph": "herc", "pos": "50% 20%", "x": 420, "big": 1},
+"lf-lost-labyrinth": {"t": ["Bigger", "than the", "pyramids?"], "ph": "view", "pos": "50% 50%"},
+"lf-sunken-egypt": {"t": ["The city", "that sank"], "ph": "kanopus", "pos": "50% 14%", "x": 560},
+"lf-taurids": {"t": ["Look up", "in 2032"], "ph": "maunakea", "pos": "60% 70%"},
+"lf-scablands": {"t": ["Who", "turned", "it off?"], "ph": "rim", "pos": "60% 40%"},
+"lf-great-year": {"t": ["North is", "moving"], "ph": "trails", "pos": "50% 50%"},
+"lf-dating": {"t": ["Says", "who?"], "ph": "slab2", "pos": "50% 50%", "x": 380},
+"lf-oklo": {"t": ["2 billion", "years ago?"], "ph": "hfir2", "pos": "50% 50%", "x": 340},
+"lf-babel": {"t": ["It's now", "a hole"], "ph": "bruegel2", "pos": "50% 30%"},
+"lf-black-death": {"t": ["Where it", "started"], "ph": "germs", "pos": "50% 50%"},
+"lf-dyatlov": {"t": ["Cut from", "inside"], "ph": "cornice", "pos": "50% 45%", "x": 300},
+"lf-pompeii": {"t": ["Not her", "child"], "ph": "valen", "pos": "60% 30%"},
+"lf-franklin": {"t": ["Nobody", "listened"], "ph": "crozier", "pos": "50% 20%", "x": 480},
+"lf-mary-celeste": {"t": ["Nobody", "aboard"], "ph": "morning", "pos": "60% 40%"},
+"lf-dancing-plague": {"t": ["They", "couldn't", "stop"], "hot": 2, "ph": "brueghel", "pos": "60% 50%"},
+"lf-doggerland": {"t": ["The lost", "country"], "ph": "stump", "pos": "50% 50%"},
+"lf-naledi": {"t": ["Did it", "bury its", "dead?"], "ph": "neo", "pos": "50% 40%"},
+"lf-first-emperor": {"t": ["Do not", "open"], "ph": "faces2", "pos": "50% 30%"}
+}
