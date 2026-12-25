@@ -13,9 +13,10 @@ Primary: Slon et al. 2018, Nature 561:113, doi:10.1038/s41586-018-0455-x, read a
 
 Hedged or cut:
 - "Girl": she was at least 13, so the caption says "a girl or young woman".
-- "You may carry": people with no recent ancestry outside Africa carry very little.
+- "Almost half and half": 38.6 % and 42.3 % above, and a first-generation child has one parent from each.
 - Cut: the bone may have passed through a hyena (true to B, but not needed). Cut: her mother was closer to a Neanderthal from Croatia than to the older one from this cave.
 
 ## On hold, 23 Dec 2026
 
 - The words changed after the owner's decision on the faith check (FAITH_RULE in residual-continuum api/_faith.js). The film in rc-shorts and the old voice takes say the old line: do not post them. voice.txt is removed until a new take is recorded and checked.
+- 25 Dec 2026: the closing line about Neanderthal DNA in people today is out, by the owner's decision (it comes out of the site and every film). Do not put it back.
