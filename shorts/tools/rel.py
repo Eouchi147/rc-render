@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """rel.py: one name for a release that can outgrow GitHub's limit of 1,000 files.
 
-"rc-shorts" means rc-shorts, rc-shorts-2, rc-shorts-3 and so on: the next one is made when the last one is nearly full, and it is a
-draft when the first one is a draft. Every name exists once in the whole family: a new file goes to the first release with room, and a
+"rc-shorts" means rc-shorts, rc-shorts-2, rc-shorts-3 and so on: the next one is made when the last one is nearly full. The owner approved
+this on 25 Dec 2026: the next ones are private drafts, and only the next one of films, which the site posts from, is public. The site's
+studio reads films-2 since 25 Dec 2026 (residual-continuum PR 15). Every name exists once in the whole family: a new file goes to the first release with room, and a
 file that is already there is replaced where it is, so its address never changes.
 
   rel.py put <release> <file>...            save files
@@ -101,7 +102,7 @@ def put(base, path, name=None):
             r = next((r for r, L in held if len(L) < CAP + 25 and any(a['name'].split('.')[0] == stem for a in L)), None) or next((r for r, L in held if len(L) < CAP), None)
             if not r:
                 n = max(int((re.search(r'-([2-9])$', x['tag'][len(base):]) or [0, 1])[1]) for x in fam) + 1
-                create(f'{base}-{n}', fam[0]['draft']); time.sleep(3); continue
+                create(f'{base}-{n}', base != 'films'); time.sleep(3); continue
         s = send(r['id'], name, path)
         if s == 'ok': print(f"{name} saved in {r['tag']} ({os.path.getsize(path) / 1e6:.1f} MB)", flush=True); return r['tag']
         print(f"{name}: {r['tag']} answered {s}, trying again", flush=True); time.sleep(4)
