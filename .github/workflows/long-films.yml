@@ -2,7 +2,7 @@
 # {"films": ["lf-..."], "mode": "check"}    fetch the voice takes, word-check every part and print where voice and script differ (minutes)
 # {"films": ["lf-..."], "mode": "render"}   the same, then frames + score -> <id>.mp4 (about an hour)
 # {"films": ["lf-..."], "mode": "preview"}  no voice yet: the stand-in timing from the repository and music alone -> <id>.preview.mp4
-# Results go to the DRAFT release rc-shorts: nothing here publishes a film or adds it to the queue.
+# Results go to the DRAFT release rc-shorts (or rc-shorts-2 when it is full, the owner's yes of 25 Dec 2026): nothing here publishes a film or adds it to the queue.
 name: long-films
 on:
   push: {paths: ['shorts/long/jobs/*.json']}
@@ -67,4 +67,4 @@ jobs:
           ffmpeg -nostdin -loglevel error -y -i out/pic.mp4 -i out/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -movflags +faststart -shortest "out/$O.mp4"
           ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of compact "out/$O.mp4"
           ffmpeg -nostdin -hide_banner -i "out/$O.mp4" -af ebur128=peak=true -f null - 2>&1 | tail -14
-          gh release upload rc-shorts "out/$O.mp4" --clobber      # rc-shorts is near GitHub's 1,000 files: the film only; the timeline comes from assemble.py, which gives the same one anywhere
+          python3 shorts/tools/rel.py put rc-shorts "out/$O.mp4"      # the film only (the timeline comes from assemble.py); when rc-shorts is full, it goes to the draft rc-shorts-2
