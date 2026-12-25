@@ -1,8 +1,8 @@
 {
- "id": "oldest-wreck",
+ "id": "oldest-wreck-v2",
  "code": "17.03",
  "series": "New Evidence",
- "title": "The Ship That Sank When Giza Was New",
+ "title": "The Shipwreck With No Ship",
  "hook": "The ship is gone. Its cargo isn't.",
  "claim": "Is the wreck off Kekova, Turkey, the oldest shipwreck ever found?",
  "verdict": "Plausible",
@@ -19,7 +19,7 @@
    "say": "The wood is gone. What was left was the cargo: big clay jars, stuck fast to a rocky slope. Freeing them took divers about four months."
   },
   {
-   "say": "The first estimate is around four and a half thousand years old. That is the age of the Giza pyramids."
+   "say": "The first estimate is around four and a half thousand years old."
   },
   {
    "say": "And the jars are a clue. Many wear a raised belt of clay, and some of them, or their clay, may come from the Jordan Valley, far to the south east."
