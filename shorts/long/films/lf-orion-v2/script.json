@@ -1,4 +1,5 @@
 {
+ "part_sizes": [4, 5, 2, 5, 1, 5, 1, 5, 2, 4, 2, 5, 2, 4, 1],
  "id": "lf-orion-v2",
  "code": "23.55",
  "series": "Deep Dive",
@@ -142,11 +143,11 @@
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "When the pyramids were built, around {2500 BCE|twenty-five hundred BCE}, the lean was wrong. It was more than thirty degrees out. So Bauval turned the sky back, and back, until it looked right. He stopped at {10,450 BCE|ten thousand four hundred and fifty BCE}.",
+     "say": "By the textbook date for the pyramids, around {2500 BCE|twenty-five hundred BCE}, the lean was wrong. It was more than thirty degrees out. So Bauval turned the sky back, and back, until it looked right. He stopped at {10,450 BCE|ten thousand four hundred and fifty BCE}.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "So the plan, he said, is a picture of the sky from that time. That is eight thousand years before the first pyramid. If it is true, we have to rewrite everything.",
+     "say": "So the plan, he said, is a picture of the sky from that time. That is eight thousand years before the textbook date of the first pyramid. If it is true, we have to rewrite everything.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
@@ -176,15 +177,15 @@
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "And here is what we do have. Three kings. Khufu. His son, Khafre. And his grandson, Menkaure. We have the bakeries where their workers got their bread. We have the diary of a man called Merer, who brought stones for Khufu, by boat.",
+     "say": "And here is what we do have. Three kings. Khufu. His son, Khafre. And his grandson, Menkaure. Most Egyptologists credit one pyramid to each. We have the bakeries where their workers got their bread. We have the diary of a man called Merer, who brought stones for Khufu, by boat.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "We have tiny bits of charcoal, from the mortar between the blocks. It can be carbon dated. All of it points to about four and a half thousand years ago. Nothing at Giza has been dated to the time of the old sky.",
+     "say": "We have tiny bits of charcoal, from the mortar between the blocks. It can be carbon dated. It came out at roughly {4,700|four thousand seven hundred} to {5,000|five thousand} years: a little older than the textbooks. The usual explanation: the wood was already ancient when it burned. But nothing at Giza has been dated to the time of the old sky.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "And there is one more king. This is our favourite part. After Khufu, another son took the throne first. His name was Djedefre. And he built his pyramid on a different hill, eight kilometres away.",
+     "say": "And there is one more king. This is our favourite part. After Khufu, another son took the throne first. His name was Djedefre. And the pyramid credited to him stands on a different hill, eight kilometres away.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
@@ -210,7 +211,7 @@
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
-     "say": "About two hundred years after the Great Pyramid, they started to carve spells on the walls inside the pyramids. The spells say where the king is going. He will be a great star, they say. The companion of Orion.",
+     "say": "They started to carve spells on the walls inside the pyramids. The spells say where the king is going. He will be a great star, they say. The companion of Orion.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
@@ -236,7 +237,7 @@
    "mood": "warm",
    "beats": [
     {
-     "say": "So let us weigh it. Three pyramids, built by three kings, about four and a half thousand years ago? Established. Shafts that point to the stars? Plausible.",
+     "say": "So let us weigh it. Three pyramids, for three kings, about four and a half thousand years ago? Strong evidence. Not the last word. Shafts that point to the stars? Plausible.",
      "draw": "Drawn in film.js, one scene or two for this beat."
     },
     {
@@ -261,7 +262,7 @@
  "ledger": [
   {
    "claim": "Three pyramids, three kings",
-   "grade": "Established"
+   "grade": "Strong evidence"
   },
   {
    "claim": "Shafts aimed at the stars",
@@ -277,7 +278,7 @@
   }
  ],
  "comment_prompt": "Our score: luck 3, the map 2. What is yours, and which round would you change?",
- "description": "Get three coins. Two big, one small. In thirty seconds you can lay out the pyramids of Giza, and Orion's Belt. Is that luck, or a map? We play it as a match, in five rounds, and you keep the score.\n\n{chapters}\n\nThe verdicts\nThree pyramids built by three kings, about 4,500 years ago: Established\nShafts aimed at the stars: Plausible\nA plan that copies Orion's Belt: Open question\nA map of the sky of 10,500 BCE: Awaiting discovery\n\nWhat would change our minds: one Egyptian text that links the three pyramids to the three stars, or one sign of a plan at Giza older than Khufu.\n\nSources\nBauval, R. 1989, A master-plan for the three pyramids of Giza based on the configuration of the three stars of the belt of Orion, Discussions in Egyptology 13: 7-18\nBauval, R. & Gilbert, A. 1994, The Orion Mystery: Unlocking the Secrets of the Pyramids\nMalek, J. 1994, Orion and the Giza pyramids (review of The Orion Mystery), Discussions in Egyptology\nHancock, G. & Bauval, R. 1996, Keeper of Genesis\nKrupp, E. C. 1997, Pyramid marketing schemes, Sky & Telescope 93(2), February 1997: 66-67\nLegon, J. A. R. 1995, The Orion correlation and air-shaft theories, Discussions in Egyptology 33: 45\nFairall, A. 1999, doi:10.1093/astrog/40.3.3.4\nAllan, E. 2026, doi:10.3724/SP.J.1440-2807.2026.02.06\nVondrak et al. 2011, doi:10.1051/0004-6361/201117274\nBadawy, A. 1964, The stellar destiny of Pharaoh and the so-called air-shafts of Cheops' pyramid, Mitteilungen des Instituts fur Orientforschung 10: 189-206\nTrimble, V. 1964, Astronomical investigation concerning the so-called air-shafts of Cheops' pyramid\nBonani et al. 2001, doi:10.1017/S0033822200038558\nAERA (Ancient Egypt Research Associates), How old are the pyramids?\nTallet et al. 2014, doi:10.5615/neareastarch.77.1.0004\nTallet, P. 2017, Les papyrus de la mer Rouge I: le journal de Merer (Institut francais d'archeologie\nAERA, The Lost City of the Pyramids (Heit el-Ghurab): galleries, bakeries, sealings with the names of Khafre and Menkaure\nLehner, M. & Hawass, Z. 2017, Giza and the Pyramids (Thames & Hudson)\nFaulkner, R. O. 1969, The Ancient Egyptian Pyramid Texts (Oxford, Clarendon Press): Utterances 442 and 466\nKessler, D. 1977, Himmelsrichtungen, in Helck, W. & Otto, E. (eds), Lexikon der Agyptologie 2\nShaw, I. (ed.) 2000, The Oxford History of Ancient Egypt (Oxford University Press): reign dates of Khufu, Khafre, Menkaure and Unas\nBauval, R., interviewed by M. Sleiman, A civilised theory, Arabian Business (his own account of the\nDash, G. 2017, Occam's egyptian razor: the equinox and the alignment of the pyramids, Journal of Ancient Egyptian Architecture 2\nValloggia, M. 2011, Abou Rawash I: le complexe funeraire royal de Redjedef (IFAO)",
+ "description": "Get three coins. Two big, one small. In thirty seconds you can lay out the pyramids of Giza, and Orion's Belt. Is that luck, or a map? We play it as a match, in five rounds, and you keep the score.\n\n{chapters}\n\nThe verdicts\nThree pyramids for three kings, about 4,500 years ago: Strong evidence\nShafts aimed at the stars: Plausible\nA plan that copies Orion's Belt: Open question\nA map of the sky of 10,500 BCE: Awaiting discovery\n\nWhat would change our minds: one Egyptian text that links the three pyramids to the three stars, or one sign of a plan at Giza older than Khufu.\n\nSources\nBauval, R. 1989, A master-plan for the three pyramids of Giza based on the configuration of the three stars of the belt of Orion, Discussions in Egyptology 13: 7-18\nBauval, R. & Gilbert, A. 1994, The Orion Mystery: Unlocking the Secrets of the Pyramids\nMalek, J. 1994, Orion and the Giza pyramids (review of The Orion Mystery), Discussions in Egyptology\nHancock, G. & Bauval, R. 1996, Keeper of Genesis\nKrupp, E. C. 1997, Pyramid marketing schemes, Sky & Telescope 93(2), February 1997: 66-67\nLegon, J. A. R. 1995, The Orion correlation and air-shaft theories, Discussions in Egyptology 33: 45\nFairall, A. 1999, doi:10.1093/astrog/40.3.3.4\nAllan, E. 2026, doi:10.3724/SP.J.1440-2807.2026.02.06\nVondrak et al. 2011, doi:10.1051/0004-6361/201117274\nBadawy, A. 1964, The stellar destiny of Pharaoh and the so-called air-shafts of Cheops' pyramid, Mitteilungen des Instituts fur Orientforschung 10: 189-206\nTrimble, V. 1964, Astronomical investigation concerning the so-called air-shafts of Cheops' pyramid\nBonani et al. 2001, doi:10.1017/S0033822200038558\nAERA (Ancient Egypt Research Associates), How old are the pyramids?\nTallet et al. 2014, doi:10.5615/neareastarch.77.1.0004\nTallet, P. 2017, Les papyrus de la mer Rouge I: le journal de Merer (Institut francais d'archeologie\nAERA, The Lost City of the Pyramids (Heit el-Ghurab): galleries, bakeries, sealings with the names of Khafre and Menkaure\nLehner, M. & Hawass, Z. 2017, Giza and the Pyramids (Thames & Hudson)\nFaulkner, R. O. 1969, The Ancient Egyptian Pyramid Texts (Oxford, Clarendon Press): Utterances 442 and 466\nKessler, D. 1977, Himmelsrichtungen, in Helck, W. & Otto, E. (eds), Lexikon der Agyptologie 2\nShaw, I. (ed.) 2000, The Oxford History of Ancient Egypt (Oxford University Press): reign dates of Khufu, Khafre, Menkaure and Unas\nBauval, R., interviewed by M. Sleiman, A civilised theory, Arabian Business (his own account of the\nDash, G. 2017, Occam's egyptian razor: the equinox and the alignment of the pyramids, Journal of Ancient Egyptian Architecture 2\nValloggia, M. 2011, Abou Rawash I: le complexe funeraire royal de Redjedef (IFAO)",
  "caption": "Get three coins. Two big, one small. Now you can test the most famous star map in the world on your own table: are the pyramids of Giza a copy of Orion's Belt? Five rounds. Our score: luck 3, map 2. A copied plan: Open question. What is your score? Weigh it yourself: residualcontinuum.com",
  "hashtags": "#OrionsBelt #Pyramids #Giza #AncientEgypt #Stargazing #WeighItYourself",
  "sources": [
