@@ -28,7 +28,8 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 - How they were made: shorts/b21/ (SCRIPT_GUIDE.md, DRAW_GUIDE.md, the two briefs, lint.py for words, check.mjs for pictures, takes_dir.py for voices, review.py for the review page).
 - Voices: films 1 to 48 from the release rc-voices, the rest from the kinoforge branch claude/project-thread-howbsv (D21.1). Do not delete that branch: voice.txt points there.
 - State 23 Dec 2026, 02:45 UTC: all 100 rendered and measured: 39 to 74 s (99 minutes in all), 22 to 74 MB, -15.2 to -14.3 LUFS, voice clear in the mix by recogniser, a contact sheet of each looked at. On a private review page for the owner.
-- Output only in the draft release rc-shorts. NOT approved by the owner: never in films or the studio plan.
+- 26 Dec 2026: 21.04, 21.12 and 21.93 were voiced and rendered again for the pyramid rule by the branch claude/project-thread-kzr0ky; their files are now here too, measured, looked at, and swapped on the review page. All 95 other films with final voices went through tools/overlap.mjs: no label is hidden by the subtitles beyond things passing by.
+- Output only in the draft release rc-shorts (and rc-shorts-2 when it is full, by tools/rel.py). NOT approved by the owner: never in films or the studio plan.
 
 ## Not verified on 17 Nov
 

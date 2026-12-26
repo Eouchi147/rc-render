@@ -29,3 +29,7 @@ D21.2 · 23 Dec 2026 · Renders upload only the film to rc-shorts, not its timel
 D21.3 · 23 Dec 2026 · Verdicts changed from the topic list after reading the sources: columbus-eclipse to Strong evidence, mermaids-manatees to Strong evidence, pirates-plank to Mixed record. nut-milky-way and betelgeuse-colour got narrower titles. Each film's notes.md has the reason.
 
 D21.4 · 23 Dec 2026 · No film calls an earlier species our ancestors or relatives, and no film contradicts Islam or belittles any faith; the full rule is FAITH_RULE in api/_faith.js on residual-continuum main. All 100 scripts of batch 21 were searched for it: 21.48, 21.06 and a hashtag of 21.58 changed. Source: the owner's answer of 23 Dec 2026, passed on by the thread that did the check.
+
+D21.5 · 26 Dec 2026 · Renders save through shorts/tools/rel.py, which goes on in the draft rc-shorts-2 when rc-shorts is full; it replaces the plain upload of D21.2. The film alone is still what is saved. Source: the owner gave a second store on 24 and 25 Dec 2026.
+
+D21.6 · 26 Dec 2026 · No film of batch 21 states the age or the builders of the pyramids as settled fact; dates are "the textbook date" or "Egyptologists date it to". All 100 scripts were searched: only 21.04, 21.12 and 21.93 speak of it, and all three are corrected. Source: the owner's rule of 25 Dec 2026.
