@@ -26,6 +26,7 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 
 - 100 vertical shorts on lost cities, buried sites, wrecks and new finds, branch claude/project-thread-oou3hf. List: shorts/lw/topics.json. Films: shorts/films/<id>/ (script.json, facts.json with a source per claim, film.js). Kit: shorts/engine-lw/, guides in shorts/lw/. Twelve formats: Wreck Dive, Lost and Found, Three Clues, Your Call, Pick One, Last Day, Found by Accident, What Sank It?, What's Under, Just In, Two Truths One Lie, By the Numbers.
 - On 23 Dec 2026, 02:15 UTC: all 100 are finished: written, fact-checked twice, voiced, rendered, measured (56 to 76 s, 26 to 51 MB, 109 minutes in all, -15.0 to -14.2 LUFS, voice clear in the mix), every sheet looked at, and on the review page. Files are in the draft release rc-shorts. None approved by the owner.
+- On 26 Dec 2026: cholula, caral, pesse-canoe and runway-dwellings were corrected and rendered again on branch claude/project-thread-kzr0ky (no pyramid date or builder stated as settled fact); their files, and the caption of ness-of-brodgar, are copied here and are on the review page.
 - shorts/lw/late.mjs lists labels that appear too close to a scene's end to be read; run it after the real voice is in.
 - shorts/lw/review.py builds the owner's review page (films, opening frames, captions, sources).
 
