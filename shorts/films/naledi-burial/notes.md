@@ -14,6 +14,6 @@ Hedged or cut:
 - "Shallow pits ... covered over" is the team's claim, given as theirs.
 - The voice may trip on "naledi" (nah-LEH-dee): listen to the take.
 
-## On hold, 23 Dec 2026
+## Corrected, 23 to 26 Dec 2026
 
-- The words changed after the owner's decision on the faith check (FAITH_RULE in residual-continuum api/_faith.js). The film in rc-shorts and the old voice takes say the old line: do not post them. voice.txt is removed until a new take is recorded and checked.
+- The words changed after the owner's decision on the faith check (FAITH_RULE in residual-continuum api/_faith.js). The old takes in rc-voices say the old line: do not use them. New take and render checked on 26 Dec 2026; the file in rc-shorts is the corrected one.

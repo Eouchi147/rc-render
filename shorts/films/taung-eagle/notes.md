@@ -15,6 +15,6 @@ Hedged or cut:
 - Cut: the species name (hard for the voice), the lifting argument in detail, Dart's first age estimate of six years.
 - say_as "Taung": "Tah-oong" is my guess at the usual pronunciation; drop it if the take sounds odd.
 
-## On hold, 23 Dec 2026
+## Corrected, 23 to 26 Dec 2026
 
-- The words changed after the owner's decision on the faith check (FAITH_RULE in residual-continuum api/_faith.js). The film in rc-shorts and the old voice takes say the old line: do not post them. voice.txt is removed until a new take is recorded and checked.
+- The words changed after the owner's decision on the faith check (FAITH_RULE in residual-continuum api/_faith.js). The old takes in rc-voices say the old line: do not use them. New take and render checked on 26 Dec 2026; the file in rc-shorts is the corrected one.

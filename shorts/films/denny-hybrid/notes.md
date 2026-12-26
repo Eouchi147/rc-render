@@ -16,7 +16,7 @@ Hedged or cut:
 - "Almost half and half": 38.6 % and 42.3 % above, and a first-generation child has one parent from each.
 - Cut: the bone may have passed through a hyena (true to B, but not needed). Cut: her mother was closer to a Neanderthal from Croatia than to the older one from this cave.
 
-## On hold, 23 Dec 2026
+## Corrected, 23 to 26 Dec 2026
 
-- The words changed after the owner's decision on the faith check (FAITH_RULE in residual-continuum api/_faith.js). The film in rc-shorts and the old voice takes say the old line: do not post them. voice.txt is removed until a new take is recorded and checked.
+- The words changed after the owner's decision on the faith check (FAITH_RULE in residual-continuum api/_faith.js). The old takes in rc-voices say the old line: do not use them. New take and render checked on 26 Dec 2026; the file in rc-shorts is the corrected one.
 - 25 Dec 2026: the closing line about Neanderthal DNA in people today is out, by the owner's decision (it comes out of the site and every film). Do not put it back.
