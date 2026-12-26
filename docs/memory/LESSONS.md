@@ -35,3 +35,4 @@ Second Look long films, 22 and 23 Dec 2026:
 - The free voice models share 1,000 requests a day over all batches, and a job on an empty quota retries for nothing. Rule: count the requests, agree who goes first, start with a two-part test.
 - A GitHub release holds at most 1,000 files, and run artifacts cannot be downloaded from a session. Rule: count the files before each render job, and commit voice takes to the branch.
 - A paraphrase must never be drawn as a document's own words, and a new release of an old paper is not new evidence. Rule: check each fact again while drawing it.
+- 26 Dec 2026: a shorts job without "voice": true renders the film with music only and saves it over the good file. Rule: copy the last job file of a voiced film, and compare the length of the new file with the old one.
