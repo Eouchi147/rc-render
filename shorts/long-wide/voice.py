@@ -12,7 +12,7 @@ def align(pid, beats, url, tag):
     w = f'/tmp/lw/{pid}-{tag}'; os.makedirs(w, exist_ok=True); json.dump({'beats': [{'say': F[g]['say']} for g in beats]}, open(w + '/script.json', 'w'))
     f = w + '/take.' + url.rsplit('.', 1)[1]
     if not url.startswith('http'): shutil.copy(url, f)
-    elif not os.path.exists(f): subprocess.run(['curl', '-fsSL', '--retry', '4', '-o', f, url], check=True)
+    elif not os.path.exists(f): subprocess.run(['curl', '-fsSL', '--retry', '8', '--retry-delay', '30', '-o', f, url], check=True)
     r = subprocess.run(['python3', HERE + '/../align.py', w, '--model', ASR, '--audio', f], capture_output=True, text=True); m = re.search(r'(\d+)% of the spoken', r.stdout)
     return w, int(m[1]) if m else 0, [l.strip() for l in r.stdout.split('\n') if 'script:' in l] or ([r.stderr[-300:]] if not m else [])
 if mode == 'check':
