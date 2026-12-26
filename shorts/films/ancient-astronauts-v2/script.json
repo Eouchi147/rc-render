@@ -2,7 +2,7 @@
  "id": "ancient-astronauts-v2",
  "code": "23.22",
  "series": "Second Look",
- "title": "The Pyramid Builders Left Receipts",
+ "title": "The Builders Left Receipts",
  "hook": "The builders left receipts.",
  "claim": "Did ancient monuments need help from visitors from space?",
  "verdict": "Ruled out",
@@ -20,7 +20,7 @@
    "say": "The crew that shipped stone to the Great Pyramid kept a logbook. We have it."
   },
   {
-   "say": "It turned up in {2013|twenty thirteen}, by the Red Sea. An inspector, Merer, logged his crew's days: limestone, by boat, to Khufu's pyramid."
+   "say": "It turned up in {2013|twenty thirteen}, by the Red Sea. An inspector, Merer, logged his crew's days: limestone, by boat."
   },
   {
    "say": "Did the ancients need visitors from space? Check the receipts."

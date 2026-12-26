@@ -22,7 +22,7 @@ jobs:
           mkdir v
           while read i; do
             if grep -qxF "$i.mp4" have; then echo "$i is already in films, left alone"; continue; fi
-            gh release download rc-shorts -p "$i.mp4" -D v < /dev/null
+            python3 shorts/tools/rel.py get rc-shorts "$i.mp4" v < /dev/null   # rc-shorts goes on in rc-shorts-2 once full
             ffprobe -v error -show_entries format=duration -of csv=p=0 "v/$i.mp4" 2>/dev/null || true
             gh release upload films "v/$i.mp4" < /dev/null; echo "$i copied $(stat -c%s "v/$i.mp4")"; rm "v/$i.mp4"
           done < ids
