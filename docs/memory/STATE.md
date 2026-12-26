@@ -26,6 +26,7 @@ A public render farm on free GitHub runners, shared by several projects (AGENTS.
 
 - 100 shorts on branch claude/project-thread-n0vlhp: shorts/films/<id>/, own look in shorts/engine-quiz/, guide shorts/b22/README.md, sources shorts/b22/s_<film>.py. All written, drawn and looked at.
 - 23 Dec 2026: all 100 are voiced, rendered and checked (57.4 to 72.6 s, 30 to 54 MB, price-diocles 81 MB, -15.1 to -14.3 LUFS) and on the owner's review page. Output in the draft release rc-shorts. Not approved by the owner: nothing posted.
+- 26 Dec 2026: 22.03 and 22.13 corrected for the owner's pyramid rule (dates and builder attributed, not stated), voiced and rendered again on branch claude/project-thread-kzr0ky; the same sources are copied here, and the new files are on the review page. Start further changes to these two from that branch.
 - The last 34 voices are not in the release rc-voices (full at 1,000 files) but in the kinoforge branch of the same name, social/busier-stories/rc/takes/; each film's voice.txt points to its file at a fixed commit, so keep that branch. shorts/tools/check.py reads them with KEEP=<kinoforge folder>.
 - shorts/tools/review.py builds the review page from the finished films.
 
