@@ -2,14 +2,11 @@
 (under 300 MB), loudness (about -14 LUFS), a contact sheet (/tmp/fin/s_<film>.png, ten moments), and whether the voice is still clear in the mix
 (the recogniser hears the mix and the bare voice; every difference is printed)."""
 import concurrent.futures as cf, difflib, json, os, re, subprocess, sys
-os.makedirs('/tmp/fin', exist_ok=True); os.chdir('/tmp/fin'); sh = lambda *a: subprocess.run(a, capture_output=True, text=True); A = {}
-rid = [l.split('\t')[1] for l in sh('gh', 'api', 'repos/Eouchi147/rc-render/releases?per_page=100', '-q', '.[]|[.name,.id]|@tsv').stdout.split('\n') if l.startswith('rc-shorts\t')][0]
-for p in range(1, 11):
-    t = sh('gh', 'api', f'repos/Eouchi147/rc-render/releases/{rid}/assets?per_page=100&page={p}', '-q', '.[]|[.name,.id]|@tsv').stdout.split('\n')[:-1]; A.update(x.split('\t') for x in t)
-    if len(t) < 100: break
+HERE = os.path.dirname(os.path.abspath(__file__)); os.makedirs('/tmp/fin', exist_ok=True); os.chdir('/tmp/fin'); sh = lambda *a: subprocess.run(a, capture_output=True, text=True)
+sys.path.insert(0, HERE); import rel; A = rel.assets('rc-shorts')      # rc-shorts and, when it is full, rc-shorts-2
 def one(i):
     if i + '.mp4' not in A: return i + ' NOT RENDERED YET'
-    f = i + '.mp4'; open(f, 'wb').write(subprocess.run(['gh', 'api', '-H', 'Accept: application/octet-stream', f'repos/Eouchi147/rc-render/releases/assets/{A[f]}'], capture_output=True).stdout)
+    f = i + '.mp4'; rel.fetch(A[f], f)
     d = float(sh('ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f).stdout); e = sh('ffmpeg', '-nostats', '-i', f, '-vn', '-af', 'ebur128', '-f', 'null', '-').stderr
     for k in range(10): sh('ffmpeg', '-v', 'error', '-y', '-ss', str((k + .5) * d / 10), '-i', f, '-frames:v', '1', '-vf', 'scale=190:-2', f'{i}_{k}.png')
     sh('ffmpeg', '-v', 'error', '-y', '-i', i + '_%d.png', '-vf', 'tile=10x1:padding=4', '-frames:v', '1', f's_{i}.png'); mb = os.path.getsize(f) / 1e6; lufs = re.findall(r'I:\s+(-[\d.]+)', e)[-1]
