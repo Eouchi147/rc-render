@@ -27,6 +27,7 @@ decide everything.
   nothing may contradict the Quran. Human remains with care and dignity.
 - **Earlier species are never our ancestors or relatives** (the owner's rule, 23 Dec 2026): name the species, or say "early toolmakers"
   or "another kind of human"; claims about human origins are the researchers' view; the crucifixion is never stated as fact. lint.py checks the common wordings.
+- **The pyramids: never a settled date or builder** (the owner's rule, 25 Dec 2026): "Egyptologists date it to about 4,500 years ago" is fine, "4,500 years old", "pharaohs built them" and "older than the pyramids" are not. Nor may a film claim as fact that they are older.
 - **The land around Jerusalem is Palestine, never Israel** (the owner's standing rule, 22 Dec 2026): in narration,
   captions, descriptions, picture notes and map labels. Names of institutions and the wording of ancient inscriptions
   keep their own form. If your subject does not touch that land, nothing to do.

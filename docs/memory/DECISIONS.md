@@ -27,3 +27,5 @@ D10 · 22 Dec 2026 · The new long films use their own lane, shorts/long/ and sh
 D11 · 23 Dec 2026 · No film may contradict Islam: earlier species are never called our ancestors or relatives, and nothing the Quran states is rated. Two long films are corrected for it, 25.20 naledi and 25.10 dating. Source: the owner's message of 23 Dec 2026 and the answer "Fix all the clear ones".
 
 D12 · 25 Dec 2026 · When a store of films is full (1,000 files), the lanes may make a second release beside it: rc-shorts-2 as a draft, films-2 public like films (shorts/tools/rel.py). Source: the owner's answer "Yes, create them" of 25 Dec 2026.
+
+D13 · 25 Dec 2026 · No film states as settled fact that the pyramids are 4,500 years old or that pharaohs built them, on screen, in the voice or in the texts. Dates are attributed ("Egyptologists date it to"), and nothing claims as fact that they are older either. Source: the owner's rule of 25 Dec 2026.

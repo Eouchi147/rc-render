@@ -1,4 +1,5 @@
 {
+ "part_sizes": [4, 5, 2, 5, 2, 5, 2, 4, 3, 5, 2, 4, 2, 5, 2],
  "id": "lf-pyramid-builders",
  "code": "25.01",
  "series": "Deep Dive",
@@ -12,7 +13,7 @@
  "yt_title": "Who Really Built the Great Pyramid? The Diary Survived",
  "hook": "A pyramid worker kept a diary",
  "claim": "Who built the Great Pyramid of Giza, and did they leave enough behind for us to be sure?",
- "verdict": "Established",
+ "verdict": "Open question",
  "narrator": "f",
  "mood": "warm",
  "chapters": [
@@ -25,15 +26,15 @@
      "draw": "Close on a strip of golden papyrus, black columns of cursive hieroglyphs with red ruled lines between them, lit by lamplight. The reed pen strokes appear column by column. A small tag: 'Papyrus Jarf B'."
     },
     {
-     "say": "It's about {4,500|four and a half thousand} years old. No older papyrus with writing on it has ever been found. And what it says, day after day, is: loaded stone. Sailed. Unloaded stone.",
+     "say": "Egyptologists date it to about {4,500|four and a half thousand} years ago. No older papyrus with writing on it has ever been found. And what it says, day after day, is: loaded stone. Sailed. Unloaded stone.",
      "draw": "Pull back: the papyrus becomes a long strip of day columns. Three simple icons repeat along it like a ticker: a block, a sailing boat, a block on a quay."
     },
     {
-     "say": "People have credited this building to armies of slaves, to a lost civilisation, even to visitors from space. So here's the child's question. Did anyone think to ask the builders?",
+     "say": "People have credited this building to armies of slaves, to a lost civilisation, even to visitors from space. So here's the child's question. Did anyone think to ask the people who worked there?",
      "draw": "The Great Pyramid as a dark silhouette at dusk. Three dashed lilac question marks rise behind it (whips and ropes, a sunken city, a disc in the sky). Then a small lamp is lit at its foot and a tiny seated scribe looks up."
     },
     {
-     "say": "Who really built the Great Pyramid? They left paperwork, leftovers and graves. And one gap that nobody has filled.",
+     "say": "Who really built the Great Pyramid? Its crews left paperwork, leftovers and graves. And some gaps that nobody has filled.",
      "draw": "Title beat: 'Who Really Built the Great Pyramid?' over the pyramid. Four small objects light below it in turn: a papyrus, a bread mould, a tomb door, an empty dashed square."
     }
    ]
@@ -97,7 +98,7 @@
      "draw": "Photograph: the painted limestone bust of Prince Ankhhaf, Museum of Fine Arts, Boston. Thin lines link it to a small boat, a route map and a stack of loaves."
     },
     {
-     "say": "Read it closely, though, and something is missing. Merer never says what the stone is for. It's fine white limestone, the kind used for the pyramid's smooth outer skin, so that is the best reading. And it's late in the reign. This looks like the end of the job, not the beginning.",
+     "say": "Read it closely, though, and something is missing. Merer never says what the stone is for. It's fine white limestone, the kind used for the pyramid's smooth outer skin, so that is the best reading. And it's late in the reign. This looks like the end of the job. The beginning isn't in there.",
      "draw": "The pyramid in section: a rough stepped core in ochre, a thin white casing over it, being completed. A timeline of Khufu's reign below, with Merer's year glowing near the far right end."
     },
     {
@@ -123,7 +124,7 @@
      "draw": "Magnified pollen grains sort into two columns, 'marsh plants' and 'dry ground plants'. As the marsh column grows, a blue channel fills in on the map between the Nile and the plateau."
     },
     {
-     "say": "By their estimate, in Khufu's time it still stood at about {40%|forty per cent} of its highest level since the last ice age. Plenty for a boat full of stone. After the pyramids, it shrank until it was gone.",
+     "say": "By their estimate, in Khufu's time it still stood at about {40%|forty per cent} of its highest level since the last ice age. Plenty for a boat full of stone. After that, it shrank until it was gone.",
      "draw": "A water-level curve over the last 8,000 years with a dashed line for its peak. A marker at the Fourth Dynasty reads 'about 40% of the peak'. After it the curve slides down and the blue channel on the map fades to dust."
     },
     {
@@ -131,7 +132,7 @@
      "draw": "Map of the desert edge from Lisht to Giza. A ghost river draws itself southward, label 'Ahramat branch, about 64 km', and pyramid markers light along it as a counter runs to 31."
     },
     {
-     "say": "So we have been looking at the pyramids wrong. We see monuments in a desert. The builders saw a waterfront.",
+     "say": "So we have been looking at the pyramids wrong. We see monuments in a desert. The people who worked here saw a waterfront.",
      "draw": "The dry modern view of the Giza plateau dissolves into the ancient one: harbour basin, boats, green banks, white pyramid reflected in the water."
     },
     {
@@ -161,7 +162,7 @@
      "draw": "Three Giza pyramids in outline from above with names and order: Khufu, Khafre, Menkaure. The town plan links with gold lines to the second and third. A dashed outline with a question mark for Khufu's town."
     },
     {
-     "say": "Up the slope are the builders' graves. The story goes that a horse found them, in {1990|nineteen ninety}, by tripping on a wall. The tombs are small, some made with leftover stone, for overseers, craftsmen, workers and their families.",
+     "say": "Up the slope are the workers' graves. The story goes that a horse found them, in {1990|nineteen ninety}, by tripping on a wall. The tombs are small, some made with leftover stone, for overseers, craftsmen, workers and their families.",
      "draw": "Night-blue hillside above the town with small domed and vaulted mud-brick tombs. A horse and rider pause beside a low line of bricks. Then warm lamps light in the tomb doorways one by one."
     },
     {
@@ -187,7 +188,7 @@
      "draw": "A lantern enters the uppermost chamber. On rough blocks, red ochre signs glow into view, some upside down and running behind the joints, with Khufu's cartouche among them. Label 'the Friends of Khufu'."
     },
     {
-     "say": "So where does the idea of slaves come from? Usually, people point to the Greek writer Herodotus. He visited about two thousand years after the pyramid was built. And he wrote that a hundred thousand men at a time were forced to work, in shifts of three months.",
+     "say": "So where does the idea of slaves come from? Usually, people point to the Greek writer Herodotus. He visited about two thousand years after Khufu. And he wrote that a hundred thousand men at a time were forced to work, in shifts of three months.",
      "draw": "Timeline: the pyramid at about 2560 BCE, Herodotus at about 450 BCE, today. The gap between pyramid and Herodotus measures 'about 2,100 years'. A Greek traveller with a wax tablet stands at his mark; '100,000' appears in lilac."
     },
     {
@@ -203,7 +204,7 @@
      "draw": "Boats bring small groups from villages along the Nile to Giza and take others home, like a slow shift change. A few figures stay in place all the time, lit in gold: masons, bakers, scribes."
     },
     {
-     "say": "So we know who. We know where they slept, and what they had for dinner. Now for the bit they forgot to write down.",
+     "say": "So we know who was working here in Khufu's time. We know where they slept, and what they had for dinner. Now for the bit they forgot to write down.",
      "draw": "The wall of red gang names dims. A blank papyrus unrolls in front of it."
     }
    ]
@@ -221,19 +222,19 @@
      "draw": "A clock face and a slab: every two minutes on the clock, one block drops into place. '2.3 million / 20 years / 10 hours a day' reduces step by step to 'one every 2 minutes'."
     },
     {
-     "say": "There are clues. At Hatnub, an alabaster quarry used in Khufu's reign, a steep ramp was announced in {2018|twenty eighteen}. It has steps on both sides, and holes for thick wooden posts. Wrap a rope around a post, and men walking downhill could help to pull a sledge uphill.",
+     "say": "There are clues. At Hatnub, an alabaster quarry used in Khufu's reign, a steep ramp was announced in {2018|twenty eighteen}. It has steps on both sides, and holes for thick wooden posts. Wrap a rope around a post, and men walking downhill could help to pull a sledge uphill. But that's a quarry, not a pyramid.",
      "draw": "Cutaway of the Hatnub ramp: a central slope of 20% or steeper, a flight of steps on each side, pairs of post holes. A rope runs from the sledge around a post, one team pulls going up, another going down."
     },
     {
-     "say": "But that's a quarry, not a pyramid. And in {2026|twenty twenty-six}, a new computer model put the ramps along the pyramid's own edges, then covered them up as it rose. Nobody has found one in the stone.",
-     "draw": "A wireframe pyramid spins on a dark grid. Ramps climb along its edges in lilac (hypothesis) and are filled in behind as the levels rise. A tag reads 'model, not a find'."
+     "say": "And the date has a puzzle of its own. In {1984|nineteen eighty-four} and {1995|nineteen ninety-five}, teams took charcoal from the mortar between the stones. It came out one to four centuries older than the history books. Old wood, burned late, say most experts. Or the story starts earlier than we think.",
+     "draw": "Dark specks of charcoal in the mortar, then a scale: the textbook date, and the charcoal one to four centuries before it."
     },
     {
      "say": "There may be more clues inside. Particles from space, used like an X-ray, have shown a hidden space at least thirty metres long above the Grand Gallery. Nobody has seen inside it. Nobody knows what it's for.",
      "draw": "Pyramid section with the Grand Gallery. Fine white tracks rain through the stone. A soft glowing shape at least 30 m long appears above the gallery with a question mark, no hard outline."
     },
     {
-     "say": "Merer wrote down the bread, the boat and the boss. In the pages that survive, nobody has found a ramp. Perhaps, to him, it was too obvious to write down.",
+     "say": "Merer wrote down the bread, the boat and the boss. In the pages that survive, nobody has found a ramp. Or the first day of the job. Perhaps, to him, it was too obvious to write down.",
      "draw": "Merer on deck at dusk, writing. Behind him, out of focus, the unfinished pyramid with a shape at its side that the viewer cannot quite make out."
     }
    ]
@@ -243,7 +244,7 @@
    "mood": "warm",
    "beats": [
     {
-     "say": "Time to put it on the scale. Egyptian crews built the Great Pyramid, for Khufu, in his reign. We have their diary, their gang names inside the stone, their boss, and the graves of the people who did the work. Established.",
+     "say": "Time to put it on the scale. Egyptian crews worked on the Great Pyramid, in the reign of Khufu. We have their diary, their gang names inside the stone, their boss, and the graves of the people who did the work. Established.",
      "draw": "A balance scale on a dark ground. Onto one pan land a papyrus, a red gang name, a small bust and a tomb door. The grade 'Established' lights in gold."
     },
     {
@@ -251,7 +252,7 @@
      "draw": "Merer's boat on the blue channel, the mud core beside it. Grade: 'Strong evidence'."
     },
     {
-     "say": "An army of a hundred thousand slaves? The beds, the bones and the tombs don't fit. Ruled out, though how freely people came is a harder question. A lost civilisation, or visitors from space? Nothing of theirs has ever turned up on that plateau. Ruled out.",
+     "say": "An army of a hundred thousand slaves? The beds, the bones and the tombs don't fit. Ruled out, though how freely people came is a harder question. A lost civilisation, or visitors from space? Nothing of theirs has turned up on that plateau so far. Awaiting discovery.",
      "draw": "A crowd of 100,000 dots thins to a few thousand, who are eating at long tables. Grade: 'Ruled out'. A small question mark stays beside one figure. Then the sunken city and the disc from the cold open fade away, and 'Ruled out' lands a second time."
     },
     {
@@ -259,7 +260,7 @@
      "draw": "The top of the pyramid with three different ramp shapes flickering in lilac around it: straight, wrapped, along the edges. Grade: 'Open question'."
     },
     {
-     "say": "Put it together, and the verdict on who built it is: Established. Because the builders say so.",
+     "say": "Put it together. The evidence points to Khufu's crews. But it doesn't show who began it, or when. So the verdict on who built it is: Open question.",
      "draw": "The verdict word large and gold over the pyramid, with the lamp of the seated scribe from the cold open lit below it."
     },
     {
@@ -275,7 +276,7 @@
  ],
  "ledger": [
   {
-   "claim": "Khufu's Egyptian crews built it",
+   "claim": "Khufu's crews worked on it",
    "grade": "Established"
   },
   {
@@ -288,7 +289,7 @@
   },
   {
    "claim": "A lost civilisation built it",
-   "grade": "Ruled out"
+   "grade": "Awaiting discovery"
   },
   {
    "claim": "How the top was built",
@@ -296,8 +297,8 @@
   }
  ],
  "comment_prompt": "If you could ask Inspector Merer one question about the Great Pyramid, what would it be?",
- "description": "A man who shipped stone to the Great Pyramid kept a daily log, and it survived. It is part of the oldest inscribed papyri ever found, and it names the pyramid, the route, the crew and the boss.\n\nWe follow Inspector Merer from the quarry to the quay, along a river that no longer exists, into the town of the bakers and builders, and up to the red-painted gang names sealed inside the pyramid. Then we weigh the part nobody has solved: how the highest stones went up.\n\nChapters\n{chapters}\n\nSources\nTallet and Marouard 2014, Near Eastern Archaeology 77(1), doi:10.5615/neareastarch.77.1.0004\nTallet 2017, Les papyrus de la mer Rouge I: le journal de Merer, IFAO\nTallet and Lehner 2021, The Red Sea Scrolls, Thames and Hudson\nSheisha et al. 2022, PNAS 119(37), doi:10.1073/pnas.2202530119\nGhoneim et al. 2024, Communications Earth & Environment 5, doi:10.1038/s43247-024-01379-7\nLehner 2015, Labor and the Pyramids: The Heit el-Ghurab Workers Town at Giza\nHawass, The tombs of the pyramid builders (Giza Archives library)\nHerodotus, Histories 2.124\nMorishima et al. 2017, Nature 552, doi:10.1038/nature24647\nIFAO and University of Liverpool, Hatnub quarry mission (Gourdon and Enmarch), 2018\nRosell Roig 2026, edge-ramp model of the Great Pyramid, npj Heritage Science, doi:10.1038/s40494-026-02405-x",
- "caption": "A man who shipped stone to the Great Pyramid kept a diary, and we can read it. It has the boat, the bread and the boss, and one thing missing. Verdict: Established. Weigh it yourself: residualcontinuum.com",
+ "description": "A man who shipped stone to the Great Pyramid kept a daily log, and it survived. It is part of the oldest inscribed papyri ever found, and it names the pyramid, the route, the crew and the boss.\n\nWe follow Inspector Merer from the quarry to the quay, along a river that no longer exists, into the town of the bakers and builders, and up to the red-painted gang names sealed inside the pyramid. Then we weigh what nobody has solved: how the highest stones went up, and who laid the first one, and when.\n\nChapters\n{chapters}\n\nSources\nTallet and Marouard 2014, Near Eastern Archaeology 77(1), doi:10.5615/neareastarch.77.1.0004\nTallet 2017, Les papyrus de la mer Rouge I: le journal de Merer, IFAO\nTallet and Lehner 2021, The Red Sea Scrolls, Thames and Hudson\nSheisha et al. 2022, PNAS 119(37), doi:10.1073/pnas.2202530119\nGhoneim et al. 2024, Communications Earth & Environment 5, doi:10.1038/s43247-024-01379-7\nLehner 2015, Labor and the Pyramids: The Heit el-Ghurab Workers Town at Giza\nHawass, The tombs of the pyramid builders (Giza Archives library)\nHerodotus, Histories 2.124\nMorishima et al. 2017, Nature 552, doi:10.1038/nature24647\nIFAO and University of Liverpool, Hatnub quarry mission (Gourdon and Enmarch), 2018\nBonani et al. 2001, Radiocarbon dates of Old and Middle Kingdom monuments in Egypt, Radiocarbon 43(3), doi:10.1017/S0033822200038558",
+ "caption": "A man who shipped stone to the Great Pyramid kept a diary, and we can read it. It has the boat, the bread and the boss, and some things missing. Verdict: Open question. Weigh it yourself: residualcontinuum.com",
  "hashtags": "#GreatPyramid #AncientEgypt #Giza #Archaeology #History #WeighItYourself",
  "sources": [
   "Tallet and Marouard 2014, Near Eastern Archaeology 77(1), doi:10.5615/neareastarch.77.1.0004",
@@ -310,7 +311,7 @@
   "Herodotus, Histories 2.124",
   "Morishima et al. 2017, Nature 552, doi:10.1038/nature24647",
   "IFAO and University of Liverpool, Hatnub quarry mission (Gourdon and Enmarch), announced 2018",
-  "Rosell Roig 2026, A computational framework for evaluating an edge-integrated, multi-ramp construction model of the Great Pyramid of Giza, npj Heritage Science, doi:10.1038/s40494-026-02405-x"
+  "Bonani, G. et al. 2001, Radiocarbon dates of Old and Middle Kingdom monuments in Egypt, Radiocarbon 43(3): 1297-1320, doi:10.1017/S0033822200038558"
  ],
  "facts": [
   {
@@ -498,7 +499,7 @@
   },
   {
    "chapter": 4,
-   "question": "What did the pyramid builders eat?"
+   "question": "What did the pyramid workers eat?"
   },
   {
    "chapter": 5,
@@ -509,5 +510,5 @@
    "question": "How did the top blocks get up there?"
   }
  ],
- "words": 1644
+ "words": 1699
 }
