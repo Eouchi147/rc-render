@@ -23,7 +23,11 @@ for k, i in enumerate(todo, 1):
     while True:
         slot = next((s for s in room if s[1] < rel.CAP), None)
         if not slot:       # every release is nearly full: open the next one
-            rel.create(f'films-{len(room) + 1}', False); new = [r for r in rel.family('films') if r['id'] not in {s[0]['id'] for s in room}]; assert new, 'no new release'
+            rel.create(f'films-{len(room) + 1}', False); new = []
+            for wait in (3, 10, 30, 60):       # GitHub lists a new release a few seconds late
+                time.sleep(wait); new = [r for r in rel.family('films') if r['id'] not in {s[0]['id'] for s in room}]
+                if new: break
+            assert new, 'no new release'
             room += [[r, len(rel.pages(f"releases/{r['id']}/assets"))] for r in new]; continue
         s = rel.send(slot[0]['id'], name, f)
         if s == 'full': slot[1] = rel.CAP; continue
