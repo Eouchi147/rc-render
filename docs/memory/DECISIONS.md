@@ -26,3 +26,5 @@ D10 · 23 Dec 2026 · The remakes follow the shared faith rule (residual-continu
 D11 · 25 Dec 2026 · A second draft release, rc-shorts-2, takes the renders that no longer fit in rc-shorts (1,000 files, GitHub's limit); a public second store is allowed for the store the studio posts from. Both render lanes on this branch save through shorts/tools/rel.py. Source: the owner's answer of 25 Dec 2026 ("Yes, create them").
 
 D12 · 25 Dec 2026 · Remakes 23.39 and 23.59 do not say that early humans mixed with Neanderthals or Denisovans, or that their DNA is in people today. Reason: Muslim scholars differ on the point. The answer covers these two films only. Source: the owner's answer of 25 Dec 2026 ("Cut those lines").
+
+D13 · 27 Dec 2026 · The 500 new shorts and 21 long films (batches 18 to 22, 24, 25) are approved for posting and go to the public stores films and films-2 (shorts/publish/daily-queue-1.json, 509 files; 12 were public already). 19.91 is published as nan-madol-v2, because an older film uses the name nan-madol. Source: the owner's yes of 27 Dec 2026.
