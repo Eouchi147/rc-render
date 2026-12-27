@@ -3930,7 +3930,7 @@
     },
     "lines": [
      "[d:intrigue][sfx:boom][act:wonder, painting the sky]A ring of ^fire in the ^afternoon sky. [p:0.93][act:explaining, clear]An annular eclipse: the Moon slides in front of the Sun, but it is a little too far from us to cover it, like a small coin on a slightly bigger ^coin, so a bright ^ring is left. [act:the rarity, slower]Over this valley, the ^only one in four hundred and ^fifty years.",
-     "[d:tension][act:curious, pulling us in][tune:rise]Did a ^poet see it, more than three thousand years ago... [act:softer, the real question][tune:rise]and did we keep his ^words?"
+     "[d:tension][act:curious, pulling us in][tune:rise]Two ^scientists ask: did a ^poet see it, more than three thousand years ago... [act:softer, the real question][tune:rise]and did we keep his ^words?"
     ]
    },
    {
@@ -3939,7 +3939,7 @@
      "from": 0
     },
     "lines": [
-     "[go:1|2.21][d:calm][act:with care, explaining]The Book of Joshua quotes two lines from an older book of ^poems, the Book of Jashar, now ^lost. [act:reading the old lines, slow and careful]Sun, stand still at ^Gibeon; and moon, in the valley of ^Aijalon.",
+     "[go:1|2.21][d:calm][act:with care, explaining]The Book of Joshua quotes two lines from an older book of ^poems, the Book of Jashar, now ^lost. [act:reading the old lines, slow and careful]Sun, stand still at ^Gibeon; and moon, in the valley of ^Aijalon. [act:respectful, sincere]And in a ^hadith, the sun was held ^back for ^Yusha, as Islam calls ^Joshua.",
      "[d:build][go:2|2.27][act:grounded, confident]And the places are ^real. [act:naming them, one by one]^Gibeon, a hill town just north-west of ^Jerusalem; the valley of ^Aijalon, further west; and the road running down from the ^hills between them."
     ]
    },
@@ -3968,7 +3968,7 @@
      "from": 4
     },
     "lines": [
-     "[go:5|1.66][d:reveal][act:clear, confident]So the ^astronomy is *solid*: the eclipse happened, ^there, ^then. [sfx:hit][act:the pivot, careful and fair]The ^link to the poem is the ^open part. [act:plain facts, even][tune:level]The poem's own ^date is ^unknown. [act:quiet, a little wistful][tune:fall]And the book it came from is ^lost, so we cannot read@present the lines around it."
+     "[go:5|1.66][d:reveal][act:clear, confident]So the ^astronomy is *solid*: the eclipse happened, ^there, ^then. [sfx:hit][act:the pivot, careful and fair]The ^link to the poem is the ^open part: it is the ^reading of these two scientists. [act:plain facts, even][tune:level]The poem's own ^date is ^unknown. [act:quiet, a little wistful][tune:fall]And the book it came from is ^lost, so we cannot read@present the lines around it."
     ]
    },
    {
@@ -3978,7 +3978,7 @@
     },
     "lines": [
      "[go:6|1.74][d:verdict][p:0.95][act:weighing it, calm authority][tune:rise]The ^eclipse? [act:firm, one word][tune:highfall]^Certain. [act:the harder part, careful][tune:rise]The ^poem remembering it? [act:even-handed, measured][tune:fall]An ^*open* question, still argued in a ^peer-reviewed journal, where scientists check each other's work.",
-     "[d:tension][p:0.93][act:respectful, sincere]What the story means to believers is not ours to ^rate. [act:warm, a gentle smile]But few lines this old can be held up against the ^sky. [act:the last word, quiet][tune:fall]This one ^can."
+     "[d:tension][p:0.93][act:respectful, sincere]The ^sign itself is a matter of ^faith, and not ours to ^rate. [act:warm, a gentle smile]But few lines this old can be held up against the ^sky. [act:the last word, quiet][tune:fall]This one ^can."
     ]
    }
   ],
@@ -3990,7 +3990,7 @@
    "#History",
    "#Joshua"
   ],
-  "sources": "Humphreys & Waddington 2017, Astronomy & Geophysics · Sawyer 1972 · Walton 1994 · Holladay 1968 · Merneptah stele",
+  "sources": "Humphreys & Waddington 2017, Astronomy & Geophysics · Musnad Ahmad 14/65 · Sawyer 1972 · Walton 1994 · Holladay 1968 · Merneptah stele",
   "view": "films",
   "story": "joshua-sun",
   "site": "films/out/joshua-sun.html",

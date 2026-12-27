@@ -324,13 +324,12 @@ def moon_split_m():
     corner = lambda x, y, sx, sy: line([[x, y + 60 * sy], [x, y], [x + 60 * sx, y]], 8.0, BONE, 3, dur=.5)
     photo = [corner(170, 490, 1, 1), corner(830, 490, -1, 1), corner(170, 1150, 1, -1), corner(830, 1150, -1, -1),
              label(500, 1225, "shared online", 8.6, BONE, 30)]
-    # 3 · the account, framed in gold: a night over the hills, the Moon, people looking up
+    # 3 · the account, framed in gold: a night over the hills and the Moon, no people drawn
     account = {"base": "dark", "stars": 120, "cam": [1, 500, 860], "els": [
         _gold_frame(140, 380, 720, 720, .3),
         glow(500, 620, 200, 2.6, .5), {"k": "circle", "x": 500, "y": 620, "r": 92, "fill": "#e8e0d0", "c": "none", "w": 0, "in": 2.6},
         {"k": "poly", "p": [[142, 1000], [260, 940], [380, 985], [500, 930], [640, 990], [760, 945], [858, 985], [858, 1098], [142, 1098]], "fill": "#2a2229", "c": "#4a3d44", "w": 1.5, "in": 1.0, "fx": "rise"},
-        label(500, 1150, "Quran 54:1", 3.2, FAITH, 30)] +
-        [person(x, y, 58, round(7.0 + .25 * k, 2)) for k, (x, y) in enumerate(((330, 985), (370, 982), (420, 968), (600, 978), (650, 990)))]}
+        label(500, 1150, "Quran 54:1", 3.2, FAITH, 30)]}
     # 1 · the graben: the surface pulled apart; wet clay does the same
     pull = [arrow([[310, 590], [150, 590]], 9.4, AMBER, 4, "known", .7, False), arrow([[690, 590], [850, 590]], 9.4, AMBER, 4, "known", .7, False),
             box(250, 1310, 190, 60, "#b0805a", "#6b4a2e", 1.5, 4, 12.6, fx="pop"), box(560, 1310, 190, 60, "#b0805a", "#6b4a2e", 1.5, 4, 12.6, fx="pop"),

@@ -312,8 +312,9 @@ def arthur():
 def shroud():
     cloth = [{"k": "rect", "x": 420, "y": 380, "w": 160, "h": 900, "fill": "#e6dcc6", "c": "#fff8ea", "sw": 1.2, "in": .1}] + \
             [{"k": "line", "p": [[420, 380 + k * 18], [580, 380 + k * 18]], "c": "#d4c7aa", "w": 1, "op": .5, "in": .15} for k in range(44)] + \
-            [{"k": "poly", "p": [[480, 470], [520, 470], [530, 520], [556, 560], [552, 780], [530, 820], [470, 820], [448, 780], [444, 560], [470, 520]], "fill": "#c9ae88", "c": "none", "w": 0, "op": .35, "curve": True, "in": .8},
-             {"k": "poly", "p": [[480, 1180], [520, 1180], [530, 1130], [556, 1090], [552, 870], [530, 840], [470, 840], [448, 870], [444, 1090], [470, 1130]], "fill": "#c9ae88", "c": "none", "w": 0, "op": .35, "curve": True, "in": 1.0},
+            [{"k": "circle", "x": x, "y": 440 + 120 * j, "r": 9, "fill": "#a5814f", "c": "none", "w": 0, "op": .55, "in": round(.8 + .06 * (2 * j + k), 2)}   # the scorch marks of the 1532 fire; the image itself is never drawn
+             for j in range(6) for k, x in enumerate((446, 554))] + \
+            [{"k": "line", "p": [[500, 382], [500, 1178]], "c": "#c4b48f", "w": 1.5, "op": .7, "in": .5},
              {"k": "cap", "x": 500, "y": 330, "t": "linen · about 4.4 × 1.1 m · schematic", "in": .2}]
     for e in cloth:
         if "y" in e: e["y"] += 120
@@ -517,7 +518,7 @@ def shroud_m():
     fibers = [I.line([[220, 600 + 26 * j], [780, 610 + 26 * j + 8 * math.sin(j)]], .3 + .05 * j, "#d8c9a8", 5, dur=.6, curve=True) for j in range(14)]
     fibers += [I.ring(500, 780, 280, .2, "#8a939c", 6), I.line([[600, 1000], [680, 940], [760, 1030]], 3.0, I.GREEN, 8, dur=.4),
                I.box(420, 700, 120, 90, "none", I.LILAC, 3, 6, 4.0, style="claimed"), I.strike(410, 800, 550, 690, 4.6),
-               I.box(320, 1150, 360, 200, "#d8c9a8", "#8a7a66", 2, 4, 7.4), I.oval(500, 1250, 50, 80, "none", "#b9a47c", 3, 1, 7.8)] + I.question(620, 1250, 8.6, 70)
+               I.box(320, 1150, 360, 200, "#d8c9a8", "#8a7a66", 2, 4, 7.4)] + I.question(500, 1275, 8.6, 90)
     G = "#e8c878"
     gold = [I.box(90, 480, 820, 920, "none", G, 5, 18, .2, fx="draw", dur=2.0)]
     return remix(ep, scenes={2: labs, 4: corner, 5: {"base": "dark", "cam": [1, 500, 900], "els": fibers}}, alias={6: 0}, cams={6: [1.05, 500, 880], 3: [1.3, 500, 800]},

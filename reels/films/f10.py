@@ -283,7 +283,7 @@ def joshua():
                      "[d:tension][p:0.93][act:warm, a gentle smile, sincere]Which is ^more than most miracles get."]),
     ]
     return EP("joshua-sun", "10.03", "Joshua's Long Day: The Oldest Eclipse on Record?", "joshua-sun", "contested", "Did Joshua's poet see an annular eclipse?", "A ring of fire in the afternoon *sky*.", beats, shots,
-              "Humphreys & Waddington 2017, Astronomy & Geophysics · Sawyer 1972 · Walton 1994 · Holladay 1968 · Merneptah stele",
+              "Humphreys & Waddington 2017, Astronomy & Geophysics · Musnad Ahmad 14/65 · Sawyer 1972 · Walton 1994 · Holladay 1968 · Merneptah stele",
               "An annular eclipse over Gibeon in 1207 BCE, two lines of a lost poem, and one Hebrew verb: the case that Joshua's long day is the oldest eclipse on record.",
               ["#Eclipse", "#Bible", "#Astronomy", "#History", "#Joshua"])
 
@@ -302,7 +302,8 @@ def joshua_m():
         I.label(500, 530, "the Book of Jashar", 1.4, "#f2dcb4", 30, st="serif"),
         I.box(318, 318, 364, 174, "none", I.LILAC, 3, 8, 4.0, style="claimed"), I.label(700, 345, "lost", 4.2, I.LILAC, 30, "start"),
         I.glow(300, 720, 200, 5.6, .8, "sun"), I.dot(300, 720, 54, "#ffd98a", 5.6), I.label(300, 1060, "Gibeon", 6.0, I.AU, 32),
-        I.glow(760, 760, 140, 7.2, .6), I.dot(760, 760, 36, "#efe6d2", 7.2), I.label(760, 1125, "valley of Aijalon", 7.6, I.BLUE, 30)]}
+        I.glow(760, 760, 140, 7.2, .6), I.dot(760, 760, 36, "#efe6d2", 7.2), I.label(760, 1125, "valley of Aijalon", 7.6, I.BLUE, 30),
+        I.label(500, 1215, "the sun held back for Yusha · hadith, Musnad Ahmad", 10.5, "#fff3dc", 32)]}
     # 3 · the sky run backwards: a clock wound back, a search along 450 years, one ring over Gibeon; a year later, a stone names Israel
     X = lambda yr: round(120 + 760 * (yr + 1500) / 450, 1)
     E = X(-1207)

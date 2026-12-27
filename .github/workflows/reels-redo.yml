@@ -1,0 +1,70 @@
+# A corrected version of an older film from reels/films: voiced, rendered and checked as in render.yml, but saved as <id>-v2 in the DRAFT
+# store (rc-shorts, rc-shorts-2). Nothing public is replaced. Push reels/jobs/<name>.json {"films": ["moon-split", ...]}.
+name: reels-redo
+on:
+  push: {paths: ['reels/jobs/*.json']}
+permissions: {contents: write}
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs: {ids: '${{ steps.p.outputs.ids }}'}
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 2}
+      - id: p
+        run: |
+          if git rev-parse -q --verify HEAD^2 > /dev/null; then echo 'merge commit: nothing to run'; echo 'ids=[]' >> "$GITHUB_OUTPUT"; exit 0; fi
+          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- reels/jobs/ | grep '\.json$' | tail -1); echo "$f"
+          python3 -c "import json,sys;print('ids='+json.dumps(json.load(open(sys.argv[1]))['films']))" "$f" >> "$GITHUB_OUTPUT"
+  film:
+    needs: plan
+    if: needs.plan.outputs.ids != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy: {fail-fast: false, matrix: {id: '${{ fromJSON(needs.plan.outputs.ids) }}'}}
+    env: {GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: farm/requirements.txt
+      - name: tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q -r farm/requirements.txt
+          python -m playwright install --with-deps chromium > /dev/null
+      - name: models cache
+        id: mc
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: kokoro-r11-v1
+      - name: models
+        if: steps.mc.outputs.cache-hit != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          mkdir -p models
+          # the 35 pieces of the narrator model, from the public release (plain downloads, retried: the API can answer 500)
+          for s in a{a..z} b{a..i}; do
+            curl -fsSL --retry 8 --retry-all-errors --retry-delay 3 -o models/kokoro-v1.0-r11.onnx.part-$s \
+              "https://github.com/${GH_REPO}/releases/download/models/kokoro-v1.0-r11.onnx.part-$s"
+          done
+          cat models/kokoro-v1.0-r11.onnx.part-* > models/kokoro-v1.0-r11.onnx && rm models/kokoro-v1.0-r11.onnx.part-*
+          curl -fsSL --retry 8 --retry-all-errors --retry-delay 3 -o models/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+          echo "beb0d1848dee9a49da392cc3df26958d46cfa35d321edf434f52949153f0df3a  models/kokoro-v1.0-r11.onnx" | sha256sum -c
+      - name: render
+        env:
+          RC_HEAR: "0"
+        run: mkdir -p build && bash farm/run_one.sh ${{ matrix.id }}
+      - name: save as a draft
+        run: |
+          mv "build/${{ matrix.id }}.mp4" "build/${{ matrix.id }}-v2.mp4"
+          python3 shorts/tools/rel.py put rc-shorts "build/${{ matrix.id }}-v2.mp4"
+      - name: logs
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with: {name: 'logs-${{ matrix.id }}', path: 'build/*.log'}

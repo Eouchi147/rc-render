@@ -432,9 +432,11 @@ def alexandria_m():
              [I.box(360, 580, 90, 490, "none", I.LILAC, 3, 10, 1.4, style="claimed")] + I.question(560, 820, 3.6, 80)
     X = lambda yr: 150 + 700 * (yr + 100) / 800
     suspects = {"base": "dark", "cam": [1, 500, 900], "els": [I.line([[120, 1150], [880, 1150]], .1, "#8c7152", 3)] +
-                sum([[I.person(X(yr), 1150, 180, at), I.line([[X(yr) + 20, 1020], [X(yr) + 40, 960]], at + .2, "#8a5d33", 6, draw=False),
-                      I.glow(X(yr) + 42, 950, 60, at + .3, .9, "fire"), I.label(X(yr), 1200, lab, at, I.AMBER, 28)]
-                     for yr, lab, at in ((-48, "48 BCE", .5), (272, "272", 2.4), (391, "391", 4.2), (642, "642", 6.0))], [])}
+                # a standing torch for each date and no people; the last one is only a story, so it gets a question mark and no fire
+                sum([[I.line([[X(yr), 1150], [X(yr), 985]], at, "#8a5d33", 9, draw=False), I.box(X(yr) - 14, 965, 28, 26, "#6b4a2e", "#a9835a", 1.5, 4, at),
+                      I.glow(X(yr), 940, 66, at + .3, .9, "fire"), I.label(X(yr), 1200, lab, at, I.AMBER, 28)]
+                     for yr, lab, at in ((-48, "48 BCE", .5), (272, "272", 2.4), (391, "391", 4.2))], []) +
+                [I.line([[X(642), 1150], [X(642), 1040]], 6.0, I.LILAC, 3, "claimed", .5), I.label(X(642), 1200, "642", 6.0, I.AMBER, 28)] + I.question(X(642), 985, 6.3, 80)}
     X2 = lambda yr: 150 + 700 * (yr - 600) / 700
     late = {"base": "dark", "cam": [1, 500, 900], "els": [I.line([[120, 1100], [880, 1100]], .1, "#8c7152", 3),
             I.dot(X2(642), 1100, 12, I.AMBER, .3), I.label(X2(642), 1150, "642", .3, I.AMBER, 30),
