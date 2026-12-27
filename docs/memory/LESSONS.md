@@ -31,3 +31,7 @@ L21.2 · 22 Dec 2026 · The free voice models allow 1,000 requests a day across 
 L21.3 · 23 Dec 2026 · A black round demon face with a red mouth on an Egyptian papyrus could be read as a racist caricature; it passed the automatic check. Rule: look at every face at full size and ask how a stranger would read it, then recolour or redraw.
 
 L21.4 · 22 Dec 2026 · Films drawn in one strong material (mosaic, knitting, tiles, stained glass, pottery) came out most distinct from each other. Rule: give each film its own material before drawing (shorts/b21/BRIEF_DRAW.md lists the used ones).
+
+L21.5 · 27 Dec 2026 · The step that saves voice takes hung for 10 minutes and was cancelled: the kinoforge branch had moved while the job waited, and "git pull --rebase" in a shallow checkout fetches the whole history. Rule: save from a runner with social/busier-stories/rc/keep.sh (fetch depth 1, start from the newest tip); if a save fails, push the run id as rc/keep/<name>.txt and rc-keep.yml saves the finished takes, so nothing is recorded twice. Both are on the kinoforge branch claude/project-thread-howbsv.
+
+L21.6 · 27 Dec 2026 · The free voice limit is 1,000 requests a day for all projects together and resets at 00:00 UTC. Rule: when a voice job fails with "free-models-per-day", do not send it again before the reset.
