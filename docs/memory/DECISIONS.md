@@ -26,3 +26,5 @@ D10 · 23 Dec 2026 · The remakes follow the shared faith rule (residual-continu
 D11 · 25 Dec 2026 · A second draft release, rc-shorts-2, takes the renders that no longer fit in rc-shorts (1,000 files, GitHub's limit); a public second store is allowed for the store the studio posts from. Both render lanes on this branch save through shorts/tools/rel.py. Source: the owner's answer of 25 Dec 2026 ("Yes, create them").
 
 D12 · 25 Dec 2026 · Remakes 23.39 and 23.59 do not say that early humans mixed with Neanderthals or Denisovans, or that their DNA is in people today. Reason: Muslim scholars differ on the point. The answer covers these two films only. Source: the owner's answer of 25 Dec 2026 ("Cut those lines").
+
+D13 · 27 Dec 2026 · The 87 Second Look remakes (23.01 to 23.87) are published to `films` and post a few at a time; the old versions stay on hold. Source: the owner's yes in the project chat, 27 Dec 2026.
