@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+"""publish.py <job.json>: copy approved films from the draft store (rc-shorts, rc-shorts-2, ...) to the public one the studio posts from
+(films, then films-2 and so on when it is nearly full). shorts-publish.yml runs it. Both lists are read once, so a batch of several hundred
+films stays far below GitHub's limit of 1,000 calls an hour. A name that is already public is left alone: nothing published is ever replaced.
+The job stops before the first copy when a film is missing from the draft store."""
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import rel
+
+job = json.load(open(sys.argv[1])); assert job.get('approved'), 'no approval noted'
+ids = list(dict.fromkeys(job['films'])); src = rel.assets('rc-shorts'); fam = rel.family('films'); assert fam and not fam[0]['draft'], 'films must be public'
+room = [[r, len(rel.pages(f"releases/{r['id']}/assets"))] for r in fam]; have = rel.assets('films', fam)
+todo = [i for i in ids if f'{i}.mp4' not in have]; print(f'{len(ids)} films asked, {len(ids) - len(todo)} already public;', ', '.join(f"{r['tag']} holds {n}" for r, n in room), flush=True)
+gone = [i for i in todo if f'{i}.mp4' not in src]; assert not gone, f'not in the draft store: {gone}'
+os.makedirs('v', exist_ok=True)
+for k, i in enumerate(todo, 1):
+    name = f'{i}.mp4'; f = rel.fetch(src[name], f'v/{name}')
+    while True:
+        slot = next((s for s in room if s[1] < rel.CAP), None)
+        if not slot:       # every release is nearly full: open the next one
+            rel.create(f'films-{len(room) + 1}', False); new = [r for r in rel.family('films') if r['id'] not in {s[0]['id'] for s in room}]; assert new, 'no new release'
+            room += [[r, len(rel.pages(f"releases/{r['id']}/assets"))] for r in new]; continue
+        s = rel.send(slot[0]['id'], name, f)
+        if s == 'full': slot[1] = rel.CAP; continue
+        slot[1] += s == 'ok'; break
+    os.remove(f); print(f"{k}/{len(todo)} {name} {src[name]['size'] / 1e6:.1f} MB {'copied to ' + slot[0]['tag'] if s == 'ok' else 'was already there'}", flush=True)
+now = rel.assets('films'); bad = [i for i in ids if f'{i}.mp4' not in now or (i in todo and now[f'{i}.mp4']['size'] != src[f'{i}.mp4']['size'])]
+print('checked:', len(ids) - len(bad), 'of', len(ids), 'are public at full size'); assert not bad, bad
