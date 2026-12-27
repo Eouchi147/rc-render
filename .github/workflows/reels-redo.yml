@@ -19,7 +19,7 @@ jobs:
   film:
     needs: plan
     if: needs.plan.outputs.ids != '[]'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04   # ubuntu-latest is 26.04, which Playwright 1.56 does not know
     timeout-minutes: 300
     strategy: {fail-fast: false, matrix: {id: '${{ fromJSON(needs.plan.outputs.ids) }}'}}
     env: {GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}'}
