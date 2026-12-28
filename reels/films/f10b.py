@@ -367,8 +367,8 @@ def moon_split_m():
     vm = View(39.4, 40.4, 21.1, 21.8, (40, 330, 920, 900))
     mx, my = vm.p(39.893, 21.413)
     mina = [glow(mx, my, 120, 1.0, .5), ring(mx, my, 40, 1.2, FAITH, 3)]
-    # verdict · the 'scar' ringed out, on the Moon
-    out = [ring(515, 775, 175, 4.0, RD, 4, dur=.8)]
+    # verdict · the 'scar' ringed out on 'Ruled out'; the sign itself is spoken over its own untouched frame
+    out = [ring(515, 775, 175, 2.2, RD, 4, dur=.6)]
     ep["shots"].append({"base": "dark", "cam": [1.05, 500, 760], "els": []})
     ep["beats"][3]["visual"]["from"] = 0
     ep["beats"][5]["lines"][1] = ep["beats"][5]["lines"][1].replace("[act:the last word", "[go:6|0][act:the last word", 1)

@@ -14,7 +14,7 @@ jobs:
       - id: p
         run: |
           if git rev-parse -q --verify HEAD^2 > /dev/null; then echo 'merge commit: nothing to run'; echo 'ids=[]' >> "$GITHUB_OUTPUT"; exit 0; fi
-          f=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- reels/jobs/ | grep '\.json$' | tail -1); echo "$f"
+          f=$(git diff --no-renames --name-only --diff-filter=AM HEAD~1 HEAD -- reels/jobs/ | grep '\.json$' | tail -1); echo "$f"
           python3 -c "import json,sys;print('ids='+json.dumps(json.load(open(sys.argv[1]))['films']))" "$f" >> "$GITHUB_OUTPUT"
   film:
     needs: plan
