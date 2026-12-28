@@ -36,3 +36,6 @@ Second Look long films, 22 and 23 Dec 2026:
 - A GitHub release holds at most 1,000 files, and run artifacts cannot be downloaded from a session. Rule: count the files before each render job, and commit voice takes to the branch.
 - A paraphrase must never be drawn as a document's own words, and a new release of an old paper is not new evidence. Rule: check each fact again while drawing it.
 - 26 Dec 2026: a shorts job without "voice": true renders the film with music only and saves it over the good file. Rule: copy the last job file of a voiced film, and compare the length of the new file with the old one.
+- 28 Dec 2026: ubuntu-latest is now 26.04, which Playwright 1.56 does not support, so a render fails at the browser install. Pin runs-on to ubuntu-24.04.
+- 28 Dec 2026: a job file that git sees as a rename is skipped by --diff-filter=AM. Compare with --no-renames.
+- 28 Dec 2026: the red "ruled out" mark in the Moon film was drawn while the narrator spoke of the sign itself. Read the verdict seconds of a film picture by picture against the words, not only on a contact sheet.
