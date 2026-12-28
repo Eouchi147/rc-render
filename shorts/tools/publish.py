@@ -9,6 +9,14 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import rel
 
 job = json.load(open(sys.argv[1])); assert job.get('approved'), 'no approval noted'
+if job.get('thumbs'):      # {"thumbs": [film ids]}: the pictures shorts/publish/thumbs/<id>.thumb.jpg, beside their films while there is room (1,000 files), else in the next store
+    fam = rel.family('films'); have = rel.assets('films', fam); n = {r['tag']: len(rel.pages(f"releases/{r['id']}/assets")) for r in fam}; ids = {r['tag']: r['id'] for r in fam}
+    for i in job['thumbs']:
+        name = f'{i}.thumb.jpg'; film = have.get(f'{i}.mp4'); assert film, f'{i} is not public'
+        if name in have: print(name, 'was already there'); continue
+        tag = next(t for t in [film['tag'], *ids] if n[t] < (996 if t == film['tag'] else rel.CAP)); s = rel.send(ids[tag], name, f'shorts/publish/thumbs/{name}'); assert s in ('ok', 'exists'), (name, s)
+        n[tag] += 1; print(name, tag, s, flush=True); time.sleep(2)
+    now = rel.assets('films'); bad = [i for i in job['thumbs'] if f'{i}.thumb.jpg' not in now]; print('checked:', len(job['thumbs']) - len(bad), 'of', len(job['thumbs'])); assert not bad, bad; sys.exit(0)
 PACE = float(os.environ.get('PACE', 8)); new_name = job.get('as', {}); src = rel.assets('rc-shorts')
 ids = list(dict.fromkeys(new_name.get(i, i) for i in job['films'])); assert set(new_name) <= set(job['films']), '"as" names a film that is not in the list'
 for old, new in new_name.items():
